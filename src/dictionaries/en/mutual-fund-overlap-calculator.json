@@ -1,7 +1,6 @@
-
 {
-  "meta_title": "Mutual Fund Overlap Calculator — Check Overlap Between Funds (India, 2025)",
-  "meta_description": "Free mutual fund overlap calculator (2025) for Indian funds. Compare 2-5 funds side-by-side to see portfolio overlap percentage and common stocks. Make informed diversification decisions.",
+  "meta_title": "Mutual Fund Overlap Calculator India 2026 — Check Portfolio Diversification",
+  "meta_description": "Check how much your mutual funds overlap in 2026. Avoid over-diversification — find duplicate stock holdings across SBI, HDFC, Axis & Mirae funds. Free instant tool.",
   "h1": "Mutual Fund Overlap Calculator India (2025)",
   "hero": {
     "subtitle": "Are your mutual funds secretly the same? Compare up to five Indian equity funds to instantly see your true portfolio overlap and top common holdings."
@@ -27,11 +26,26 @@
     "result_summary": "This is a <strong>moderate</strong> level of overlap, common for large-cap funds tracking similar benchmarks. The top 5 common stocks alone contribute over 18% to this overlap.",
     "top_stocks_title": "Top 5 Overlapping Stocks",
     "top_stocks": [
-      { "name": "ICICI Bank", "weight": "5.21%" },
-      { "name": "Infosys", "weight": "4.67%" },
-      { "name": "Axis Bank", "weight": "2.34%" },
-      { "name": "Bharti Airtel", "weight": "3.12%" },
-      { "name": "State Bank of India", "weight": "2.98%" }
+      {
+        "name": "ICICI Bank",
+        "weight": "5.21%"
+      },
+      {
+        "name": "Infosys",
+        "weight": "4.67%"
+      },
+      {
+        "name": "Axis Bank",
+        "weight": "2.34%"
+      },
+      {
+        "name": "Bharti Airtel",
+        "weight": "3.12%"
+      },
+      {
+        "name": "State Bank of India",
+        "weight": "2.98%"
+      }
     ]
   },
   "interpreting_results": {
@@ -45,25 +59,74 @@
   "related_tools": {
     "h2": "Related Tools & Guides",
     "links": [
-        { "href": "/mutual-fund-screener", "title": "Mutual Fund Screener", "description": "Filter and find new funds to improve your portfolio's diversification." },
-        { "href": "/retirement-corpus-calculator", "title": "Retirement Corpus Calculator", "description": "See how your mutual fund investments fit into your overall retirement plan." },
-        { "href": "/tax-regime-calculator", "title": "Tax Regime Calculator", "description": "Understand the tax implications of your mutual fund gains and switches." },
-        { "href": "/fd-vs-ppf-calculator", "title": "FD vs PPF Calculator", "description": "Compare fixed income alternatives to mutual funds for a balanced portfolio." },
-        { "href": "/ppf-calculator", "title": "PPF Calculator", "description": "Explore tax-free savings options to complement your mutual fund investments." },
-        { "href": "/nps-calculator", "title": "NPS Calculator", "description": "Plan your retirement with National Pension System alongside mutual funds." },
-        { "href": "/loan-optimizer", "title": "Loan Optimizer", "description": "Manage debt efficiently before investing in mutual funds." }
+      {
+        "href": "/mutual-fund-screener",
+        "title": "Mutual Fund Screener",
+        "description": "Filter and find new funds to improve your portfolio's diversification."
+      },
+      {
+        "href": "/retirement-corpus-calculator",
+        "title": "Retirement Corpus Calculator",
+        "description": "See how your mutual fund investments fit into your overall retirement plan."
+      },
+      {
+        "href": "/tax-regime-calculator",
+        "title": "Tax Regime Calculator",
+        "description": "Understand the tax implications of your mutual fund gains and switches."
+      },
+      {
+        "href": "/fd-vs-ppf-calculator",
+        "title": "FD vs PPF Calculator",
+        "description": "Compare fixed income alternatives to mutual funds for a balanced portfolio."
+      },
+      {
+        "href": "/ppf-calculator",
+        "title": "PPF Calculator",
+        "description": "Explore tax-free savings options to complement your mutual fund investments."
+      },
+      {
+        "href": "/nps-calculator",
+        "title": "NPS Calculator",
+        "description": "Plan your retirement with National Pension System alongside mutual funds."
+      },
+      {
+        "href": "/loan-optimizer",
+        "title": "Loan Optimizer",
+        "description": "Manage debt efficiently before investing in mutual funds."
+      }
     ]
   },
   "faq": {
     "h2": "Frequently Asked Questions",
     "faqs": [
-      { "q": "How is mutual fund overlap calculated?", "a": "We calculate the weighted overlap by summing the minimum weight of each common stock held by two funds. The formula is: Σ min(Weight_Fund_A, Weight_Fund_B) for all common stocks. This helps identify diversification gaps in your portfolio. Compare with our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find complementary funds." },
-      { "q": "Is 30% overlap in mutual funds bad?", "a": "An overlap of 30% is considered high. While not necessarily 'bad,' it suggests you may be paying two expense ratios for very similar holdings, which reduces diversification. It is worth reviewing if you need both funds in your portfolio. For alternative investments, check our <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF calculator</a>, <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, or <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS</a> for tax-efficient savings." },
-      { "q": "How do you check overlap in mutual funds?", "a": "Simply select 2 to 5 Indian equity funds from the dropdown menus in our calculator. The tool will automatically fetch the latest holdings data and calculate the pairwise overlap for you." },
-      { "q": "Which type of funds have the most overlap?", "a": "Large-cap and index funds tend to have the most overlap because they often track similar benchmarks (like the Nifty 50 or Sensex) and invest in the same set of top blue-chip companies. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find mid-cap or sector funds for diversification. Plan your complete portfolio with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>." },
-      { "q": "How do I build a diversified portfolio using this calculator?", "a": "Start by analyzing your current funds with this overlap calculator. Identify high-overlap pairs and consider replacing one with a fund from a different category (e.g., mid-cap, small-cap, or sector-specific). Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find alternatives, balance with <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD or PPF</a> for stability, and plan using our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>." },
-      { "q": "Should I completely avoid overlap in my mutual fund portfolio?", "a": "No, some overlap is natural and healthy. The key is managing it strategically. Diversification across fund types (large-cap, mid-cap, small-cap, debt, international) with manageable overlap is ideal. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find complementary funds, check tax implications with <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a>, and plan comprehensively with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>." },
-      { "q": "How does mutual fund overlap relate to overall financial planning?", "a": "Portfolio overlap affects your overall diversification and risk management. If overlapped, you have less true diversification and higher concentration risk. Balance mutual fund investments with other vehicles like <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD</a>, <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS</a>, and insurance (use our <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC premium calculator</a>). Plan your complete financial picture using our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> and <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a>." }
+      {
+        "q": "How is mutual fund overlap calculated?",
+        "a": "We calculate the weighted overlap by summing the minimum weight of each common stock held by two funds. The formula is: Σ min(Weight_Fund_A, Weight_Fund_B) for all common stocks. This helps identify diversification gaps in your portfolio. Compare with our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find complementary funds."
+      },
+      {
+        "q": "Is 30% overlap in mutual funds bad?",
+        "a": "An overlap of 30% is considered high. While not necessarily 'bad,' it suggests you may be paying two expense ratios for very similar holdings, which reduces diversification. It is worth reviewing if you need both funds in your portfolio. For alternative investments, check our <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF calculator</a>, <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, or <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS</a> for tax-efficient savings."
+      },
+      {
+        "q": "How do you check overlap in mutual funds?",
+        "a": "Simply select 2 to 5 Indian equity funds from the dropdown menus in our calculator. The tool will automatically fetch the latest holdings data and calculate the pairwise overlap for you."
+      },
+      {
+        "q": "Which type of funds have the most overlap?",
+        "a": "Large-cap and index funds tend to have the most overlap because they often track similar benchmarks (like the Nifty 50 or Sensex) and invest in the same set of top blue-chip companies. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find mid-cap or sector funds for diversification. Plan your complete portfolio with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>."
+      },
+      {
+        "q": "How do I build a diversified portfolio using this calculator?",
+        "a": "Start by analyzing your current funds with this overlap calculator. Identify high-overlap pairs and consider replacing one with a fund from a different category (e.g., mid-cap, small-cap, or sector-specific). Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find alternatives, balance with <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD or PPF</a> for stability, and plan using our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>."
+      },
+      {
+        "q": "Should I completely avoid overlap in my mutual fund portfolio?",
+        "a": "No, some overlap is natural and healthy. The key is managing it strategically. Diversification across fund types (large-cap, mid-cap, small-cap, debt, international) with manageable overlap is ideal. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find complementary funds, check tax implications with <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a>, and plan comprehensively with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>."
+      },
+      {
+        "q": "How does mutual fund overlap relate to overall financial planning?",
+        "a": "Portfolio overlap affects your overall diversification and risk management. If overlapped, you have less true diversification and higher concentration risk. Balance mutual fund investments with other vehicles like <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD</a>, <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS</a>, and insurance (use our <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC premium calculator</a>). Plan your complete financial picture using our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> and <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a>."
+      }
     ]
   },
   "methodology": {
@@ -71,9 +134,11 @@
     "body": "<p><strong>Data Sources:</strong> Our holdings data is sourced from publicly available scheme documents and updated periodically. While we strive for accuracy, we cannot guarantee it. Always verify with official AMC factsheets. <strong>Last Updated: Aug 2025.</strong></p><p><strong>Matching Logic:</strong> Holdings are matched first by their stock ticker (e.g., 'RELIANCE'). If a ticker is not available, we use a normalized company name (e.g., 'reliance industries' after removing 'Ltd', 'Inc', etc.). Non-equity holdings like 'Cash', 'Tri-party repo', or 'Net Receivables' are excluded from the calculation based on a regex match for common terms.</p><p><strong>Worked Example (Weighted Overlap):</strong></p><p>Weighted Overlap = Σ min(weight in Fund A, weight in Fund B) for all common stocks.</p><div class='overflow-x-auto'><table class='w-full text-sm my-4'><thead><tr class='border-b'><th class='text-left p-2'>Stock</th><th class='text-right p-2'>Fund A (w%)</th><th class='text-right p-2'>Fund B (w%)</th><th class='text-right p-2'>Min Weight</th></tr></thead><tbody><tr class='border-b'><td class='p-2'>ICICI Bank</td><td class='text-right p-2'>5.21</td><td class='text-right p-2'>6.03</td><td class='text-right p-2'>5.21</td></tr><tr class='border-b'><td class='p-2'>Infosys</td><td class='text-right p-2'>4.67</td><td class='text-right p-2'>5.06</td><td class='text-right p-2'>4.67</td></tr><tr class='border-b'><td class='p-2'>Axis Bank</td><td class='text-right p-2'>2.34</td><td class='text-right p-2'>3.45</td><td class='text-right p-2'>2.34</td></tr><tr class='border-b'><td class='p-2'>Bharti Airtel</td><td class='text-right p-2'>3.12</td><td class='text-right p-2'>4.50</td><td class='text-right p-2'>3.12</td></tr><tr class='border-b'><td class='p-2'>State Bank of India</td><td class='text-right p-2'>2.98</td><td class='text-right p-2'>3.80</td><td class='text-right p-2'>2.98</td></tr><tr><td colspan='3' class='text-right font-bold p-2'>...and so on for all 35 common stocks...</td><td class='text-right font-bold p-2'></td></tr><tr class='border-t'><td colspan='3' class='text-right font-bold p-2'>Total Weighted Overlap</td><td class='text-right font-bold p-2'>27.02%</td></tr></tbody></table></div>"
   },
   "results": {
-      "weighted_overlap_title": "Weighted Overlap",
-      "top_stocks_title": "Top Common Stocks",
-      "stock_header": "Stock",
-      "min_weight_header": "Min. Weight"
-  }
+    "weighted_overlap_title": "Weighted Overlap",
+    "top_stocks_title": "Top Common Stocks",
+    "stock_header": "Stock",
+    "min_weight_header": "Min. Weight"
+  },
+  "og_title": "Mutual Fund Overlap Calculator India 2026",
+  "og_description": "Check how much your mutual funds overlap in 2026. Avoid over-diversification — find duplicate stock holdings across SBI, HDFC, Axis & Mirae funds. Free instant tool."
 }

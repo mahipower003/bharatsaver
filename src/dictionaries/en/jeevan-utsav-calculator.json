@@ -1,8 +1,8 @@
 {
-  "meta_title": "2026 LIC Jeevan Utsav Calculator (Plan 771 & 883) – Premium & Return Chart | BharatSaver",
-  "meta_description": "Free LIC Jeevan Utsav Plan 771 & Plan 883 Calculator 2026. Calculate exact premiums, ₹40/₹1,000 Guaranteed Additions, 10% lifetime income & year-wise policy benefit tables up to age 100.",
-  "og_title": "2026 LIC Jeevan Utsav Plan 771 Calculator – Premium & Guaranteed Income Chart | BharatSaver",
-  "og_description": "Calculate premiums, ₹40/₹1,000 Guaranteed Additions, and 10% lifelong returns for LIC Jeevan Utsav Plan 771 & 883. Compare Regular vs Flexi income options with year-by-year benefit tables.",
+  "meta_title": "LIC Jeevan Utsav Calculator 2026 — Plan 771 & 883 Premium & Guaranteed Returns",
+  "meta_description": "Free LIC Jeevan Utsav calculator for Plan 771 & 883. Calculate guaranteed additions, survival benefits, premium chart & maturity value. Instant online results.",
+  "og_title": "LIC Jeevan Utsav Calculator 2026 — Plan 771 & 883",
+  "og_description": "Calculate LIC Jeevan Utsav guaranteed returns, survival benefits & maturity for Plan 771 and 883. Free instant calculator.",
   "h1": "2026 LIC Jeevan Utsav Plan 771 & 883 Calculator (Premium & Income Chart)",
   "trust_blurb": "<em>As a Certified Financial Planner (CFP), I've crunched LIC’s official actuarial tables for Plan 771 (Limited Premium) and Plan 883 (Single Premium). Use this free calculator to evaluate exact premiums, ₹40/₹1,000 Guaranteed Additions, and lifetime income options.</em>",
   "calculator_ui": {
@@ -87,14 +87,42 @@
         },
         {
           "type": "table",
-          "headers": ["Policy Parameter", "Plan 771 (Limited Pay)", "Plan 883 (Single Pay)"],
+          "headers": [
+            "Policy Parameter",
+            "Plan 771 (Limited Pay)",
+            "Plan 883 (Single Pay)"
+          ],
           "rows": [
-            ["Entry Age", "90 days to 65 years", "90 days to 65 years"],
-            ["Premium Paying Term (PPT)", "5 to 16 years", "Single 1-Time Payment"],
-            ["Minimum Basic Sum Assured", "₹5,00,000 (No upper limit)", "₹5,00,000 (No upper limit)"],
-            ["Guaranteed Addition (GA)", "<strong>₹40 per ₹1,000 BSA</strong> per year of PPT", "<strong>₹40 per ₹1,000 BSA</strong> during GA period"],
-            ["Survival Benefit (Post PPT)", "<strong>10% of Sum Assured every year for life</strong>", "<strong>10% of Sum Assured every year for life</strong>"],
-            ["Income Start Date", "2 years after PPT completes (Deferment period)", "After selected deferment term (1 to 10 yrs)"]
+            [
+              "Entry Age",
+              "90 days to 65 years",
+              "90 days to 65 years"
+            ],
+            [
+              "Premium Paying Term (PPT)",
+              "5 to 16 years",
+              "Single 1-Time Payment"
+            ],
+            [
+              "Minimum Basic Sum Assured",
+              "₹5,00,000 (No upper limit)",
+              "₹5,00,000 (No upper limit)"
+            ],
+            [
+              "Guaranteed Addition (GA)",
+              "<strong>₹40 per ₹1,000 BSA</strong> per year of PPT",
+              "<strong>₹40 per ₹1,000 BSA</strong> during GA period"
+            ],
+            [
+              "Survival Benefit (Post PPT)",
+              "<strong>10% of Sum Assured every year for life</strong>",
+              "<strong>10% of Sum Assured every year for life</strong>"
+            ],
+            [
+              "Income Start Date",
+              "2 years after PPT completes (Deferment period)",
+              "After selected deferment term (1 to 10 yrs)"
+            ]
           ],
           "footer": "Note: Plan 771 replaces the older Plan 871 code in LIC's active product matrix."
         }
@@ -105,13 +133,19 @@
       "icon": "CheckCircle",
       "title": "Key Features & Guaranteed Additions (₹40 per ₹1,000 BSA)",
       "content": [
-        { "type": "paragraph", "text": "LIC Jeevan Utsav combines capital security with two powerful contractual guarantees:" },
-        { "type": "list", "items": [
-          "<strong>Contractual Guaranteed Additions (GAs):</strong> For every year you pay premiums during your PPT, LIC adds <strong>₹40 for every ₹1,000 of your Basic Sum Assured</strong>. For a ₹10 Lakh policy with a 12-year PPT, you earn a guaranteed ₹40,000/year, totaling <strong>₹4,80,000 in bonus additions</strong>.",
-          "<strong>Guaranteed 10% Lifelong Payout:</strong> Starting 2 years after your premium payment term ends, LIC pays you an annual income equal to exactly <strong>10% of your Basic Sum Assured</strong> for the rest of your life (up to age 100).",
-          "<strong>Choice of Income Options:</strong> You can choose <em>Option 1 (Regular Income Payout)</em> to receive 10% annually, or <em>Option 2 (Flexi Income Option)</em> to let your income accumulate with LIC at a guaranteed <strong>5.5% compounding interest rate</strong> per annum.",
-          "<strong>Tax-Free Returns:</strong> Annual income payouts and nominee death benefits qualify for tax exemption under Section 10(10D) of the Income Tax Act."
-        ]}
+        {
+          "type": "paragraph",
+          "text": "LIC Jeevan Utsav combines capital security with two powerful contractual guarantees:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Contractual Guaranteed Additions (GAs):</strong> For every year you pay premiums during your PPT, LIC adds <strong>₹40 for every ₹1,000 of your Basic Sum Assured</strong>. For a ₹10 Lakh policy with a 12-year PPT, you earn a guaranteed ₹40,000/year, totaling <strong>₹4,80,000 in bonus additions</strong>.",
+            "<strong>Guaranteed 10% Lifelong Payout:</strong> Starting 2 years after your premium payment term ends, LIC pays you an annual income equal to exactly <strong>10% of your Basic Sum Assured</strong> for the rest of your life (up to age 100).",
+            "<strong>Choice of Income Options:</strong> You can choose <em>Option 1 (Regular Income Payout)</em> to receive 10% annually, or <em>Option 2 (Flexi Income Option)</em> to let your income accumulate with LIC at a guaranteed <strong>5.5% compounding interest rate</strong> per annum.",
+            "<strong>Tax-Free Returns:</strong> Annual income payouts and nominee death benefits qualify for tax exemption under Section 10(10D) of the Income Tax Act."
+          ]
+        }
       ]
     },
     {
@@ -120,18 +154,30 @@
       "title": "How LIC Jeevan Utsav Premiums & Income Are Calculated",
       "description": "Understanding the exact mathematical formulas used by LIC underwriters:",
       "content": [
-        { "type": "paragraph", "text": "<h3>1. Base Premium & Modal Discounts</h3><p>Base premiums are calculated per ₹1,000 of Basic Sum Assured based on entry age and PPT. High Sum Assured (HSA) rebates are deducted for policies of ₹10L and above. Modal loading rebates apply: <strong>2% rebate for Yearly mode</strong> and <strong>1% rebate for Half-Yearly mode</strong>.</p><h3>2. Total Guaranteed Additions Formula</h3><p><code>Total GAs = (Basic Sum Assured / 1000) × 40 × Premium Paying Term</code></p><h3>3. Annual Survival Income Formula</h3><p><code>Annual Income = 0.10 × Basic Sum Assured</code></p><h3>4. Flexi Income Compounding Formula</h3><p>If payouts are left with LIC under Option 2, the accumulated pool grows according to: <code>Accumulated Pool = Annual Income × [((1.055)^N - 1) / 0.055]</code> where N is the number of years deferred.</p>" }
+        {
+          "type": "paragraph",
+          "text": "<h3>1. Base Premium & Modal Discounts</h3><p>Base premiums are calculated per ₹1,000 of Basic Sum Assured based on entry age and PPT. High Sum Assured (HSA) rebates are deducted for policies of ₹10L and above. Modal loading rebates apply: <strong>2% rebate for Yearly mode</strong> and <strong>1% rebate for Half-Yearly mode</strong>.</p><h3>2. Total Guaranteed Additions Formula</h3><p><code>Total GAs = (Basic Sum Assured / 1000) × 40 × Premium Paying Term</code></p><h3>3. Annual Survival Income Formula</h3><p><code>Annual Income = 0.10 × Basic Sum Assured</code></p><h3>4. Flexi Income Compounding Formula</h3><p>If payouts are left with LIC under Option 2, the accumulated pool grows according to: <code>Accumulated Pool = Annual Income × [((1.055)^N - 1) / 0.055]</code> where N is the number of years deferred.</p>"
+        }
       ]
     },
     {
       "id": "worked-examples",
       "icon": "Users",
       "title": "LIC Jeevan Utsav Calculation Examples (Plan 771)",
-      "content":[
-        { "type": "examples", "items": [
-            {"title": "Example 1: Age 30, ₹10L Cover, 12-Year PPT (Regular Income)", "body": "<p><strong>Investor Profile:</strong> Rahul, age 30, wants a guaranteed pension after age 44.</p><p><strong>Investment:</strong> Chooses a 12-year PPT with ₹10,00,000 Basic Sum Assured. Yearly premium is ~₹85,500 + GST. Total outgo over 12 years: ~₹10.26 Lakh.</p><p><strong>Benefits:</strong> Rahul earns ₹40,000 GA per year for 12 years = <strong>₹4,80,000 Total GAs</strong>. From age 44 onwards (after 2-year deferment), Rahul receives <strong>₹1,00,000 every single year for life</strong>. Upon his death at age 85, his nominee receives ₹10L BSA + ₹4.8L GAs = <strong>₹14.80 Lakh lump sum</strong>.</p>"},
-            {"title": "Example 2: Age 40, ₹20L Cover, 10-Year PPT (Flexi Income Option)", "body": "<p><strong>Investor Profile:</strong> Priya, age 40, wants to build a flexible retirement fund.</p><p><strong>Investment:</strong> 10-year PPT for ₹20,00,000 cover. Yearly premium: ~₹2,10,000. Total GAs earned: <strong>₹8,00,000</strong>.</p><p><strong>The Flexi Payout:</strong> Her 10% income is ₹2,00,000/year. She chooses to leave it with LIC for 10 years. Compounding at 5.5% p.a., her income pot grows to <strong>₹25.74 Lakh</strong>. She can withdraw up to 75% of this pool anytime or keep it growing.</p>"}
-        ]}
+      "content": [
+        {
+          "type": "examples",
+          "items": [
+            {
+              "title": "Example 1: Age 30, ₹10L Cover, 12-Year PPT (Regular Income)",
+              "body": "<p><strong>Investor Profile:</strong> Rahul, age 30, wants a guaranteed pension after age 44.</p><p><strong>Investment:</strong> Chooses a 12-year PPT with ₹10,00,000 Basic Sum Assured. Yearly premium is ~₹85,500 + GST. Total outgo over 12 years: ~₹10.26 Lakh.</p><p><strong>Benefits:</strong> Rahul earns ₹40,000 GA per year for 12 years = <strong>₹4,80,000 Total GAs</strong>. From age 44 onwards (after 2-year deferment), Rahul receives <strong>₹1,00,000 every single year for life</strong>. Upon his death at age 85, his nominee receives ₹10L BSA + ₹4.8L GAs = <strong>₹14.80 Lakh lump sum</strong>.</p>"
+            },
+            {
+              "title": "Example 2: Age 40, ₹20L Cover, 10-Year PPT (Flexi Income Option)",
+              "body": "<p><strong>Investor Profile:</strong> Priya, age 40, wants to build a flexible retirement fund.</p><p><strong>Investment:</strong> 10-year PPT for ₹20,00,000 cover. Yearly premium: ~₹2,10,000. Total GAs earned: <strong>₹8,00,000</strong>.</p><p><strong>The Flexi Payout:</strong> Her 10% income is ₹2,00,000/year. She chooses to leave it with LIC for 10 years. Compounding at 5.5% p.a., her income pot grows to <strong>₹25.74 Lakh</strong>. She can withdraw up to 75% of this pool anytime or keep it growing.</p>"
+            }
+          ]
+        }
       ]
     },
     {
@@ -140,12 +186,45 @@
       "title": "LIC Jeevan Utsav vs Jeevan Umang (Plan 945) vs Jeevan Labh",
       "description": "Comparing Jeevan Utsav against popular LIC savings and pension policies:",
       "content": [
-        { "type": "table", "headers": ["Policy Feature", "Jeevan Utsav (Plan 771)", "Jeevan Umang (Plan 945)", "Jeevan Labh (Plan 936)"], "rows": [
-            ["Guarantee Type", "<strong>100% Contractual Guarantee</strong>", "Market-Linked Bonus + Guaranteed", "Simple Reversionary Bonus"],
-            ["Annual Income", "<strong>10% of Sum Assured for life</strong>", "8% of Sum Assured for life", "Lump Sum at Maturity Only"],
-            ["Guaranteed Addition", "₹40 per ₹1,000 BSA (Contractual)", "Vested Simple Reversionary Bonuses", "Simple Reversionary + Final Bonus"],
-            ["PPT Options", "5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 Yrs", "15, 20, 25 Yrs", "10, 15, 16 Yrs"],
-            ["Income Flexibility", "Regular Payout OR 5.5% Flexi Pot", "Regular Annual Payout Only", "No Income Payout (Lump Sum)"]
+        {
+          "type": "table",
+          "headers": [
+            "Policy Feature",
+            "Jeevan Utsav (Plan 771)",
+            "Jeevan Umang (Plan 945)",
+            "Jeevan Labh (Plan 936)"
+          ],
+          "rows": [
+            [
+              "Guarantee Type",
+              "<strong>100% Contractual Guarantee</strong>",
+              "Market-Linked Bonus + Guaranteed",
+              "Simple Reversionary Bonus"
+            ],
+            [
+              "Annual Income",
+              "<strong>10% of Sum Assured for life</strong>",
+              "8% of Sum Assured for life",
+              "Lump Sum at Maturity Only"
+            ],
+            [
+              "Guaranteed Addition",
+              "₹40 per ₹1,000 BSA (Contractual)",
+              "Vested Simple Reversionary Bonuses",
+              "Simple Reversionary + Final Bonus"
+            ],
+            [
+              "PPT Options",
+              "5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 Yrs",
+              "15, 20, 25 Yrs",
+              "10, 15, 16 Yrs"
+            ],
+            [
+              "Income Flexibility",
+              "Regular Payout OR 5.5% Flexi Pot",
+              "Regular Annual Payout Only",
+              "No Income Payout (Lump Sum)"
+            ]
           ]
         }
       ]
@@ -155,7 +234,9 @@
       "icon": "CheckCircle",
       "title": "Eligibility Rules, Riders & Policy Loan Terms",
       "content": [
-        { "type": "list", "items": [
+        {
+          "type": "list",
+          "items": [
             "<strong>Min/Max Entry Age:</strong> 90 days minimum; maximum 65 years (varies by PPT: max 65 for PPT 5, max 59 for PPT 10, max 50 for PPT 16).",
             "<strong>Minimum Sum Assured:</strong> ₹5,00,000 (increases in multiples of ₹25,000). No maximum limit.",
             "<strong>Deferment Period:</strong> 2 years after PPT ends for Plan 771; 1 to 10 years choice for Plan 883.",
@@ -170,27 +251,54 @@
       "icon": "FileText",
       "title": "Tax Benefits Under Income Tax Act",
       "content": [
-        { "type": "list", "items": [
+        {
+          "type": "list",
+          "items": [
             "<strong>Section 80C Deduction:</strong> Premiums paid towards Plan 771 or Plan 883 qualify for tax deduction up to ₹1.5 Lakh per financial year.",
             "<strong>Section 10(10D) Exemption:</strong> Annual 10% survival income payouts and nominee death claim payouts are completely tax-exempt, provided aggregate annual premiums across life policies do not exceed ₹5 Lakh.",
             "<strong>GST Applicability:</strong> Standard LIC GST applies (4.5% in 1st policy year, 2.25% in renewal years)."
-          ] }
-        ]
+          ]
+        }
+      ]
     },
     {
       "id": "faq",
       "icon": "HelpCircle",
       "title": "Frequently Asked Questions (FAQs)",
       "content": [
-        { "type": "faq", "items": [
-            {"q": "What is the difference between LIC Jeevan Utsav Plan 771 and Plan 871?", "a": "Plan 871 was the earlier plan table code. LIC updated and active tables are Plan 771 (Limited Premium Payment) and Plan 883 (Single Premium Payment)."},
-            {"q": "How much annual income is guaranteed under Jeevan Utsav?", "a": "LIC guarantees an annual survival benefit of exactly 10% of the Basic Sum Assured every year starting 2 years after your Premium Paying Term (PPT) ends, payable for life up to age 100."},
-            {"q": "What are the Guaranteed Additions in Plan 771?", "a": "LIC adds a guaranteed bonus of ₹40 for every ₹1,000 of Basic Sum Assured for each year of your premium paying term. For a ₹10 Lakh cover over 10 years, total GAs equal ₹4,00,000."},
-            {"q": "What is the Flexi Income Option in Jeevan Utsav?", "a": "Under Option 2 (Flexi Income), instead of withdrawing your 10% annual payout, LIC retains it in an interest-bearing pool that compounds at a guaranteed rate of 5.5% p.a. You can withdraw up to 75% of this pool at any time."},
-            {"q": "What happens if the policyholder dies during the premium term?", "a": "If death occurs during the PPT, the nominee receives the Sum Assured on Death plus all accrued Guaranteed Additions. LIC guarantees the death benefit will be at least 105% of total premiums paid."},
-            {"q": "What happens if the policyholder dies after the pension starts?", "a": "If death occurs after the survival income starts, the nominee receives the Basic Sum Assured plus all accumulated Guaranteed Additions as a lump sum payout."},
-            {"q": "Can I take a loan against my Jeevan Utsav policy?", "a": "Yes. Policy loans are available after 1 to 2 years of premium payments (depending on PPT). You can borrow up to 75% of the surrender value for active policies."}
-        ]}
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is the difference between LIC Jeevan Utsav Plan 771 and Plan 871?",
+              "a": "Plan 871 was the earlier plan table code. LIC updated and active tables are Plan 771 (Limited Premium Payment) and Plan 883 (Single Premium Payment)."
+            },
+            {
+              "q": "How much annual income is guaranteed under Jeevan Utsav?",
+              "a": "LIC guarantees an annual survival benefit of exactly 10% of the Basic Sum Assured every year starting 2 years after your Premium Paying Term (PPT) ends, payable for life up to age 100."
+            },
+            {
+              "q": "What are the Guaranteed Additions in Plan 771?",
+              "a": "LIC adds a guaranteed bonus of ₹40 for every ₹1,000 of Basic Sum Assured for each year of your premium paying term. For a ₹10 Lakh cover over 10 years, total GAs equal ₹4,00,000."
+            },
+            {
+              "q": "What is the Flexi Income Option in Jeevan Utsav?",
+              "a": "Under Option 2 (Flexi Income), instead of withdrawing your 10% annual payout, LIC retains it in an interest-bearing pool that compounds at a guaranteed rate of 5.5% p.a. You can withdraw up to 75% of this pool at any time."
+            },
+            {
+              "q": "What happens if the policyholder dies during the premium term?",
+              "a": "If death occurs during the PPT, the nominee receives the Sum Assured on Death plus all accrued Guaranteed Additions. LIC guarantees the death benefit will be at least 105% of total premiums paid."
+            },
+            {
+              "q": "What happens if the policyholder dies after the pension starts?",
+              "a": "If death occurs after the survival income starts, the nominee receives the Basic Sum Assured plus all accumulated Guaranteed Additions as a lump sum payout."
+            },
+            {
+              "q": "Can I take a loan against my Jeevan Utsav policy?",
+              "a": "Yes. Policy loans are available after 1 to 2 years of premium payments (depending on PPT). You can borrow up to 75% of the surrender value for active policies."
+            }
+          ]
+        }
       ]
     },
     {
@@ -198,7 +306,10 @@
       "icon": "TrendingUp",
       "title": "Explore Related LIC & Financial Calculators",
       "content": [
-        { "type": "paragraph", "text": "Plan your total wealth strategy: evaluate <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline font-medium'>LIC Jeevan Umang Calculator</a>, check <a href='/{lang}/lic-jeevan-labh-calculator' class='text-primary hover:underline font-medium'>LIC Jeevan Labh Calculator</a>, or calculate your <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline font-medium'>LIC Premium</a> across all plans." }
+        {
+          "type": "paragraph",
+          "text": "Plan your total wealth strategy: evaluate <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline font-medium'>LIC Jeevan Umang Calculator</a>, check <a href='/{lang}/lic-jeevan-labh-calculator' class='text-primary hover:underline font-medium'>LIC Jeevan Labh Calculator</a>, or calculate your <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline font-medium'>LIC Premium</a> across all plans."
+        }
       ]
     },
     {
@@ -206,17 +317,36 @@
       "icon": "Star",
       "title": "Conclusion: Is LIC Jeevan Utsav Right for You?",
       "content": [
-        { "type": "paragraph", "text": "LIC Jeevan Utsav (Plan 771) is one of the most attractive guaranteed income products available in India. For risk-averse investors seeking guaranteed lifelong income unaffected by stock market fluctuations, locking in a 10% annual return backed by the Government of India provides unmatched peace of mind. Use our calculator above to model your exact age and sum assured, or compare with our <a href='/{lang}/nps-calculator' class='text-primary hover:underline font-medium'>NPS Calculator</a> and <a href='/{lang}/ppf-calculator' class='text-primary hover:underline font-medium'>PPF Calculator</a>." }
+        {
+          "type": "paragraph",
+          "text": "LIC Jeevan Utsav (Plan 771) is one of the most attractive guaranteed income products available in India. For risk-averse investors seeking guaranteed lifelong income unaffected by stock market fluctuations, locking in a 10% annual return backed by the Government of India provides unmatched peace of mind. Use our calculator above to model your exact age and sum assured, or compare with our <a href='/{lang}/nps-calculator' class='text-primary hover:underline font-medium'>NPS Calculator</a> and <a href='/{lang}/ppf-calculator' class='text-primary hover:underline font-medium'>PPF Calculator</a>."
+        }
       ]
     }
   ],
   "related_calculators": {
     "title": "Compare Related Insurance & Retirement Calculators",
     "links": [
-      { "title": "LIC Jeevan Umang Calculator", "description": "Compare with the 8% lifelong guaranteed income plan.", "href": "/lic-jeevan-umang-calculator" },
-      { "title": "LIC Jeevan Labh Calculator", "description": "High return limited-pay endowment policy.", "href": "/lic-jeevan-labh-calculator" },
-      { "title": "LIC Jeevan Anand Calculator", "description": "Classic double death benefit endowment policy.", "href": "/lic-jeevan-anand-calculator" },
-      { "title": "LIC Premium Calculator", "description": "Calculate exact premiums across all LIC insurance schemes.", "href": "/lic-premium-calculator" }
+      {
+        "title": "LIC Jeevan Umang Calculator",
+        "description": "Compare with the 8% lifelong guaranteed income plan.",
+        "href": "/lic-jeevan-umang-calculator"
+      },
+      {
+        "title": "LIC Jeevan Labh Calculator",
+        "description": "High return limited-pay endowment policy.",
+        "href": "/lic-jeevan-labh-calculator"
+      },
+      {
+        "title": "LIC Jeevan Anand Calculator",
+        "description": "Classic double death benefit endowment policy.",
+        "href": "/lic-jeevan-anand-calculator"
+      },
+      {
+        "title": "LIC Premium Calculator",
+        "description": "Calculate exact premiums across all LIC insurance schemes.",
+        "href": "/lic-premium-calculator"
+      }
     ]
   },
   "article_schema": {
@@ -224,20 +354,42 @@
     "@type": "Article",
     "headline": "2026 LIC Jeevan Utsav Calculator (Plan 771 & 883) – Premium & Return Chart",
     "description": "Free LIC Jeevan Utsav Plan 771 & Plan 883 Calculator 2026. Calculate exact premiums, ₹40/₹1,000 Guaranteed Additions, 10% lifetime income & year-wise policy benefit tables.",
-    "author": { "@type": "Person", "name": "Mahesh Chaube, CFP" },
-    "publisher": { "@type": "Organization", "name": "BharatSaver" },
+    "author": {
+      "@type": "Person",
+      "name": "Mahesh Chaube, CFP"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "BharatSaver"
+    },
     "datePublished": "2026-01-15",
     "dateModified": "2026-08-16",
-    "reviewedBy": { "@type": "Person", "name": "Laveena Vijayi", "jobTitle": "Head of Insurance Research" }
+    "reviewedBy": {
+      "@type": "Person",
+      "name": "Laveena Vijayi",
+      "jobTitle": "Head of Insurance Research"
+    }
   },
   "how_to_schema": {
     "@context": "https://schema.org",
     "@type": "HowTo",
     "name": "How to Calculate LIC Jeevan Utsav Premiums & Income",
     "step": [
-      { "@type": "HowToStep", "name": "Step 1: Select Plan & Enter Details", "text": "Choose Plan 771 (Limited Pay) or Plan 883 (Single Pay), enter your age, and select Basic Sum Assured (min ₹5 Lakh)." },
-      { "@type": "HowToStep", "name": "Step 2: Choose Income Option", "text": "Select Option 1 for 10% annual regular income or Option 2 for 5.5% compounding flexi income." },
-      { "@type": "HowToStep", "name": "Step 3: Review Year-by-Year Schedule", "text": "Get an immediate breakdown of premiums, ₹40/₹1,000 Guaranteed Additions, and lifelong income projections." }
+      {
+        "@type": "HowToStep",
+        "name": "Step 1: Select Plan & Enter Details",
+        "text": "Choose Plan 771 (Limited Pay) or Plan 883 (Single Pay), enter your age, and select Basic Sum Assured (min ₹5 Lakh)."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Step 2: Choose Income Option",
+        "text": "Select Option 1 for 10% annual regular income or Option 2 for 5.5% compounding flexi income."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Step 3: Review Year-by-Year Schedule",
+        "text": "Get an immediate breakdown of premiums, ₹40/₹1,000 Guaranteed Additions, and lifelong income projections."
+      }
     ]
   },
   "faq_schema": {
@@ -247,12 +399,18 @@
       {
         "@type": "Question",
         "name": "What is LIC Jeevan Utsav Plan 771?",
-        "acceptedAnswer": { "@type": "Answer", "text": "LIC Jeevan Utsav Plan 771 is a non-linked, non-participating whole-life insurance plan providing guaranteed annual income equal to 10% of Sum Assured for life after the premium payment term." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "LIC Jeevan Utsav Plan 771 is a non-linked, non-participating whole-life insurance plan providing guaranteed annual income equal to 10% of Sum Assured for life after the premium payment term."
+        }
       },
       {
         "@type": "Question",
         "name": "What are the Guaranteed Additions in Jeevan Utsav?",
-        "acceptedAnswer": { "@type": "Answer", "text": "LIC adds a contractual Guaranteed Addition of ₹40 per ₹1,000 of Basic Sum Assured for every year during the premium paying term." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "LIC adds a contractual Guaranteed Addition of ₹40 per ₹1,000 of Basic Sum Assured for every year during the premium paying term."
+        }
       }
     ]
   }

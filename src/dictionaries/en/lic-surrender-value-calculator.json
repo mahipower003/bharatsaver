@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Surrender Value Calculator (2026) – Check Guaranteed & Special Value",
-  "meta_description": "Calculate your LIC surrender value instantly. See your Guaranteed Surrender Value (GSV) vs Special Surrender Value (SSV), formulas, and early exit penalties.",
+  "meta_title": "LIC Surrender Value Calculator 2026 — Guaranteed & Special Surrender Value Instantly",
+  "meta_description": "Calculate your LIC policy's exact surrender value in seconds. Enter policy details — get guaranteed SVF, special surrender value & net payout. Free, no login, all LIC plans covered.",
   "h1": "LIC Surrender Value Calculator (2026) – Check Guaranteed & Special Value",
   "description": "Thinking of exiting your LIC policy early? Calculate your exact Guaranteed Surrender Value (GSV) and estimated Special Surrender Value (SSV) instantly. Enter your policy details below to see how much you will receive.",
   "tool": {
@@ -60,12 +60,27 @@
         },
         {
           "type": "table",
-          "headers": ["Financial Parameter", "Amount (₹)"],
+          "headers": [
+            "Financial Parameter",
+            "Amount (₹)"
+          ],
           "rows": [
-            ["Total Premiums Paid (5 Years)", "₹1,30,000"],
-            ["Accrued Bonuses (Estimated)", "₹1,15,000"],
-            ["<strong>Guaranteed Surrender Value (GSV)</strong>", "<strong>~₹65,000 (Loss of ₹65k)</strong>"],
-            ["<strong>Estimated Special Surrender Value (SSV)</strong>", "<strong>~₹92,000 (Loss of ₹38k)</strong>"]
+            [
+              "Total Premiums Paid (5 Years)",
+              "₹1,30,000"
+            ],
+            [
+              "Accrued Bonuses (Estimated)",
+              "₹1,15,000"
+            ],
+            [
+              "<strong>Guaranteed Surrender Value (GSV)</strong>",
+              "<strong>~₹65,000 (Loss of ₹65k)</strong>"
+            ],
+            [
+              "<strong>Estimated Special Surrender Value (SSV)</strong>",
+              "<strong>~₹92,000 (Loss of ₹38k)</strong>"
+            ]
           ],
           "footer": "Note: You will always receive the higher of the GSV or the SSV. Even with the higher SSV, surrendering early results in a massive capital loss."
         },
@@ -86,7 +101,11 @@
         },
         {
           "type": "table",
-          "headers": ["Decision Parameter", "Option A: Surrender Policy", "Option B: Take LIC Policy Loan"],
+          "headers": [
+            "Decision Parameter",
+            "Option A: Surrender Policy",
+            "Option B: Take LIC Policy Loan"
+          ],
           "rows": [
             [
               "<strong>Capital Loss</strong>",
@@ -150,16 +169,16 @@
           "text": "Our calculator automates the math, but here is the exact <strong>LIC surrender value calculation formula</strong> used to determine your payout:"
         },
         {
-            "type": "alert",
-            "variant": "default",
-            "title": "GSV Formula",
-            "text": "<strong>GSV = (Total Premiums Paid × GSV Premium Factor) + (Accrued Bonuses × GSV Bonus Factor)</strong>. The GSV factor is a percentage dictated by IRDAI that increases as your policy ages. For example, at year 3, the factor might be just 30% of premiums paid."
+          "type": "alert",
+          "variant": "default",
+          "title": "GSV Formula",
+          "text": "<strong>GSV = (Total Premiums Paid × GSV Premium Factor) + (Accrued Bonuses × GSV Bonus Factor)</strong>. The GSV factor is a percentage dictated by IRDAI that increases as your policy ages. For example, at year 3, the factor might be just 30% of premiums paid."
         },
         {
-            "type": "alert",
-            "variant": "default",
-            "title": "SSV Formula",
-            "text": "<strong>SSV = (Paid-up Value + Accrued Bonuses) × SSV Factor</strong>. The Paid-up Value is your Sum Assured multiplied by the ratio of premiums paid to total premiums payable. The SSV Factor is an internal multiplier determined by LIC."
+          "type": "alert",
+          "variant": "default",
+          "title": "SSV Formula",
+          "text": "<strong>SSV = (Paid-up Value + Accrued Bonuses) × SSV Factor</strong>. The Paid-up Value is your Sum Assured multiplied by the ratio of premiums paid to total premiums payable. The SSV Factor is an internal multiplier determined by LIC."
         }
       ]
     },
@@ -174,12 +193,32 @@
         },
         {
           "type": "table",
-          "headers": ["Feature", "Surrendering the Policy", "Making it Paid-Up"],
+          "headers": [
+            "Feature",
+            "Surrendering the Policy",
+            "Making it Paid-Up"
+          ],
           "rows": [
-            ["Action", "You terminate the policy immediately.", "You just stop paying premiums."],
-            ["Life Cover", "You lose your life insurance cover forever.", "Life cover continues at a reduced Sum Assured."],
-            ["Payout Timing", "You get a cash lump sum immediately.", "You receive the payout at the end of the original maturity term."],
-            ["Financial Impact", "Heavy loss of premiums paid (up to 70% loss in early years).", "Money remains invested and you recover the proportionate value."]
+            [
+              "Action",
+              "You terminate the policy immediately.",
+              "You just stop paying premiums."
+            ],
+            [
+              "Life Cover",
+              "You lose your life insurance cover forever.",
+              "Life cover continues at a reduced Sum Assured."
+            ],
+            [
+              "Payout Timing",
+              "You get a cash lump sum immediately.",
+              "You receive the payout at the end of the original maturity term."
+            ],
+            [
+              "Financial Impact",
+              "Heavy loss of premiums paid (up to 70% loss in early years).",
+              "Money remains invested and you recover the proportionate value."
+            ]
           ]
         },
         {
@@ -257,15 +296,35 @@
         {
           "type": "faq",
           "items": [
-            {"q": "How much money will I lose if I surrender my LIC policy?", "a": "The loss is significant, especially in the early years. If you surrender a policy in the 3rd year, you will typically lose around 70% of the total premiums you have paid. The penalty decreases the longer you hold the policy, but it is rarely a profitable move."},
-            {"q": "What is the difference between Guaranteed and Special Surrender Value?", "a": "Guaranteed Surrender Value (GSV) is the legally mandated minimum payout based on a strict formula of premiums paid. Special Surrender Value (SSV) is a higher, non-guaranteed amount that includes a portion of your accrued bonuses. LIC pays whichever is higher, which is almost always the SSV."},
-            {"q": "Is taking a policy loan better than surrendering?", "a": "Yes! Taking an LIC Policy Loan allows you to borrow up to 90% of your surrender value at ~9% interest while keeping 100% of your life insurance cover active and preserving all your accumulated bonuses."},
-            {"q": "Is the surrender value of an LIC policy taxable?", "a": "If you surrender your LIC policy after paying premiums for at least 5 years, the surrender value is completely tax-free under Section 10(10D). If you surrender before completing 5 years, the entire payout is added to your taxable income and taxed according to your slab rate."},
-            {"q": "Can I surrender my LIC policy online?", "a": "No, you cannot completely surrender an LIC policy online. While you can download the surrender forms from the LIC portal, you must physically visit your servicing LIC branch and submit the original policy bond along with your KYC documents to process the surrender."},
-            {"q": "Should I surrender my LIC policy or make it paid-up?", "a": "Making the policy 'Paid-Up' is almost always the better financial decision. When you surrender, you take a heavy loss on your premiums and lose your life cover. By making it Paid-Up, you stop paying future premiums but retain a reduced life cover and get your proportionate money back at maturity without the early exit penalties."}
+            {
+              "q": "How much money will I lose if I surrender my LIC policy?",
+              "a": "The loss is significant, especially in the early years. If you surrender a policy in the 3rd year, you will typically lose around 70% of the total premiums you have paid. The penalty decreases the longer you hold the policy, but it is rarely a profitable move."
+            },
+            {
+              "q": "What is the difference between Guaranteed and Special Surrender Value?",
+              "a": "Guaranteed Surrender Value (GSV) is the legally mandated minimum payout based on a strict formula of premiums paid. Special Surrender Value (SSV) is a higher, non-guaranteed amount that includes a portion of your accrued bonuses. LIC pays whichever is higher, which is almost always the SSV."
+            },
+            {
+              "q": "Is taking a policy loan better than surrendering?",
+              "a": "Yes! Taking an LIC Policy Loan allows you to borrow up to 90% of your surrender value at ~9% interest while keeping 100% of your life insurance cover active and preserving all your accumulated bonuses."
+            },
+            {
+              "q": "Is the surrender value of an LIC policy taxable?",
+              "a": "If you surrender your LIC policy after paying premiums for at least 5 years, the surrender value is completely tax-free under Section 10(10D). If you surrender before completing 5 years, the entire payout is added to your taxable income and taxed according to your slab rate."
+            },
+            {
+              "q": "Can I surrender my LIC policy online?",
+              "a": "No, you cannot completely surrender an LIC policy online. While you can download the surrender forms from the LIC portal, you must physically visit your servicing LIC branch and submit the original policy bond along with your KYC documents to process the surrender."
+            },
+            {
+              "q": "Should I surrender my LIC policy or make it paid-up?",
+              "a": "Making the policy 'Paid-Up' is almost always the better financial decision. When you surrender, you take a heavy loss on your premiums and lose your life cover. By making it Paid-Up, you stop paying future premiums but retain a reduced life cover and get your proportionate money back at maturity without the early exit penalties."
+            }
           ]
         }
       ]
     }
-  ]
+  ],
+  "og_title": "LIC Surrender Value Calculator 2026 — All Plans",
+  "og_description": "Instant LIC surrender value calculator. Get guaranteed surrender value, special surrender value & net payout for any LIC plan. Free & no login."
 }

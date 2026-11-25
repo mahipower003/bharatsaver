@@ -10,6 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { CheckCircle, HelpCircle, ShieldCheck, TrendingUp, SlidersHorizontal, BarChart2, StepForward, GitCompareArrows, FileText } from "lucide-react";
+import Link from "next/link";
 
 function getIcon(iconName: string) {
     switch (iconName) {
@@ -132,7 +133,20 @@ export default function LicJeevanLabhCalculatorPageClient({
       description={pageDict.description}
       lastUpdated="August 2026"
       calculator={
-        <div id="calculator-widget">
+        <div id="calculator-widget" className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-primary/20 bg-primary/5 px-4 py-2.5 text-sm">
+            <span className="font-medium text-foreground">
+              Confused between <strong>Plan 936</strong> and <strong>Plan 736</strong>?
+            </span>
+            <div className="flex flex-wrap gap-3">
+              <Link href={`/${params.lang}/lic-jeevan-labh-936-vs-736`} className="font-semibold text-primary hover:underline">
+                Compare Plan 936 vs 736 →
+              </Link>
+              <Link href={`/${params.lang}/lic-maturity-calculator`} className="font-semibold text-primary hover:underline">
+                LIC Maturity Calculator →
+              </Link>
+            </div>
+          </div>
           <LicJeevanLabhCalculator dictionary={pageDict.tool} />
         </div>
       }

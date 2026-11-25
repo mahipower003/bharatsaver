@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Loan Calculator 2026: Check Policy Loan Eligibility & Interest",
-  "meta_description": "Use our free LIC Loan Calculator online India to instantly check your loan against LIC policy eligibility, estimate interest rates (9-10%), and compare EMI options.",
+  "meta_title": "LIC Policy Loan Calculator 2026 — Check Eligibility & Interest Rate Online",
+  "meta_description": "Check LIC policy loan eligibility, loan amount (up to 90% of surrender value) & interest rate instantly. Free calculator — no branch visit needed.",
   "h1": "LIC Loan Calculator: Instantly Check Your Policy Loan Eligibility & Interest (2026)",
   "description": "Facing a sudden financial emergency? I know the exact feeling of panic when you need cash urgently. Your first thought might be to break your investments or even surrender your life insurance policy. But hold on—what if I told you there’s a much smarter way? Taking a loan against your LIC policy is secretly one of the cheapest, fastest, and most hassle-free ways to raise money in India. Before you rush to a bank or an agent, you need to know exactly how much money you can unlock. Use our free <strong>LIC Loan Calculator</strong> below to instantly calculate your LIC policy loan amount, check the current interest rates, and see your repayment options.",
   "tool": {
@@ -166,13 +166,37 @@
         },
         {
           "type": "table",
-          "headers": ["Feature", "LIC Policy Loan", "Bank Personal Loan"],
+          "headers": [
+            "Feature",
+            "LIC Policy Loan",
+            "Bank Personal Loan"
+          ],
           "rows": [
-            ["Interest Rate", "Low (~9% to 10%)", "High (~13% to 20%)"],
-            ["Credit Score (CIBIL)", "Not Required at all", "Strictly Required (750+)"],
-            ["Income Proof", "Not Required", "Salary Slips/ITR Required"],
-            ["Repayment Flexibility", "High (Pay only interest if you want)", "Rigid EMIs (Principal + Interest)"],
-            ["Processing Time", "3 to 5 Days", "1 to 7 Days (With heavy paperwork)"]
+            [
+              "Interest Rate",
+              "Low (~9% to 10%)",
+              "High (~13% to 20%)"
+            ],
+            [
+              "Credit Score (CIBIL)",
+              "Not Required at all",
+              "Strictly Required (750+)"
+            ],
+            [
+              "Income Proof",
+              "Not Required",
+              "Salary Slips/ITR Required"
+            ],
+            [
+              "Repayment Flexibility",
+              "High (Pay only interest if you want)",
+              "Rigid EMIs (Principal + Interest)"
+            ],
+            [
+              "Processing Time",
+              "3 to 5 Days",
+              "1 to 7 Days (With heavy paperwork)"
+            ]
           ]
         },
         {
@@ -231,11 +255,26 @@
         {
           "type": "faq",
           "items": [
-            {"q": "Can I get a loan on a Term Insurance policy?", "a": "No. Pure term insurance policies do not build any surrender value or cash value, so you cannot take a loan against them."},
-            {"q": "What happens if the policyholder dies while the LIC loan is active?", "a": "Don't worry, your family is still protected. LIC will simply calculate the total death benefit, subtract the outstanding loan and unpaid interest, and pay the remaining balance directly to your nominee."},
-            {"q": "Is my CIBIL score affected if I don't pay the LIC loan on time?", "a": "No. Because this is a loan against your own funds, LIC does not report defaults to CIBIL. However, they will deduct the dues from your policy value, which could eventually lead to policy cancellation."},
-            {"q": "How many times can I take a loan on the same LIC policy?", "a": "You can take another loan even if you have an active one, provided your total loan amount (including the old one) does not cross the maximum eligibility limit of your current surrender value."},
-            {"q": "Can I pay my LIC premium with the loan amount?", "a": "Yes! If you are short on cash to pay your upcoming premium, you can request LIC to adjust the loan amount to cover your premium payment directly."}
+            {
+              "q": "Can I get a loan on a Term Insurance policy?",
+              "a": "No. Pure term insurance policies do not build any surrender value or cash value, so you cannot take a loan against them."
+            },
+            {
+              "q": "What happens if the policyholder dies while the LIC loan is active?",
+              "a": "Don't worry, your family is still protected. LIC will simply calculate the total death benefit, subtract the outstanding loan and unpaid interest, and pay the remaining balance directly to your nominee."
+            },
+            {
+              "q": "Is my CIBIL score affected if I don't pay the LIC loan on time?",
+              "a": "No. Because this is a loan against your own funds, LIC does not report defaults to CIBIL. However, they will deduct the dues from your policy value, which could eventually lead to policy cancellation."
+            },
+            {
+              "q": "How many times can I take a loan on the same LIC policy?",
+              "a": "You can take another loan even if you have an active one, provided your total loan amount (including the old one) does not cross the maximum eligibility limit of your current surrender value."
+            },
+            {
+              "q": "Can I pay my LIC premium with the loan amount?",
+              "a": "Yes! If you are short on cash to pay your upcoming premium, you can request LIC to adjust the loan amount to cover your premium payment directly."
+            }
           ]
         }
       ]
@@ -255,5 +294,7 @@
         }
       ]
     }
-  ]
+  ],
+  "og_title": "LIC Loan Calculator 2026 — Instant Eligibility Check",
+  "og_description": "Free LIC policy loan calculator. Check eligible loan amount, interest rate & EMI. Up to 90% of surrender value. No paperwork."
 }

@@ -50,15 +50,11 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     };
 
     return {
-        title: "LIC Surrender Value Calculator (2026) – Check Guaranteed & Special Value",
-        description: "Calculate your LIC surrender value instantly. See your Guaranteed Surrender Value (GSV) vs Special Surrender Value (SSV), formulas, and early exit penalties.",
-        alternates: {
-            canonical: pageUrl,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/lic-surrender-value-calculator`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
+        title: pageDict.meta_title,
+        description: pageDict.meta_description,
+        alternates: buildAlternates(lang, '/lic-surrender-value-calculator'),
+        openGraph: buildOpenGraph(lang, '/lic-surrender-value-calculator', pageDict.meta_title, pageDict.meta_description, `${siteUrl}/images/LIC-Surrender-Value-Calculator.png`),
+        twitter: buildTwitterCard(pageDict.meta_title, pageDict.meta_description, `${siteUrl}/images/LIC-Surrender-Value-Calculator.png`),
         other: {
             'application/ld+json': [JSON.stringify(howToSchema), JSON.stringify(articleSchema)],
         },

@@ -12,19 +12,20 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ lang: Locale }> }): Promise<Metadata> {
     const { lang } = await params;
     const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
-    const pageUrl = `${siteUrl}/lic-calculators/tools/maturity-calculator`;
+    const pageUrl = `${siteUrl}/${lang}/lic-maturity-calculator`;
     const pageDict = (await import(`@/dictionaries/${lang}/lic-maturity-calculator.json`)).default;
+    const ogImageUrl = `${siteUrl}/images/lic-maturity-calculator.png`;
 
     const articleSchema = {
       "@context":"https://schema.org",
       "@type":"Article",
-      "mainEntityOfPage":{"@type":"WebPage","@id":"https://bharatsaver.com/lic-calculators/tools/maturity-calculator"},
-      "headline":"LIC Maturity Calculator (2026) – Calculate Returns with Bonus",
-      "description":"Use LIC maturity calculator to check returns, bonus & final amount. Includes formula, examples & accurate results.",
-      "author":{"@type":"Person","name":"Mahesh Chaube, CFP","url":"https://bharatsaver.com/author/mahesh-chaube"},
-      "publisher":{"@type":"Organization","name":"BharatSaver","logo":{"@type":"ImageObject","url":"https://bharatsaver.com/icon.svg"}},
+      "mainEntityOfPage":{"@type":"WebPage","@id":pageUrl},
+      "headline":pageDict.meta_title,
+      "description":pageDict.meta_description,
+      "author":{"@type":"Person","name":"Mahesh Chaube, CFP","url":`${siteUrl}/${lang}/author/mahesh-chaube`},
+      "publisher":{"@type":"Organization","name":"BharatSaver","logo":{"@type":"ImageObject","url":`${siteUrl}/icon.svg`}},
       "datePublished":"2025-09-01",
-      "dateModified": "2026-08-16",
+      "dateModified": "2026-11-25",
       "reviewedBy": {
         "@type": "Person",
         "name": "Laveena Vijayi",
@@ -47,15 +48,11 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     } : null;
 
     return {
-        title: "LIC Maturity Calculator (2026) – Calculate Returns with Bonus",
-        description: "Use LIC maturity calculator to check returns, bonus & final amount. Includes formula, examples & accurate results.",
-        alternates: {
-            canonical: pageUrl,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/lic-maturity-calculator`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
+        title: pageDict.meta_title,
+        description: pageDict.meta_description,
+        alternates: buildAlternates(lang, '/lic-maturity-calculator'),
+        openGraph: buildOpenGraph(lang, '/lic-maturity-calculator', pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
+        twitter: buildTwitterCard(pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
         other: {
           'application/ld+json': JSON.stringify(faqSchema ? [articleSchema, faqSchema] : articleSchema)
         }

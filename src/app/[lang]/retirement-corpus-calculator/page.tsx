@@ -105,25 +105,13 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   };
 
   return {
-    title: "Retirement Corpus Calculator India 2025 | Free Online Retirement Planning Tool",
-    description: "Free Retirement Corpus Calculator India (2025). Calculate how much money you need to retire, SIP required, and plan a stress-free retirement today.",
-    alternates: {
-      canonical: `https://bharatsaver.com/en/retirement-corpus-calculator`,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/retirement-corpus-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
-    openGraph: {
-        title: retirementDict.meta_title,
-        description: retirementDict.og_description,
-        url: pageUrl,
-        images: [{ url: ogImageUrl, width: 1200, height: 630, alt: 'BharatSaver Retirement Corpus Calculator' }],
-        "locale": lang === 'en' ? 'en_IN' : lang,
-        type: 'website',
-    },
+    title: retirementDict.meta_title,
+    description: retirementDict.meta_description,
+    alternates: buildAlternates(lang, '/retirement-corpus-calculator'),
+    openGraph: buildOpenGraph(lang, '/retirement-corpus-calculator', retirementDict.og_title || retirementDict.meta_title, retirementDict.og_description || retirementDict.meta_description, ogImageUrl),
+    twitter: buildTwitterCard(retirementDict.og_title || retirementDict.meta_title, retirementDict.og_description || retirementDict.meta_description, ogImageUrl),
     other: {
-      'application/ld+json': JSON.stringify([softwareSchema, articleSchema]),
+      'application/ld+json': JSON.stringify([softwareSchema, articleSchema, faqSchema]),
     },
   };
 }

@@ -101,6 +101,30 @@ export default function LicSurrenderValueCalculatorPageClient({
             );
           })}
         </div>
+
+        {/* Related Calculators — Internal Links for SEO & UX */}
+        <div className="mt-10 mb-2">
+          <h2 className="text-xl font-bold text-gray-800 dark:text-gray-100 mb-4">Related LIC Calculators</h2>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+            {[
+              { href: `/${params.lang}/lic-jeevan-labh-calculator`, label: "Jeevan Labh Calculator" },
+              { href: `/${params.lang}/lic-maturity-calculator`, label: "LIC Maturity Calculator" },
+              { href: `/${params.lang}/lic-jeevan-anand-calculator`, label: "Jeevan Anand Calculator" },
+              { href: `/${params.lang}/lic-paid-up-value`, label: "Paid-Up Value Calculator" },
+              { href: `/${params.lang}/lic-loan-calculator`, label: "LIC Loan Calculator" },
+              { href: `/${params.lang}/lic-jeevan-umang-calculator`, label: "Jeevan Umang Calculator" },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="block p-3 bg-blue-50 hover:bg-blue-100 dark:bg-blue-950/40 dark:hover:bg-blue-900/50 border border-blue-200 dark:border-blue-800 rounded-lg text-sm font-medium text-blue-700 dark:text-blue-300 hover:text-blue-900 dark:hover:text-blue-100 transition-colors text-center"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+
     </CalculatorPageLayout>
   );
 }

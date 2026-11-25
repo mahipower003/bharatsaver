@@ -2,6 +2,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicJeevanLabhCalculatorPageClient from "./LicJeevanLabhCalculatorPageClient";
+import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 
 export async function generateStaticParams() {
   return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -55,16 +56,14 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     }
   };
 
+  const ogImageUrl = `${siteUrl}/images/lic-jeevan-labh-calculator.png`;
+
   return {
     title: pageDict.meta_title,
     description: pageDict.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/lic-jeevan-labh-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    alternates: buildAlternates(lang, '/lic-jeevan-labh-calculator'),
+    openGraph: buildOpenGraph(lang, '/lic-jeevan-labh-calculator', pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
+    twitter: buildTwitterCard(pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
     other: {
       'application/ld+json': JSON.stringify([howToSchema, financialProductSchema, softwareAppSchema]),
     },

@@ -46,18 +46,30 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   };
   
 
+  const faqSchema = dict.faq?.faqs?.length ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": dict.faq.faqs.map((f: any) => ({
+      "@type": "Question",
+      "name": f.q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": f.a
+      }
+    }))
+  } : null;
+
+  const ogImageUrl = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
+  const schemas = faqSchema ? [articleSchema, softwareSchema, faqSchema] : [articleSchema, softwareSchema];
+
   return {
     title: title,
     description: description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/mutual-fund-overlap-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
-     other: {
-      'application/ld+json': JSON.stringify([articleSchema, softwareSchema]),
+    alternates: buildAlternates(lang, '/mutual-fund-overlap-calculator'),
+    openGraph: buildOpenGraph(lang, '/mutual-fund-overlap-calculator', dict.og_title || title, dict.og_description || description, ogImageUrl),
+    twitter: buildTwitterCard(dict.og_title || title, dict.og_description || description, ogImageUrl),
+    other: {
+      'application/ld+json': JSON.stringify(schemas),
     },
   };
 }

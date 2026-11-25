@@ -269,4 +269,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-08-16',
     image: '/images/lic-vs-ppf-returns-chart.png'
   },
+  {
+    slug: 'lic-jeevan-labh-936-vs-736',
+    title: 'LIC Jeevan Labh 936 vs 736',
+    description: 'Compare discontinued Plan 936 vs active Plan 736 premium, maturity & surrender rules.',
+    summary: 'Side-by-side comparison of LIC Jeevan Labh Plan 936 vs Plan 736 including UIN, IRDAI 2024 1-year surrender eligibility, bonus rates, and tax-free maturity.',
+    icon: GitCompareArrows,
+    link_text: 'Compare Plans',
+    lastModified: '2026-11-25',
+    image: '/images/lic-jeevan-labh-calculator.png'
+  },
 ];

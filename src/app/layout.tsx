@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     default: 'BharatSaver - Smarter Savings for Every Indian',
     template: '%s | BharatSaver',
   },
-  description: 'Free calculators, guides and tools to plan your financial future— in English and regional languages.',
+  description: 'Free LIC, PPF, NPS & retirement calculators for India. Calculate LIC surrender value, maturity, premium & pension instantly. No login required.',
   openGraph: {
     title: 'BharatSaver - Smarter Savings for Every Indian',
     description: 'Free calculators, guides and tools to plan your financial future.',

@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Jeevan Labh (Plan 936/736) Premium & Maturity Calculator (2026)",
-  "meta_description": "Use our free LIC Jeevan Labh (Plan 936/736) calculator to estimate yearly/monthly premiums, tax-free maturity returns, bonus rates (SRB & FAB), and PPT payment schedules. Updated for 2026.",
+  "meta_title": "LIC Jeevan Labh Calculator 2026 — Plan 936 & 736 Premium, Maturity & Bonus",
+  "meta_description": "Calculate LIC Jeevan Labh (Plan 936/736) premium, maturity amount & bonus instantly. Free online calculator — enter age, sum assured & term. Get surrender value too. No login needed.",
   "h1": "LIC Jeevan Labh Calculator (Plan 936 / 736) — Premiums & Maturity Returns",
   "description": "<p>Our free, online <strong>LIC Jeevan Labh calculator (Plan 936 / 736)</strong> gives you instant, accurate estimates for your premiums, limited payment schedule, and tax-free maturity returns. Plan 736 (formerly 936 and 836) is LIC's highest-yielding limited pay endowment policy.</p>",
   "tool": {
@@ -28,16 +28,43 @@
           },
           {
             "type": "table",
-            "headers": ["Feature / Parameter", "Plan 736 / 936 Details"],
+            "headers": [
+              "Feature / Parameter",
+              "Plan 736 / 936 Details"
+            ],
             "rows": [
-              ["Plan Numbering", "Plan 736 (Active) / Plan 936 (Legacy) / Plan 836 (Original)"],
-              ["Entry Age", "8 years to 59 years"],
-              ["Policy Term / Paying Term (PPT)", "16 Yrs (Pay 10 Yrs), 21 Yrs (Pay 15 Yrs), 25 Yrs (Pay 16 Yrs)"],
-              ["Minimum Sum Assured", "₹2,00,000 (No upper limit, in multiples of ₹10,000)"],
-              ["Bonuses Declared", "Simple Reversionary Bonus (SRB) + Final Additional Bonus (FAB)"],
-              ["Grace Period", "30 Days (Yearly, Half-Yearly, Quarterly) / 15 Days (Monthly)"],
-              ["Free Look Period", "15 Days from receipt of policy bond"],
-              ["Tax Benefits", "Deduction under Sec 80C (up to ₹1.5L) & Tax-free maturity under Sec 10(10D)"]
+              [
+                "Plan Numbering",
+                "Plan 736 (Active) / Plan 936 (Legacy) / Plan 836 (Original)"
+              ],
+              [
+                "Entry Age",
+                "8 years to 59 years"
+              ],
+              [
+                "Policy Term / Paying Term (PPT)",
+                "16 Yrs (Pay 10 Yrs), 21 Yrs (Pay 15 Yrs), 25 Yrs (Pay 16 Yrs)"
+              ],
+              [
+                "Minimum Sum Assured",
+                "₹2,00,000 (No upper limit, in multiples of ₹10,000)"
+              ],
+              [
+                "Bonuses Declared",
+                "Simple Reversionary Bonus (SRB) + Final Additional Bonus (FAB)"
+              ],
+              [
+                "Grace Period",
+                "30 Days (Yearly, Half-Yearly, Quarterly) / 15 Days (Monthly)"
+              ],
+              [
+                "Free Look Period",
+                "15 Days from receipt of policy bond"
+              ],
+              [
+                "Tax Benefits",
+                "Deduction under Sec 80C (up to ₹1.5L) & Tax-free maturity under Sec 10(10D)"
+              ]
             ]
           }
         ]
@@ -89,12 +116,37 @@
           },
           {
             "type": "table",
-            "headers": ["Entry Age", "Term 16 / PPT 10", "Term 21 / PPT 15", "Term 25 / PPT 16"],
+            "headers": [
+              "Entry Age",
+              "Term 16 / PPT 10",
+              "Term 21 / PPT 15",
+              "Term 25 / PPT 16"
+            ],
             "rows": [
-              ["20 Years", "₹85,150", "₹50,300", "₹40,900"],
-              ["30 Years", "₹86,900", "₹51,800", "₹42,200"],
-              ["40 Years", "₹90,500", "₹55,500", "₹46,100"],
-              ["50 Years", "₹1,01,200", "₹64,900", "₹54,800"]
+              [
+                "20 Years",
+                "₹85,150",
+                "₹50,300",
+                "₹40,900"
+              ],
+              [
+                "30 Years",
+                "₹86,900",
+                "₹51,800",
+                "₹42,200"
+              ],
+              [
+                "40 Years",
+                "₹90,500",
+                "₹55,500",
+                "₹46,100"
+              ],
+              [
+                "50 Years",
+                "₹1,01,200",
+                "₹64,900",
+                "₹54,800"
+              ]
             ],
             "footer": "Premiums are approximate and subject to underwriting approval."
           }
@@ -111,12 +163,37 @@
           },
           {
             "type": "table",
-            "headers": ["Entry Age", "Term 16 / Maturity", "Term 21 / Maturity", "Term 25 / Maturity"],
+            "headers": [
+              "Entry Age",
+              "Term 16 / Maturity",
+              "Term 21 / Maturity",
+              "Term 25 / Maturity"
+            ],
             "rows": [
-              ["20 Years", "₹17,44,000", "₹20,34,000", "₹23,00,000"],
-              ["30 Years", "₹17,44,000", "₹20,34,000", "₹23,00,000"],
-              ["40 Years", "₹17,44,000", "₹20,34,000", "₹23,00,000"],
-              ["50 Years", "₹17,44,000", "₹20,34,000", "₹23,00,000"]
+              [
+                "20 Years",
+                "₹17,44,000",
+                "₹20,34,000",
+                "₹23,00,000"
+              ],
+              [
+                "30 Years",
+                "₹17,44,000",
+                "₹20,34,000",
+                "₹23,00,000"
+              ],
+              [
+                "40 Years",
+                "₹17,44,000",
+                "₹20,34,000",
+                "₹23,00,000"
+              ],
+              [
+                "50 Years",
+                "₹17,44,000",
+                "₹20,34,000",
+                "₹23,00,000"
+              ]
             ],
             "footer": "Maturity formula = Sum Assured + Accumulated SRB + Final Additional Bonus (FAB)."
           }
@@ -195,12 +272,37 @@
           },
           {
             "type": "table",
-            "headers": ["Feature", "Jeevan Labh (736/936)", "Jeevan Umang (945/745)", "Jeevan Utsav (871)"],
+            "headers": [
+              "Feature",
+              "Jeevan Labh (736/936)",
+              "Jeevan Umang (945/745)",
+              "Jeevan Utsav (871)"
+            ],
             "rows": [
-              ["Plan Type", "Limited Pay Endowment", "Whole Life + Survival Income", "Whole Life + Guaranteed Income"],
-              ["Primary Goal", "High lump sum for specific goal", "Lifelong 8% income post-PPT", "Flexi 10% guaranteed income"],
-              ["Maturity", "Fixed at end of policy term", "At age 100 or death", "At age 100 or death"],
-              ["PPT Options", "10, 15, or 16 Years", "15, 20, 25, or 30 Years", "5 to 16 Years"]
+              [
+                "Plan Type",
+                "Limited Pay Endowment",
+                "Whole Life + Survival Income",
+                "Whole Life + Guaranteed Income"
+              ],
+              [
+                "Primary Goal",
+                "High lump sum for specific goal",
+                "Lifelong 8% income post-PPT",
+                "Flexi 10% guaranteed income"
+              ],
+              [
+                "Maturity",
+                "Fixed at end of policy term",
+                "At age 100 or death",
+                "At age 100 or death"
+              ],
+              [
+                "PPT Options",
+                "10, 15, or 16 Years",
+                "15, 20, 25, or 30 Years",
+                "5 to 16 Years"
+              ]
             ],
             "footer": "Choose Jeevan Labh if your priority is receiving a tax-free lump sum at a fixed milestone (child education, marriage)."
           }
@@ -254,5 +356,7 @@
         ]
       }
     ]
-  }
+  },
+  "og_title": "LIC Jeevan Labh Calculator 2026 — Plan 936 & 736",
+  "og_description": "Free LIC Jeevan Labh premium & maturity calculator. Plan 936 & 736 — includes bonus, surrender value & paid-up value estimates. Instant results."
 }
