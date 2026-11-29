@@ -7,6 +7,7 @@ import type { Locale } from "@/lib/i18n-config";
 import { HelpCircle, SlidersHorizontal, StepForward, BarChart2, TrendingUp, FileText, GitCompareArrows, BookUser, Star, CheckCircle, ShieldCheck, Calculator, Table as TableIcon, Link as LinkIcon, ArrowRightLeft, Target, Banknote } from "lucide-react";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { PartnerCtaCard } from "@/components/monetization/PartnerCtaCard";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
@@ -159,6 +160,7 @@ export default function LicVsSipCalculatorPageClient({
           );
         })}
       </div>
+      <PartnerCtaCard lang={params.lang} variant="term_and_sip" />
     </CalculatorPageLayout>
   );
 }

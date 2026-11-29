@@ -10,6 +10,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import Image from "next/image";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { PartnerCtaCard } from "@/components/monetization/PartnerCtaCard";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
 
 
@@ -200,6 +201,7 @@ export default async function MutualFundOverlapCalculatorPage({ params }: { para
                 </CardContent>
               </Card>
             )}
+            <PartnerCtaCard lang={lang} variant="direct_mf_demat" />
         </div>
 
             <Card id="methodology" className="mt-12 text-sm text-muted-foreground print-hide">

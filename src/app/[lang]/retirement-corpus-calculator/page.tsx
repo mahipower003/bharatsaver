@@ -10,6 +10,7 @@ import Link from "next/link";
 import { calculateRetirementCorpus, calculateSip } from "@/lib/calculations";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { PartnerCtaCard } from "@/components/monetization/PartnerCtaCard";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
 
 
@@ -390,6 +391,8 @@ export default async function RetirementCorpusCalculatorPage({ params }: { param
           <AlertTitle>{retirementDict.disclaimer.title}</AlertTitle>
           <AlertDescription dangerouslySetInnerHTML={{__html: retirementDict.disclaimer.body.replace(/{lang}/g, lang)}} />
         </Alert>}
+
+        <PartnerCtaCard lang={lang} variant="retirement_sip" />
 
         {retirementDict?.methodology && <Card className="mt-12 text-sm text-muted-foreground print-hide">
             <CardHeader>
