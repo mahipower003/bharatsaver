@@ -110,6 +110,8 @@ export function SsyCalculator({ dictionary }: SsyCalculatorProps) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
 
+  const [withdrawalPctAt18, setWithdrawalPctAt18] = useState<number>(0);
+
   const form = useForm<SsyFormValues>({
     resolver: zodResolver(formSchema),
     defaultValues: {
@@ -391,6 +393,60 @@ export function SsyCalculator({ dictionary }: SsyCalculatorProps) {
                 <p className="text-2xl sm:text-3xl font-bold mt-1 text-teal-600 dark:text-teal-400">{formatCurrency(result.totalInterest)}</p>
               </div>
             </div>
+
+            {/* Age-18 Higher Education Partial Withdrawal Simulator (Up to 50%) */}
+            {(() => {
+              const rowAt18 = result.yearlyData.find((y) => y.age === 18);
+              if (!rowAt18) return null;
+              const prevFyBalance = rowAt18.openingBalance;
+              const maxAllowed = prevFyBalance * 0.5;
+              const withdrawn = (prevFyBalance * withdrawalPctAt18) / 100;
+              const rate = (form.watch('interestRate') || 8.2) / 100;
+              const yearsAfter18 = Math.max(0, 21 - rowAt18.year);
+              const lostCompounding = withdrawn * Math.pow(1 + rate, yearsAfter18);
+              const adjustedMaturity = Math.max(0, result.maturityValue - lostCompounding);
+
+              return (
+                <div className="mb-8 rounded-xl border border-emerald-500/30 bg-emerald-50/40 dark:bg-emerald-950/20 p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <div>
+                      <h4 className="text-sm font-bold">Age-18 Partial Withdrawal Simulator (Girl&apos;s Higher Education)</h4>
+                      <p className="text-xs text-muted-foreground">
+                        SSY allows withdrawing up to <strong>50%</strong> of the preceding FY balance ({formatCurrency(maxAllowed)} max at age 18).
+                      </p>
+                    </div>
+                    <div className="flex gap-2">
+                      {[0, 25, 50].map((pct) => (
+                        <button
+                          key={pct}
+                          type="button"
+                          onClick={() => setWithdrawalPctAt18(pct)}
+                          className={`rounded-md border px-2.5 py-1 text-xs font-semibold transition-colors ${
+                            withdrawalPctAt18 === pct ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-background hover:bg-muted'
+                          }`}
+                        >
+                          {pct === 0 ? 'No Withdrawal' : `Withdraw ${pct}%`}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+                    <div className="rounded-lg bg-background p-3 border">
+                      <p className="text-xs text-muted-foreground">Max Eligible at Age 18 (50%)</p>
+                      <p className="text-base font-bold mt-0.5">{formatCurrency(maxAllowed)}</p>
+                    </div>
+                    <div className="rounded-lg bg-background p-3 border">
+                      <p className="text-xs text-muted-foreground">Withdrawn at Age 18 ({withdrawalPctAt18}%)</p>
+                      <p className="text-base font-bold text-amber-700 dark:text-amber-400 mt-0.5">{formatCurrency(withdrawn)}</p>
+                    </div>
+                    <div className="rounded-lg bg-background p-3 border">
+                      <p className="text-xs text-muted-foreground">Remaining Maturity (Year 21)</p>
+                      <p className="text-base font-bold text-emerald-700 dark:text-emerald-400 mt-0.5">{formatCurrency(adjustedMaturity)}</p>
+                    </div>
+                  </div>
+                </div>
+              );
+            })()}
 
             <Tabs defaultValue="chart">
                 <div className="flex flex-wrap items-center justify-between gap-4">

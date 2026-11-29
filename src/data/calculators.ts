@@ -379,4 +379,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/calculate-ppf-online.png'
   },
+  {
+    slug: 'ppf-vs-nps-calculator',
+    title: 'PPF vs NPS Comparison Calculator',
+    description: 'Compare 7.1% tax-free PPF vs market-linked NPS returns, 80CCD(1B) & annuity.',
+    summary: 'Side-by-side comparison of PPF (EEE 100% tax-free) and NPS Tier-1 (60% lump sum + 40% annuity pension) up to age 60.',
+    icon: GitCompareArrows,
+    link_text: 'Compare PPF vs NPS',
+    lastModified: '2026-11-29',
+    image: '/images/calculate-ppf-online.png'
+  },
 ];

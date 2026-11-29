@@ -300,9 +300,24 @@ export function PpfCalculator({ dictionary }: PpfCalculatorProps) {
                           className="py-2"
                         />
                       </FormControl>
-                      <div className="flex justify-between text-xs text-muted-foreground">
-                        <span>15</span>
-                        <span>50</span>
+                      <div className="flex flex-wrap gap-2 pt-1">
+                        {[
+                          { yrs: 15, label: '15 Yrs (Base)' },
+                          { yrs: 20, label: '20 Yrs (+1 Block)' },
+                          { yrs: 25, label: '25 Yrs (+2 Blocks)' },
+                          { yrs: 30, label: '30 Yrs (+3 Blocks)' },
+                        ].map((b) => (
+                          <button
+                            key={b.yrs}
+                            type="button"
+                            onClick={() => field.onChange(b.yrs)}
+                            className={`rounded-md border px-2 py-1 text-xs font-medium transition-colors ${
+                              field.value === b.yrs ? 'bg-primary text-primary-foreground border-primary' : 'hover:bg-muted'
+                            }`}
+                          >
+                            {b.label}
+                          </button>
+                        ))}
                       </div>
                       <FormMessage />
                     </FormItem>
@@ -338,6 +353,55 @@ export function PpfCalculator({ dictionary }: PpfCalculatorProps) {
                 <p className="text-2xl font-bold text-accent">{formatCurrency(result.totalInterest)}</p>
               </div>
             </div>
+
+            {/* 5-Year Block Extension Comparison (With vs Without Fresh Contributions) */}
+            {(() => {
+              const yr15 = result.yearlyData.find((y) => y.year === 15);
+              if (!yr15) return null;
+              const rate = (formValues.interestRate || 7.1) / 100;
+              const annual = formValues.annualInvestment || 150000;
+              const calcBlock = (extraYears: number, withContrib: boolean) => {
+                let bal = yr15.closingBalance;
+                for (let i = 0; i < extraYears; i++) {
+                  bal = (bal + (withContrib ? annual : 0)) * (1 + rate);
+                }
+                return bal;
+              };
+              return (
+                <div className="mb-8 rounded-xl border bg-muted/30 p-4">
+                  <h4 className="text-sm font-bold mb-2">
+                    5-Year Block Extension Simulator (After 15-Year Maturity of {formatCurrency(yr15.closingBalance)})
+                  </h4>
+                  <p className="text-xs text-muted-foreground mb-3">
+                    You can extend PPF in 5-year blocks either <strong>with</strong> fresh deposits (Form H within 1 year) or <strong>without</strong> any new deposits.
+                  </p>
+                  <div className="overflow-x-auto">
+                    <Table>
+                      <TableHeader>
+                        <TableRow>
+                          <TableHead>Extension Block</TableHead>
+                          <TableHead>With Fresh Deposits ({formatCurrency(annual)}/yr)</TableHead>
+                          <TableHead>Without New Deposits (₹0/yr)</TableHead>
+                        </TableRow>
+                      </TableHeader>
+                      <TableBody>
+                        {[
+                          { label: '20 Years (15 + 5)', extra: 5 },
+                          { label: '25 Years (15 + 5 + 5)', extra: 10 },
+                          { label: '30 Years (15 + 5 + 5 + 5)', extra: 15 },
+                        ].map((b) => (
+                          <TableRow key={b.extra}>
+                            <TableCell className="font-medium">{b.label}</TableCell>
+                            <TableCell className="font-semibold text-primary">{formatCurrency(calcBlock(b.extra, true))}</TableCell>
+                            <TableCell>{formatCurrency(calcBlock(b.extra, false))}</TableCell>
+                          </TableRow>
+                        ))}
+                      </TableBody>
+                    </Table>
+                  </div>
+                </div>
+              );
+            })()}
 
             <Tabs defaultValue="chart">
               <div className="flex flex-wrap items-center justify-between gap-4">
