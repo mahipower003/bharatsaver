@@ -9,6 +9,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { CheckCircle2, TrendingUp, Landmark, ArrowRight, ShieldCheck, Scale, Star } from "lucide-react";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { buildAlternates, buildOpenGraph, buildTwitterCard, buildArticleSchema } from "@/lib/seo";
 
 export async function generateStaticParams() {
@@ -274,6 +275,7 @@ export default async function PpfCalculatorPage({ params }: { params: Promise<{ 
             </CardContent>
           </Card>
         )}
+        <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={lang} />
     </CalculatorPageLayout>
   );
 }

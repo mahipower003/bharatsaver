@@ -7,6 +7,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { Baby, TrendingUp, ShieldCheck, Scale, Star, FileText, Landmark } from "lucide-react";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 
 export async function generateStaticParams() {
@@ -15,11 +16,12 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: Locale }> }): Promise<Metadata> {
   const { lang } = await params;
+  const pageDict = (await import(`@/dictionaries/${lang}/ssy-calculator.json`).catch(() => import(`@/dictionaries/en/ssy-calculator.json`))).default;
   const path = '/ssy-calculator';
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const ogImageUrl = `${siteUrl}/images/calculate-ssy-online.png`;
-  const title = 'SSY Calculator 2026 — Sukanya Samriddhi Yojana Returns & Maturity';
-  const description = 'Use our free SSY Calculator 2026 to estimate maturity, total interest and year-wise projection (8.2% current rate). Supports annual & monthly deposits. Export results as CSV.';
+  const title = (pageDict as any).meta_title || 'SSY Calculator 2026 — Sukanya Samriddhi Yojana Returns & Maturity';
+  const description = (pageDict as any).meta_description || 'Use our free SSY Calculator 2026 to estimate maturity, total interest and year-wise projection (8.2% current rate). Supports annual & monthly deposits. Export results as CSV.';
 
   return {
     title,
@@ -357,6 +359,7 @@ export default async function SsyCalculatorPage({ params }: { params: Promise<{ 
             </CardContent>
           </Card>
         )}
+        <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={lang} />
       </div>
     </CalculatorPageLayout>
   );

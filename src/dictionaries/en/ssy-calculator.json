@@ -1,6 +1,5 @@
-
 {
-  "h1": "SSY Calculator 2025 — Sukanya Samriddhi Yojana Returns & Maturity",
+  "h1": "SSY Calculator 2026 (8.2%) — Age 18 50% Withdrawal & Maturity",
   "description": "Use our free SSY Calculator 2025 to estimate maturity, total interest and year-wise projection (8.2% current rate). Supports annual & monthly deposits. Export results as CSV.",
   "title": "Sukanya Samriddhi Yojana (SSY) Calculator",
   "investment_mode": "Investment Mode",
@@ -64,13 +63,43 @@
     "timing_note": "<strong>Note:</strong> Our calculator assumes the investment is made at the beginning of each financial year for simplicity. The actual amount can vary slightly based on the exact date of deposit.",
     "snapshot_title": "Year-wise Snapshot",
     "table": {
-        "headers": ["End of Year", "Age", "Deposited", "Interest", "Balance"],
-        "rows": [
-            ["1", "6", "₹1,50,000", "₹12,300", "₹1,62,300"],
-            ["15", "20", "₹1,50,000", "₹3,48,460", "₹46,03,622"],
-            ["16", "21", "₹0", "₹3,77,497", "₹49,81,119"],
-            ["21", "26", "₹0", "₹5,29,788", "₹69,80,473"]
+      "headers": [
+        "End of Year",
+        "Age",
+        "Deposited",
+        "Interest",
+        "Balance"
+      ],
+      "rows": [
+        [
+          "1",
+          "6",
+          "₹1,50,000",
+          "₹12,300",
+          "₹1,62,300"
+        ],
+        [
+          "15",
+          "20",
+          "₹1,50,000",
+          "₹3,48,460",
+          "₹46,03,622"
+        ],
+        [
+          "16",
+          "21",
+          "₹0",
+          "₹3,77,497",
+          "₹49,81,119"
+        ],
+        [
+          "21",
+          "26",
+          "₹0",
+          "₹5,29,788",
+          "₹69,80,473"
         ]
+      ]
     },
     "footer_note": "Table shows selected years for brevity. Download the CSV for the full breakdown."
   },
@@ -106,12 +135,42 @@
     "title": "SSY vs Other Savings Schemes",
     "intro": "Understanding how SSY compares to other savings vehicles helps you make an informed decision for your daughter's future:",
     "table": {
-      "headers": ["Feature", "SSY", "PPF", "FD", "NPS"],
+      "headers": [
+        "Feature",
+        "SSY",
+        "PPF",
+        "FD",
+        "NPS"
+      ],
       "rows": [
-        ["Eligibility", "Girl child < 10", "All Indians", "All Indians", "18-70 years"],
-        ["Interest Rate", "8.2% (Govt. set)", "7.1% (Govt. set)", "Varies (Bank set)", "Market-linked"],
-        ["Tax on Maturity", "Tax-Free", "Tax-Free", "Taxable", "Partially Taxable"],
-        ["Lock-in Period", "21 years", "15 years", "Varies", "Till age 60"]
+        [
+          "Eligibility",
+          "Girl child < 10",
+          "All Indians",
+          "All Indians",
+          "18-70 years"
+        ],
+        [
+          "Interest Rate",
+          "8.2% (Govt. set)",
+          "7.1% (Govt. set)",
+          "Varies (Bank set)",
+          "Market-linked"
+        ],
+        [
+          "Tax on Maturity",
+          "Tax-Free",
+          "Tax-Free",
+          "Taxable",
+          "Partially Taxable"
+        ],
+        [
+          "Lock-in Period",
+          "21 years",
+          "15 years",
+          "Varies",
+          "Till age 60"
+        ]
       ]
     },
     "footer_note": "For a detailed comparison, check out our <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF Calculator</a>. Also explore our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>Retirement Corpus Calculator</a> to plan multi-generational wealth."
@@ -129,14 +188,35 @@
   "historical_rates": {
     "title": "Historical SSY Interest Rates",
     "table": {
-      "headers": ["Period", "Interest Rate"],
+      "headers": [
+        "Period",
+        "Interest Rate"
+      ],
       "rows": [
-        ["Apr 2024 - Jun 2024", "8.2%"],
-        ["Jan 2024 - Mar 2024", "8.2%"],
-        ["Apr 2023 - Dec 2023", "8.0%"],
-        ["Jan 2023 - Mar 2023", "7.6%"],
-        ["Apr 2020 - Dec 2022", "7.6%"],
-        ["Jul 2019 - Mar 2020", "8.4%"]
+        [
+          "Apr 2024 - Jun 2024",
+          "8.2%"
+        ],
+        [
+          "Jan 2024 - Mar 2024",
+          "8.2%"
+        ],
+        [
+          "Apr 2023 - Dec 2023",
+          "8.0%"
+        ],
+        [
+          "Jan 2023 - Mar 2023",
+          "7.6%"
+        ],
+        [
+          "Apr 2020 - Dec 2022",
+          "7.6%"
+        ],
+        [
+          "Jul 2019 - Mar 2020",
+          "8.4%"
+        ]
       ]
     }
   },
@@ -193,5 +273,33 @@
         "link": "/{lang}/fd-vs-ppf-calculator"
       }
     ]
-  }
+  },
+  "meta_title": "SSY Calculator 2026 (8.2% Tax-Free) – Age 18 50% Withdrawal & 21-Yr Maturity",
+  "meta_description": "Calculate Sukanya Samriddhi Yojana (SSY) maturity at 8.2% p.a. Simulate 50% partial withdrawal at age 18 for higher education and 21-year tax-free corpus.",
+  "seo_sources": [
+    {
+      "label": "India Post – Sukanya Samriddhi Account Rules",
+      "url": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx"
+    },
+    {
+      "label": "National Savings Institute – SSY 8.2% Rate",
+      "url": "https://www.nsiindia.gov.in/"
+    }
+  ],
+  "seo_sections": [
+    {
+      "id": "ssy-age-18-partial-withdrawal",
+      "title": "How SSY 50% Partial Withdrawal at Age 18 Works for Higher Education",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Parents do not have to wait all 21 years to use Sukanya Samriddhi Yojana funds. Once your daughter turns <strong>18 years old</strong> (or passes Class 10, whichever is earlier), you can withdraw up to <strong>50% of the closing balance of the preceding financial year</strong> specifically for her higher education fees."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read this guide in regional languages: <a href=\"/hi/ssy-calculator\" class=\"text-primary underline font-semibold\">सुकन्या समृद्धि योजना कैलकुलेटर (Hindi)</a> | <a href=\"/ta/ssy-calculator\" class=\"text-primary underline font-semibold\">சுகன்யா சம்ரித்தி கால்குலேட்டர் (Tamil)</a>. Compare SSY (8.2% EEE) against <a href=\"/{lang}/lic-jeevan-tarun-calculator\" class=\"text-primary underline\">LIC Jeevan Tarun (734/834)</a> and <a href=\"/{lang}/lic-amritbaal-calculator\" class=\"text-primary underline\">LIC Amritbaal (774/874)</a>."
+        }
+      ]
+    }
+  ]
 }
