@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/calculators`;
   return {
-    title: `Financial Calculators 2026: LIC, Retirement, PPF & Mutual Funds | BharatSaver`,
-    description: `Access 25+ free Indian financial calculators categorized into LIC policies, pension & retirement planning, PPF tax savings, and mutual fund comparisons.`,
+    title: `Financial Calculators 2026: LIC, Post Office, EPF, PPF & Mutual Funds | BharatSaver`,
+    description: `Access 45+ free Indian financial calculators: LIC plans (936, 933, 914, 920, IRR, Bonus), SCSS 8.2%, POMIS 7.4%, NSC 7.7%, KVP 7.5%, EPF 8.25%, PPF vs NPS, and SWP.`,
     alternates: {
       canonical: pageUrl,
       languages: i18nConfig.locales.reduce((acc, locale) => {
@@ -60,7 +60,7 @@ export default async function CalculatorsPage({ params }: { params: Promise<{ la
               {dictionary.calculators_page?.h1 || "All Financial Calculators & Tools"}
             </h1>
             <p className="text-lg text-muted-foreground">
-              Compare LIC plans, calculate guaranteed returns, plan retirement corpus, and optimize loan repayments with our free 2026 financial calculators.
+              Compare LIC plans, check true policy IRR, calculate Post Office small savings (SCSS 8.2%, POMIS 7.4%, NSC 7.7%, KVP 7.5%), and plan EPF, PPF vs NPS, and SWP retirement income.
             </p>
           </div>
 

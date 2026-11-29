@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
-import { ArrowRight, ShieldCheck, Layers, Landmark, Tag } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Layers, Landmark, Tag, PiggyBank } from 'lucide-react';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -17,8 +17,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/guides`;
   return {
-    title: `Expert Financial Guides 2026: LIC Status, Bonus Rates, Tax & SIP Comparisons | BharatSaver`,
-    description: `Comprehensive 2026 step-by-step guides for LIC policy status check, premium receipt download, bonus rate calculation, paid-up value, and LIC vs SIP analysis.`,
+    title: `Financial Guides 2026: LIC Plans, NRI Rules, Post Office SCSS/NSC, EPF & SIP | BharatSaver`,
+    description: `Step-by-step 2026 Indian financial guides for LIC policy status, NRI NRE/NRO TDS rules, bonus & IRR calculation, SCSS 8.2%, POMIS 7.4%, NSC, KVP, EPF 8.25%, and PPF vs NPS.`,
     alternates: {
       canonical: pageUrl,
       languages: i18nConfig.locales.reduce((acc, locale) => {
@@ -63,6 +63,14 @@ export default async function GuidesPage({ params }: { params: Promise<{ lang: L
           alt: 'LIC Term Insurance Guide',
           badge: "Term Protection"
         },
+        {
+          title: "NRI LIC Policy Guide 2026: NRE/NRO & Section 195 TDS",
+          subtitle: "How NRIs can pay premiums, claim tax-free Section 10(10D) or DTAA Form 10F relief, and surrender policies with Form 5074.",
+          link: `/${lang}/nri-lic-policy-guide`,
+          image: '/images/lic-surrender-value-calculator.png',
+          alt: 'NRI LIC Policy Guide for NRE and NRO accounts',
+          badge: "NRI Rules"
+        },
       ]
     },
     {
@@ -92,6 +100,22 @@ export default async function GuidesPage({ params }: { params: Promise<{ lang: L
           image: '/images/lic-maturity-calculator.png',
           alt: 'How to calculate LIC maturity payout',
           badge: "Maturity Guide"
+        },
+        {
+          title: "LIC IRR / XIRR Return Calculator & Surrender Decision",
+          subtitle: "Calculate the true annualised return of your LIC endowment or money-back plan after GST and bonuses before deciding to continue or exit.",
+          link: `/${lang}/lic-irr-calculator`,
+          image: '/images/lic-maturity-calculator.png',
+          alt: 'LIC IRR and XIRR return calculator guide',
+          badge: "Return Analysis"
+        },
+        {
+          title: "LIC Bonus Calculator: SRB & FAB Slab Rules",
+          subtitle: "Calculate vested Simple Reversionary Bonus and Final Additional Bonus per ₹1,000 Basic Sum Assured with Sum Assured slab step-ups.",
+          link: `/${lang}/lic-bonus-calculator`,
+          image: '/images/lic-maturity-calculator.png',
+          alt: 'LIC bonus calculator for SRB and FAB',
+          badge: "Bonus Formula"
         }
       ]
     },
@@ -114,6 +138,76 @@ export default async function GuidesPage({ params }: { params: Promise<{ lang: L
           image: '/images/lic-vs-mutual-fund-banner.png',
           alt: 'LIC vs Mutual Fund comparison for Indian investors',
           badge: "Investment Compare"
+        },
+        {
+          title: "LIC Plan Comparison Tool: 936 vs 915 vs 914 vs 920 vs 933",
+          subtitle: "Compare LIC's top endowment, whole-life, and money-back plans side-by-side on PPT, bonus slabs, survival payouts, and tax-free IRR.",
+          link: `/${lang}/lic-plan-comparison`,
+          image: '/images/lic-maturity-calculator.png',
+          alt: 'LIC plan comparison tool side by side',
+          badge: "Plan Comparison"
+        },
+        {
+          title: "LIC Jeevan Labh 936 vs 736: What Changed?",
+          subtitle: "Compare UIN revisions, IRDAI 2024 Special Surrender Value rules, GST treatment, and maturity differences between Plan 736 and Plan 936.",
+          link: `/${lang}/lic-jeevan-labh-936-vs-736`,
+          image: '/images/lic-jeevan-labh-calculator.png',
+          alt: 'LIC Jeevan Labh 936 vs 736 differences',
+          badge: "Plan 936 vs 736"
+        },
+      ]
+    },
+    {
+      categoryName: "Government Small Savings & Retirement Income Guides",
+      categoryIcon: PiggyBank,
+      guides: [
+        {
+          title: "SCSS 8.2% Guide & Quarterly Interest Calculator",
+          subtitle: "Up to ₹30 lakh deposit, fixed 31 Mar / 30 Jun / 30 Sep / 31 Dec payout dates, 3-year extension, Form 15H & premature closure rules.",
+          link: `/${lang}/scss-calculator`,
+          image: '/images/Bharat-saver-home-page-top.png',
+          alt: 'Senior Citizen Savings Scheme SCSS 8.2 percent guide',
+          badge: "Senior Citizens"
+        },
+        {
+          title: "Post Office MIS (7.4%) vs Monthly Income Guide",
+          subtitle: "Compare ₹9 lakh single vs ₹15 lakh joint POMIS monthly payouts, 5-year lock-in rules, and how it stacks up against SCSS and SWP.",
+          link: `/${lang}/post-office-mis-calculator`,
+          image: '/images/Bharat-saver-home-page-top.png',
+          alt: 'Post Office Monthly Income Scheme POMIS guide',
+          badge: "Monthly Income"
+        },
+        {
+          title: "NSC (7.7%) & KVP (7.5%, 115 Months) Guides",
+          subtitle: "Understand NSC's Years 1–4 deemed 80C reinvestment vs Year-5 tax catch, and KVP's 115-month doubling schedule.",
+          link: `/${lang}/nsc-calculator`,
+          image: '/images/calculate-ppf-online.png',
+          alt: 'NSC 7.7 percent and KVP 7.5 percent Post Office guide',
+          badge: "Post Office"
+        },
+        {
+          title: "EPF + EPS (8.25%) Split & ₹2.5 Lakh Tax Cap",
+          subtitle: "See how your employer's 12% splits into 8.33% EPS (capped at ₹1,250/month on ₹15k wage) and 3.67% EPF, plus EPS pension rules.",
+          link: `/${lang}/epf-calculator`,
+          image: '/images/calculate-ppf-online.png',
+          alt: 'EPF and EPS 8.25 percent calculator and rules',
+          badge: "Salaried EPF"
+        },
+        {
+          title: "PPF (7.1% EEE) vs NPS Retirement Comparison",
+          subtitle: "Compare 15-year tax-free PPF blocks against NPS Tier-I (60% lump sum + 40% annuity) and New Regime Section 80CCD(2) benefits.",
+          link: `/${lang}/ppf-vs-nps-calculator`,
+          image: '/images/calculate-ppf-online.png',
+          alt: 'PPF vs NPS retirement comparison guide',
+          badge: "PPF vs NPS"
+        },
+        {
+          title: "SWP Guide: Tax-Efficient Mutual Fund Monthly Income",
+          subtitle: "Learn why redeeming SWP units beats FD/POMIS interest on tax, how ₹1.25L LTCG exemption helps, and how to manage sequence risk.",
+          link: `/${lang}/swp-calculator`,
+          image: '/images/retirement-calc-og.png',
+          alt: 'Mutual fund SWP monthly withdrawal guide',
+          badge: "Retirement SWP"
         },
       ]
     }

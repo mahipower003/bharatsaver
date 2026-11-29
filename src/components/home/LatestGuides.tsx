@@ -14,58 +14,58 @@ type LatestGuidesProps = {
 export function LatestGuides({ lang, dictionary }: LatestGuidesProps) {
   const guides = [
     {
-      title: "LIC Jeevan Utsav Plan 771 & 883: Complete 2026 Returns & Benefit Guide",
-      subtitle: "Detailed actuarial breakdown of Guaranteed Additions (₹40/₹1k), Option 1 Regular 10% income vs Option 2 Flexi compounding, and year-by-year benefit tables.",
-      link: `/${lang}/jeevan-utsav-calculator`,
-      image: '/images/lic-jeevan-utsav-calculator.png',
-      alt: 'LIC Jeevan Utsav Plan 771 and Plan 883 Returns and Schedule Guide',
-      category: "LIC Policy Analysis",
+      title: "LIC Plan Comparison Tool: 936 vs 915 vs 914 vs 920 vs 933",
+      subtitle: "Compare LIC's top endowment, whole-life, and money-back plans side-by-side on PPT, bonus slabs, survival payouts, and tax-free IRR.",
+      link: `/${lang}/lic-plan-comparison`,
+      image: '/images/lic-maturity-calculator.png',
+      alt: 'LIC Plan Comparison Tool 2026',
+      category: "LIC Plan Comparison",
       readTime: "6 min read"
     },
     {
-      title: "LIC Policy Status Check Online 2026 (Portal, WhatsApp, SMS)",
-      subtitle: "Learn how to check your policy status, premium due date, and lapse status instantly without visiting an LIC branch.",
-      link: `/${lang}/lic-policy-status`,
-      image: '/images/lic-status-check-online.png',
-      alt: 'Checking LIC policy status online on mobile phone',
-      category: "Policy Operations",
-      readTime: "4 min read"
-    },
-    {
-      title: "LIC vs SIP: The Ultimate 2026 Wealth Comparison",
-      subtitle: "Is traditional LIC endowment underperforming equity SIPs? Compare real 20-year numbers, insurance cover, and Section 10(10D) tax benefits.",
-      link: `/${lang}/lic-vs-sip`,
-      image: '/images/lic-vs-sip-banner.png',
-      alt: 'LIC vs SIP head to head financial return comparison',
-      category: "Investment Strategy",
-      readTime: "8 min read"
-    },
-    {
-      title: "LIC Bonus Rates 2026: SRB & FAB Calculation Explained",
-      subtitle: "Decode Simple Reversionary Bonus rates, step-up Sum Assured slabs, and Final Additional Bonus rules with worked maturity examples.",
-      link: `/${lang}/lic-bonus-rates`,
-      image: '/images/lic-bonus-rates-banner.png',
-      alt: 'LIC bonus rates calculation and payout tables',
-      category: "Policy Valuation",
+      title: "LIC IRR / XIRR Return Calculator & Surrender Decision",
+      subtitle: "Find the true annualised return of your LIC policy after GST and bonuses — and compare continuing vs Paid-Up vs surrendering.",
+      link: `/${lang}/lic-irr-calculator`,
+      image: '/images/lic-maturity-calculator.png',
+      alt: 'LIC IRR and XIRR Return Calculator',
+      category: "Return Analysis",
       readTime: "5 min read"
     },
     {
-      title: "LIC Paid-Up Value Calculator & Guide: Stop Premiums Safely",
-      subtitle: "Struggling with premium payments? Calculate your reduced Paid-Up Sum Assured, preserve life cover, and avoid policy forfeitures.",
-      link: `/${lang}/lic-paid-up-value`,
-      image: '/images/lic-paid-up-value-banner.png',
-      alt: 'LIC Paid-Up value calculation guide',
-      category: "Policy Optimization",
+      title: "NRI LIC Policy Guide 2026: NRE/NRO & Section 195 TDS",
+      subtitle: "How NRIs can pay premiums, claim Section 10(10D) or DTAA Form 10F relief, and submit Form 5074 for maturity or surrender.",
+      link: `/${lang}/nri-lic-policy-guide`,
+      image: '/images/lic-surrender-value-calculator.png',
+      alt: 'NRI LIC Policy Guide 2026',
+      category: "NRI Guide",
+      readTime: "7 min read"
+    },
+    {
+      title: "SCSS 8.2% Guide & Quarterly Interest Calculator (Up to ₹30L)",
+      subtitle: "Check quarterly payout dates (31 Mar, 30 Jun, 30 Sep, 31 Dec), 3-year extension, Form 15H, and premature closure rules.",
+      link: `/${lang}/scss-calculator`,
+      image: '/images/Bharat-saver-home-page-top.png',
+      alt: 'Senior Citizen Savings Scheme SCSS 8.2 percent guide',
+      category: "Post Office & Seniors",
       readTime: "5 min read"
     },
     {
-      title: "LIC Premium Receipt Download Guide for Tax Filing 2026",
-      subtitle: "Step-by-step instructions to instantly download official LIC premium receipts for Section 80C tax deductions via portal or Pay Direct.",
-      link: `/${lang}/lic-premium-receipt-download`,
-      image: '/images/about us.png',
-      alt: 'LIC premium receipt download for tax filing',
-      category: "Tax Receipts",
-      readTime: "3 min read"
+      title: "EPF + EPS (8.25%) Split & ₹2.5 Lakh Tax Cap Explained",
+      subtitle: "Understand how your employer's 12% splits into 8.33% EPS (capped at ₹1,250/month) and 3.67% EPF, plus monthly EPS pension math.",
+      link: `/${lang}/epf-calculator`,
+      image: '/images/calculate-ppf-online.png',
+      alt: 'EPF and EPS 8.25 percent calculator guide',
+      category: "Salaried Retirement",
+      readTime: "6 min read"
+    },
+    {
+      title: "PPF (7.1% EEE) vs NPS 2026: Corpus & 80CCD(2) Comparison",
+      subtitle: "Compare 15-year tax-free PPF blocks against NPS Tier-I (60% lump sum + 40% annuity) and New Regime Section 80CCD(2) tax breaks.",
+      link: `/${lang}/ppf-vs-nps-calculator`,
+      image: '/images/calculate-ppf-online.png',
+      alt: 'PPF vs NPS 2026 retirement comparison',
+      category: "Tax & Retirement",
+      readTime: "6 min read"
     },
   ];
 

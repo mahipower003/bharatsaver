@@ -439,4 +439,64 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-bonus-rates',
+    title: 'LIC Bonus Rates 2026 Table & Guide',
+    description: 'Latest Simple Reversionary Bonus (SRB) & FAB slabs across active LIC plans.',
+    summary: 'Check plan-by-plan LIC Simple Reversionary Bonus rates per ₹1,000 Sum Assured, slab step-ups, and Final Additional Bonus rules.',
+    icon: FileText,
+    link_text: 'View Bonus Rates',
+    lastModified: '2026-11-29',
+    image: '/images/lic-bonus-rates-banner.png'
+  },
+  {
+    slug: 'lic-paid-up-value',
+    title: 'LIC Paid-Up Value Calculator & Guide',
+    description: 'Stop paying LIC premiums without losing your accumulated capital or cover.',
+    summary: 'Calculate reduced Paid-Up Sum Assured and vested bonus when you stop paying premiums after 2–3 years.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Paid-Up',
+    lastModified: '2026-11-29',
+    image: '/images/lic-paid-up-value-banner.png'
+  },
+  {
+    slug: 'lic-policy-status',
+    title: 'LIC Policy Status Check Online 2026',
+    description: 'Check LIC policy status, due dates & revival online via portal, WhatsApp or SMS.',
+    summary: 'Step-by-step guide to check your LIC policy status, premium due date, and lapse status without visiting a branch.',
+    icon: ShieldCheck,
+    link_text: 'Check Policy Status',
+    lastModified: '2026-11-29',
+    image: '/images/lic-status-check-online.png'
+  },
+  {
+    slug: 'lic-premium-receipt-download',
+    title: 'LIC Premium Receipt Download Guide',
+    description: 'Download official LIC premium paid certificates for Section 80C tax filing.',
+    summary: 'Download LIC annual and single premium receipts instantly via the LIC Customer Portal, Pay Direct, or WhatsApp.',
+    icon: FileText,
+    link_text: 'Download Receipt',
+    lastModified: '2026-11-29',
+    image: '/images/about us.png'
+  },
+  {
+    slug: 'lic-vs-mutual-fund',
+    title: 'LIC vs Mutual Fund Comparison 2026',
+    description: 'Compare 20-year wealth from LIC endowment plans vs Equity Mutual Fund SIPs.',
+    summary: 'Real Rupee comparison showing how Term Insurance + Equity Mutual Fund SIP compares against traditional LIC plans.',
+    icon: ArrowRightLeft,
+    link_text: 'Compare Wealth',
+    lastModified: '2026-11-29',
+    image: '/images/lic-vs-mutual-fund-banner.png'
+  },
+  {
+    slug: 'mutual-fund-scheme-selector',
+    title: 'Mutual Fund Scheme Selector',
+    description: 'Filter and shortlist Indian equity, hybrid, and debt mutual funds by goal.',
+    summary: 'Choose the right mutual fund category based on investment horizon, risk appetite, and tax treatment.',
+    icon: Filter,
+    link_text: 'Select Scheme',
+    lastModified: '2026-11-29',
+    image: '/images/mutual-fund-screener.png'
+  },
 ];

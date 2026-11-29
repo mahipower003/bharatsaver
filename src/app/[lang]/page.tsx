@@ -18,9 +18,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
-  const title = 'BharatSaver — Free LIC, PPF, NPS & Retirement Calculators India (2026)';
+  const title = 'BharatSaver — Free LIC, Post Office (SCSS/NSC), EPF, PPF & NPS Calculators (2026)';
   const description =
-    'Free LIC, PPF, NPS & retirement calculators for India. Calculate LIC surrender value, maturity, premium & pension instantly. No login required.';
+    'Free Indian financial calculators for LIC plans (936, 933, 914, 920, IRR, Bonus), SCSS 8.2%, POMIS 7.4%, NSC 7.7%, KVP 7.5%, EPF 8.25%, PPF vs NPS & SWP. No login required.';
   const ogImage = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
 
   return {

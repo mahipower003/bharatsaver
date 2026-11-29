@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/blog`;
   return {
-    title: `Financial Articles & Policy Analysis 2026 | BharatSaver Blog`,
-    description: `Read in-depth analysis, worked examples, and strategy guides for LIC policies, retirement planning, PPF tax saving, and equity SIPs.`,
+    title: `Financial Articles, Calculators & Policy Analysis 2026 | BharatSaver Blog`,
+    description: `Read in-depth analysis, worked Rupee examples, and guides for LIC policies, Post Office SCSS/POMIS/NSC/KVP, EPF 8.25%, PPF vs NPS, and SWP.`,
     alternates: {
       canonical: pageUrl,
       languages: i18nConfig.locales.reduce((acc, locale) => {
@@ -45,7 +45,7 @@ export default async function BlogPage({ params }: { params: Promise<{ lang: Loc
               {dictionary.blog_page?.h1 || "Financial Articles & Strategy Insights"}
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              {dictionary.blog_page?.subtitle || "Research-backed articles, actuarial breakdowns, and investment comparisons to help you build real wealth in 2026."}
+              Research-backed guides, worked Rupee examples, and official rule breakdowns for LIC plans, Post Office small savings, EPF, PPF vs NPS, and SWP.
             </p>
         </div>
 
