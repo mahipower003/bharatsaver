@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC New Endowment Calculator 2026 — Plan 714 & 914 Premium, Bonus & Maturity",
-  "meta_description": "Calculate LIC New Endowment Plan (714 & 914) annual/monthly premium with GST, vested SRB bonus, FAB, and tax-free maturity amount. Free 2026 calculator.",
+  "meta_title": "LIC New Endowment Calculator 2026 — Plan 714 & 914 Maturity",
+  "meta_description": "Calculate LIC New Endowment (Plan 714/914) premium with GST, vested SRB bonus, FAB, and tax-free maturity. Compare Plan 714 vs 914 surrender & loan rules.",
   "og_title": "LIC New Endowment Calculator 2026 — Plan 714 & 914",
   "og_description": "Estimate premiums, 125% Sum Assured death benefit, and maturity returns for LIC New Endowment Plan 714 and Plan 914.",
   "h1": "LIC New Endowment Calculator 2026 (Plan 714 & 914): Premium & Maturity",
@@ -21,6 +21,60 @@
     {
       "question": "How can I check LIC Plan 914 surrender value?",
       "answer": "Use our LIC Surrender Value Calculator with Plan 914 selected to estimate Guaranteed Surrender Value (GSV) and Special Surrender Value (SSV)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "endowment-714-vs-914",
+      "title": "LIC New Endowment Plan 714 vs Plan 914: What Changed?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LIC New Endowment is LIC’s longest-running basic savings-cum-protection policy. If you bought it between 2020 and September 2024, your policy bond shows <strong>Plan 914</strong>. Any new policy bought from October 2024 onward is <strong>Plan 714</strong> (UIN: 512N277V03)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Minimum Sum Assured:</strong> Raised from ₹1,00,000 (Plan 914) to <strong>₹2,00,000</strong> (Plan 714).",
+            "<strong>1-Year Surrender &amp; Loan:</strong> Plan 714 acquires surrender value and <a href=\"/{lang}/lic-loan-calculator\" class=\"text-primary underline\">policy loan eligibility</a> after 1 full year of premiums instead of 2 years.",
+            "<strong>Regular Pay Structure:</strong> Unlike <a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Jeevan Labh</a>, you pay premiums for the entire policy term (12 to 35 years)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endowment-worked-example",
+      "title": "Worked Example & When to Choose Another Plan",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "30-Year-Old, ₹5 Lakh Sum Assured, 20-Year Term",
+          "points": [
+            "Annual Premium (Year 2+ with 2.25% GST): ~<strong>₹24,400/yr</strong> (Total paid over 20 yrs: ~₹4.88 Lakh).",
+            "Estimated SRB (at ₹42/₹1,000 SA/yr): ₹21,000 × 20 = <strong>₹4,20,000</strong>.",
+            "Illustrative FAB (at ₹150/₹1,000 SA): <strong>₹75,000</strong>.",
+            "Projected Maturity Value: ₹5,00,000 + ₹4,20,000 + ₹75,000 = <strong>₹9,95,000</strong> (approx. 4.8%–5.0% tax-free IRR)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare New Endowment against other LIC options using our <a href=\"/{lang}/lic-plan-comparison\" class=\"text-primary underline\">LIC Plan Comparison Tool</a>, or evaluate whether <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF (7.1%)</a> + <a href=\"/{lang}/lic-term-insurance\" class=\"text-primary underline\">Term Insurance</a> suits your goal better."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI Surrender Value Guidelines",
+      "url": "https://irdai.gov.in/"
+    },
+    {
+      "label": "Income Tax India (Sec 80C & 10(10D))",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

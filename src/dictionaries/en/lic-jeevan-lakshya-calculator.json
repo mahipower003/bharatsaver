@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Jeevan Lakshya Calculator 2026 — Plan 733 & 933 Premium, Maturity & Kanyadan Benefit",
-  "meta_description": "Calculate LIC Jeevan Lakshya (Plan 733/933) annual/monthly premium, PPT (Term - 3), tax-free maturity & 10% family income benefit. Free 2026 calculator.",
+  "meta_title": "LIC Jeevan Lakshya Calculator 2026 — Plan 733/933 & Kanyadan",
+  "meta_description": "Calculate LIC Jeevan Lakshya (Plan 733/933) premium, PPT (Term - 3), maturity & 10% family income benefit. Honest comparison vs SSY & Term + SIP.",
   "og_title": "LIC Jeevan Lakshya Calculator 2026 — Plan 733 & 933",
   "og_description": "Estimate LIC Jeevan Lakshya (Kanyadan) premiums with GST, maturity bonus, and the 10% annual death income benefit instantly.",
   "h1": "LIC Jeevan Lakshya Calculator 2026 (Plan 733 & 933): Premium & Maturity",
@@ -25,6 +25,91 @@
     {
       "question": "How can I check LIC Jeevan Lakshya 933 surrender value?",
       "answer": "If you hold an existing Plan 933 policy and want to exit early, you need at least 2 full years of paid premiums. Use our LIC Surrender Value Calculator to estimate your Guaranteed (GSV) and Special Surrender Value (SSV)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-jeevan-lakshya",
+      "title": "What Is LIC Jeevan Lakshya (Plan 733 / 933) — And Why Agents Call It \"Kanyadan\"?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "First, clear up one widespread myth: <strong>LIC does not have an official product called \"LIC Kanyadan Policy\".</strong> That name is a sales pitch used by agents for <strong>LIC Jeevan Lakshya</strong> (previously Plan 933, UIN: 512N297V02; updated in October 2024 to <strong>Plan 733</strong>, UIN: 512N297V03)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why do agents pitch it for a daughter’s marriage or higher education? Because of its unusual death benefit design. Unlike a standard endowment policy where the family receives a lump sum on the parent’s death and the policy closes, Jeevan Lakshya keeps running till the original maturity date, waives all future premiums, pays <strong>10% of the Basic Sum Assured every year</strong> for ongoing expenses, and still hands over <strong>110% of the Sum Assured + full bonuses</strong> at maturity."
+        },
+        {
+          "type": "h3",
+          "text": "Key Plan Rules You Should Check Before Buying"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Feature",
+            "LIC Jeevan Lakshya (Plan 733 — Current)"
+          ],
+          "rows": [
+            [
+              "Entry Age (Parent/Proposer)",
+              "18 to 50 years (Max maturity age: 65 years)"
+            ],
+            [
+              "Policy Term",
+              "13 to 25 years"
+            ],
+            [
+              "Premium Paying Term (PPT)",
+              "Always Policy Term minus 3 years (3 premium-free years)"
+            ],
+            [
+              "Minimum Basic Sum Assured",
+              "₹2,00,000 (no upper cap, subject to underwriting)"
+            ],
+            [
+              "Surrender / Loan Eligibility",
+              "After 1 full policy year under Plan 733 (2 years under older Plan 933)"
+            ],
+            [
+              "Tax Treatment",
+              "Premiums u/s 80C (Old Regime); Maturity u/s 10(10D) if premium ≤ 10% SA"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lakshya-vs-ssy-honest-math",
+      "title": "Should You Buy Jeevan Lakshya or Use SSY / Term + SIP?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a ₹10,00,000 policy taken by a 32-year-old parent for 21 years (18-year PPT), the annual premium works out to roughly ₹55,000–₹57,000 (including GST). If the parent survives 21 years, the projected maturity is around ₹20–₹21 Lakh—an effective tax-free return of roughly <strong>5.2% to 5.5% per year</strong>."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are saving specifically for a daughter under age 10, <a href=\"/{lang}/ssy-calculator\" class=\"text-primary underline\">Sukanya Samriddhi Yojana (SSY)</a> pays <strong>8.2% tax-free</strong>—a massive gap over 21 years. Even for a son, pairing a low-cost <a href=\"/{lang}/lic-term-insurance\" class=\"text-primary underline\">pure term insurance plan</a> with <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF</a> or a <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">Mutual Fund SIP</a> builds a much larger education corpus. Jeevan Lakshya makes sense primarily if you want automatic 10% annual payout protection built into a single policy without managing separate investments."
+        },
+        {
+          "type": "paragraph",
+          "text": "Already hold an older Plan 933 policy and thinking about exiting? Check your <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value</a> and <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">policy IRR %</a> before surrendering."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI Surrender Value Guidelines",
+      "url": "https://irdai.gov.in/"
+    },
+    {
+      "label": "Income Tax India (Sec 80C & 10(10D))",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

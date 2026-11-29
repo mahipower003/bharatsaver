@@ -1,6 +1,6 @@
 {
-  "meta_title": "KVP Calculator 2026 (7.5%) — Kisan Vikas Patra 115 Months Doubling Date & Maturity",
-  "meta_description": "Calculate Kisan Vikas Patra (KVP) maturity amount and exact doubling date at 7.5% p.a. (115 months / 9 years 7 months). Check year-wise growth, lock-in & tax rules.",
+  "meta_title": "KVP Calculator 2026 (7.5% p.a.) – Kisan Vikas Patra Doubling Time (115 Months)",
+  "meta_description": "Calculate Kisan Vikas Patra (KVP) maturity date and value at 7.5% p.a. Your money doubles in 115 months (9 years 7 months). Check premature exit & tax rules.",
   "og_title": "KVP Calculator 2026 (7.5%) — Kisan Vikas Patra Doubling Calculator",
   "og_description": "See when your KVP certificate doubles in 115 months, year-by-year compounding at 7.5%, and the 2.5-year premature exit date.",
   "h1": "KVP Calculator 2026 (7.5%): Kisan Vikas Patra Doubling Period & Maturity Date",
@@ -25,6 +25,77 @@
     {
       "question": "What is the maximum limit for investing in KVP?",
       "answer": "There is no maximum investment limit. You can start with ₹1,000 and invest in multiples of ₹100 (PAN is mandatory for investments above ₹50,000)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-kvp-doubles",
+      "title": "How Kisan Vikas Patra Doubles Your Money in 115 Months",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kisan Vikas Patra (KVP) is a sovereign-backed lump-sum certificate from India Post. At the current <strong>7.5% per annum (compounded annually)</strong> rate, any deposit starting from ₹1,000 (with no maximum cap) doubles in exactly <strong>115 months (9 years and 7 months)</strong>."
+        },
+        {
+          "type": "table",
+          "caption": "KVP Maturity Schedule at 7.5% p.a. (115 Months)",
+          "headers": [
+            "One-Time Investment",
+            "Doubled Maturity Value",
+            "Total Interest Earned",
+            "Lock-In / Exit After"
+          ],
+          "rows": [
+            [
+              "₹1,00,000",
+              "₹2,00,000",
+              "₹1,00,000",
+              "2 yrs 6 months (30 months)"
+            ],
+            [
+              "₹5,00,000",
+              "₹10,00,000",
+              "₹5,00,000",
+              "2 yrs 6 months (30 months)"
+            ],
+            [
+              "₹10,00,000",
+              "₹20,00,000",
+              "₹10,00,000",
+              "2 yrs 6 months (30 months)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kvp-tax-and-alternatives",
+      "title": "KVP Taxation, Premature Closure & Better Alternatives",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>No Section 80C Benefit:</strong> Unlike PPF, SSY, or NSC, KVP offers zero tax deduction on investment.",
+            "<strong>Interest Fully Taxable:</strong> The 7.5% annual interest is taxed at your slab rate (no TDS by India Post, but you must report accrued annual interest in your ITR).",
+            "<strong>Premature Closure:</strong> Allowed after <strong>2 years and 6 months (30 months)</strong> from the issue date at reduced premature encashment values published by India Post.",
+            "<strong>Transferability:</strong> KVP certificates can be transferred from one person to another or pledged as security for a loan."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are in the 0% or 5% tax slab and want a set-and-forget 10-year sovereign deposit, KVP is simple. If you fall in the 20% or 30% bracket, compare KVP against <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF (7.1% tax-free)</a>, <a href=\"/{lang}/nsc-calculator\" class=\"text-primary underline\">NSC (7.7% with 80C)</a>, or <a href=\"/{lang}/scss-calculator\" class=\"text-primary underline\">SCSS (8.2% for 60+)</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "India Post – Kisan Vikas Patra (KVP)",
+      "url": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx"
+    },
+    {
+      "name": "National Savings Institute (NSI) – KVP Rules",
+      "url": "https://www.nsiindia.gov.in/"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Plan Comparison 2026 — Compare Jeevan Labh, Jeevan Anand, Umang, Utsav & Endowment",
-  "meta_description": "Compare LIC plans side-by-side: Jeevan Labh (736), Jeevan Anand (715), Jeevan Umang (745), Jeevan Utsav (771), Jeevan Lakshya (733), Endowment (714) & Money Back (720).",
+  "meta_title": "LIC Plan Comparison 2026 — Compare Top 7 LIC Policies Side-by-Side",
+  "meta_description": "Compare LIC Jeevan Labh, Jeevan Anand, Jeevan Umang, Jeevan Utsav, Jeevan Lakshya, New Endowment & Money Back 20 Yrs on premium, PPT, payout & IRR.",
   "og_title": "LIC Policy Comparison Tool 2026 — All Popular LIC Plans",
   "og_description": "Pick any two LIC policies and compare premium, PPT, maturity payout, IRR %, and best use case instantly.",
   "h1": "LIC Plan Comparison Tool 2026: Which LIC Policy Fits Your Goal?",
@@ -17,6 +17,41 @@
     {
       "question": "Should I buy an LIC endowment plan or a Term Plan + Mutual Fund SIP?",
       "answer": "If your goal is pure wealth creation plus high life cover, a Term Insurance plan + Mutual Fund SIP or PPF mathematically outperforms traditional LIC plans (10%–12% vs ~5.2% IRR). Use LIC traditional plans only if you want forced discipline and guaranteed base cover."
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-pick-lic-plan",
+      "title": "How to Choose Between LIC’s 7 Flagship Plans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LIC sells dozens of tables, but over 85% of Indian buyers end up comparing the same seven plans. Rather than picking whichever plan an agent recommends, match the policy structure to your actual cashflow goal:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Want maximum tax-free lump sum with limited pay?</strong> <a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Jeevan Labh (736/936)</a> gives you a 9-year premium-free tail on the 25/16 option.",
+            "<strong>Want guaranteed annual income without bonus uncertainty?</strong> <a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Jeevan Utsav (771/883)</a> locks in 10% of Sum Assured lifelong vs <a href=\"/{lang}/lic-jeevan-umang-calculator\" class=\"text-primary underline\">Jeevan Umang’s</a> 8% + bonus.",
+            "<strong>Want a lump sum at 55 plus lifelong family cover?</strong> <a href=\"/{lang}/lic-jeevan-anand-calculator\" class=\"text-primary underline\">New Jeevan Anand (715/915)</a> keeps 100% Sum Assured risk cover active till age 100 even after maturity.",
+            "<strong>Want child protection with premium waiver + annual income?</strong> <a href=\"/{lang}/lic-jeevan-lakshya-calculator\" class=\"text-primary underline\">Jeevan Lakshya (733/933)</a>."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Before signing any proposal, always run the numbers through our <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR Calculator</a> and compare against <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">Term Plan + Mutual Fund SIP</a> or <a href=\"/{lang}/lic-vs-ppf-calculator\" class=\"text-primary underline\">LIC vs PPF</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI Surrender Value Guidelines",
+      "url": "https://irdai.gov.in/"
     }
   ]
 }

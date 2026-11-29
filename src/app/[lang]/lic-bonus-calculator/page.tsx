@@ -3,6 +3,7 @@ import Link from "next/link";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { LicBonusCalculator } from "@/components/calculators/LicBonusCalculator";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -93,6 +94,7 @@ export default async function LicBonusCalculatorPage({
       pageUrl={pageUrl}
     >
       <div className="mt-10 space-y-6 print-hide">
+        <ArticleSectionsRenderer sections={(dict as any).sections} sources={(dict as any).sources} lang={lang} />
         <Alert>
           <AlertTriangle className="h-4 w-4" />
           <AlertTitle>Don&apos;t Confuse Policyholder Bonus With LIC Stock Bonus</AlertTitle>

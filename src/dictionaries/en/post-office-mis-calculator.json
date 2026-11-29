@@ -1,6 +1,6 @@
 {
-  "meta_title": "Post Office MIS Calculator 2026 (7.4%) — POMIS Single ₹9L & Joint ₹15L Monthly Income",
-  "meta_description": "Calculate Post Office Monthly Income Scheme (POMIS) monthly payout at 7.4% p.a. Check ₹9 Lakh Single (₹5,550/mo) and ₹15 Lakh Joint (₹9,250/mo) returns & rules.",
+  "meta_title": "Post Office MIS Calculator 2026 (7.4% p.a.) – Monthly Income for ₹9L & ₹15L",
+  "meta_description": "Calculate monthly income from Post Office Monthly Income Scheme (POMIS) at 7.4% p.a. Compare ₹9 lakh single vs ₹15 lakh joint account payouts, lock-in, and tax rules.",
   "og_title": "Post Office MIS Calculator 2026 (7.4%) — POMIS Returns",
   "og_description": "Calculate exact monthly interest from Post Office MIS for Single (₹9L) and Joint (₹15L) accounts, plus premature closure & tax rules.",
   "h1": "Post Office MIS Calculator 2026 (7.4%): Check Monthly Income & 5-Year Returns",
@@ -25,6 +25,88 @@
     {
       "question": "Should a senior citizen choose SCSS (8.2%) or Post Office MIS (7.4%)?",
       "answer": "Always fill SCSS first because 8.2% beats 7.4% and offers Section 80C benefits under the Old Regime. Use POMIS once you exhaust your ₹30 Lakh SCSS limit or if you are under 60."
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-pomis-works",
+      "title": "How Post Office MIS (7.4% p.a.) Pays Monthly Income",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Post Office Monthly Income Scheme (POMIS) is designed for investors who want a predictable monthly payout backed by the Government of India without equity market risk. At the current <strong>7.4% per annum</strong> rate, your principal stays intact for 5 years while simple interest is divided by 12 and credited to your Post Office Savings Account every month."
+        },
+        {
+          "type": "table",
+          "caption": "Monthly & 5-Year POMIS Payouts at 7.4% p.a.",
+          "headers": [
+            "Deposit Amount",
+            "Account Type",
+            "Monthly Income",
+            "Annual Income",
+            "Total 5-Year Interest"
+          ],
+          "rows": [
+            [
+              "₹3,00,000",
+              "Single",
+              "₹1,850",
+              "₹22,200",
+              "₹1,11,000"
+            ],
+            [
+              "₹5,00,000",
+              "Single",
+              "₹3,083",
+              "₹37,000",
+              "₹1,85,000"
+            ],
+            [
+              "₹9,00,000 (Max)",
+              "Single",
+              "₹5,550",
+              "₹66,600",
+              "₹3,33,000"
+            ],
+            [
+              "₹15,00,000 (Max)",
+              "Joint (2–3 adults)",
+              "₹9,250",
+              "₹1,11,000",
+              "₹5,55,000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pomis-rules-and-tax",
+      "title": "Deposit Limits, Premature Closure & Tax Rules",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Account Limits:</strong> Minimum deposit is ₹1,000 (multiples of ₹1,000). Maximum is <strong>₹9,00,000</strong> for a single account and <strong>₹15,00,000</strong> for a joint account (shared equally among up to 3 joint holders).",
+            "<strong>5-Year Maturity:</strong> Your original principal is returned in full after 5 years. Unlike SCSS, POMIS does not auto-pay higher interest if left unclaimed after maturity.",
+            "<strong>Premature Closure:</strong> Allowed only after 1 year. Closing between 1 and 3 years deducts <strong>2%</strong> of principal; closing between 3 and 5 years deducts <strong>1%</strong>.",
+            "<strong>Taxation:</strong> POMIS does <strong>not</strong> qualify for Section 80C deduction, and monthly interest is taxable at your slab rate. However, Post Offices generally do not deduct TDS on POMIS interest — you declare it in your ITR under Income from Other Sources."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are 60 or above, <a href=\"/{lang}/scss-calculator\" class=\"text-primary underline\">SCSS pays 8.2% p.a.</a> (0.80% higher than POMIS) with a ₹30 lakh cap. For non-senior investors in the 20%–30% tax bracket, also compare monthly cash flows in our <a href=\"/{lang}/swp-calculator\" class=\"text-primary underline\">Mutual Fund SWP Calculator</a>, or check guaranteed growth schemes like <a href=\"/{lang}/nsc-calculator\" class=\"text-primary underline\">NSC (7.7%)</a> and <a href=\"/{lang}/kvp-calculator\" class=\"text-primary underline\">KVP (7.5%)</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "India Post – Post Office Monthly Income Scheme (MIS)",
+      "url": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx"
+    },
+    {
+      "name": "National Savings Institute (NSI) – POMIS Rules",
+      "url": "https://www.nsiindia.gov.in/"
     }
   ]
 }

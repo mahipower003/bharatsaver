@@ -3,6 +3,7 @@ import Link from "next/link";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { NscCalculator } from "@/components/calculators/NscCalculator";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -77,6 +78,7 @@ export default async function NscCalculatorPage({
       pageUrl={pageUrl}
     >
       <div className="mt-10 space-y-6 print-hide">
+        <ArticleSectionsRenderer sections={(dict as any).sections} sources={(dict as any).sources} lang={lang} />
         <Card>
           <CardHeader>
             <CardTitle className="text-xl">Compare Other Post Office &amp; Tax-Saving Schemes</CardTitle>

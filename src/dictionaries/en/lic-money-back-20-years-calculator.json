@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Money Back 20 Years Calculator 2026 — Plan 720 & 920 Survival Payout & Maturity",
-  "meta_description": "Calculate LIC New Money Back 20 Years (Plan 720/920) premium (15-year PPT), 20% payouts at years 5, 10, 15, and final 40% + bonus maturity at Year 20. Free 2026 tool.",
+  "meta_title": "LIC Money Back 20 Years Calculator 2026 — Plan 720 & 920",
+  "meta_description": "Calculate LIC Money Back 20 Years (Plan 720/920) 15-year premiums, 20% payouts at Years 5, 10, 15, and Year-20 maturity + bonus. Free 2026 tool.",
   "og_title": "LIC Money Back 20 Years Calculator 2026 — Plan 720 & 920",
   "og_description": "See exact survival benefits at Years 5, 10, 15, GST-adjusted premiums for 15 years, and Year 20 maturity for LIC Plan 720 & 920.",
   "h1": "LIC Money Back 20 Years Calculator 2026 (Plan 720 & 920): Payout & Maturity",
@@ -21,6 +21,51 @@
     {
       "question": "How do I check LIC Money Back 20 years surrender value?",
       "answer": "Use our LIC Surrender Value Calculator with Money Back Plan selected to estimate Guaranteed (GSV) and Special Surrender Value (SSV)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-money-back-20-works",
+      "title": "How LIC New Money Back 20 Years (Plan 720 / 920) Splits Your Payouts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Instead of making you wait 20 years for a single lump sum, LIC Plan 720 (formerly Plan 920) returns <strong>60% of your Basic Sum Assured in three installments</strong> while keeping your full life cover active throughout the 20 years:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Premium Paying Term:</strong> 15 years (Years 16 to 20 are premium-free).",
+            "<strong>Survival Benefits:</strong> 20% of Basic Sum Assured at the end of <strong>Year 5</strong>, 20% at <strong>Year 10</strong>, and 20% at <strong>Year 15</strong>.",
+            "<strong>Maturity at Year 20:</strong> Remaining 40% of Basic Sum Assured + all vested Simple Reversionary Bonuses + FAB.",
+            "<strong>Death Cover Rule:</strong> Even if you already collected 20%–60% in survival payouts, LIC <strong>never deducts</strong> them from the death claim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "money-back-irr-caveat",
+      "title": "The Liquidity Trade-Off: Check Your True Return First",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because LIC releases cash early in Years 5, 10, and 15, the remaining fund compounds more slowly—which is why Money Back 20 Years typically delivers an <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">IRR of 4.3% to 4.8%</a>. Unless you specifically need lump sums every 5 years and prefer forced savings, compare it against <a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Jeevan Labh</a> or <a href=\"/{lang}/lic-plan-comparison\" class=\"text-primary underline\">other LIC plans</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI Surrender Value Guidelines",
+      "url": "https://irdai.gov.in/"
+    },
+    {
+      "label": "Income Tax India (Sec 80C & 10(10D))",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

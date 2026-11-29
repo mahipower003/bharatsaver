@@ -1,6 +1,6 @@
 {
-  "meta_title": "NSC Calculator 2026 (7.7%) — National Savings Certificate Year-Wise Interest & 80C",
-  "meta_description": "Calculate National Savings Certificate (NSC) maturity amount at 7.7% p.a. over 5 years. Includes year-wise interest schedule, Section 80C deemed reinvestment & TDS rules.",
+  "meta_title": "NSC Calculator 2026 (7.7% p.a.) – 5-Year Maturity Value & 80C Tax Benefit",
+  "meta_description": "Calculate National Savings Certificate (NSC VIII Issue) maturity amount at 7.7% compounded annually. See year-by-year 80C deemed reinvestment breakdown and post-tax return.",
   "og_title": "NSC Calculator 2026 (7.7%) — National Savings Certificate",
   "og_description": "See exact 5-year NSC maturity value, annual compounding table, and which years' interest qualifies for Section 80C deduction.",
   "h1": "NSC Calculator 2026 (7.7%): National Savings Certificate Maturity & 80C Schedule",
@@ -25,6 +25,52 @@
     {
       "question": "Is NSC better than a 5-year Tax-Saver Bank FD?",
       "answer": "Usually yes: NSC pays 7.7% with sovereign backing, no TDS deduction, and Years 2–4 interest counts toward Section 80C. Most 5-year Tax-Saver FDs offer 6.5%–7.25% with TDS."
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-nsc-compounds",
+      "title": "How NSC (7.7% p.a.) Compounds Over 5 Years",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The National Savings Certificate (VIII Issue) earns <strong>7.7% per annum compounded annually</strong> and pays out the entire principal plus accrued interest at the end of 5 years. Every ₹1,000 invested grows to <strong>₹1,449</strong> after 5 years (`1,000 × 1.077⁵`). There is no upper investment limit."
+        },
+        {
+          "type": "example",
+          "title": "Worked Example: ₹1,00,000 in NSC at 7.7% p.a.",
+          "text": "If you invest ₹1,00,000 in FY 2026–27 under the Old Tax Regime, your Year 1 interest is ₹7,700, Year 2 is ₹8,293, Year 3 is ₹8,931, Year 4 is ₹9,619, and Year 5 is ₹10,360 — maturing at <strong>₹1,44,903</strong>. Because Years 1 to 4 interest is deemed reinvested in NSC, you can claim those amounts under Section 80C (within your ₹1.5 lakh annual cap) in each respective year."
+        }
+      ]
+    },
+    {
+      "id": "nsc-tax-and-lockin",
+      "title": "Section 80C Deemed Reinvestment & Year-5 Tax Catch",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Year 1–4 Interest:</strong> Taxable as Income from Other Sources, but simultaneously eligible for Section 80C deduction under the Old Tax Regime (effectively neutralizing tax if you have headroom under ₹1.5L).",
+            "<strong>Year 5 Interest:</strong> Paid out on maturity, so it is <strong>not reinvested</strong> and does not qualify for Section 80C — you pay tax on Year 5 interest at your slab rate.",
+            "<strong>New Tax Regime Note:</strong> Under the New Tax Regime, Section 80C is unavailable, so all 5 years of NSC interest are taxed at your slab rate. In the 30% bracket, post-tax IRR drops to roughly ~5.4%.",
+            "<strong>Strict 5-Year Lock-In:</strong> Premature encashment is not permitted except on the holder's death, forfeiture by a pledgee, or court order. However, NSC certificates can be pledged as collateral for bank loans."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare NSC with <a href=\"/{lang}/kvp-calculator\" class=\"text-primary underline\">Kisan Vikas Patra (7.5%, doubles in 115 months)</a>, tax-free <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF (7.1% EEE)</a>, or <a href=\"/{lang}/fd-vs-ppf-calculator\" class=\"text-primary underline\">FD vs PPF</a>. If you want monthly income instead of lump-sum compounding, see <a href=\"/{lang}/post-office-mis-calculator\" class=\"text-primary underline\">Post Office MIS (7.4%)</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "India Post – National Savings Certificate (VIII Issue)",
+      "url": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx"
+    },
+    {
+      "name": "National Savings Institute (NSI) – NSC Interest Table",
+      "url": "https://www.nsiindia.gov.in/"
     }
   ]
 }

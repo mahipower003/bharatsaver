@@ -1,6 +1,6 @@
 {
-  "meta_title": "SCSS Calculator 2026 (8.2%) — Senior Citizen Savings Scheme Quarterly Interest & TDS",
-  "meta_description": "Calculate Senior Citizen Savings Scheme (SCSS) quarterly interest payout at 8.2% p.a. up to ₹30 Lakh limit. Includes 3-year extension, TDS limit & Form 15H rules.",
+  "meta_title": "SCSS Calculator 2026 (8.2% p.a.) – Quarterly Interest, ₹30L Limit & TDS Rules",
+  "meta_description": "Calculate your Senior Citizen Savings Scheme (SCSS) quarterly interest at 8.2% p.a. up to ₹30 lakh. Check payout dates, 3-year extension, premature closure penalty & TDS rules.",
   "og_title": "SCSS Calculator 2026 (8.2%) — Senior Citizen Savings Scheme",
   "og_description": "Calculate exact quarterly interest for SCSS deposits up to ₹30 Lakh (₹61,500/quarter at max limit), 5-yr vs 8-yr totals, and TDS rules.",
   "h1": "SCSS Calculator 2026 (8.2%): Senior Citizen Savings Scheme Quarterly Payout",
@@ -25,6 +25,108 @@
     {
       "question": "What is the penalty for premature closure of SCSS?",
       "answer": "If closed before 1 year, no interest is paid (any paid interest is recovered). Between 1 and 2 years, 1.5% of the deposit is deducted. After 2 years, 1% of the deposit is deducted."
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-scss-works",
+      "title": "How Senior Citizen Savings Scheme (SCSS) Works at 8.2% p.a.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Senior Citizen Savings Scheme (SCSS) is backed by the Government of India and pays <strong>8.2% per annum</strong>, credited directly to your linked savings account every quarter. Unlike bank fixed deposits where rates change from bank to bank and senior citizen extra spreads vary, SCSS locks in your interest rate on the day you open the account for the full 5-year tenure."
+        },
+        {
+          "type": "paragraph",
+          "text": "Since the Union Budget 2023 revision, the maximum deposit limit is <strong>₹30,00,000 per individual</strong> (in multiples of ₹1,000, starting from ₹1,000). A retired couple where both spouses are 60 or above can open separate SCSS accounts and invest up to ₹60 lakh combined."
+        },
+        {
+          "type": "table",
+          "caption": "Quarterly & 5-Year SCSS Payouts at 8.2% p.a. (Illustrative)",
+          "headers": [
+            "Deposit Amount",
+            "Quarterly Interest",
+            "Annual Interest",
+            "Total 5-Year Interest"
+          ],
+          "rows": [
+            [
+              "₹5,00,000",
+              "₹10,250",
+              "₹41,000",
+              "₹2,05,000"
+            ],
+            [
+              "₹10,00,000",
+              "₹20,500",
+              "₹82,000",
+              "₹4,10,000"
+            ],
+            [
+              "₹15,00,000",
+              "₹30,750",
+              "₹1,23,000",
+              "₹6,15,000"
+            ],
+            [
+              "₹30,00,000 (Max)",
+              "₹61,500",
+              "₹2,46,000",
+              "₹12,30,000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eligibility-and-payout-dates",
+      "title": "Eligibility, Quarterly Payout Dates & 3-Year Extension",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Regular Eligibility:</strong> Resident Indians aged <strong>60 years or above</strong>.",
+            "<strong>Early Retirement (Age 55–60):</strong> Individuals who retired on superannuation or VRS can invest within 1 month of receiving retirement benefits, capped at the retirement benefit amount.",
+            "<strong>Retired Defence Personnel:</strong> Eligible from <strong>age 50</strong>, subject to the 1-month retirement benefit timeline.",
+            "<strong>Fixed Payout Dates:</strong> Regardless of when you open the account, interest is paid on <strong>31 March, 30 June, 30 September, and 31 December</strong> (pro-rata for the first quarter).",
+            "<strong>3-Year Extension:</strong> After 5 years, you can extend the account for another 3 years by submitting Form-4 within 1 year of maturity. The extended block earns the SCSS rate prevailing on the date of maturity."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tax-and-premature-closure",
+      "title": "Taxation, Form 15H & Premature Closure Penalties",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your initial SCSS deposit qualifies for deduction up to ₹1.5 lakh under <strong>Section 80C</strong> only if you file under the Old Tax Regime. The quarterly interest you receive is <strong>fully taxable</strong> at your income tax slab rate. If your total annual SCSS interest crosses the statutory senior citizen TDS threshold under Section 194A, the post office or bank deducts TDS unless you submit <strong>Form 15H</strong> at the start of the financial year."
+        },
+        {
+          "type": "alert",
+          "variant": "warning",
+          "title": "Premature Withdrawal Penalty",
+          "text": "Closing SCSS before 1 year forfeits all interest (any quarterly interest already paid is recovered from principal). Closing between 1 and 2 years deducts <strong>1.5%</strong> of the deposit; closing between 2 and 5 years deducts <strong>1%</strong>. Note: an extended account can be closed after 1 year of extension with zero penalty."
+        },
+        {
+          "type": "paragraph",
+          "text": "Need a monthly payout instead of quarterly? Compare SCSS with the <a href=\"/{lang}/post-office-mis-calculator\" class=\"text-primary underline\">Post Office MIS Calculator (7.4%)</a>, check tax-efficient mutual fund withdrawals in our <a href=\"/{lang}/swp-calculator\" class=\"text-primary underline\">SWP Calculator</a>, or plan your total nest egg with the <a href=\"/{lang}/retirement-corpus-calculator\" class=\"text-primary underline\">Retirement Corpus Calculator</a> and <a href=\"/{lang}/fd-vs-ppf-calculator\" class=\"text-primary underline\">FD vs PPF Calculator</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "India Post – Senior Citizen Savings Scheme (SCSS)",
+      "url": "https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx"
+    },
+    {
+      "name": "National Savings Institute (NSI) – SCSS Interest Rates",
+      "url": "https://www.nsiindia.gov.in/(S(0))/InternalPage.aspx?Id_Pk=62"
+    },
+    {
+      "name": "Income Tax India – Section 80C & TDS Rules",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

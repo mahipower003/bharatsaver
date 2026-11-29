@@ -1,18 +1,38 @@
 {
-  "meta_title": "NRI LIC Policy Guide 2026 — Surrender, Maturity Payout, NRE vs NRO & GST Exemption",
-  "meta_description": "Practical guide for NRIs managing LIC policies from USA, UAE, Singapore & UK: claim 4.5%/2.25% GST refund via NRE account, avoid Section 195 TDS traps & surrender online.",
+  "meta_title": "NRI LIC Policy Guide 2026 — Surrender, NRE/NRO & GST Exemption",
+  "meta_description": "Complete 2026 guide for NRIs holding LIC policies in USA, UAE, Singapore & UK: NRE GST exemption, Section 195 TDS, Form 15CA/15CB repatriation & surrender steps.",
   "og_title": "NRI LIC Policy Guide 2026 — Surrender, Maturity & GST Exemption",
   "og_description": "NRE vs NRO rules, Form 15CA/15CB repatriation, Section 195 TDS, and GST exemption checklist for NRI LIC policyholders.",
   "h1": "NRI LIC Policy Guide (2026): Surrender, Maturity, NRE vs NRO & GST Exemption",
   "hero_subtitle": "Living in the US, Singapore, UAE, or UK with an active or old LIC policy? Here is how NRE vs NRO payments, GST refunds, Section 195 TDS, and surrender claims actually work.",
   "comparison": {
     "title": "NRE vs NRO Account for LIC Policies — Quick Comparison",
-    "headers": ["Rule / Feature", "Paying via NRE Account", "Paying via NRO Account"],
+    "headers": [
+      "Rule / Feature",
+      "Paying via NRE Account",
+      "Paying via NRO Account"
+    ],
     "rows": [
-      ["GST Exemption (4.5% / 2.25%)", "Eligible (with Non-Resident Master & foreign address proof)", "Not eligible"],
-      ["Repatriation Abroad", "Freely repatriable (subject to proportionate NRE premium ratio)", "Capped at USD $1M/financial year (needs Form 15CA/15CB)"],
-      ["Online Payment Portal", "Supported via NetBanking / NRE Debit Card", "Supported via NetBanking / UPI (Indian mobile)"],
-      ["Section 195 TDS on Taxable Payout", "Applies if 10(10D) fails (30% + surcharge unless DTAA used)", "Applies if 10(10D) fails"]
+      [
+        "GST Exemption (4.5% / 2.25%)",
+        "Eligible (with Non-Resident Master & foreign address proof)",
+        "Not eligible"
+      ],
+      [
+        "Repatriation Abroad",
+        "Freely repatriable (subject to proportionate NRE premium ratio)",
+        "Capped at USD $1M/financial year (needs Form 15CA/15CB)"
+      ],
+      [
+        "Online Payment Portal",
+        "Supported via NetBanking / NRE Debit Card",
+        "Supported via NetBanking / UPI (Indian mobile)"
+      ],
+      [
+        "Section 195 TDS on Taxable Payout",
+        "Applies if 10(10D) fails (30% + surcharge unless DTAA used)",
+        "Applies if 10(10D) fails"
+      ]
     ]
   },
   "faqs": [
@@ -35,6 +55,53 @@
     {
       "question": "What happens to my LIC policy if I became an NRI after buying it?",
       "answer": "Your existing policy remains completely valid. Submit a change-of-status form with your passport, visa/OCI, and updated foreign address + NRE/NRO bank mandate so NEFT maturity or survival payouts don't bounce."
+    }
+  ],
+  "sections": [
+    {
+      "id": "nri-gst-and-nre-rules",
+      "title": "How NRIs Can Save 4.5% / 2.25% GST on LIC Premiums",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under Indian GST law, life insurance supplied to a Non-Resident Indian residing abroad qualifies as an export of service—meaning you can claim an exemption on the 4.5% first-year and 2.25% renewal GST. However, LIC branches enforce two strict conditions:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Payment Must Come From an NRE Account:</strong> Paying through an NRO account, Indian resident savings account, or UPI from a domestic account disqualifies the GST exemption.",
+            "<strong>Non-Resident Master (NRM) Registration:</strong> Submit Annexure I, passport &amp; valid visa/OCI copies, foreign address proof, and a cancelled NRE cheque at your servicing LIC branch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nri-tds-195-and-surrender",
+      "title": "Maturity, Section 195 TDS & Surrendering From Abroad",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If your LIC policy satisfies Section 10(10D) (annual premium ≤ 10% of Sum Assured, and aggregate traditional premiums ≤ ₹5 Lakh/year for policies issued after April 1, 2023), the maturity payout is <strong>tax-free in India</strong> with zero TDS."
+        },
+        {
+          "type": "paragraph",
+          "text": "If a policy fails Section 10(10D) (for example, certain high-premium or early-surrendered plans), LIC must deduct <strong>30% + surcharge/cess TDS under Section 195</strong> on the taxable gain for NRIs. Submitting a Tax Residency Certificate (TRC) + Form 10F for DTAA relief, or filing an Indian ITR, helps recover excess TDS."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before couriering Form 5074 from abroad, estimate your exact exit payout with our <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value Calculator</a> and check whether keeping the policy till maturity gives a better <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">IRR %</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Income Tax India (Sec 80C & 10(10D))",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

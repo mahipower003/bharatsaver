@@ -1,6 +1,6 @@
 {
-  "meta_title": "SWP Calculator India 2026 (With Inflation) — Mutual Fund Monthly Income & Corpus Life",
-  "meta_description": "Calculate your Systematic Withdrawal Plan (SWP) monthly income, inflation step-up impact, remaining corpus & 12.5% LTCG tax efficiency in India. Free 2026 tool.",
+  "meta_title": "SWP Calculator 2026 – Mutual Fund Monthly Withdrawal, Corpus Longevity & Tax",
+  "meta_description": "Calculate how long your mutual fund corpus lasts with a Systematic Withdrawal Plan (SWP). Model monthly payouts, step-up withdrawals, sequence risk & capital gains tax.",
   "og_title": "SWP Calculator India 2026 — With Inflation Step-Up",
   "og_description": "Check how long your mutual fund retirement corpus lasts with monthly SWP withdrawals and annual inflation adjustments.",
   "h1": "SWP Calculator India 2026: Monthly Income & Inflation-Adjusted Corpus",
@@ -21,6 +21,51 @@
     {
       "question": "Which mutual funds work best for SWP?",
       "answer": "Most retirees use a 2-bucket setup: keep 2–3 years of withdrawals in a Liquid or Short-Duration Debt Fund for stability, and the rest in a Balanced Advantage or Aggressive Hybrid Fund to beat inflation."
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-swp-beats-fd-on-tax",
+      "title": "Why SWP Is More Tax-Efficient Than Bank FDs or POMIS",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a bank FD or Post Office MIS, 100% of the monthly or quarterly interest you receive is added to your income and taxed at your slab rate (up to 30% plus cess). In a Mutual Fund <strong>Systematic Withdrawal Plan (SWP)</strong>, you withdraw money by redeeming a few units each month — and tax applies <strong>only to the capital gain portion</strong> of the redeemed units, not your original principal."
+        },
+        {
+          "type": "example",
+          "title": "Worked Example: ₹50,00,000 Corpus With ₹30,000/Month SWP (7.2% Withdrawal Rate)",
+          "text": "Suppose you invest ₹50,00,000 in a balanced hybrid or equity-savings fund averaging 9% p.a. and withdraw ₹30,000/month (₹3,60,000/year). In Year 1, only a small fraction of each ₹30,000 redemption is profit; the rest is your own principal coming back tax-free. For equity-oriented funds held over 12 months, up to <strong>₹1,25,000 of long-term capital gains per financial year</strong> is completely exempt."
+        }
+      ]
+    },
+    {
+      "id": "sequence-risk-and-safe-rate",
+      "title": "Managing Sequence-of-Returns Risk in Retirement",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Keep Withdrawal Rates Realistic:</strong> In India, withdrawing <strong>5% to 6.5% per year</strong> from a diversified hybrid/equity mix gives your corpus a much better chance of surviving 25–30 years of inflation than withdrawing 9%–10%.",
+            "<strong>Watch Sequence Risk:</strong> If the stock market drops 20% in Years 1–2 of your retirement while you keep redeeming fixed rupees, you sell far more units at low prices. Hold 12–24 months of expenses in a liquid fund or <a href=\"/{lang}/scss-calculator\" class=\"text-primary underline\">SCSS (8.2%)</a> so you don't sell equity at market bottoms.",
+            "<strong>Combine Guaranteed + SWP:</strong> Use <a href=\"/{lang}/scss-calculator\" class=\"text-primary underline\">SCSS</a> or <a href=\"/{lang}/post-office-mis-calculator\" class=\"text-primary underline\">POMIS</a> for fixed household bills and SWP for inflation-beating top-ups."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Also explore our <a href=\"/{lang}/retirement-corpus-calculator\" class=\"text-primary underline\">Retirement Corpus Calculator</a>, <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">LIC vs SIP Calculator</a>, and <a href=\"/{lang}/mutual-fund-overlap-calculator\" class=\"text-primary underline\">Mutual Fund Overlap Calculator</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "AMFI India – Mutual Fund Investor Education",
+      "url": "https://www.amfiindia.com/"
+    },
+    {
+      "name": "Income Tax India – Capital Gains on Mutual Funds",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

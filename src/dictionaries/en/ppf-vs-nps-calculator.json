@@ -1,6 +1,6 @@
 {
-  "meta_title": "PPF vs NPS Calculator 2026 — Compare 7.1% Tax-Free Corpus vs NPS Pension & 80CCD(1B)",
-  "meta_description": "Compare PPF (7.1% EEE) vs NPS Tier-1 returns, 80CCD(1B) extra ₹50,000 tax saving, 60% lump sum vs 40% annuity pension, and liquidity. Free 2026 calculator.",
+  "meta_title": "PPF vs NPS Calculator 2026 – Compare Corpus, Tax Rules & Post-Retirement Income",
+  "meta_description": "Compare Public Provident Fund (PPF at 7.1% EEE) vs National Pension System (NPS) side-by-side. See 15–30 year corpus, Section 80CCD(1B)/(2) tax rules & annuity trade-off.",
   "og_title": "PPF vs NPS Calculator 2026 — Which Is Better for Retirement?",
   "og_description": "See exact age-60 wealth difference between PPF (100% tax-free) and NPS (market-linked + 40% annuity pension).",
   "h1": "PPF vs NPS Calculator 2026: Compare Wealth, Tax Savings & Liquidity",
@@ -21,6 +21,82 @@
     {
       "question": "How is NPS pension taxed after age 60?",
       "answer": "Up to 60% of the NPS corpus withdrawn as a lump sum is completely tax-free. The remaining 40% (minimum) goes into an annuity plan, and the monthly pension you receive from it is taxed at your slab rate."
+    }
+  ],
+  "sections": [
+    {
+      "id": "ppf-vs-nps-core-difference",
+      "title": "PPF vs NPS: Guaranteed Tax-Free Liquidity vs Higher Market-Linked Corpus",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Choosing between PPF and NPS comes down to what you value more: <strong>100% tax-free certainty after 15 years (PPF)</strong> or <strong>higher long-term compounding with a mandatory 40% annuity at age 60 (NPS)</strong>. Both are government-regulated retirement pillars, and many salaried Indians use both together."
+        },
+        {
+          "type": "table",
+          "caption": "PPF vs NPS Tier-I Key Rules Comparison",
+          "headers": [
+            "Feature",
+            "PPF (Public Provident Fund)",
+            "NPS (Tier-I Account)"
+          ],
+          "rows": [
+            [
+              "Return Type",
+              "Fixed Govt Rate (7.1% p.a.)",
+              "Market-linked (~9%–12% long-term historical)"
+            ],
+            [
+              "Lock-In",
+              "15 years (+ 5-year block extensions)",
+              "Till age 60 (partial withdrawal rules apply)"
+            ],
+            [
+              "Tax on Maturity",
+              "100% Tax-Free (EEE)",
+              "60% Lump Sum tax-free; 40% Annuity taxable"
+            ],
+            [
+              "Old Regime Tax Break",
+              "Sec 80C up to ₹1.5L",
+              "80CCD(1) ₹1.5L + 80CCD(1B) extra ₹50k"
+            ],
+            [
+              "New Regime Tax Break",
+              "None",
+              "80CCD(2) Employer contribution up to 14%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when-to-pick-which",
+      "title": "Which One Should You Prioritise?",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Pick PPF if:</strong> You want sovereign safety, zero market volatility, full tax-free access to 100% of your money after 15 years, or you are self-employed without employer NPS.",
+            "<strong>Pick NPS if:</strong> You are in the 20%–30% tax bracket under the New Tax Regime (where employer <strong>80CCD(2)</strong> up to 14% of Basic+DA is one of the few remaining tax breaks) and have 15+ years to retirement.",
+            "<strong>Use Both Together:</strong> Put ₹1.5L/year in PPF (or EPF) for your safe debt base and route employer 80CCD(2) into NPS for equity-tilted retirement growth."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dive deeper into each scheme with our <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF Calculator (with 5-year block extension)</a>, <a href=\"/{lang}/nps-calculator\" class=\"text-primary underline\">NPS Calculator</a>, <a href=\"/{lang}/epf-calculator\" class=\"text-primary underline\">EPF + EPS Calculator</a>, and <a href=\"/{lang}/tax-regime-calculator\" class=\"text-primary underline\">Old vs New Tax Regime Calculator</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PFRDA / NPS Trust – National Pension System Rules",
+      "url": "https://npstrust.org.in/"
+    },
+    {
+      "name": "National Savings Institute – Public Provident Fund (PPF)",
+      "url": "https://www.nsiindia.gov.in/"
     }
   ]
 }

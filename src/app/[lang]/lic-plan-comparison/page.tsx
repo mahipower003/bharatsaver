@@ -3,6 +3,7 @@ import Link from "next/link";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { LicPlanComparisonTool } from "@/components/calculators/LicPlanComparisonTool";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -77,6 +78,7 @@ export default async function LicPlanComparisonPage({
       pageUrl={pageUrl}
     >
       <div className="mt-10 space-y-6 print-hide">
+        <ArticleSectionsRenderer sections={(dict as any).sections} sources={(dict as any).sources} lang={lang} />
         <Card>
           <CardHeader>
             <CardTitle className="text-xl">Also Compare Against Non-LIC Alternatives</CardTitle>

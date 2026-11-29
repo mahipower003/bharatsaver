@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Amritbaal Calculator 2026 — Plan 774 & 874 Premium & ₹80/1000 Guaranteed Returns",
-  "meta_description": "Calculate LIC Amritbaal (Plan 774/874) Single Pay or 5/6/7-year Limited Pay premium and exact guaranteed maturity with ₹80 per ₹1,000 Guaranteed Additions.",
+  "meta_title": "LIC Amritbaal Calculator 2026 — Plan 774/874 & ₹80/1000 GA",
+  "meta_description": "Calculate LIC Amritbaal (Plan 774/874) Single Pay or 5/6/7-year Limited Pay premiums and guaranteed maturity with ₹80 per ₹1,000 Guaranteed Additions.",
   "og_title": "LIC Amritbaal Calculator 2026 — Plan 774 & 874",
   "og_description": "Check LIC Amritbaal child plan guaranteed maturity, annual ₹80/1000 additions, and Single vs Limited Pay premiums.",
   "h1": "LIC Amritbaal Calculator 2026 (Plan 774 & 874): Guaranteed Maturity & Premium",
@@ -25,6 +25,52 @@
     {
       "question": "Does Amritbaal offer a loan or surrender option?",
       "answer": "Yes. Under Plan 774, Limited Pay policies acquire surrender value and loan eligibility after paying 1 full year of premium (Single Pay policies qualify immediately)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "amritbaal-guaranteed-additions",
+      "title": "How LIC Amritbaal (Plan 774 / 874) Guarantees Maturity From Day 1",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most traditional LIC child plans depend on annual bonus declarations. <strong>LIC Amritbaal</strong> (Plan 874, updated to Plan 774 under October 2024 IRDAI guidelines) removes bonus guesswork completely. Every policy year, LIC adds a contractual <strong>Guaranteed Addition of ₹80 per ₹1,000 of Basic Sum Assured</strong>."
+        },
+        {
+          "type": "example",
+          "title": "Worked Example: Child Age 5, Maturity at Age 20 (15-Year Term)",
+          "points": [
+            "Basic Sum Assured: <strong>₹10,00,000</strong>.",
+            "Annual Guaranteed Addition: ₹80 × (10,00,000 ÷ 1,000) = <strong>₹80,000 per year</strong>.",
+            "Total Guaranteed Additions over 15 years: ₹80,000 × 15 = <strong>₹12,00,000</strong>.",
+            "Guaranteed Maturity Payout at Age 20: ₹10,00,000 + ₹12,00,000 = <strong>₹22,00,000</strong> (fixed in the policy bond)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can pay via a one-time Single Premium or finish paying in <strong>5, 6, or 7 years</strong>, while the policy keeps earning ₹80/₹1,000 additions until your child reaches your chosen maturity age (18 to 25 years)."
+        }
+      ]
+    },
+    {
+      "id": "amritbaal-tradeoffs",
+      "title": "Where Amritbaal Fits (And Where SSY or PPF Beats It)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "While ₹80 per ₹1,000 sounds large, remember that Guaranteed Additions do not compound. Across a 15–20 year horizon, Amritbaal’s true <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">annualized IRR</a> works out to roughly <strong>5.5% to 6.0%</strong>. If you have a daughter under 10, <a href=\"/{lang}/ssy-calculator\" class=\"text-primary underline\">SSY at 8.2%</a> will outperform Amritbaal comfortably. For a boy child, compare Amritbaal against <a href=\"/{lang}/lic-jeevan-tarun-calculator\" class=\"text-primary underline\">Jeevan Tarun</a> or a <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF (7.1%)</a> + <a href=\"/{lang}/lic-term-insurance\" class=\"text-primary underline\">Term Plan</a> combination."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI Surrender Value Guidelines",
+      "url": "https://irdai.gov.in/"
     }
   ]
 }

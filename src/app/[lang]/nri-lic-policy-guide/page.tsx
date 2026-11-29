@@ -3,6 +3,7 @@ import Link from "next/link";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -116,6 +117,7 @@ export default async function NriLicPolicyGuidePage({
       pageUrl={pageUrl}
     >
       <div className="mt-8 space-y-6 print-hide">
+        <ArticleSectionsRenderer sections={(dict as any).sections} sources={(dict as any).sources} lang={lang} />
         <Alert>
           <AlertTriangle className="h-4 w-4" />
           <AlertTitle>US &amp; UK Tax Residents: Check Local Reporting Rules</AlertTitle>

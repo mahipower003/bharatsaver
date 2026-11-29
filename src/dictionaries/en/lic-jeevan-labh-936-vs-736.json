@@ -1,23 +1,63 @@
 {
-  "meta_title": "LIC Jeevan Labh 936 vs 736 — Premium, Maturity & Surrender Value Comparison 2026",
-  "meta_description": "Compare LIC Jeevan Labh Plan 936 vs Plan 736 (2026). Side-by-side premium chart, maturity amount, surrender value rules & which plan is better. Free guide.",
+  "meta_title": "LIC Jeevan Labh 936 vs 736 (2026) — Premium, Maturity & SSV Rules",
+  "meta_description": "Compare discontinued LIC Jeevan Labh Plan 936 vs active Plan 736 in 2026: UIN, IRDAI 1-year surrender rules, loan eligibility & bonus rates.",
   "og_title": "LIC Jeevan Labh 936 vs 736 — Complete Comparison (2026)",
   "og_description": "Detailed comparison between LIC Jeevan Labh Plan 936 and Plan 736: UIN, premium rates, bonus, maturity payout, and surrender value.",
   "h1": "LIC Jeevan Labh Plan 936 vs Plan 736: Full Comparison (2026)",
   "hero_subtitle": "Understand the exact differences between LIC's discontinued Plan 936 and the updated Plan 736 — including IRDAI 2024 surrender rules, bonus rates, and maturity payouts.",
   "comparison_table": {
     "title": "Plan 936 vs Plan 736 — Side-by-Side Comparison",
-    "headers": ["Feature", "LIC Jeevan Labh (Plan 936)", "LIC Jeevan Labh (Plan 736)"],
+    "headers": [
+      "Feature",
+      "LIC Jeevan Labh (Plan 936)",
+      "LIC Jeevan Labh (Plan 736)"
+    ],
     "rows": [
-      ["Plan Status (2026)", "Discontinued (Closed for new sales in Oct 2024)", "Active (Current version sold by LIC)"],
-      ["UIN Number", "512N304V02", "512N304V03"],
-      ["Policy Term / PPT Options", "16/10, 21/15, 25/16 years", "16/10, 21/15, 25/16 years"],
-      ["Minimum Sum Assured", "₹2,00,000", "₹2,00,000"],
-      ["Maximum Entry Age", "59 yrs (16 yr), 54 yrs (21 yr), 50 yrs (25 yr)", "59 yrs (16 yr), 54 yrs (21 yr), 50 yrs (25 yr)"],
-      ["Surrender Value Eligibility", "After 2 full years of premium", "After 1 full year of premium (IRDAI 2024 norm)"],
-      ["Policy Loan Eligibility", "After 2 full years", "After 1 full year (Special Surrender Value rules)"],
-      ["Bonus Structure", "Simple Reversionary Bonus (SRB) + FAB", "Simple Reversionary Bonus (SRB) + FAB"],
-      ["Tax Benefits", "80C on premium & 10(10D) on maturity (if SA >= 10x)", "80C on premium & 10(10D) on maturity (if SA >= 10x)"]
+      [
+        "Plan Status (2026)",
+        "Discontinued (Closed for new sales in Oct 2024)",
+        "Active (Current version sold by LIC)"
+      ],
+      [
+        "UIN Number",
+        "512N304V02",
+        "512N304V03"
+      ],
+      [
+        "Policy Term / PPT Options",
+        "16/10, 21/15, 25/16 years",
+        "16/10, 21/15, 25/16 years"
+      ],
+      [
+        "Minimum Sum Assured",
+        "₹2,00,000",
+        "₹2,00,000"
+      ],
+      [
+        "Maximum Entry Age",
+        "59 yrs (16 yr), 54 yrs (21 yr), 50 yrs (25 yr)",
+        "59 yrs (16 yr), 54 yrs (21 yr), 50 yrs (25 yr)"
+      ],
+      [
+        "Surrender Value Eligibility",
+        "After 2 full years of premium",
+        "After 1 full year of premium (IRDAI 2024 norm)"
+      ],
+      [
+        "Policy Loan Eligibility",
+        "After 2 full years",
+        "After 1 full year (Special Surrender Value rules)"
+      ],
+      [
+        "Bonus Structure",
+        "Simple Reversionary Bonus (SRB) + FAB",
+        "Simple Reversionary Bonus (SRB) + FAB"
+      ],
+      [
+        "Tax Benefits",
+        "80C on premium & 10(10D) on maturity (if SA >= 10x)",
+        "80C on premium & 10(10D) on maturity (if SA >= 10x)"
+      ]
     ]
   },
   "verdict": {
@@ -48,6 +88,36 @@
     {
       "question": "Is LIC Jeevan Labh maturity amount tax-free?",
       "answer": "Yes, maturity proceeds are tax-free under Section 10(10D) of the Income Tax Act, provided your annual premium does not exceed 10% of the Basic Sum Assured and total traditional policy premiums stay within ₹5 lakh/year."
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-936-became-736",
+      "title": "Why LIC Replaced Plan 936 With Plan 736 (IRDAI 2024 Mandate)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In late 2024, IRDAI directed all life insurers to pay a fair <strong>Special Surrender Value (SSV)</strong> after completing just <strong>1 full year of premium payments</strong> instead of forcing policyholders to lose everything if they stopped in Year 2. To comply, LIC closed Plan 936 (UIN: 512N304V02) for new sales and launched Plan 736 (UIN: 512N304V03)."
+        },
+        {
+          "type": "paragraph",
+          "text": "For policyholders, the core 16/10, 21/15, and 25/16 terms, ₹2,00,000 minimum Sum Assured, and Simple Reversionary Bonus structure remain identical. The real improvement in Plan 736 is faster liquidity via <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">1-year surrender</a> and <a href=\"/{lang}/lic-loan-calculator\" class=\"text-primary underline\">1-year policy loan eligibility</a>."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use our main <a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">LIC Jeevan Labh Calculator</a> to compute exact premiums and maturity payouts, or check <a href=\"/{lang}/lic-bonus-calculator\" class=\"text-primary underline\">your accumulated vested bonus</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI Surrender Value Guidelines",
+      "url": "https://irdai.gov.in/"
     }
   ]
 }

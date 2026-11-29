@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Bonus Calculator 2026 — Calculate Vested Bonus (SRB) & Final Additional Bonus",
-  "meta_description": "Calculate your LIC policy's annual bonus, total vested bonus (SRB), and Final Additional Bonus (FAB) for Jeevan Labh, Jeevan Anand, New Endowment & more. Free 2026 tool.",
+  "meta_title": "LIC Bonus Calculator 2026 — Vested Bonus (SRB) & FAB Formula",
+  "meta_description": "Calculate your LIC annual bonus, vested SRB, and Final Additional Bonus (FAB) for 2026. Includes ₹10L worked example, SMS check code, and non-compounding rules.",
   "og_title": "LIC Bonus Calculator 2026 — Vested Bonus & FAB Estimator",
   "og_description": "Enter your LIC plan, Sum Assured, and policy term to see exact annual bonus, vested bonus so far, and projected FAB at maturity.",
   "h1": "LIC Bonus Calculator 2026: Check Vested Bonus (SRB) & FAB",
@@ -25,6 +25,72 @@
     {
       "question": "What happens to my vested bonus if I surrender or make the policy paid-up?",
       "answer": "Once a bonus is declared, it is vested and cannot be taken away. If you make the policy paid-up, future annual bonuses stop, but already vested bonuses remain intact until maturity. If you surrender, only a percentage (GSV/SSV factor) of your vested bonus is paid."
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-lic-bonus-works",
+      "title": "How LIC Calculates Your Policy Bonus (And Why It Does Not Compound)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you check your LIC policy anniversary statement, you will see a line called <strong>Vested Bonus</strong>. Many policyholders assume this amount earns interest every year like a bank fixed deposit or <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF account</a>. It does not."
+        },
+        {
+          "type": "paragraph",
+          "text": "In participating (\"with-profit\") LIC policies such as <a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Jeevan Labh</a>, <a href=\"/{lang}/lic-jeevan-anand-calculator\" class=\"text-primary underline\">New Jeevan Anand</a>, and <a href=\"/{lang}/lic-new-endowment-calculator\" class=\"text-primary underline\">New Endowment</a>, LIC declares a <strong>Simple Reversionary Bonus (SRB)</strong> every September based on its March 31 actuarial valuation. Once declared, that rupee amount sits in your policy ledger until maturity, death, or surrender—without earning extra interest on itself."
+        },
+        {
+          "type": "h3",
+          "text": "The Two-Part Bonus Formula"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Annual Bonus (SRB):</strong> (Basic Sum Assured ÷ 1,000) × Declared Bonus Rate. Notice that the bonus depends on your <em>Sum Assured</em>, not the premium you paid.",
+            "<strong>Final Additional Bonus (FAB):</strong> A one-time terminal reward paid only when a policy completes 15 years or more (or on death claim after 15 years). Longer terms like 21 or 25 years receive noticeably higher FAB."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Worked Example: ₹10 Lakh Policy Over 21 Years",
+          "points": [
+            "Basic Sum Assured: <strong>₹10,00,000</strong> (qualifies for LIC’s +₹1 to +₹2 high-SA bonus slab on plans like Jeevan Labh).",
+            "Assumed SRB Rate: <strong>₹47 per ₹1,000 SA</strong> → ₹47,000 added every year.",
+            "Total Vested SRB after 21 years: ₹47,000 × 21 = <strong>₹9,87,000</strong>.",
+            "Illustrative FAB (at ₹100 per ₹1,000 SA for 21 yrs): <strong>₹1,00,000</strong>.",
+            "Projected Maturity Payout: ₹10,00,000 + ₹9,87,000 + ₹1,00,000 = <strong>₹20,87,000</strong> (tax-free u/s 10(10D) if conditions are met)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus-mistakes-and-checks",
+      "title": "Common Mistakes Policyholders Make About LIC Bonuses",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Confusing Stock Bonus with Policy Bonus:</strong> Equity corporate actions on NSE/BSE (LICI) do not add a single rupee to your insurance policy.",
+            "<strong>Expecting 100% of Vested Bonus on Surrender:</strong> If you exit early, LIC pays only a percentage (GSV/SSV factor) of your vested bonus. Always run the <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value Calculator</a> before closing a policy.",
+            "<strong>Missing the Paid-Up Rule:</strong> If you stop paying premiums after 1–2 years, already vested bonuses stay safe, but future annual bonuses stop immediately. Check your exact <a href=\"/{lang}/lic-paid-up-value\" class=\"text-primary underline\">LIC Paid-Up Value</a> first."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To verify your actual accrued bonus from LIC’s records, log into the official customer portal or send an SMS <code>ASKLIC &lt;Policy Number&gt; BONUS</code> to <code>9222492224</code> from your registered mobile number. You can also inspect historical plan-wise slabs on our <a href=\"/{lang}/lic-bonus-rates\" class=\"text-primary underline\">LIC Bonus Rates 2026</a> page or check your policy’s true <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">annualized IRR %</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Income Tax India (Sec 80C & 10(10D))",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

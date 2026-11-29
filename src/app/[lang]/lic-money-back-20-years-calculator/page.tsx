@@ -3,6 +3,7 @@ import Link from "next/link";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { LicMoneyBack20Calculator } from "@/components/calculators/LicMoneyBack20Calculator";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -77,6 +78,7 @@ export default async function LicMoneyBack20CalculatorPage({
       pageUrl={pageUrl}
     >
       <div className="mt-10 space-y-6 print-hide">
+        <ArticleSectionsRenderer sections={(dict as any).sections} sources={(dict as any).sources} lang={lang} />
         <Card>
           <CardHeader>
             <CardTitle className="text-xl">Compare Money Back With Other LIC Plans</CardTitle>

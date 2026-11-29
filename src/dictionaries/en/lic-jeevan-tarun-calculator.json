@@ -1,6 +1,6 @@
 {
-  "meta_title": "LIC Jeevan Tarun Calculator 2026 — Plan 734 & 834 Premium, Survival Benefit & Maturity",
-  "meta_description": "Calculate LIC Jeevan Tarun (Plan 734/834) child plan premium, 5-year college payouts (ages 20–24), and final maturity at age 25 across all 4 options. Free 2026 tool.",
+  "meta_title": "LIC Jeevan Tarun Calculator 2026 — Plan 734/834 Options & Maturity",
+  "meta_description": "Compare all 4 LIC Jeevan Tarun (Plan 734/834) payout options for ages 20–24 and age 25 maturity. Check premiums, PWB rider, and SSY comparison for 2026.",
   "og_title": "LIC Jeevan Tarun Calculator 2026 — Plan 734 & 834",
   "og_description": "Compare all 4 LIC Jeevan Tarun payout options for your child's education. Get GST-adjusted premiums, survival benefits & age-25 maturity.",
   "h1": "LIC Jeevan Tarun Calculator 2026 (Plan 734 & 834): Child Education & Maturity",
@@ -25,6 +25,64 @@
     {
       "question": "Is Sukanya Samriddhi Yojana (SSY) better than LIC Jeevan Tarun for a daughter?",
       "answer": "For pure returns, yes — SSY pays 8.2% tax-free vs ~5% in Jeevan Tarun. Jeevan Tarun's advantage is life cover on the child/parent (with PWB) and structured annual payouts at ages 20–24 regardless of gender."
+    }
+  ],
+  "sections": [
+    {
+      "id": "jeevan-tarun-options-explained",
+      "title": "How LIC Jeevan Tarun (Plan 734 / 834) Works for Your Child",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LIC Jeevan Tarun (Plan 734, updated from Plan 834 in October 2024) is a participating child savings plan that always matures when your child turns <strong>25</strong>. You pay premiums only until the child turns <strong>20</strong>—meaning the last 5 years are completely premium-free."
+        },
+        {
+          "type": "paragraph",
+          "text": "At purchase, you lock in one of four payout choices that determine how much money is released each year between ages 20 and 24 (for college fees) versus held back for age 25:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Option 1 (0% Survival Benefit):</strong> Nothing is paid during ages 20–24. At age 25, your child receives <strong>100% of Basic Sum Assured + all bonuses</strong>. Best if you want the largest single lump sum.",
+            "<strong>Option 2 (5% SA/yr):</strong> 5% of Sum Assured paid every year from age 20 to 24 (25% total), plus <strong>75% SA + bonuses</strong> at age 25.",
+            "<strong>Option 3 (10% SA/yr):</strong> 10% of Sum Assured paid every year from age 20 to 24 (50% total), plus <strong>50% SA + bonuses</strong> at age 25.",
+            "<strong>Option 4 (15% SA/yr):</strong> 15% of Sum Assured paid every year from age 20 to 24 (75% total), plus <strong>25% SA + bonuses</strong> at age 25."
+          ]
+        },
+        {
+          "type": "alert",
+          "title": "Do Not Skip the Premium Waiver Benefit (PWB) Rider",
+          "text": "In a child policy, the child is the life assured—not the earning parent. If you skip the PWB rider and something happens to the parent, the family still has to keep paying premiums or the policy turns paid-up. Adding PWB ensures future premiums are waived automatically."
+        }
+      ]
+    },
+    {
+      "id": "tarun-vs-amritbaal-vs-ssy",
+      "title": "Jeevan Tarun vs Amritbaal vs Sukanya Samriddhi Yojana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because Jeevan Tarun is a bonus-based endowment plan, its long-term tax-free return typically settles around <strong>4.8% to 5.4%</strong>. If you want guaranteed additions fixed on Day 1 with shorter 5–7 year premium payments, compare it with <a href=\"/{lang}/lic-amritbaal-calculator\" class=\"text-primary underline\">LIC Amritbaal (Plan 774/874)</a>. If your child is a girl aged 10 or under, <a href=\"/{lang}/ssy-calculator\" class=\"text-primary underline\">Sukanya Samriddhi Yojana (8.2%)</a> with its <a href=\"/{lang}/ssy-calculator\" class=\"text-primary underline\">age-18 50% education withdrawal</a> delivers substantially higher guaranteed wealth."
+        },
+        {
+          "type": "paragraph",
+          "text": "Already paying into an older Plan 834 policy? Check your <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value</a> or <a href=\"/{lang}/lic-paid-up-value\" class=\"text-primary underline\">Paid-Up Value</a> before making any changes."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official Portal",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI Surrender Value Guidelines",
+      "url": "https://irdai.gov.in/"
+    },
+    {
+      "label": "Income Tax India (Sec 80C & 10(10D))",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

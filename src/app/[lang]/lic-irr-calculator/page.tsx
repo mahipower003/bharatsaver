@@ -3,6 +3,7 @@ import Link from "next/link";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { LicIrrCalculator } from "@/components/calculators/LicIrrCalculator";
 import { PartnerCtaCard } from "@/components/monetization/PartnerCtaCard";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
@@ -79,6 +80,7 @@ export default async function LicIrrCalculatorPage({
     >
       <div className="mt-10 space-y-6 print-hide">
         <PartnerCtaCard lang={lang} variant="term_and_sip" />
+        <ArticleSectionsRenderer sections={(dict as any).sections} sources={(dict as any).sources} lang={lang} />
         <Card>
           <CardHeader>
             <CardTitle className="text-xl">Evaluate Your Policy Before Deciding</CardTitle>
