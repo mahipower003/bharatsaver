@@ -339,4 +339,24 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/lic-surrender-value-calculator.png'
   },
+  {
+    slug: 'scss-calculator',
+    title: 'SCSS Calculator (8.2%)',
+    description: 'Calculate Senior Citizen Savings Scheme quarterly interest up to ₹30 Lakh & TDS rules.',
+    summary: 'Estimate quarterly interest payouts at 8.2% p.a., 5-year vs 8-year total interest, and Form 15H TDS limits for SCSS.',
+    icon: Landmark,
+    link_text: 'Calculate Quarterly Payout',
+    lastModified: '2026-11-29',
+    image: '/images/calculate-ppf-online.png'
+  },
+  {
+    slug: 'post-office-mis-calculator',
+    title: 'Post Office MIS Calculator (7.4%)',
+    description: 'Calculate POMIS monthly income for ₹9 Lakh Single and ₹15 Lakh Joint accounts.',
+    summary: 'Check your exact monthly payout from Post Office Monthly Income Scheme at 7.4% p.a. and compare against SCSS & Bank FD.',
+    icon: PiggyBank,
+    link_text: 'Calculate Monthly Income',
+    lastModified: '2026-11-29',
+    image: '/images/calculate-ppf-online.png'
+  },
 ];
