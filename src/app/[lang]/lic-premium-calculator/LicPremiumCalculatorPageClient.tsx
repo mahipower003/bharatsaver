@@ -154,7 +154,7 @@ export default function LicPremiumCalculatorPageClient({
       pageDict={pageDict}
       h1={pageDict.h1}
       description={pageDict.description}
-      lastUpdated="August 2026"
+      lastUpdated="November 2026"
       calculator={
         <div id="calculator-widget">
           <LicPremiumCalculator dictionary={pageDict} />

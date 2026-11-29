@@ -139,7 +139,7 @@ export default function LicJeevanAnandCalculatorPageClient({
       pageDict={pageDict}
       h1={pageDict.h1}
       description={pageDict.top_cta}
-      lastUpdated="August 2026"
+      lastUpdated="November 2026"
       calculator={
         <div id="calculator-widget">
           <LicNewJeevanAnandCalculator dictionary={pageDict.tool} />

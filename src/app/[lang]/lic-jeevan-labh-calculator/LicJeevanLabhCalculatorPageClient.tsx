@@ -131,7 +131,7 @@ export default function LicJeevanLabhCalculatorPageClient({
       pageDict={pageDict}
       h1={pageDict.h1}
       description={pageDict.description}
-      lastUpdated="August 2026"
+      lastUpdated="November 2026"
       calculator={
         <div id="calculator-widget" className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-primary/20 bg-primary/5 px-4 py-2.5 text-sm">

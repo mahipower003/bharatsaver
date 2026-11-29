@@ -80,7 +80,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
         "author": { "@type": "Person", "name": "Mahesh Chaube, CFP", "jobTitle": "Certified Financial Planner" },
         "publisher": { "@type": "Organization", "name": "BharatSaver", "logo": { "@type": "ImageObject", "url": `${siteUrl}/logo.png` } },
         "datePublished": "2024-09-15",
-        "dateModified": "2026-08-16",
+        "dateModified": "2026-11-29",
         "reviewedBy": { "@type": "Person", "name": "Laveena Vijayi", "jobTitle": "Senior Financial Research Analyst, BharatSaver" }
     };
 

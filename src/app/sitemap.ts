@@ -60,9 +60,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 4. Info / Static Pages (Priority 0.4 - 0.7)
   addRoute('/about', '2026-11-29', 'monthly', 0.7);
   addRoute('/author/mahesh-chaube', '2026-11-29', 'monthly', 0.7);
-  addRoute('/contact', '2026-08-16', 'monthly', 0.6);
-  addRoute('/search', '2026-08-16', 'monthly', 0.5);
-  addRoute('/terms', '2026-08-16', 'yearly', 0.4);
+  addRoute('/contact', '2026-11-29', 'monthly', 0.6);
+  addRoute('/search', '2026-11-29', 'monthly', 0.5);
+  addRoute('/terms', '2026-11-29', 'yearly', 0.4);
 
   return routes;
 }

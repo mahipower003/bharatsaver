@@ -128,7 +128,7 @@ export default function LicVsMutualFundClient({
             pageDict={pageDict}
             h1={pageDict.h1}
             description={pageDict.byline || ""}
-            lastUpdated="August 2026"
+            lastUpdated="November 2026"
             calculator={null}
             faqs={faqs}
             faqTitle="Frequently Asked Questions: LIC vs Mutual Fund"

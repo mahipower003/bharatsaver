@@ -110,7 +110,7 @@ export default function LicJeevanUmangCalculatorPageClient({
       pageDict={pageDict}
       h1={pageDict.h1}
       description={`${pageDict.intro.quick_answer}<br/><br/><a href="#calculator-widget" class="inline-block px-8 py-3 bg-primary text-primary-foreground font-semibold rounded-md shadow-md hover:bg-primary/90 transition-colors">${pageDict.intro.cta_button}</a>`}
-      lastUpdated="August 2026"
+      lastUpdated="November 2026"
       calculator={
         <div id="calculator-widget">
           <h2 className="text-2xl font-bold text-center mb-4">{pageDict.calculator_ui.h2}</h2>

@@ -79,7 +79,7 @@ export default async function ApyCalculatorPage({ params }: { params: Promise<{ 
       pageDict={pageDict}
       h1={pageDict.h1 || "Atal Pension Yojana (APY) Contribution & Pension Calculator (2026)"}
       description={pageDict.description}
-      lastUpdated="August 2026"
+      lastUpdated="November 2026"
       calculator={<ApyCalculator dictionary={pageDict} />}
       faqs={pageDict.faqs}
       faqTitle={pageDict.faq_title || "Frequently Asked Questions (FAQs)"}

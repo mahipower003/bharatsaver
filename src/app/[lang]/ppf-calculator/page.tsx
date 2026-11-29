@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     description: 'Free PPF calculator for 2025: Instantly estimate PPF maturity, interest, and tax savings (EEE). Includes year-wise charts, extension rules, and comparison with FD, NPS, and SSY.',
     ogImageUrl,
     datePublished: '2024-07-28',
-    dateModified: '2026-08-16',
+    dateModified: '2026-11-29',
     about: ['Public Provident Fund', 'PPF Calculator', 'PPF Interest Rate'],
   });
 
@@ -66,7 +66,7 @@ export default async function PpfCalculatorPage({ params }: { params: Promise<{ 
       pageDict={pageDict}
       h1={pageDict.h1}
       description={pageDict.description}
-      lastUpdated="August 2026"
+      lastUpdated="November 2026"
       calculator={<PpfCalculator dictionary={pageDict} />}
       faqs={pageDict.faqs}
       faqTitle={pageDict.faq_title}
