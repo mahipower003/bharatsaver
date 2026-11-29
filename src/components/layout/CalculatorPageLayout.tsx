@@ -5,6 +5,7 @@ import { FooterCta } from "@/components/layout/FooterCta";
 import { CalculatorActions } from "@/components/layout/CalculatorActions";
 import { RelatedCalculatorsWidget } from "@/components/layout/RelatedCalculatorsWidget";
 import { InlineLeadBanner } from "@/components/layout/InlineLeadBanner";
+import { AdSlot } from "@/components/ads/AdSlot";
 import { TableOfContents, TocItem } from "@/components/ui/TableOfContents";
 import type { Locale } from "@/lib/i18n-config";
 
@@ -101,6 +102,9 @@ export function CalculatorPageLayout({
         <div className="mb-6 sm:mb-8">
           {calculator}
         </div>
+
+        {/* Fixed Aspect-Ratio AdSense Wrapper (Prevents CLS) */}
+        <AdSlot />
 
         {/* Automatic Table of Contents Bar for All Articles & Calculators */}
         {finalTocItems.length > 0 && (

@@ -1,0 +1,30 @@
+{
+  "meta_title": "LIC IRR & XIRR Return Calculator 2026 — Check Your Policy's True Annual Return %",
+  "meta_description": "Calculate the real IRR / XIRR percentage of your LIC policy (Jeevan Labh, Jeevan Anand, Jeevan Umang, Endowment) and compare it against PPF (7.1%) and SIP (12%).",
+  "og_title": "LIC IRR / XIRR Return Calculator 2026",
+  "og_description": "Find out whether your LIC policy actually yields 4.5%, 5.5%, or 6% per year—and compare the same cashflow against PPF and Mutual Fund SIP.",
+  "h1": "LIC IRR / XIRR Return Calculator 2026: Find Your Policy's Real Yield",
+  "hero_subtitle": "Agents often quote 'double your money' or '3x return'—those are total payouts, not annual returns. Enter your premium and maturity to see the true IRR %.",
+  "faqs": [
+    {
+      "question": "What is a typical IRR for LIC endowment policies?",
+      "answer": "Most traditional participating LIC policies (Jeevan Labh, New Jeevan Anand, New Endowment) deliver an annualized IRR between 4.8% and 5.8% tax-free, depending on entry age and policy term."
+    },
+    {
+      "question": "Why is IRR better than looking at 'total bonus'?",
+      "answer": "Because ₹50,000 paid in Year 1 is locked up for 20+ years, while ₹50,000 paid in Year 15 sits for only 5 years. Simple totals ignore time value of money; IRR gives you an apples-to-apples annual percentage like an FD or PPF."
+    },
+    {
+      "question": "How do I calculate LIC XIRR in Excel or Google Sheets?",
+      "answer": "Put payment dates in Column A and amounts in Column B. Enter premiums as negative numbers (e.g. -50000) and maturity/survival payouts as positive numbers, then use =XIRR(B2:B20, A2:A20)."
+    },
+    {
+      "question": "If my LIC IRR is ~5.2%, should I surrender my policy?",
+      "answer": "Not automatically. If you have already paid 5+ years of premiums, check your exact surrender loss first using our LIC Surrender Value Calculator, or check the Paid-Up option before exiting."
+    },
+    {
+      "question": "Does LIC IRR include the value of life insurance cover?",
+      "answer": "Cashflow IRR counts only money in and money out. Because part of your premium pays for mortality/life cover, your net investment return is lower than pure savings instruments like PPF (7.1%)."
+    }
+  ]
+}

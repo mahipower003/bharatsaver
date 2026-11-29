@@ -106,3 +106,16 @@
     display: none;
   }
 }
+
+/* CLS prevention for Google AdSense Auto Ads & explicit ad slots */
+ins.adsbygoogle {
+  display: block;
+  min-height: 100px;
+  contain: layout style;
+}
+
+@media (max-width: 640px) {
+  ins.adsbygoogle {
+    min-height: 250px;
+  }
+}

@@ -319,4 +319,24 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-irr-calculator',
+    title: 'LIC IRR / XIRR Return Calculator',
+    description: 'Find the true annualized IRR % of any LIC policy and compare against PPF & SIP.',
+    summary: 'Calculate the real IRR / XIRR percentage of your LIC endowment, money-back, or whole-life policy.',
+    icon: TrendingUp,
+    link_text: 'Check IRR %',
+    lastModified: '2026-11-29',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'nri-lic-policy-guide',
+    title: 'NRI LIC Policy Guide',
+    description: 'NRE vs NRO rules, GST exemption, Section 195 TDS & surrender checklist for NRIs.',
+    summary: 'Complete guide for NRIs managing LIC policies from USA, UAE, Singapore & UK including NRE GST exemption and surrender rules.',
+    icon: FileText,
+    link_text: 'Read Guide',
+    lastModified: '2026-11-29',
+    image: '/images/lic-surrender-value-calculator.png'
+  },
 ];
