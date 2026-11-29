@@ -5,7 +5,6 @@ import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { LicIrrCalculator } from "@/components/calculators/LicIrrCalculator";
-import { PartnerCtaCard } from "@/components/monetization/PartnerCtaCard";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
@@ -79,7 +78,6 @@ export default async function LicIrrCalculatorPage({
       pageUrl={pageUrl}
     >
       <div className="mt-10 space-y-6 print-hide">
-        <PartnerCtaCard lang={lang} variant="term_and_sip" />
         <ArticleSectionsRenderer sections={(dict as any).sections} sources={(dict as any).sources} lang={lang} />
         <Card>
           <CardHeader>
