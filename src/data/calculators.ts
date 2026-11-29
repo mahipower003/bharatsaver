@@ -389,4 +389,24 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/calculate-ppf-online.png'
   },
+  {
+    slug: 'epf-calculator',
+    title: 'EPF + EPS Calculator (8.25%)',
+    description: 'Calculate EPF + VPF maturity at 8.25% p.a. with ₹1,250 EPS ceiling split.',
+    summary: 'Project your EPF retirement corpus using EPFO monthly running-balance compounding, salary hikes, VPF, and ₹2.5L tax cap.',
+    icon: Landmark,
+    link_text: 'Calculate EPF',
+    lastModified: '2026-11-29',
+    image: '/images/calculate-ppf-online.png'
+  },
+  {
+    slug: 'swp-calculator',
+    title: 'SWP Calculator (With Inflation)',
+    description: 'Test how long your mutual fund corpus lasts with inflation-adjusted monthly payouts.',
+    summary: 'Simulate Systematic Withdrawal Plan (SWP) monthly income, annual inflation step-up, and remaining balance.',
+    icon: TrendingUp,
+    link_text: 'Calculate SWP',
+    lastModified: '2026-11-29',
+    image: '/images/retirement-calc-og.png'
+  },
 ];
