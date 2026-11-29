@@ -18,22 +18,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: pageDict.meta_title,
     description: pageDict.meta_description,
-    openGraph: {
-      title: pageDict.meta_title,
-      description: pageDict.meta_description,
-      url: pageUrl,
-      images: [{ url: ogImageUrl, width: 1200, height: 630, alt: 'LIC vs SIP Comparison' }],
-      locale: lang === 'en' ? 'en_IN' : lang,
-      type: 'article',
-    },
-    twitter: buildTwitterCard(pageDict.meta_title, pageDict.meta_description, ogImageUrl),
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/lic-vs-sip-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    openGraph: buildOpenGraph(lang, '/lic-vs-sip-calculator', pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
+    twitter: buildTwitterCard(pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
+    alternates: buildAlternates(lang, '/lic-vs-sip-calculator'),
   };
 }
 

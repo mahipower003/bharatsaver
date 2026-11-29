@@ -2,6 +2,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicPaidUpValueClient from "./LicPaidUpValueClient";
+import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 
 export async function generateStaticParams() {
   return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -46,16 +47,14 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     }))
   } : null;
 
+  const ogImageUrl = `${siteUrl}/images/lic-paid-up-value-banner.png`;
+
   return {
     title,
     description,
-    alternates: {
-      canonical: `${siteUrl}/en/lic-paid-up-value`,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/lic-paid-up-value`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    alternates: buildAlternates(lang, '/lic-paid-up-value'),
+    openGraph: buildOpenGraph(lang, '/lic-paid-up-value', pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
+    twitter: buildTwitterCard(pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
     other: {
       'application/ld+json': JSON.stringify(faqSchema ? [articleSchema, faqSchema] : articleSchema)
     }

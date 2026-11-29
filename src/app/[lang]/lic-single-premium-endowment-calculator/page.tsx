@@ -13,18 +13,29 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     const { lang } = await params;
     const pageDict = (await import(`@/dictionaries/${lang}/lic-single-premium-endowment-calculator.json`)).default;
     const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
-    const pageUrl = `${siteUrl}/${lang}/lic-single-premium-endowment-calculator`;
+    const ogImageUrl = `${siteUrl}/images/lic-single-premium-calculator.png`;
+    const title = pageDict.meta_title;
+    const description = pageDict.meta_description;
+
+    const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
+    const faqItems = faqSection?.content?.find((c: any) => c.type === 'faq')?.items || [];
+    const faqSchema = faqItems.length ? {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqItems.map((item: any) => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": { "@type": "Answer", "text": item.a }
+      }))
+    } : null;
 
     return {
-        title: pageDict.meta_title,
-        description: pageDict.meta_description,
-        alternates: {
-            canonical: pageUrl,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/lic-single-premium-endowment-calculator`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
+        title,
+        description,
+        alternates: buildAlternates(lang, '/lic-single-premium-endowment-calculator'),
+        openGraph: buildOpenGraph(lang, '/lic-single-premium-endowment-calculator', pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
+        twitter: buildTwitterCard(pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
+        ...(faqSchema ? { other: { 'application/ld+json': JSON.stringify(faqSchema) } } : {}),
     };
 }
 

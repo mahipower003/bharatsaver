@@ -51,13 +51,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     return {
         title,
         description,
-        alternates: {
-            canonical: `${siteUrl}/en/lic-vs-sip`,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/lic-vs-sip`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
+        robots: { index: false, follow: true },
+        alternates: buildAlternates(lang, '/lic-vs-sip-calculator'),
+        openGraph: buildOpenGraph(lang, '/lic-vs-sip-calculator', title, description, `${siteUrl}/images/lic-premium-calculator.png`),
+        twitter: buildTwitterCard(title, description, `${siteUrl}/images/lic-premium-calculator.png`),
         other: {
           'application/ld+json': JSON.stringify(faqSchema ? [articleSchema, faqSchema] : articleSchema)
         }
