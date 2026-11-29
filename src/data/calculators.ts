@@ -409,4 +409,34 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/retirement-calc-og.png'
   },
+  {
+    slug: 'lic-new-endowment-calculator',
+    title: 'LIC New Endowment Calculator (714/914)',
+    description: 'Calculate Plan 714 / 914 premium with GST, vested SRB bonus & tax-free maturity.',
+    summary: 'Estimate premiums, 125% Sum Assured death benefit, and maturity returns for LIC New Endowment Plan 714 and Plan 914.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Endowment',
+    lastModified: '2026-11-29',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-money-back-20-years-calculator',
+    title: 'LIC Money Back 20 Yrs Calculator (720/920)',
+    description: 'Calculate Plan 720 / 920 survival payouts (Years 5, 10, 15) and Year-20 maturity.',
+    summary: 'Estimate 15-year PPT premiums, 20% survival payouts at Years 5, 10, 15, and 40% + bonus maturity for LIC Money Back 20 Years.',
+    icon: PiggyBank,
+    link_text: 'Calculate Money Back',
+    lastModified: '2026-11-29',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-plan-comparison',
+    title: 'LIC Plan Comparison Tool',
+    description: 'Compare Jeevan Labh, Jeevan Anand, Umang, Utsav, Lakshya, Endowment & Money Back.',
+    summary: 'Side-by-side comparison of LIC top 7 plans on annual premium, PPT, payout type, and true tax-free IRR.',
+    icon: GitCompareArrows,
+    link_text: 'Compare LIC Plans',
+    lastModified: '2026-11-29',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];
