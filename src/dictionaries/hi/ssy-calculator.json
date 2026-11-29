@@ -1,4 +1,3 @@
-
 {
   "h1": "SSY Calculator 2025 â€” Sukanya Samriddhi Yojana Returns & Maturity",
   "description": "Use our free SSY Calculator 2025 to estimate maturity, total interest and year-wise projection (8.2% current rate). Supports annual & monthly deposits. Export results as CSV.",
@@ -64,13 +63,43 @@
     "timing_note": "<strong>Note:</strong> Our calculator assumes the investment is made at the beginning of each financial year for simplicity. The actual amount can vary slightly based on the exact date of deposit.",
     "snapshot_title": "Year-wise Snapshot",
     "table": {
-        "headers": ["End of Year", "Age", "Deposited", "Interest", "Balance"],
-        "rows": [
-            ["1", "6", "â‚¹1,50,000", "â‚¹12,300", "â‚¹1,62,300"],
-            ["15", "20", "â‚¹1,50,000", "â‚¹3,48,460", "â‚¹46,03,622"],
-            ["16", "21", "â‚¹0", "â‚¹3,77,497", "â‚¹49,81,119"],
-            ["21", "26", "â‚¹0", "â‚¹5,29,788", "â‚¹69,80,473"]
+      "headers": [
+        "End of Year",
+        "Age",
+        "Deposited",
+        "Interest",
+        "Balance"
+      ],
+      "rows": [
+        [
+          "1",
+          "6",
+          "â‚¹1,50,000",
+          "â‚¹12,300",
+          "â‚¹1,62,300"
+        ],
+        [
+          "15",
+          "20",
+          "â‚¹1,50,000",
+          "â‚¹3,48,460",
+          "â‚¹46,03,622"
+        ],
+        [
+          "16",
+          "21",
+          "â‚¹0",
+          "â‚¹3,77,497",
+          "â‚¹49,81,119"
+        ],
+        [
+          "21",
+          "26",
+          "â‚¹0",
+          "â‚¹5,29,788",
+          "â‚¹69,80,473"
         ]
+      ]
     },
     "footer_note": "Table shows selected years for brevity. Download the CSV for the full breakdown."
   },
@@ -106,12 +135,42 @@
     "title": "SSY vs Other Savings Schemes",
     "intro": "Understanding how SSY compares to other savings vehicles helps you make an informed decision for your daughter's future:",
     "table": {
-      "headers": ["Feature", "SSY", "PPF", "FD", "NPS"],
+      "headers": [
+        "Feature",
+        "SSY",
+        "PPF",
+        "FD",
+        "NPS"
+      ],
       "rows": [
-        ["Eligibility", "Girl child < 10", "All Indians", "All Indians", "18-70 years"],
-        ["Interest Rate", "8.2% (Govt. set)", "7.1% (Govt. set)", "Varies (Bank set)", "Market-linked"],
-        ["Tax on Maturity", "Tax-Free", "Tax-Free", "Taxable", "Partially Taxable"],
-        ["Lock-in Period", "21 years", "15 years", "Varies", "Till age 60"]
+        [
+          "Eligibility",
+          "Girl child < 10",
+          "All Indians",
+          "All Indians",
+          "18-70 years"
+        ],
+        [
+          "Interest Rate",
+          "8.2% (Govt. set)",
+          "7.1% (Govt. set)",
+          "Varies (Bank set)",
+          "Market-linked"
+        ],
+        [
+          "Tax on Maturity",
+          "Tax-Free",
+          "Tax-Free",
+          "Taxable",
+          "Partially Taxable"
+        ],
+        [
+          "Lock-in Period",
+          "21 years",
+          "15 years",
+          "Varies",
+          "Till age 60"
+        ]
       ]
     },
     "footer_note": "For a detailed comparison, check out our <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF Calculator</a>. Also explore our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>Retirement Corpus Calculator</a> to plan multi-generational wealth."
@@ -129,34 +188,71 @@
   "historical_rates": {
     "title": "Historical SSY Interest Rates",
     "table": {
-      "headers": ["Period", "Interest Rate"],
+      "headers": [
+        "Period",
+        "Interest Rate"
+      ],
       "rows": [
-        ["Apr 2024 - Jun 2024", "8.2%"],
-        ["Jan 2024 - Mar 2024", "8.2%"],
-        ["Apr 2023 - Dec 2023", "8.0%"],
-        ["Jan 2023 - Mar 2023", "7.6%"],
-        ["Apr 2020 - Dec 2022", "7.6%"],
-        ["Jul 2019 - Mar 2020", "8.4%"]
+        [
+          "Apr 2024 - Jun 2024",
+          "8.2%"
+        ],
+        [
+          "Jan 2024 - Mar 2024",
+          "8.2%"
+        ],
+        [
+          "Apr 2023 - Dec 2023",
+          "8.0%"
+        ],
+        [
+          "Jan 2023 - Mar 2023",
+          "7.6%"
+        ],
+        [
+          "Apr 2020 - Dec 2022",
+          "7.6%"
+        ],
+        [
+          "Jul 2019 - Mar 2020",
+          "8.4%"
+        ]
       ]
     }
   },
   "faq_title": "Frequently Asked Questions about SSY",
   "faqs": [
     {
-      "question": "Can I open two SSY accounts for one daughter?",
-      "answer": "No, only one SSY account is allowed per girl child."
+      "question": "सुकन्या समृद्धि योजना (SSY) की वर्तमान ब्याज दर क्या है?",
+      "answer": "2026 में सुकन्या समृद्धि योजना (SSY) पर भारत सरकार द्वारा 8.2% प्रति वर्ष (वार्षिक चक्रवृद्धि) ब्याज दिया जा रहा है। वित्त मंत्रालय हर तिमाही इन दरों की समीक्षा करता है।"
     },
     {
-      "question": "Can a family open three SSY accounts if they have three daughters?",
-      "answer": "A family can open a maximum of two SSY accounts. A third account is only permissible in the case of twin or triplet girls born after the first child."
+      "question": "SSY खाते में पैसे कितने साल तक जमा करने होते हैं और मैच्योरिटी कब होती है?",
+      "answer": "खाता खोलने की तारीख से केवल 15 वर्षों तक ही पैसे जमा करने होते हैं, जबकि खाता 21 वर्षों में मैच्योर होता है। आखिरी 6 वर्षों (16वें से 21वें वर्ष) में बिना किसी नई जमा के भी पूरे बैलेंस पर 8.2% ब्याज मिलता रहता है।"
     },
     {
-      "question": "What is the minimum and maximum amount I can deposit in an SSY account?",
-      "answer": "The minimum annual deposit is â‚¹250, and the maximum is â‚¹1,50,000 in a financial year."
+      "question": "क्या बेटी की 18 साल की उम्र में SSY से आंशिक निकासी की जा सकती है?",
+      "answer": "हाँ। जब बेटी 18 वर्ष की हो जाए या 10वीं कक्षा पास कर ले, तो उच्च शिक्षा के लिए पिछले वित्तीय वर्ष के अंत में मौजूद कुल बैलेंस का 50% तक निकाला जा सकता है।"
     },
     {
-      "question": "When does the Sukanya Samriddhi Yojana account mature?",
-      "answer": "The account matures 21 years from the date of account opening, or at the time of the girl's marriage after she attains the age of 18."
+      "question": "SSY में न्यूनतम और अधिकतम निवेश सीमा क्या है?",
+      "answer": "एक वित्तीय वर्ष में न्यूनतम ₹250 और अधिकतम ₹1,50,000 जमा किए जा सकते हैं। एक परिवार में अधिकतम दो बेटियों (या जुड़वाँ/तिड़वाँ होने पर विशेष स्थिति में तीन) के लिए SSY खाते खोले जा सकते हैं।"
+    },
+    {
+      "question": "क्या सुकन्या समृद्धि योजना पूरी तरह टैक्स-फ्री (EEE) है?",
+      "answer": "हाँ, SSY EEE (Exempt-Exempt-Exempt) श्रेणी में आता है। पुरानी कर व्यवस्था में धारा 80C के तहत ₹1.5 लाख तक की छूट मिलती है, और अर्जित ब्याज व मैच्योरिटी राशि पूरी तरह टैक्स-फ्री होती है।"
+    },
+    {
+      "question": "क्या SSY खाता बेटी की शादी के लिए 21 साल से पहले बंद किया जा सकता है?",
+      "answer": "हाँ, यदि बेटी की उम्र 18 वर्ष से अधिक हो गई है, तो शादी की तारीख से 1 महीने पहले से लेकर शादी के 3 महीने बाद तक खाता समय से पहले बंद किया जा सकता है।"
+    },
+    {
+      "question": "SSY में हर महीने की किस तारीख तक पैसा जमा करना सबसे बेहतर है?",
+      "answer": "ब्याज की गणना हर महीने की 5 तारीख के बाद के न्यूनतम बैलेंस पर होती है। इसलिए अधिकतम ब्याज पाने के लिए हर महीने की 5 तारीख से पहले (या 5 अप्रैल से पहले एकमुश्त) जमा करना सबसे लाभदायक होता है।"
+    },
+    {
+      "question": "SSY और LIC जीवन तरुण / अमृतबाल में क्या बेहतर है?",
+      "answer": "यदि लक्ष्य केवल 8.2% गारंटीड और 100% टैक्स-फ्री बचत है, तो SSY परंपरागत चाइल्ड इंश्योरेंस प्लान (लगभग 5%–5.5% रिटर्न) से कहीं अधिक फंड बनाता है। सुरक्षा के लिए माता-पिता अलग से टर्म प्लान ले सकते हैं।"
     }
   ],
   "conclusion": {

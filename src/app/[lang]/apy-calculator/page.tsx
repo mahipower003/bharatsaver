@@ -6,6 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Shield, BarChart2, UserCheck, Landmark, GitCompareArrows, AlertTriangle, Star, Calculator, Receipt, HeartHandshake, CheckCircle2 } from "lucide-react";
 import { ApyPremiumChart } from "@/components/calculators/ApyPremiumChart";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { buildTwitterCard } from '@/lib/seo';
 
 export async function generateStaticParams() {
@@ -266,6 +267,7 @@ export default async function ApyCalculatorPage({ params }: { params: Promise<{ 
             <div className="text-sm sm:text-base text-muted-foreground leading-relaxed" dangerouslySetInnerHTML={{ __html: (pageDict.related_calculators?.body || "").replace(/{lang}/g, lang) }}></div>
           </CardContent>
         </Card>
+        <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={lang} />
       </div>
     </CalculatorPageLayout>
   );

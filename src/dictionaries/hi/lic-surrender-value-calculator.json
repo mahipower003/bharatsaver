@@ -270,28 +270,28 @@
           "type": "faq",
           "items": [
             {
-              "q": "How much money will I lose if I surrender my LIC policy?",
-              "a": "The loss is significant, especially in the early years. If you surrender a policy in the 3rd year, you will typically lose around 70% of the total premiums you have paid. The penalty decreases the longer you hold the policy, but it is rarely a profitable move."
+              "q": "क्या 1 साल के बाद LIC पॉलिसी सरेंडर की जा सकती है? (IRDAI 2024 नियम)",
+              "a": "हाँ। IRDAI के नए 2024 नियमों के अनुसार जारी नई पॉलिसी (UIN) में 1 पूरे साल का प्रीमियम भरने के बाद ही Special Surrender Value (SSV) मिलना शुरू हो जाता है। हालाँकि GSV (Guaranteed Surrender Value) आमतौर पर 2 पूरे साल बाद लागू होता है।"
             },
             {
-              "q": "What is the difference between Guaranteed and Special Surrender Value?",
-              "a": "Guaranteed Surrender Value (GSV) is the legally mandated minimum payout based on a strict formula of premiums paid. Special Surrender Value (SSV) is a higher, non-guaranteed amount that includes a portion of your accrued bonuses. LIC pays whichever is higher, which is almost always the SSV."
+              "q": "GSV (Guaranteed Surrender Value) और SSV (Special Surrender Value) में क्या अंतर है?",
+              "a": "GSV केवल आपके द्वारा भरे गए कुल प्रीमियम (GST को छोड़कर) का एक निश्चित प्रतिशत होता है। वहीं SSV आपकी Paid-Up वैल्यू और जुड़े हुए बोनस (Vested Bonus) पर आधारित होता है। LIC दोनों में से जो अधिक होता है, वही भुगतान करती है।"
             },
             {
-              "q": "Is the surrender value of an LIC policy taxable?",
-              "a": "If you surrender your LIC policy after paying premiums for at least 5 years, the surrender value is completely tax-free under Section 10(10D). If you surrender before completing 5 years, the entire payout is added to your taxable income and taxed according to your slab rate."
+              "q": "LIC प्लान 165 (जीवन सरल) की सरेंडर वैल्यू अलग क्यों होती है?",
+              "a": "जीवन सरल (प्लान 165) में मैच्योरिटी सम एश्योर्ड (MSA) प्रवेश आयु और अवधि पर निर्भर करता है, जो अधिक उम्र में डेथ सम एश्योर्ड से कम हो सकता है। इसमें सरेंडर वैल्यू MSA के आधार पर गिनी जाती है और लॉयल्टी एडिशन आमतौर पर 10 वर्ष पूरे होने के बाद ही मिलता है।"
             },
             {
-              "q": "Can I surrender my LIC policy online?",
-              "a": "No, you cannot completely surrender an LIC policy online. While you can download the surrender forms from the LIC portal, you must physically visit your servicing LIC branch and submit the original policy bond along with your KYC documents to process the surrender."
+              "q": "मनी बैक पॉलिसी (720/920) सरेंडर करने पर पहले मिले पैसे का क्या होता है?",
+              "a": "यदि आपको 5वें, 10वें या 15वें वर्ष में 20% सर्वाइवल बेनिफिट पहले ही मिल चुका है, तो LIC सरेंडर वैल्यू की गणना करते समय वह पहले से भुगतान की गई राशि घटा देती है।"
             },
             {
-              "q": "Should I surrender my LIC policy or make it paid-up?",
-              "a": "Making the policy 'Paid-Up' is almost always the better financial decision. When you surrender, you take a heavy loss on your premiums and lose your life cover. By making it Paid-Up, you stop paying future premiums but retain a reduced life cover and get your proportionate money back at maturity without the early exit penalties."
+              "q": "पॉलिसी सरेंडर करने से बेहतर Paid-Up करवाना कब होता है?",
+              "a": "यदि आप आगे प्रीमियम नहीं भर पा रहे हैं लेकिन तुरंत नकदी की ज़रूरत नहीं है, तो पॉलिसी को Paid-Up रहने देने से आपको नुकसान कम होता है और घटे हुए सम एश्योर्ड का लाइफ कवर मैच्योरिटी तक बना रहता है।"
             },
             {
-              "q": "How long does it take to get the surrender amount in my bank account?",
-              "a": "Once you submit all the correct documents (original bond, Form 5074, KYC, cancelled cheque) at your servicing branch, LIC typically processes the request and transfers the funds to your bank account via NEFT within 7 to 10 working days."
+              "q": "LIC पॉलिसी सरेंडर करने के लिए कौन-कौन से दस्तावेज़ चाहिए?",
+              "a": "मूल पॉलिसी बॉन्ड, भरा हुआ सरेंडर फॉर्म (Form 5074), NEFT के लिए कैंसल चेक, और पैन व आधार कार्ड की स्व-सत्यापित प्रति अपनी होम LIC शाखा में जमा करनी होती है।"
             }
           ]
         }

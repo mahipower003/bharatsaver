@@ -6,6 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { TrendingUp, ShieldCheck, Scale, Star } from "lucide-react";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { buildAlternates, buildOpenGraph, buildTwitterCard, buildArticleSchema } from "@/lib/seo";
 
 export async function generateStaticParams() {
@@ -215,6 +216,7 @@ export default async function NpsCalculatorPage({ params }: { params: Promise<{ 
             <div></div>
           </CardContent>
         </Card>
+        <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={lang} />
     </CalculatorPageLayout>
   );
 }

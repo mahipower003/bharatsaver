@@ -113,6 +113,20 @@ export function LicSurrenderValueCalculator({ dictionary }: { dictionary: any })
     document.body.removeChild(link);
   };
 
+  const applyPreset = (preset: { plan: string; basicSumAssured: number; policyTerm: number; premiumsPaid: number; totalPremiumsPayable: number; vestedBonus: number }) => {
+    form.setValue('plan', preset.plan);
+    form.setValue('basicSumAssured', preset.basicSumAssured);
+    form.setValue('policyTerm', preset.policyTerm);
+    form.setValue('premiumsPaid', preset.premiumsPaid);
+    form.setValue('totalPremiumsPayable', preset.totalPremiumsPayable);
+    form.setValue('vestedBonus', preset.vestedBonus);
+    startTransition(() => {
+      performCalculation(form.getValues() as LicSurrenderFormValues);
+    });
+  };
+
+  const selectedPlan = form.watch('plan');
+
   return (
     <>
       <Card className="shadow-lg">
@@ -121,15 +135,41 @@ export function LicSurrenderValueCalculator({ dictionary }: { dictionary: any })
             <CalculatorIcon className="h-6 w-6 text-primary" />
             {toolDict.title}
           </CardTitle>
+          <CardDescription className="pt-2">
+            <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground mr-2">Quick Plan Presets:</span>
+            <span className="inline-flex flex-wrap gap-2 mt-1">
+              <Button type="button" variant="outline" size="sm" onClick={() => applyPreset({ plan: 'new_endowment_plan', basicSumAssured: 500000, policyTerm: 20, premiumsPaid: 5, totalPremiumsPayable: 20, vestedBonus: 95000 })}>
+                Plan 914/714 (New Endowment)
+              </Button>
+              <Button type="button" variant="outline" size="sm" onClick={() => applyPreset({ plan: 'lic-jeevan-anand-calculator', basicSumAssured: 1000000, policyTerm: 21, premiumsPaid: 5, totalPremiumsPayable: 21, vestedBonus: 225000 })}>
+                Plan 915/715 (Jeevan Anand)
+              </Button>
+              <Button type="button" variant="outline" size="sm" onClick={() => applyPreset({ plan: 'lic-jeevan-labh-calculator', basicSumAssured: 1000000, policyTerm: 25, premiumsPaid: 6, totalPremiumsPayable: 16, vestedBonus: 282000 })}>
+                Plan 936/736 (Jeevan Labh)
+              </Button>
+              <Button type="button" variant="outline" size="sm" onClick={() => applyPreset({ plan: 'new_money_back_20', basicSumAssured: 500000, policyTerm: 20, premiumsPaid: 6, totalPremiumsPayable: 15, vestedBonus: 117000 })}>
+                Plan 920/720 (Money Back 20 Yrs)
+              </Button>
+            </span>
+          </CardDescription>
         </CardHeader>
         <CardContent>
+          {(selectedPlan === 'new_money_back_20' || selectedPlan === 'new_money_back_25') && (
+            <Alert className="mb-6">
+              <AlertTriangle className="h-4 w-4" />
+              <AlertTitle>Money Back Survival Benefit Deduction Note</AlertTitle>
+              <AlertDescription>
+                For LIC Money Back plans (720/920 &amp; 721/921), any survival benefits already paid to you (e.g., 20% at Year 5, 10, or 15) are deducted from the Paid-Up Value / Surrender Value before applying the GSV/SSV factor.
+              </AlertDescription>
+            </Alert>
+          )}
           <Form {...form}>
             <form onSubmit={form.handleSubmit(handleSubmit)} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                  <FormField control={form.control} name="plan" render={({ field }) => (
                     <FormItem>
                       <FormLabel>{toolDict.plan_label}</FormLabel>
-                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                        <Select onValueChange={field.onChange} value={field.value}>
                             <FormControl>
                                 <SelectTrigger>
                                     <SelectValue placeholder="Select an LIC Plan" />

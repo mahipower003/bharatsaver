@@ -140,5 +140,35 @@
     "min_weight_header": "Min. Weight"
   },
   "og_title": "Mutual Fund Overlap Calculator India 2026",
-  "og_description": "Check how much your mutual funds overlap in 2026. Avoid over-diversification — find duplicate stock holdings across SBI, HDFC, Axis & Mirae funds. Free instant tool."
+  "og_description": "Check how much your mutual funds overlap in 2026. Avoid over-diversification — find duplicate stock holdings across SBI, HDFC, Axis & Mirae funds. Free instant tool.",
+  "seo_sections": [
+    {
+      "id": "why-portfolio-overlap-matters",
+      "title": "How to Use Portfolio Overlap to Avoid Over-Diversification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many Indian investors hold 5 or 6 equity mutual funds thinking they are diversified, only to discover that 45% to 65% of their money sits in the exact same top 15 Nifty stocks (HDFC Bank, ICICI Bank, Reliance, Infosys, TCS). Holding two funds with <strong>over 40% overlap</strong> gives you the same concentration risk while paying double expense ratios."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Below 20% Overlap:</strong> Healthy diversification (e.g., a Nifty 50 Index fund paired with a pure Mid-Cap or Small-Cap fund).",
+            "<strong>20%–35% Overlap:</strong> Acceptable if the investment styles differ (e.g., Value vs Growth).",
+            "<strong>Above 40% Overlap:</strong> Redundant holdings — consider consolidating into one stronger fund and redirecting future SIPs."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Once you clean up overlapping funds, project your long-term retirement withdrawals in our <a href=\"/{lang}/swp-calculator\" class=\"text-primary underline\">SWP Calculator</a> or compare SIPs vs insurance in <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">LIC vs SIP</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "AMFI India – Mutual Fund Portfolio Disclosure Norms",
+      "url": "https://www.amfiindia.com/"
+    }
+  ]
 }

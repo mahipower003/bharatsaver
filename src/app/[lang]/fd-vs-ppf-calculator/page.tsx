@@ -10,6 +10,7 @@ import { Landmark, ArrowRightLeft, ShieldCheck, Banknote, HelpCircle, Star, Aler
 import Link from "next/link";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
 
 export async function generateStaticParams() {
@@ -206,6 +207,7 @@ export default async function FdVsPpfCalculatorPage({ params }: { params: Promis
             <div className="text-muted-foreground" dangerouslySetInnerHTML={{ __html: pageDict.conclusion.body.replace(/{lang}/g, lang) }}></div>
           </CardContent>
         </Card>
+        <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={lang} />
       </div>
     </CalculatorPageLayout>
   );

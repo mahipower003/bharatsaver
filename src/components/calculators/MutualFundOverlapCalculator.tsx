@@ -134,8 +134,38 @@ export function MutualFundOverlapCalculator({ dictionary }: MutualFundOverlapCal
       </Alert>
   }
   
+  const applyPopularPair = (pairKeywords: [string, string]) => {
+    const uniqueFunds = Array.from(new Map(allFunds.map((f) => [f.fund_name, f])).values());
+    const findMatch = (kw: string, excludeName?: string) =>
+      uniqueFunds.find((f) => f.fund_name !== excludeName && f.fund_name.toLowerCase().includes(kw.toLowerCase()));
+    const f1 = findMatch(pairKeywords[0]) || uniqueFunds[0];
+    const f2 = findMatch(pairKeywords[1], f1?.fund_name) || uniqueFunds.find((f) => f.fund_name !== f1?.fund_name);
+    if (f1 && f2) {
+      setSelectedFunds([f1, f2]);
+    }
+  };
+
   return (
     <div className="space-y-6">
+      {allFunds.length >= 2 && (
+        <div className="flex flex-wrap items-center gap-2 rounded-lg border bg-muted/30 p-3">
+          <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground mr-1">
+            Popular Indian Pairs:
+          </span>
+          <Button type="button" variant="outline" size="sm" onClick={() => applyPopularPair(['parag parikh', 'hdfc'])}>
+            Flexi Cap Pair (PPFAS vs HDFC)
+          </Button>
+          <Button type="button" variant="outline" size="sm" onClick={() => applyPopularPair(['nifty 50', 'bluechip'])}>
+            Index vs Large Cap (Nifty 50 vs Bluechip)
+          </Button>
+          <Button type="button" variant="outline" size="sm" onClick={() => applyPopularPair(['midcap', 'small'])}>
+            Mid Cap vs Small Cap
+          </Button>
+          <Button type="button" variant="outline" size="sm" onClick={() => applyPopularPair(['elss', 'flexi'])}>
+            ELSS Tax Saver vs Flexi Cap
+          </Button>
+        </div>
+      )}
        {selectedFunds.length === 0 && (
         <div className="text-center py-12 border-2 border-dashed rounded-lg">
             <p className="mb-4 text-muted-foreground">Select up to 5 funds to compare their holdings.</p>

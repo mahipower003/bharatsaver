@@ -1,125 +1,256 @@
-
 {
-    "meta_title": "NPS Calculator 2025 — National Pension System Corpus & Pension",
-    "meta_description": "Use our NPS calculator to plan your retirement. Enter contribution, expected returns and retirement age to get corpus & monthly pension estimates.",
-    "h1": "NPS Calculator 2025 — National Pension System Corpus & Pension",
-    "description": "Use our free <a href=\"https://www.pfrda.org.in/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:underline\">National Pension System (NPS)</a> Calculator to estimate your retirement corpus, monthly pension, and tax benefits in India. Plan for a secure retirement.",
-    "last_updated": "Rates updated:",
-    "title": "National Pension System (NPS) Calculator",
-    "form_description": "Enter your investment details to project your NPS corpus and pension.",
-    "contribution_mode": "Contribution Mode",
-    "monthly_mode": "Monthly",
-    "yearly_mode": "Yearly",
-    "monthly_contribution_label": "Monthly Contribution",
-    "yearly_contribution_label": "Yearly Contribution",
-    "current_age_label": "Your Current Age",
-    "retirement_age_label": "Retirement Age",
-    "expected_returns_label": "Expected Returns (% p.a.)",
-    "annuity_percentage_label": "Annuity Purchase Percentage",
-    "annuity_percentage_description": "Min. 40% must be used to buy an annuity, which provides the pension.",
-    "annuity_rate_label": "Annuity Rate (% p.a.)",
-    "annuity_rate_description": "Assumed rate at which the annuity provides pension.",
-    "calculate_button": "Calculate NPS Corpus",
-    "loading": "Calculating...",
-    "results_title": "Your NPS Projection",
-    "total_corpus": "Total Corpus at Retirement",
-    "monthly_pension": "Expected Monthly Pension",
-    "total_investment": "Total Investment",
-    "total_interest": "Total Interest Earned",
-    "lump_sum_value": "Tax-Free Lump Sum Withdrawal",
-    "annuity_value": "Amount for Annuity",
-    "view_chart": "Chart",
-    "view_table": "Table",
-    "age_label": "Age",
-    "amount_in_lakhs": "Amount (in Lakhs)",
-    "export_csv": "Export CSV",
-    "table_year": "Year",
-    "table_age": "Age",
-    "table_opening_balance": "Opening Balance",
-    "table_amount_invested": "Amount Invested",
-    "table_interest_earned": "Interest Earned",
-    "table_closing_balance": "Closing Balance",
-    "what_is_nps": {
-        "title": "What is the National Pension System (NPS)?",
-        "body": "The National Pension System (NPS) is a voluntary, defined contribution retirement savings scheme designed to enable subscribers to make optimum decisions for their future. It's regulated by the Pension Fund Regulatory and Development Authority (PFRDA). For comprehensive retirement planning, combine NPS with other schemes like <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a>, and <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>. Use our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to determine your total retirement needs.",
-        "points": [
-          {"title": "Tier-I Account", "body": "A mandatory retirement account with tax benefits. Withdrawals are restricted until age 60."},
-          {"title": "Tier-II Account", "body": "An optional, voluntary savings account with no withdrawal restrictions. Does not offer tax benefits on investment."}
-        ],
-        "footer": "Your contributions are invested in a mix of assets (equity, corporate bonds, government securities) based on your choice."
-    },
-    "how_it_works": {
-        "title": "How the NPS Calculator Works",
-        "formula_title": "The Compounding Formula",
-        "annual": {"title": "For Annual Investment", "formula": "A = P * [((1+r)^n - 1) / r]"},
-        "monthly": {"title": "For Monthly Investment", "formula": "A = P * [((1+r)^n - 1) / r] * (1+r)"}
-    },
-    "example": {
-        "title": "Example Calculation",
-        "intro": "Let's say a <strong>30-year-old</strong> starts a monthly NPS contribution of <strong>₹6,000</strong>. Here's a breakdown:",
-        "assumptions": [
-            "Retirement Age: 60 years",
-            "Expected Returns: 9% p.a.",
-            "Annuity Purchase: 40%",
-            "Annuity Rate: 6% p.a."
-        ],
-        "calculation_steps": "<h4>Calculation:</h4><p>Over 30 years, the total invested amount is ₹21,60,000. With a 9% return, the magic of compounding grows this into a substantial corpus.</p>",
-        "result": "The total corpus at age 60 will be approximately <strong>₹1.14 Crores</strong>.",
-        "annuity_intro": "From this corpus, 40% (₹45.58 Lakhs) must be used to purchase an annuity. The remaining 60% (₹68.37 Lakhs) can be withdrawn as a tax-free lump sum.",
-        "annuity_result": "The annuity portion will then generate an estimated monthly pension of <strong>₹22,790</strong>.",
-        "disclaimer": "This is an illustrative example. Actual returns are not guaranteed and depend on market performance."
-    },
-    "tax_benefits": {
-        "title": "Tax Benefits of NPS",
-        "intro": "NPS offers significant tax advantages, making it an attractive retirement planning tool. Understand how to optimize your tax position using our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a> to compare NPS benefits with other investments.",
-        "points": [
-            "<strong>Section 80CCD(1):</strong> Deduction up to ₹1.5 lakh (part of 80C limit). Compare with <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a> and <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a> tax benefits.",
-            "<strong>Section 80CCD(1B):</strong> Additional deduction of up to ₹50,000, over and above the 80C limit.",
-            "<strong>Section 80CCD(2):</strong> Deduction on employer's contribution (up to 10% of basic + DA). Plan with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>.",
-            "<strong>Withdrawal:</strong> 60% of the corpus withdrawn at retirement is tax-free. Use <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a> to plan post-retirement taxes."
-        ]
-    },
-    "rules": {
-        "title": "NPS Tiers & Withdrawal Rules",
-        "intro": "NPS has two account types:",
-        "tier1": {
-            "title": "Tier-I (Retirement Account)",
-            "points": ["Mandatory account", "Tax benefits apply", "Withdrawal restrictions"]
-        },
-        "tier2": {
-            "title": "Tier-II (Investment Account)",
-            "points": ["Voluntary account", "No tax benefits on investment", "No withdrawal restrictions"]
-        },
-        "withdrawal": {
-            "title": "Withdrawal at Retirement (Age 60)",
-            "body": "At age 60, you can withdraw up to 60% of the corpus as a tax-free lump sum. A minimum of 40% must be used to purchase an annuity, which will provide a monthly pension."
-        }
-    },
-    "comparison": {
-        "title": "NPS vs. Other Investment Options",
-        "table": {
-            "headers": ["Feature", "NPS", "PPF", "ELSS"],
-            "rows": [
-                ["Risk", "Market-linked (Low to High)", "Sovereign (Nil)", "High"],
-                ["Returns", "Market-driven (avg. 8-12%)", "Govt. set (7.1%)", "Market-driven"],
-                ["Tax on Maturity", "60% Tax-Free", "Tax-Free", "Tax-Free (LTCG > ₹1L is taxed)"],
-                ["Lock-in", "Till 60", "15 years", "3 years"],
-                ["80C Deduction", "Yes", "Yes", "Yes"],
-                ["Extra Deduction", "Yes (80CCD1B)", "No", "No"]
-            ]
-        },
-        "footer_note": "To choose between NPS and PPF, consider your risk appetite and return expectations. Use our <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF Calculator</a> for comparison. Explore other options: <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a>, <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a>, and <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC insurance plans</a>."
-    },
-    "faq_title": "Frequently Asked Questions",
-    "faqs": [
-        {"question": "Can I withdraw from my NPS Tier-I account before age 60?", "answer": "Partial withdrawal (up to 25% of your contribution) is allowed for specific purposes like higher education, medical emergencies, or home purchase, after 3 years of opening the account. Use <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> to manage emergency expenses efficiently."},
-        {"question": "What is an annuity?", "answer": "An annuity is a financial product that provides a regular income (pension) in exchange for a lump-sum investment. In NPS, you must use at least 40% of your corpus to buy an annuity from an IRDAI-registered insurance company. Compare with <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline'>LIC Jeevan Umang</a> and other <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC insurance plans</a> for lifetime income."},
-        {"question": "Can I choose how my NPS money is invested?", "answer": "Yes, NPS offers 'Active Choice' where you can decide the asset allocation mix between equity, corporate bonds, and government securities. Alternatively, you can opt for 'Auto Choice', which automatically rebalances your portfolio based on your age. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to understand equity options."},
-        {"question": "How does NPS compare to other retirement savings options?", "answer": "NPS offers market-linked returns with tax benefits, but compare with <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a> (sovereign security), <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a>, <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a>, and mutual funds via <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a>. Use our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to build a balanced portfolio."},
-        {"question": "Should I invest in NPS or mutual funds?", "answer": "NPS provides discipline and tax benefits with pension at retirement, while mutual funds offer liquidity. The best approach combines both. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find diversified funds, check overlap with <a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>mutual fund overlap calculator</a>, and plan comprehensively with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>."}
+  "meta_title": "NPS Calculator 2025 — National Pension System Corpus & Pension",
+  "meta_description": "Use our NPS calculator to plan your retirement. Enter contribution, expected returns and retirement age to get corpus & monthly pension estimates.",
+  "h1": "NPS Calculator 2025 — National Pension System Corpus & Pension",
+  "description": "Use our free <a href=\"https://www.pfrda.org.in/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:underline\">National Pension System (NPS)</a> Calculator to estimate your retirement corpus, monthly pension, and tax benefits in India. Plan for a secure retirement.",
+  "last_updated": "Rates updated:",
+  "title": "National Pension System (NPS) Calculator",
+  "form_description": "Enter your investment details to project your NPS corpus and pension.",
+  "contribution_mode": "Contribution Mode",
+  "monthly_mode": "Monthly",
+  "yearly_mode": "Yearly",
+  "monthly_contribution_label": "Monthly Contribution",
+  "yearly_contribution_label": "Yearly Contribution",
+  "current_age_label": "Your Current Age",
+  "retirement_age_label": "Retirement Age",
+  "expected_returns_label": "Expected Returns (% p.a.)",
+  "annuity_percentage_label": "Annuity Purchase Percentage",
+  "annuity_percentage_description": "Min. 40% must be used to buy an annuity, which provides the pension.",
+  "annuity_rate_label": "Annuity Rate (% p.a.)",
+  "annuity_rate_description": "Assumed rate at which the annuity provides pension.",
+  "calculate_button": "Calculate NPS Corpus",
+  "loading": "Calculating...",
+  "results_title": "Your NPS Projection",
+  "total_corpus": "Total Corpus at Retirement",
+  "monthly_pension": "Expected Monthly Pension",
+  "total_investment": "Total Investment",
+  "total_interest": "Total Interest Earned",
+  "lump_sum_value": "Tax-Free Lump Sum Withdrawal",
+  "annuity_value": "Amount for Annuity",
+  "view_chart": "Chart",
+  "view_table": "Table",
+  "age_label": "Age",
+  "amount_in_lakhs": "Amount (in Lakhs)",
+  "export_csv": "Export CSV",
+  "table_year": "Year",
+  "table_age": "Age",
+  "table_opening_balance": "Opening Balance",
+  "table_amount_invested": "Amount Invested",
+  "table_interest_earned": "Interest Earned",
+  "table_closing_balance": "Closing Balance",
+  "what_is_nps": {
+    "title": "What is the National Pension System (NPS)?",
+    "body": "The National Pension System (NPS) is a voluntary, defined contribution retirement savings scheme designed to enable subscribers to make optimum decisions for their future. It's regulated by the Pension Fund Regulatory and Development Authority (PFRDA). For comprehensive retirement planning, combine NPS with other schemes like <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a>, and <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>. Use our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to determine your total retirement needs.",
+    "points": [
+      {
+        "title": "Tier-I Account",
+        "body": "A mandatory retirement account with tax benefits. Withdrawals are restricted until age 60."
+      },
+      {
+        "title": "Tier-II Account",
+        "body": "An optional, voluntary savings account with no withdrawal restrictions. Does not offer tax benefits on investment."
+      }
     ],
-    "conclusion": {
-        "title": "Plan Your Retirement with Confidence",
-        "body": "NPS is a powerful, long-term tool for disciplined retirement savings. Its combination of market-linked growth, tax benefits, and a structured pension makes it an essential part of a modern financial plan.<br><br><strong>Build Your Complete Retirement Strategy:</strong> Start with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to determine your total needs, then allocate across NPS, <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, and mutual funds via <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a>. Check <a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>fund overlap</a> to avoid concentration.<br><br><strong>Tax Optimization:</strong> Maximize your <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime</a> benefits by understanding 80CCD deductions. Compare NPS with <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a>, <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>, and <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a> for tax-efficient savings. Explore insurance through <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC premium calculator</a> and <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline'>Jeevan Umang</a> for income protection.<br><br><strong>Debt Management:</strong> Before increasing NPS contributions, optimize existing loans with our <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> to free up cash flow. A balanced approach to debt, savings, and investments ensures long-term financial security."
+    "footer": "Your contributions are invested in a mix of assets (equity, corporate bonds, government securities) based on your choice."
+  },
+  "how_it_works": {
+    "title": "How the NPS Calculator Works",
+    "formula_title": "The Compounding Formula",
+    "annual": {
+      "title": "For Annual Investment",
+      "formula": "A = P * [((1+r)^n - 1) / r]"
+    },
+    "monthly": {
+      "title": "For Monthly Investment",
+      "formula": "A = P * [((1+r)^n - 1) / r] * (1+r)"
     }
+  },
+  "example": {
+    "title": "Example Calculation",
+    "intro": "Let's say a <strong>30-year-old</strong> starts a monthly NPS contribution of <strong>₹6,000</strong>. Here's a breakdown:",
+    "assumptions": [
+      "Retirement Age: 60 years",
+      "Expected Returns: 9% p.a.",
+      "Annuity Purchase: 40%",
+      "Annuity Rate: 6% p.a."
+    ],
+    "calculation_steps": "<h4>Calculation:</h4><p>Over 30 years, the total invested amount is ₹21,60,000. With a 9% return, the magic of compounding grows this into a substantial corpus.</p>",
+    "result": "The total corpus at age 60 will be approximately <strong>₹1.14 Crores</strong>.",
+    "annuity_intro": "From this corpus, 40% (₹45.58 Lakhs) must be used to purchase an annuity. The remaining 60% (₹68.37 Lakhs) can be withdrawn as a tax-free lump sum.",
+    "annuity_result": "The annuity portion will then generate an estimated monthly pension of <strong>₹22,790</strong>.",
+    "disclaimer": "This is an illustrative example. Actual returns are not guaranteed and depend on market performance."
+  },
+  "tax_benefits": {
+    "title": "Tax Benefits of NPS",
+    "intro": "NPS offers significant tax advantages, making it an attractive retirement planning tool. Understand how to optimize your tax position using our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a> to compare NPS benefits with other investments.",
+    "points": [
+      "<strong>Section 80CCD(1):</strong> Deduction up to ₹1.5 lakh (part of 80C limit). Compare with <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a> and <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a> tax benefits.",
+      "<strong>Section 80CCD(1B):</strong> Additional deduction of up to ₹50,000, over and above the 80C limit.",
+      "<strong>Section 80CCD(2):</strong> Deduction on employer's contribution (up to 10% of basic + DA). Plan with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>.",
+      "<strong>Withdrawal:</strong> 60% of the corpus withdrawn at retirement is tax-free. Use <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a> to plan post-retirement taxes."
+    ]
+  },
+  "rules": {
+    "title": "NPS Tiers & Withdrawal Rules",
+    "intro": "NPS has two account types:",
+    "tier1": {
+      "title": "Tier-I (Retirement Account)",
+      "points": [
+        "Mandatory account",
+        "Tax benefits apply",
+        "Withdrawal restrictions"
+      ]
+    },
+    "tier2": {
+      "title": "Tier-II (Investment Account)",
+      "points": [
+        "Voluntary account",
+        "No tax benefits on investment",
+        "No withdrawal restrictions"
+      ]
+    },
+    "withdrawal": {
+      "title": "Withdrawal at Retirement (Age 60)",
+      "body": "At age 60, you can withdraw up to 60% of the corpus as a tax-free lump sum. A minimum of 40% must be used to purchase an annuity, which will provide a monthly pension."
+    }
+  },
+  "comparison": {
+    "title": "NPS vs. Other Investment Options",
+    "table": {
+      "headers": [
+        "Feature",
+        "NPS",
+        "PPF",
+        "ELSS"
+      ],
+      "rows": [
+        [
+          "Risk",
+          "Market-linked (Low to High)",
+          "Sovereign (Nil)",
+          "High"
+        ],
+        [
+          "Returns",
+          "Market-driven (avg. 8-12%)",
+          "Govt. set (7.1%)",
+          "Market-driven"
+        ],
+        [
+          "Tax on Maturity",
+          "60% Tax-Free",
+          "Tax-Free",
+          "Tax-Free (LTCG > ₹1L is taxed)"
+        ],
+        [
+          "Lock-in",
+          "Till 60",
+          "15 years",
+          "3 years"
+        ],
+        [
+          "80C Deduction",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Extra Deduction",
+          "Yes (80CCD1B)",
+          "No",
+          "No"
+        ]
+      ]
+    },
+    "footer_note": "To choose between NPS and PPF, consider your risk appetite and return expectations. Use our <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF Calculator</a> for comparison. Explore other options: <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a>, <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a>, and <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC insurance plans</a>."
+  },
+  "faq_title": "Frequently Asked Questions",
+  "faqs": [
+    {
+      "question": "Can I withdraw from my NPS Tier-I account before age 60?",
+      "answer": "Partial withdrawal (up to 25% of your contribution) is allowed for specific purposes like higher education, medical emergencies, or home purchase, after 3 years of opening the account. Use <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> to manage emergency expenses efficiently."
+    },
+    {
+      "question": "What is an annuity?",
+      "answer": "An annuity is a financial product that provides a regular income (pension) in exchange for a lump-sum investment. In NPS, you must use at least 40% of your corpus to buy an annuity from an IRDAI-registered insurance company. Compare with <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline'>LIC Jeevan Umang</a> and other <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC insurance plans</a> for lifetime income."
+    },
+    {
+      "question": "Can I choose how my NPS money is invested?",
+      "answer": "Yes, NPS offers 'Active Choice' where you can decide the asset allocation mix between equity, corporate bonds, and government securities. Alternatively, you can opt for 'Auto Choice', which automatically rebalances your portfolio based on your age. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to understand equity options."
+    },
+    {
+      "question": "How does NPS compare to other retirement savings options?",
+      "answer": "NPS offers market-linked returns with tax benefits, but compare with <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a> (sovereign security), <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a>, <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a>, and mutual funds via <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a>. Use our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to build a balanced portfolio."
+    },
+    {
+      "question": "Should I invest in NPS or mutual funds?",
+      "answer": "NPS provides discipline and tax benefits with pension at retirement, while mutual funds offer liquidity. The best approach combines both. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find diversified funds, check overlap with <a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>mutual fund overlap calculator</a>, and plan comprehensively with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>."
+    }
+  ],
+  "conclusion": {
+    "title": "Plan Your Retirement with Confidence",
+    "body": "NPS is a powerful, long-term tool for disciplined retirement savings. Its combination of market-linked growth, tax benefits, and a structured pension makes it an essential part of a modern financial plan.<br><br><strong>Build Your Complete Retirement Strategy:</strong> Start with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to determine your total needs, then allocate across NPS, <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, and mutual funds via <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a>. Check <a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>fund overlap</a> to avoid concentration.<br><br><strong>Tax Optimization:</strong> Maximize your <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime</a> benefits by understanding 80CCD deductions. Compare NPS with <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a>, <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>, and <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a> for tax-efficient savings. Explore insurance through <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC premium calculator</a> and <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline'>Jeevan Umang</a> for income protection.<br><br><strong>Debt Management:</strong> Before increasing NPS contributions, optimize existing loans with our <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> to free up cash flow. A balanced approach to debt, savings, and investments ensures long-term financial security."
+  },
+  "seo_sections": [
+    {
+      "id": "tier1-vs-tier2-and-annuity-split",
+      "title": "NPS Tier I vs Tier II Tax Rules & 40% vs 60% Annuity Split",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before contributing to NPS, check whether your money is going into <strong>Tier I (the locked-in retirement account with Section 80CCD tax benefits)</strong> or <strong>Tier II (an optional voluntary savings account with zero lock-in and no tax deduction for private-sector employees)</strong>."
+        },
+        {
+          "type": "table",
+          "caption": "NPS Tier I vs Tier II Comparison",
+          "headers": [
+            "Feature",
+            "NPS Tier I (Retirement Account)",
+            "NPS Tier II (Voluntary Add-On)"
+          ],
+          "rows": [
+            [
+              "Minimum Contribution",
+              "₹500 at opening; ₹1,000/FY",
+              "₹1,000 at opening; no annual minimum"
+            ],
+            [
+              "Lock-In & Exit",
+              "Locked till age 60 (max 3 partial withdrawals)",
+              "Zero lock-in; withdraw anytime"
+            ],
+            [
+              "Old Regime Tax Breaks",
+              "80CCD(1) ₹1.5L + 80CCD(1B) extra ₹50,000",
+              "None (for non-govt employees)"
+            ],
+            [
+              "New Regime Tax Break",
+              "80CCD(2) Employer contribution up to 14%",
+              "None"
+            ],
+            [
+              "Maturity Taxation",
+              "60% Lump Sum tax-free u/s 10(12A); 40% Annuity taxable",
+              "Gains taxed at slab rate on withdrawal"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare NPS against guaranteed tax-free PPF in our <a href=\"/{lang}/ppf-vs-nps-calculator\" class=\"text-primary underline\">PPF vs NPS Calculator</a>, or combine it with <a href=\"/{lang}/epf-calculator\" class=\"text-primary underline\">EPF + EPS</a> and <a href=\"/{lang}/swp-calculator\" class=\"text-primary underline\">SWP</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "NPS Trust / PFRDA – Tier I vs Tier II & Exit Rules",
+      "url": "https://npstrust.org.in/"
+    },
+    {
+      "label": "Income Tax India – Section 80CCD(1B) & 80CCD(2)",
+      "url": "https://www.incometaxindia.gov.in/"
+    }
+  ]
 }

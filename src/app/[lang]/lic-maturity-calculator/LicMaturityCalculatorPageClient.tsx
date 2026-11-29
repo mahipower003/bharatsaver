@@ -8,6 +8,7 @@ import type { Locale } from "@/lib/i18n-config";
 import { HelpCircle, SlidersHorizontal, StepForward, BarChart2, TrendingUp, FileText, GitCompareArrows, BookUser, Star, CheckCircle, ShieldCheck, Calculator, Table as TableIcon, Link as LinkIcon } from "lucide-react";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -194,6 +195,7 @@ export default function LicMaturityCalculatorPageClient({
             </Card>
           );
         })}
+        <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={params.lang} />
       </div>
     </CalculatorPageLayout>
   );

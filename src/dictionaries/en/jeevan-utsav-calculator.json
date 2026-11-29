@@ -413,5 +413,62 @@
         }
       }
     ]
-  }
+  },
+  "seo_sections": [
+    {
+      "id": "plan-771-vs-883-regular-vs-flexi",
+      "title": "Jeevan Utsav Plan 771 vs 883 & Regular vs Flexi Income Comparison",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Unlike Jeevan Umang (which depends on annual bonus declarations), LIC Jeevan Utsav is a <strong>non-participating guaranteed plan</strong> that credits ₹40 per ₹1,000 Sum Assured as Guaranteed Additions during the Premium Paying Term (5–16 years) and then pays 10% of Basic Sum Assured every year for life."
+        },
+        {
+          "type": "table",
+          "caption": "Option 1 (Regular Income) vs Option 2 (Flexi Income) & Plan 871/771 vs 883",
+          "headers": [
+            "Feature",
+            "Option 1: Regular Income Benefit",
+            "Option 2: Flexi Income Benefit"
+          ],
+          "rows": [
+            [
+              "Annual Payout Rate",
+              "10% of Basic Sum Assured paid out every year",
+              "10% of Basic Sum Assured deferred & accumulated"
+            ],
+            [
+              "Interest on Deferred Payouts",
+              "Not applicable (paid directly to bank)",
+              "5.5% p.a. compounded on accumulated Flexi balance"
+            ],
+            [
+              "Liquidity",
+              "Fixed annual cashflow",
+              "Withdraw up to 75% of accumulated Flexi balance anytime"
+            ],
+            [
+              "Plan 871/771 vs 883",
+              "871/771: Standard PPT (5–16 yrs) regular/limited pay",
+              "883: Revised UIN variant with updated surrender/single-pay options"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare Jeevan Utsav's 10% guaranteed income with <a href=\"/{lang}/lic-jeevan-umang-calculator\" class=\"text-primary underline\">Jeevan Umang (8% + bonus)</a> or check market-linked retirement income in our <a href=\"/{lang}/swp-calculator\" class=\"text-primary underline\">SWP Calculator</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – Jeevan Utsav (Plan 771 / 883)",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI – Non-Participating Guaranteed Plans",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
 }

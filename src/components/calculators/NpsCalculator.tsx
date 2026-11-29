@@ -82,6 +82,8 @@ export function NpsCalculator({ dictionary }: NpsCalculatorProps) {
   const searchParams = useSearchParams();
 
   const [lastUpdated, setLastUpdated] = useState('');
+  const [include80ccd1b, setInclude80ccd1b] = useState(true);
+  const [taxSlab, setTaxSlab] = useState<number>(30);
   
   const { result, isCalculating: isLoading, calculate } = useCalculatorWorker<any, CalculationResult>('nps', 150);
 
@@ -347,6 +349,14 @@ export function NpsCalculator({ dictionary }: NpsCalculatorProps) {
                       <FormControl>
                         <Slider min={40} max={100} step={5} value={[field.value]} onValueChange={(vals) => field.onChange(vals[0])} />
                       </FormControl>
+                      <div className="flex flex-wrap gap-2 pt-1">
+                        <Button type="button" size="sm" variant={field.value === 40 ? 'default' : 'outline'} onClick={() => field.onChange(40)}>
+                          40% Annuity / 60% Tax-Free Lump Sum
+                        </Button>
+                        <Button type="button" size="sm" variant={field.value === 60 ? 'default' : 'outline'} onClick={() => field.onChange(60)}>
+                          60% Annuity / 40% Lump Sum
+                        </Button>
+                      </div>
                       <CardDescription>{dictionary.annuity_percentage_description}</CardDescription>
                     </FormItem>
                   )}
@@ -378,7 +388,44 @@ export function NpsCalculator({ dictionary }: NpsCalculatorProps) {
                 />
               </div>
 
-              {/* Removed manual calculate button since it auto-calculates */}
+              {/* Section 80CCD(1B) Extra ₹50,000 Deduction Toggle (Old Tax Regime) */}
+              <div className="rounded-lg border bg-muted/30 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <p className="text-sm font-semibold text-foreground">
+                    Section 80CCD(1B) Extra ₹50,000 Deduction (Old Tax Regime)
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    Over and above the ₹1.5 lakh Section 80C limit.{' '}
+                    {include80ccd1b
+                      ? `Saves ₹${Math.round(50000 * (taxSlab / 100) * 1.04).toLocaleString('en-IN')}/year in tax (${taxSlab}% slab + 4% cess).`
+                      : 'Toggle ON to include extra ₹50,000 annual tax saving.'}
+                  </p>
+                </div>
+                <div className="flex items-center gap-2 shrink-0">
+                  {[5, 20, 30].map((slab) => (
+                    <Button
+                      key={slab}
+                      type="button"
+                      size="sm"
+                      variant={include80ccd1b && taxSlab === slab ? 'default' : 'outline'}
+                      onClick={() => {
+                        setInclude80ccd1b(true);
+                        setTaxSlab(slab);
+                      }}
+                    >
+                      {slab}% Slab
+                    </Button>
+                  ))}
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant={!include80ccd1b ? 'secondary' : 'ghost'}
+                    onClick={() => setInclude80ccd1b((prev) => !prev)}
+                  >
+                    {include80ccd1b ? 'ON' : 'OFF'}
+                  </Button>
+                </div>
+              </div>
             </form>
           </Form>
         </CardContent>

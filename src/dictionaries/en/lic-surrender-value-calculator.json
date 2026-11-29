@@ -326,5 +326,86 @@
     }
   ],
   "og_title": "LIC Surrender Value Calculator 2026 — All Plans",
-  "og_description": "Instant LIC surrender value calculator. Get guaranteed surrender value, special surrender value & net payout for any LIC plan. Free & no login."
+  "og_description": "Instant LIC surrender value calculator. Get guaranteed surrender value, special surrender value & net payout for any LIC plan. Free & no login.",
+  "seo_sections": [
+    {
+      "id": "irdai-2024-ssv-table",
+      "title": "Year 1–5 Surrender Value & IRDAI 2024 1-Year Special Surrender Value (SSV) Rules",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under IRDAI's revised 2024 surrender norms, policies issued under newer UINs acquire a <strong>Special Surrender Value (SSV) after completing just 1 full year of premium payment</strong>, whereas Guaranteed Surrender Value (GSV) still typically requires 2 full years of premiums. When you surrender, LIC pays whichever is higher between GSV and SSV."
+        },
+        {
+          "type": "table",
+          "caption": "Indicative Year 1–5 Surrender Value Comparison (Illustrative ₹10L Endowment, ₹50,000/yr Premium)",
+          "headers": [
+            "Completed Policy Years",
+            "Total Premiums Paid (Excl. GST)",
+            "Guaranteed Surrender Value (GSV)",
+            "Special Surrender Value (SSV) Rule"
+          ],
+          "rows": [
+            [
+              "Year 1 (IRDAI 2024 UINs)",
+              "₹50,000",
+              "₹0 (GSV starts Year 2)",
+              "Discounted Paid-Up Value payable under revised SSV norms"
+            ],
+            [
+              "Year 2",
+              "₹1,00,000",
+              "~30% of premiums = ₹30,000",
+              "Higher of GSV or discounted Paid-Up SA + Vested Bonus"
+            ],
+            [
+              "Year 3",
+              "₹1,50,000",
+              "~35% of premiums = ₹52,500",
+              "Discounted Paid-Up Value + Vested Bonus factor"
+            ],
+            [
+              "Year 4–5",
+              "₹2,00,000 – ₹2,50,000",
+              "~50% of premiums + bonus factor",
+              "Usually exceeds GSV as vested bonus builds up"
+            ]
+          ]
+        },
+        {
+          "type": "alert",
+          "title": "Money Back Plans (720/920 & 721/921): Survival Benefit Deduction",
+          "text": "If you hold an LIC Money Back policy and have already received a 15% or 20% survival payout (for example at Year 5 or Year 10), LIC deducts those survival benefits already paid from your Paid-Up / Surrender Value calculation. Always subtract prior payouts before comparing against your agent's illustration."
+        }
+      ]
+    },
+    {
+      "id": "plan-165-jeevan-saral",
+      "title": "LIC Plan 165 (Jeevan Saral) Surrender Value & Loyalty Addition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LIC Jeevan Saral (Table 165) works very differently from standard endowment plans because the <strong>Maturity Sum Assured (MSA)</strong> depends on your entry age and policy term — for older entrants (age 40+), MSA can actually be lower than the Death Sum Assured (`250 × monthly premium`)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Paid-Up / Surrender Base:</strong> In Plan 165, surrender value is linked to the Paid-Up <em>Maturity Sum Assured</em> (not the higher Death Sum Assured) plus Loyalty Addition if eligible.",
+            "<strong>Loyalty Addition Eligibility:</strong> Jeevan Saral pays a one-time Loyalty Addition only after completing at least <strong>10 policy years</strong> (or on maturity/death after 10 years, depending on valuation rates). Surrendering before 10 years forfeits Loyalty Addition completely.",
+            "<strong>Before You Exit:</strong> Check our <a href=\"/{lang}/lic-paid-up-value\" class=\"text-primary underline\">LIC Paid-Up Value Calculator</a> and <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR Calculator</a> — converting to Paid-Up or taking a <a href=\"/{lang}/lic-loan-calculator\" class=\"text-primary underline\">Policy Loan</a> often preserves more value than an early surrender."
+          ]
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – Policy Servicing & Surrender Guidelines",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI – Master Circular on Life Insurance Products (2024 SSV Rules)",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
 }

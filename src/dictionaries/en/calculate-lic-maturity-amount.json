@@ -67,11 +67,39 @@
         },
         {
           "type": "table",
-          "headers": ["Term", "Sum Assured", "Bonus Rate (per ₹1000)", "FAB (per ₹1000)", "Calculation steps", "Total Maturity"],
+          "headers": [
+            "Term",
+            "Sum Assured",
+            "Bonus Rate (per ₹1000)",
+            "FAB (per ₹1000)",
+            "Calculation steps",
+            "Total Maturity"
+          ],
           "rows": [
-            ["<strong>10 Years</strong>", "₹5,00,000", "₹35", "₹10", "Bonus: (5L/1k)*35*10 = ₹1,75,000<br/>FAB: (5L/1k)*10 = ₹5,000", "<strong>₹6,80,000</strong>"],
-            ["<strong>15 Years</strong>", "₹8,00,000", "₹40", "₹15", "Bonus: (8L/1k)*40*15 = ₹4,80,000<br/>FAB: (8L/1k)*15 = ₹12,000", "<strong>₹12,92,000</strong>"],
-            ["<strong>20 Years</strong>", "₹15,00,000", "₹42", "₹22", "Bonus: (15L/1k)*42*20 = ₹12,60,000<br/>FAB: (15L/1k)*22 = ₹33,000", "<strong>₹27,93,000</strong>"]
+            [
+              "<strong>10 Years</strong>",
+              "₹5,00,000",
+              "₹35",
+              "₹10",
+              "Bonus: (5L/1k)*35*10 = ₹1,75,000<br/>FAB: (5L/1k)*10 = ₹5,000",
+              "<strong>₹6,80,000</strong>"
+            ],
+            [
+              "<strong>15 Years</strong>",
+              "₹8,00,000",
+              "₹40",
+              "₹15",
+              "Bonus: (8L/1k)*40*15 = ₹4,80,000<br/>FAB: (8L/1k)*15 = ₹12,000",
+              "<strong>₹12,92,000</strong>"
+            ],
+            [
+              "<strong>20 Years</strong>",
+              "₹15,00,000",
+              "₹42",
+              "₹22",
+              "Bonus: (15L/1k)*42*20 = ₹12,60,000<br/>FAB: (15L/1k)*22 = ₹33,000",
+              "<strong>₹27,93,000</strong>"
+            ]
           ],
           "footer": "Note: Bonus rates are assumed for illustration. Actual rates depend on the specific plan and LIC's yearly declaration."
         }
@@ -188,6 +216,62 @@
           ]
         }
       ]
+    }
+  ],
+  "seo_sections": [
+    {
+      "id": "preset-maturity-comparison-table",
+      "title": "₹5 Lakh, ₹10 Lakh & ₹25 Lakh Maturity Comparison Across Plans 714, 715 & 736",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Whether you hold a ₹5 lakh starter policy or a ₹25 lakh cover, LIC maturity follows one core formula: <strong>Basic Sum Assured + Vested Simple Reversionary Bonus (SRB) + Final Additional Bonus (FAB)</strong>. Larger Sum Assured tiers (₹10L+ and ₹25L+) also qualify for LIC's high-sum-assured premium rebate, improving net IRR slightly."
+        },
+        {
+          "type": "table",
+          "caption": "Illustrative 20–21 Year Maturity Comparison (Age 30, Indicative 2026 Bonus Rates)",
+          "headers": [
+            "LIC Plan",
+            "₹5 Lakh SA Maturity",
+            "₹10 Lakh SA Maturity",
+            "₹25 Lakh SA Maturity"
+          ],
+          "rows": [
+            [
+              "New Endowment (Plan 714/914, 20 Yrs)",
+              "~₹9.6L – ₹10.2L",
+              "~₹19.5L – ₹20.8L",
+              "~₹49.0L – ₹52.0L"
+            ],
+            [
+              "New Jeevan Anand (Plan 715/915, 21 Yrs)",
+              "~₹10.1L – ₹10.8L",
+              "~₹20.5L – ₹21.9L",
+              "~₹51.5L – ₹54.8L"
+            ],
+            [
+              "Jeevan Labh (Plan 736/936, 21 Yrs / 15 PPT)",
+              "~₹10.2L – ₹10.9L",
+              "~₹20.8L – ₹22.1L",
+              "~₹52.2L – ₹55.4L"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the interactive <a href=\"/{lang}/lic-maturity-calculator\" class=\"text-primary underline\">LIC Maturity Calculator</a> for exact year-by-year numbers, check your <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">Surrender Value</a>, or compare against <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">Term Plan + Equity SIP</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – Bonus & Maturity Guidelines",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Income Tax India – Section 10(10D)",
+      "url": "https://www.incometaxindia.gov.in/"
     }
   ]
 }

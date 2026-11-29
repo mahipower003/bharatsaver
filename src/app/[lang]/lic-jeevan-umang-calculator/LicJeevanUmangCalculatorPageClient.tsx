@@ -10,6 +10,7 @@ import Link from 'next/link';
 import { BarChart, FileText, CheckCircle, SlidersHorizontal, GitCompareArrows, AlertTriangle, Users, BookUser, Star, HelpCircle, UserCheck, Calculator, Landmark, Video } from "lucide-react";
 import { LicUmangPremiumChart } from "@/components/calculators/LicUmangPremiumChart";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 
 function getIcon(iconName: string) {
   const icons: { [key: string]: React.ElementType } = {
@@ -162,6 +163,7 @@ export default function LicJeevanUmangCalculatorPageClient({
             </CardContent>
           </Card>
         )}
+        <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={params.lang} />
       </div>
     </CalculatorPageLayout>
   );

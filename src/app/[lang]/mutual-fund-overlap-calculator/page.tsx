@@ -10,6 +10,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import Image from "next/image";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
 
 
@@ -211,6 +212,7 @@ export default async function MutualFundOverlapCalculatorPage({ params }: { para
                 </CardHeader>
                 <CardContent className="prose dark:prose-invert max-w-none text-sm" dangerouslySetInnerHTML={{ __html: dict.methodology.body.replace(/{lang}/g, lang) }}/>
             </Card>
+            <ArticleSectionsRenderer sections={(dict as any).seo_sections} sources={(dict as any).seo_sources} lang={lang} />
     </CalculatorPageLayout>
   );
 }

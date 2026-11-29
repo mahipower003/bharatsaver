@@ -392,5 +392,63 @@
     }
   ],
   "og_title": "LIC Jeevan Umang Calculator 2026 — Plan 745",
-  "og_description": "Free LIC Jeevan Umang premium & maturity calculator. 8% annual income, bonus & surrender value for Plan 745. Instant results."
+  "og_description": "Free LIC Jeevan Umang premium & maturity calculator. 8% annual income, bonus & surrender value for Plan 745. Instant results.",
+  "seo_sections": [
+    {
+      "id": "plan-745-vs-945-and-surrender",
+      "title": "8% Survival Income Schedule, Plan 745 vs 945 & Surrender Rules",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LIC Jeevan Umang pays a guaranteed <strong>8% of Basic Sum Assured every year</strong> from the end of your Premium Paying Term (PPT) right up to age 99, followed by Basic Sum Assured + Vested Bonuses + FAB at age 100. For a ₹10,00,000 policy, that means ₹80,000 every year for life after PPT ends."
+        },
+        {
+          "type": "table",
+          "caption": "Jeevan Umang: Plan 945 (Earlier) vs Plan 745 (Revised 2024+ UIN)",
+          "headers": [
+            "Parameter",
+            "Plan 945 (Earlier UIN)",
+            "Plan 745 (Revised UIN)"
+          ],
+          "rows": [
+            [
+              "Minimum Sum Assured",
+              "₹2,00,000",
+              "₹2,00,000"
+            ],
+            [
+              "PPT Options",
+              "15, 20, 25, or 30 Years",
+              "15, 20, 25, or 30 Years"
+            ],
+            [
+              "Guaranteed Survival Income",
+              "8% of Basic SA p.a. post-PPT till age 99",
+              "8% of Basic SA p.a. post-PPT till age 99"
+            ],
+            [
+              "Surrender Acquisition",
+              "After 2 full years of premiums",
+              "SSV after 1 full year (IRDAI 2024 norm)"
+            ]
+          ]
+        },
+        {
+          "type": "alert",
+          "title": "Surrendering Jeevan Umang Early Is Expensive",
+          "text": "Because Jeevan Umang runs up to age 100, its GSV factors in the first 5–7 years are relatively low compared to 15–20 year endowment plans. Check your exact <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value</a> or <a href=\"/{lang}/lic-paid-up-value\" class=\"text-primary underline\">Paid-Up Value</a> before exiting, and compare against <a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Jeevan Utsav (10% guaranteed income)</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – Jeevan Umang (Plan 745 / 945)",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI – Whole Life & Surrender Guidelines",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
 }

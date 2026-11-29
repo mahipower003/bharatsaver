@@ -464,5 +464,61 @@
     }
   ],
   "og_title": "LIC Maturity Calculator 2026 — All Plans",
-  "og_description": "Free LIC maturity amount calculator for all plans. Enter sum assured, term & plan — get maturity with loyalty bonus instantly."
+  "og_description": "Free LIC maturity amount calculator for all plans. Enter sum assured, term & plan — get maturity with loyalty bonus instantly.",
+  "seo_sections": [
+    {
+      "id": "preset-maturity-comparison-table",
+      "title": "₹5 Lakh vs ₹10 Lakh vs ₹25 Lakh Maturity Comparison (Plans 714, 715 & 736)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most LIC buyers want to see what a ₹5 lakh, ₹10 lakh, or ₹25 lakh policy actually pays at maturity after 20–21 years. The table below uses indicative 2026 Simple Reversionary Bonus (SRB) rates and Final Additional Bonus (FAB) slabs so you can compare how sum assured size and plan structure change your final payout."
+        },
+        {
+          "type": "table",
+          "caption": "Illustrative 20–21 Year Maturity Estimates Across Popular LIC Plans (Age 30 Entry)",
+          "headers": [
+            "Plan (20–21 Yr Term)",
+            "₹5 Lakh Sum Assured",
+            "₹10 Lakh Sum Assured",
+            "₹25 Lakh Sum Assured"
+          ],
+          "rows": [
+            [
+              "New Endowment (714/914, 20 Yrs)",
+              "~₹9.6L – ₹10.2L",
+              "~₹19.5L – ₹20.8L",
+              "~₹49.0L – ₹52.0L"
+            ],
+            [
+              "New Jeevan Anand (715/915, 21 Yrs)",
+              "~₹10.1L – ₹10.8L (+ lifelong cover)",
+              "~₹20.5L – ₹21.9L (+ lifelong cover)",
+              "~₹51.5L – ₹54.8L (+ lifelong cover)"
+            ],
+            [
+              "Jeevan Labh (736/936, 21 Yrs / 15 PPT)",
+              "~₹10.2L – ₹10.9L",
+              "~₹20.8L – ₹22.1L",
+              "~₹52.2L – ₹55.4L"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Want to test your exact age and bonus rate? Use our <a href=\"/{lang}/lic-bonus-calculator\" class=\"text-primary underline\">LIC Bonus Calculator</a>, compare plans side-by-side on the <a href=\"/{lang}/lic-plan-comparison\" class=\"text-primary underline\">LIC Plan Comparison Tool</a>, or check the true annualised return in our <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR / XIRR Calculator</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – Participating Endowment Plans",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Income Tax India – Section 10(10D) Maturity Exemption",
+      "url": "https://www.incometaxindia.gov.in/"
+    }
+  ]
 }

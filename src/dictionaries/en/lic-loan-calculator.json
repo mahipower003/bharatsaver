@@ -296,5 +296,51 @@
     }
   ],
   "og_title": "LIC Loan Calculator 2026 — Instant Eligibility Check",
-  "og_description": "Free LIC policy loan calculator. Check eligible loan amount, interest rate & EMI. Up to 90% of surrender value. No paperwork."
+  "og_description": "Free LIC policy loan calculator. Check eligible loan amount, interest rate & EMI. Up to 90% of surrender value. No paperwork.",
+  "seo_sections": [
+    {
+      "id": "loan-eligibility-90-vs-85",
+      "title": "LIC Policy Loan Eligibility: 90% In-Force vs 85% Paid-Up Rules",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you need emergency cash without cancelling your life insurance cover, an LIC policy loan lets you borrow against your policy's Surrender Value — typically at around <strong>9% to 9.5% p.a.</strong> (compounded half-yearly), which is much cheaper than personal loans or credit cards."
+        },
+        {
+          "type": "table",
+          "caption": "LIC Policy Loan Limits: In-Force vs Paid-Up Policies",
+          "headers": [
+            "Policy Status",
+            "Maximum Loan Allowed",
+            "Interest Payment Rule",
+            "What Happens on Non-Payment?"
+          ],
+          "rows": [
+            [
+              "In-Force Policy (Premiums Up to Date)",
+              "Up to 90% of Surrender Value",
+              "Half-yearly interest billed every 6 months",
+              "Unpaid interest compounds; foreclosure only if loan+interest > SV"
+            ],
+            [
+              "Paid-Up Policy (Premiums Stopped)",
+              "Up to 85% of Surrender Value",
+              "Half-yearly interest billed every 6 months",
+              "Deducted from maturity or death claim if unpaid"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "First estimate your Surrender Value with our <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value Calculator</a>, or compare keeping the policy via loan vs stopping premiums in our <a href=\"/{lang}/lic-paid-up-value\" class=\"text-primary underline\">Paid-Up Value Calculator</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – Loan Against Policy Terms",
+      "url": "https://licindia.in/"
+    }
+  ]
 }

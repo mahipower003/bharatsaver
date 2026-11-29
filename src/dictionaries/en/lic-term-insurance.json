@@ -604,5 +604,63 @@
       "name": "Laveena Vijayi",
       "jobTitle": "Head of Insurance Research"
     }
-  }
+  },
+  "seo_sections": [
+    {
+      "id": "tech-term-illustrative-quote-table",
+      "title": "Indicative LIC New Tech-Term (Plan 954) Annual Premium Matrix (₹1 Crore Cover)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LIC's online-only <strong>New Tech-Term (Plan 954)</strong> is noticeably cheaper than offline Jeevan Amar (Plan 955) because there is no agent commission. The table below shows indicative annual non-smoker vs smoker premiums for a 30-year Level Sum Assured cover of ₹1 Crore."
+        },
+        {
+          "type": "table",
+          "caption": "Indicative LIC Tech-Term ₹1 Crore Cover (30-Year Term, Male, Excl. GST)",
+          "headers": [
+            "Entry Age",
+            "Non-Smoker (Indicative Annual)",
+            "Smoker (Indicative Annual)",
+            "Monthly Equivalent (Non-Smoker)"
+          ],
+          "rows": [
+            [
+              "25 Years",
+              "~₹10,800 – ₹12,000",
+              "~₹17,500 – ₹19,500",
+              "~₹940 – ₹1,040"
+            ],
+            [
+              "30 Years",
+              "~₹13,500 – ₹15,000",
+              "~₹22,000 – ₹24,500",
+              "~₹1,170 – ₹1,300"
+            ],
+            [
+              "35 Years",
+              "~₹18,000 – ₹20,500",
+              "~₹29,500 – ₹33,000",
+              "~₹1,560 – ₹1,780"
+            ],
+            [
+              "40 Years",
+              "~₹25,500 – ₹29,000",
+              "~₹41,000 – ₹46,000",
+              "~₹2,210 – ₹2,510"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pair pure term insurance with an equity SIP using our <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">LIC vs SIP Calculator</a> instead of locking into low-IRR endowment plans."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – New Tech-Term (Plan 954) & Jeevan Amar (Plan 955)",
+      "url": "https://licindia.in/"
+    }
+  ]
 }

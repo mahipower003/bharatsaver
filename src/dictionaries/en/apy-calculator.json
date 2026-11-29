@@ -130,5 +130,90 @@
   "conclusion": {
     "title": "Start Securing Your Retirement Today",
     "body": "Atal Pension Yojana is one of India's most dependable, low-cost pension options for guaranteed income after 60. By starting early at age 18, a small daily contribution of less than ₹7 secures a ₹5,000 monthly pension for life. Use our calculator to choose your plan, and explore our <a href='/{lang}/loan-optimizer' class='text-primary hover:underline font-medium'>Loan Optimizer</a> and <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline font-medium'>LIC Maturity Calculator</a> to build a comprehensive financial roadmap."
-  }
+  },
+  "seo_sections": [
+    {
+      "id": "apy-oct-2022-and-full-chart",
+      "title": "Oct 2022 Income-Taxpayer Exclusion Rule & Age 18–40 Contribution Chart",
+      "blocks": [
+        {
+          "type": "alert",
+          "title": "Important Eligibility Rule (Effective 1 October 2022)",
+          "text": "Any citizen who is or has been an <strong>income-tax payer</strong> is not eligible to join Atal Pension Yojana (APY) on or after 1 October 2022. Existing subscribers who joined before 1 October 2022 continue normally. If you pay income tax, use <a href=\"/{lang}/nps-calculator\" class=\"text-primary underline\">NPS</a> or <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF</a> instead."
+        },
+        {
+          "type": "table",
+          "caption": "PFRDA APY Monthly Contribution Chart (Ages 18 to 40)",
+          "headers": [
+            "Entry Age",
+            "For ₹1,000/mo Pension",
+            "For ₹2,000/mo Pension",
+            "For ₹3,000/mo Pension",
+            "For ₹5,000/mo Pension",
+            "Nominee Corpus (₹5k Tier)"
+          ],
+          "rows": [
+            [
+              "18 Years",
+              "₹42 / mo",
+              "₹84 / mo",
+              "₹126 / mo",
+              "₹210 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "20 Years",
+              "₹50 / mo",
+              "₹100 / mo",
+              "₹150 / mo",
+              "₹248 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "25 Years",
+              "₹76 / mo",
+              "₹151 / mo",
+              "₹226 / mo",
+              "₹376 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "30 Years",
+              "₹116 / mo",
+              "₹231 / mo",
+              "₹347 / mo",
+              "₹577 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "35 Years",
+              "₹181 / mo",
+              "₹362 / mo",
+              "₹543 / mo",
+              "₹902 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "40 Years",
+              "₹291 / mo",
+              "₹582 / mo",
+              "₹873 / mo",
+              "₹1,454 / mo",
+              "₹8,50,000"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "PFRDA – Atal Pension Yojana (APY) Official Chart",
+      "url": "https://www.pfrda.org.in/"
+    },
+    {
+      "label": "Ministry of Finance – Oct 2022 APY Income-Taxpayer Exclusion",
+      "url": "https://financialservices.gov.in/"
+    }
+  ]
 }

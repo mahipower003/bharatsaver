@@ -329,5 +329,71 @@
     ]
   },
   "og_title": "LIC New Jeevan Anand Calculator 2026 — Plan 915 & 715",
-  "og_description": "Free LIC Jeevan Anand premium & maturity calculator. Includes double death benefit, bonus & surrender value for Plans 915 and 715."
+  "og_description": "Free LIC Jeevan Anand premium & maturity calculator. Includes double death benefit, bonus & surrender value for Plans 915 and 715.",
+  "seo_sections": [
+    {
+      "id": "plan-915-vs-715-and-100yr-cover",
+      "title": "LIC Plan 915 vs Plan 715 & How the 100-Year Double Cover Works",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jeevan Anand is LIC's signature combination of an Endowment plan and a Whole-Life cover. Even after you collect your full maturity lump sum at the end of the policy term (say at age 51), <strong>your Basic Sum Assured life cover continues free of further premiums until age 100 or death</strong> — which is why agents call it the \"double cover\" benefit."
+        },
+        {
+          "type": "table",
+          "caption": "LIC New Jeevan Anand: Plan 715 (Current) vs Plan 915 (Previous UIN)",
+          "headers": [
+            "Feature",
+            "Plan 915 (Earlier UIN)",
+            "Plan 715 (Current 2024+ UIN)"
+          ],
+          "rows": [
+            [
+              "Minimum Basic Sum Assured",
+              "₹1,00,000",
+              "₹2,00,000"
+            ],
+            [
+              "Policy Term & PPT",
+              "15–35 Years (PPT = Policy Term)",
+              "15–35 Years (PPT = Policy Term)"
+            ],
+            [
+              "Special Surrender Value (SSV)",
+              "Acquired after 2 full years of premiums",
+              "Acquired after 1 full year (IRDAI 2024 norm)"
+            ],
+            [
+              "Post-Maturity Cover",
+              "100% Basic SA continues till death / age 100",
+              "100% Basic SA continues till death / age 100"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "100-Year Double Cover Timeline (Illustrative ₹10L Policy, Age 30, 21-Yr Term)",
+          "points": [
+            "<strong>Age 30 to 51 (Premium Phase):</strong> You pay annual premiums for 21 years; life cover starts at 125% of Basic SA (₹12.5L) + accrued bonuses.",
+            "<strong>Age 51 (Maturity Milestone):</strong> You receive ₹10L Basic SA + ~21 years of Simple Reversionary Bonus + Final Additional Bonus (tax-free u/s 10(10D)).",
+            "<strong>Age 51 to 100 (Free Whole-Life Cover):</strong> You pay ₹0 more, and your nominee still receives ₹10,00,000 on death (or at age 100)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare Jeevan Anand with limited-pay <a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Jeevan Labh (936)</a> or <a href=\"/{lang}/lic-jeevan-umang-calculator\" class=\"text-primary underline\">Jeevan Umang (945)</a> in our <a href=\"/{lang}/lic-plan-comparison\" class=\"text-primary underline\">LIC Plan Comparison Tool</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – New Jeevan Anand (Plan 715 / 915)",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI – Product Filing & Surrender Norms",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
 }

@@ -3,6 +3,7 @@
 import type { Dictionary } from "@/lib/types";
 import type { Locale } from "@/lib/i18n-config";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { AlertTriangle, BarChart2, BookOpen, CheckCircle, FileText, GitCompareArrows, HelpCircle, TrendingUp } from "lucide-react";
@@ -93,6 +94,7 @@ export default function LicLoanCalculatorPageClient({
               </Card>
             );
           })}
+          <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={params.lang} />
         </div>
     </CalculatorPageLayout>
   );
