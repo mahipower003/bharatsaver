@@ -359,4 +359,24 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/calculate-ppf-online.png'
   },
+  {
+    slug: 'nsc-calculator',
+    title: 'NSC Calculator (7.7%)',
+    description: 'Calculate 5-year National Savings Certificate maturity & Section 80C interest schedule.',
+    summary: 'Estimate NSC maturity at 7.7% p.a. compounded annually with year-wise Section 80C deemed reinvestment breakdown.',
+    icon: Landmark,
+    link_text: 'Calculate NSC',
+    lastModified: '2026-11-29',
+    image: '/images/calculate-ppf-online.png'
+  },
+  {
+    slug: 'kvp-calculator',
+    title: 'KVP Doubling Calculator (7.5%)',
+    description: 'Check Kisan Vikas Patra 115-month doubling date, maturity & 2.5-year exit date.',
+    summary: 'Calculate when your KVP lump-sum doubles in 115 months at 7.5% p.a. with year-by-year compounding.',
+    icon: TrendingUp,
+    link_text: 'Calculate KVP',
+    lastModified: '2026-11-29',
+    image: '/images/calculate-ppf-online.png'
+  },
 ];
