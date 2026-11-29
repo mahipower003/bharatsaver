@@ -396,5 +396,67 @@
     "disclaimer": "All premium estimates and bonus projections are indicative only, calculated based on official LIC tabular rates and historic bonus declarations. Actual premiums may vary based on medical underwriting. Please consult an authorized LIC agent or refer to official LIC brochures before purchasing."
   },
   "og_title": "LIC Premium Calculator 2026 — All Plans",
-  "og_description": "Free LIC premium calculator for all plans. Get yearly & monthly premium with GST, maturity amount & plan comparison. Instant results."
+  "og_description": "Free LIC premium calculator for all plans. Get yearly & monthly premium with GST, maturity amount & plan comparison. Instant results.",
+  "seo_sources": [
+    {
+      "label": "LIC of India – Official Plan Brochures",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Income Tax India – Section 80C & 10(10D)",
+      "url": "https://www.incometaxindia.gov.in/"
+    }
+  ],
+  "seo_sections": [
+    {
+      "id": "lic-amount-wise-premium-table",
+      "title": "₹5 Lakh, ₹10 Lakh, ₹25 Lakh & ₹50 Lakh LIC Policy Premium Comparison",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Choosing between a ₹5 lakh starter cover and a ₹25 lakh or ₹50 lakh policy changes both your annual outlay and your high-Sum-Assured rebate. Higher Sum Assured slabs (₹10L+ and ₹25L+) qualify for LIC's per-₹1,000 Sum Assured rebate, lowering your effective cost per rupee of cover."
+        },
+        {
+          "type": "table",
+          "caption": "Indicative Annual Premiums by Policy Size (Age 30, 21–25 Yr Term, Excl. GST)",
+          "headers": [
+            "Basic Sum Assured",
+            "Jeevan Labh (936, 16 PPT / 25 Term)",
+            "New Jeevan Anand (915, 21 Term)",
+            "New Tech-Term (954, 30 Term)"
+          ],
+          "rows": [
+            [
+              "₹5,00,000",
+              "~₹23,000 – ₹25,000/yr",
+              "~₹26,000 – ₹28,500/yr",
+              "Min SA ₹50L for Tech-Term"
+            ],
+            [
+              "₹10,00,000",
+              "~₹45,000 – ₹48,500/yr",
+              "~₹51,000 – ₹55,000/yr",
+              "Min SA ₹50L for Tech-Term"
+            ],
+            [
+              "₹25,00,000",
+              "~₹1,11,000 – ₹1,19,000/yr",
+              "~₹1,26,000 – ₹1,36,000/yr",
+              "Min SA ₹50L for Tech-Term"
+            ],
+            [
+              "₹50,00,000",
+              "~₹2,20,000 – ₹2,35,000/yr",
+              "~₹2,50,000 – ₹2,70,000/yr",
+              "~₹7,500 – ₹9,000/yr (Pure Term)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "हिंदी में प्रीमियम और मैच्योरिटी की गणना करने के लिए हमारा <a href=\"/hi/lic-premium-calculator\" class=\"text-primary underline font-semibold\">LIC प्रीमियम कैलकुलेटर (Hindi)</a> देखें। आप किसी भी प्लान की वास्तविक वार्षिक दर (IRR %) हमारे <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR कैलकुलेटर</a> या <a href=\"/{lang}/lic-plan-comparison\" class=\"text-primary underline\">LIC Plan Comparison Tool</a> से भी जाँच सकते हैं।"
+        }
+      ]
+    }
+  ]
 }

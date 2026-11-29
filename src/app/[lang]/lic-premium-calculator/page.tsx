@@ -100,8 +100,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   };
   
   return {
-    title: "LIC Premium Calculator 2026 — Calculate LIC Premium & Maturity Online | BharatSaver",
-    description: "Use BharatSaver's free LIC Premium Calculator to calculate premiums & maturity payouts for Jeevan Labh, Jeevan Anand, Jeevan Umang & Utsav. 0% GST (2026 rules), modal rebates & SIP comparison.",
+    title: "LIC Premium Calculator 2026 — ₹5L, ₹10L & ₹25L Policy Premiums | BharatSaver",
+    description: "Calculate LIC premiums & maturity for ₹5 Lakh, ₹10 Lakh, ₹25 Lakh & ₹50 Lakh policies across Jeevan Labh, Jeevan Anand, Jeevan Umang & Utsav. 0% GST (2026 rules) & Hindi/Tamil support.",
     alternates: buildAlternates(lang, pagePath),
     other: {
       'application/ld+json': JSON.stringify([articleSchema, howToSchema, softwareSchema]),

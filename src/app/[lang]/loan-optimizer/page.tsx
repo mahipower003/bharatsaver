@@ -70,8 +70,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   };
 
   return {
-    title: "Loan Optimization Calculator India 2025 — EMI, Prepayment & Refinance Savings",
-    description: "Use our Loan Optimization Calculator (India) to see EMI, prepayment & refinance savings instantly. Download amortization schedule & export CSV.",
+    title: "Home Loan Prepayment Calculator 2026 — EMI Reduction & Prepay vs SIP | BharatSaver",
+    description: "Calculate how home loan prepayment cuts your EMI or loan tenure, and compare prepaying your loan vs investing surplus in an equity SIP. Download amortization CSV.",
     alternates: {
       canonical: pageUrl,
       languages: i18nConfig.locales.reduce((acc, locale) => {

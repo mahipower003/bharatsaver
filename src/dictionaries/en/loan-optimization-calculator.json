@@ -1,7 +1,6 @@
-
 {
-  "h1": "Loan Optimization Calculator India 2025 — EMI, Prepayment & Refinance Savings",
-  "summary": "This guide + interactive calculator helps you answer: How can I minimize total interest, reduce my EMI or tenure, and make the best choice between prepaying, refinancing, or investing my surplus?",
+  "h1": "Home Loan Prepayment & EMI Reduction Calculator (Prepay vs SIP)",
+  "summary": "Calculate how extra home loan prepayments cut your interest outgo and tenure, and compare prepaying your loan vs investing surplus in an equity SIP.",
   "title": "Loan Optimization Calculator",
   "form_description": "Enter your loan details to calculate your EMI and see how prepayments can impact your loan.",
   "form": {
@@ -68,12 +67,32 @@
   },
   "comparison_table": {
     "title": "Prepay vs. Invest: Decision Matrix",
-    "headers": ["Factor", "Prepay Loan", "Invest Surplus"],
+    "headers": [
+      "Factor",
+      "Prepay Loan",
+      "Invest Surplus"
+    ],
     "rows": [
-      ["Return", "Guaranteed & Risk-Free (equal to loan rate)", "Market-linked & Variable"],
-      ["Psychological Benefit", "High (peace of mind, debt-free sooner)", "Lower (market volatility can cause stress)"],
-      ["Liquidity", "Low (money is locked in the asset)", "High (investments can be liquidated)"],
-      ["Tax Benefit", "None on prepayment itself (but you retain 80C interest deduction longer if you don't prepay)", "Depends on instrument (LTCG on equity, etc.)"]
+      [
+        "Return",
+        "Guaranteed & Risk-Free (equal to loan rate)",
+        "Market-linked & Variable"
+      ],
+      [
+        "Psychological Benefit",
+        "High (peace of mind, debt-free sooner)",
+        "Lower (market volatility can cause stress)"
+      ],
+      [
+        "Liquidity",
+        "Low (money is locked in the asset)",
+        "High (investments can be liquidated)"
+      ],
+      [
+        "Tax Benefit",
+        "None on prepayment itself (but you retain 80C interest deduction longer if you don't prepay)",
+        "Depends on instrument (LTCG on equity, etc.)"
+      ]
     ]
   },
   "refinance": {
@@ -108,9 +127,21 @@
   "related_tools": {
     "h2": "Also Read: Related Tools & Guides",
     "links": [
-      { "href": "/tax-regime-calculator", "title": "Old vs New Tax Regime Calculator", "description": "See if your loan deductions make the Old Regime better for you." },
-      { "href": "/retirement-corpus-calculator", "title": "Retirement Corpus Calculator", "description": "Plan how becoming debt-free faster impacts your retirement goals." },
-      { "href": "/ppf-calculator", "title": "PPF Calculator", "description": "Compare risk-free PPF returns against your loan's interest rate." }
+      {
+        "href": "/tax-regime-calculator",
+        "title": "Old vs New Tax Regime Calculator",
+        "description": "See if your loan deductions make the Old Regime better for you."
+      },
+      {
+        "href": "/retirement-corpus-calculator",
+        "title": "Retirement Corpus Calculator",
+        "description": "Plan how becoming debt-free faster impacts your retirement goals."
+      },
+      {
+        "href": "/ppf-calculator",
+        "title": "PPF Calculator",
+        "description": "Compare risk-free PPF returns against your loan's interest rate."
+      }
     ]
   },
   "conclusion": {
@@ -118,5 +149,3 @@
     "body": "Becoming debt-free is a key milestone on the path to financial independence. By using this optimizer to strategically prepay or refinance your loans, you can save lakhs in interest and significantly shorten your journey to financial freedom. Play with the numbers and find the strategy that works best for you."
   }
 }
-
-    

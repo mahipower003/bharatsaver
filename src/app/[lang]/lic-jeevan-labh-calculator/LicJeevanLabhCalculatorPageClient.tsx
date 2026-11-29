@@ -145,6 +145,9 @@ export default function LicJeevanLabhCalculatorPageClient({
               <Link href={`/${params.lang}/lic-maturity-calculator`} className="font-semibold text-primary hover:underline">
                 LIC Maturity Calculator →
               </Link>
+              <Link href={`/${params.lang}/lic-loan-calculator`} className="font-semibold text-primary hover:underline">
+                Check 90% Policy Loan Eligibility →
+              </Link>
             </div>
           </div>
           <LicJeevanLabhCalculator dictionary={pageDict.tool} />

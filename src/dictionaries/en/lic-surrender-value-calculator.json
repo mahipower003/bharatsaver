@@ -333,6 +333,11 @@
       "title": "Year 1–5 Surrender Value & IRDAI 2024 1-Year Special Surrender Value (SSV) Rules",
       "blocks": [
         {
+          "type": "alert",
+          "title": "Need Cash? Check 90% LIC Policy Loan Eligibility Before Surrendering",
+          "text": "Before cancelling your policy at a heavy early-exit loss, <a href=\"/{lang}/lic-loan-calculator\" class=\"text-primary underline font-semibold\">check 90% LIC policy loan eligibility instead of surrendering</a> — you can borrow up to 90% of Surrender Value (85% if Paid-Up) at roughly 9%–9.5% p.a. while keeping your life cover intact."
+        },
+        {
           "type": "paragraph",
           "text": "Under IRDAI's revised 2024 surrender norms, policies issued under newer UINs acquire a <strong>Special Surrender Value (SSV) after completing just 1 full year of premium payment</strong>, whereas Guaranteed Surrender Value (GSV) still typically requires 2 full years of premiums. When you surrender, LIC pays whichever is higher between GSV and SSV."
         },

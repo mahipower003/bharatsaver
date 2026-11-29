@@ -191,6 +191,32 @@ export function UpsPensionCalculator({ dictionary }: CalculatorProps) {
             <CardDescription>{dictionary.interactive_tool.description}</CardDescription>
         </CardHeader>
         <CardContent>
+          <div className="mb-4 flex flex-wrap items-center gap-2 rounded-lg border bg-muted/30 p-3">
+            <span className="text-xs font-semibold uppercase tracking-wide text-muted-foreground mr-1">
+              7th CPC Pay Level Presets (Basic Pay):
+            </span>
+            {[
+              { label: 'Level 1 (₹18,000)', pay: 18000 },
+              { label: 'Level 6 (₹35,400)', pay: 35400 },
+              { label: 'Level 10 (₹56,100)', pay: 56100 },
+              { label: 'Level 13 (₹1,23,100)', pay: 123100 },
+              { label: 'Level 15 (₹1,82,200)', pay: 182200 },
+              { label: 'Level 18 (₹2,50,000)', pay: 250000 },
+            ].map((lvl) => (
+              <Button
+                key={lvl.label}
+                type="button"
+                size="sm"
+                variant={Number(form.watch('basicPay')) === lvl.pay ? 'default' : 'outline'}
+                onClick={() => {
+                  form.setValue('basicPay', lvl.pay);
+                  handleSubmit(form.getValues());
+                }}
+              >
+                {lvl.label}
+              </Button>
+            ))}
+          </div>
           <Form {...form}>
             <form onSubmit={form.handleSubmit(handleSubmit)} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

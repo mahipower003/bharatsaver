@@ -8,6 +8,7 @@ import { FileText, TrendingUp, Star, AlertTriangle, CheckCircle, HelpCircle, Git
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
 
 export async function generateStaticParams() {
@@ -221,6 +222,7 @@ export default async function UpsPensionCalculatorPage({ params }: { params: Pro
               <AlertTitle>{dict.disclaimer.title} (Last reviewed: August 2024)</AlertTitle>
               <AlertDescription dangerouslySetInnerHTML={{ __html: dict.disclaimer.body.replace(/{lang}/g, lang) }} />
             </Alert>
+            <ArticleSectionsRenderer sections={(dict as any).seo_sections} sources={(dict as any).seo_sources} lang={lang} />
         </div>
     </CalculatorPageLayout>
   );

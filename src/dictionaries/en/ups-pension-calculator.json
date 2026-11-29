@@ -1,4 +1,3 @@
-
 {
   "meta_title": "UPS Pension Calculator 2025 (India) — Estimate Monthly Pension & Lump Sum",
   "meta_description": "Free Unified Pension Scheme (UPS) calculator for 2025. Estimate your monthly pension, family pension, and commuted lump sum with our easy-to-use tool.",
@@ -94,10 +93,22 @@
     "body": "The calculations are based on the standard formula for the Unified Pension Scheme. It assumes the pension factor is 0.5 and the divisor is 33. This tool is for estimation purposes only. Your actual pension may vary based on your organization's specific rules and regulations."
   },
   "faqs": [
-    { "q": "What is the Unified Pension Scheme (UPS)?", "a": "UPS is a defined-benefit pension plan applicable to employees of certain Public Sector Undertakings (PSUs) in India. It guarantees a pension based on salary and service length." },
-    { "q": "Is this calculator applicable for all PSU employees?", "a": "This calculator uses the common UPS formula. However, specific pension rules can vary between different PSUs. Always cross-verify with your employer's HR department." },
-    { "q": "What is 'Pensionable Salary'?", "a": "It is the salary amount used to calculate your pension, typically comprising your last drawn Basic Pay plus the applicable Dearness Allowance (DA) percentage." },
-    { "q": "Can I get a lump-sum amount from my pension?", "a": "Yes, most schemes allow for 'commutation,' where you can take a portion of your pension as a lump sum. This will reduce your monthly pension for a specified period (e.g., 15 years)." }
+    {
+      "q": "What is the Unified Pension Scheme (UPS)?",
+      "a": "UPS is a defined-benefit pension plan applicable to employees of certain Public Sector Undertakings (PSUs) in India. It guarantees a pension based on salary and service length."
+    },
+    {
+      "q": "Is this calculator applicable for all PSU employees?",
+      "a": "This calculator uses the common UPS formula. However, specific pension rules can vary between different PSUs. Always cross-verify with your employer's HR department."
+    },
+    {
+      "q": "What is 'Pensionable Salary'?",
+      "a": "It is the salary amount used to calculate your pension, typically comprising your last drawn Basic Pay plus the applicable Dearness Allowance (DA) percentage."
+    },
+    {
+      "q": "Can I get a lump-sum amount from my pension?",
+      "a": "Yes, most schemes allow for 'commutation,' where you can take a portion of your pension as a lump sum. This will reduce your monthly pension for a specified period (e.g., 15 years)."
+    }
   ],
   "faq_title": "Frequently Asked Questions",
   "conclusion": {
@@ -108,15 +119,103 @@
     "title": "Explore Related Retirement & Financial Planning Tools",
     "description": "Complement your UPS pension planning with these essential calculators:",
     "tools": [
-      { "name": "Retirement Corpus Calculator", "description": "Calculate total retirement corpus needed considering your UPS pension income", "link": "/{lang}/retirement-corpus-calculator" },
-      { "name": "NPS Calculator", "description": "Plan additional retirement savings through National Pension Scheme", "link": "/{lang}/nps-calculator" },
-      { "name": "Tax Regime Calculator", "description": "Optimize your tax liability on pension and other retirement income", "link": "/{lang}/tax-regime-calculator" },
-      { "name": "PPF Calculator", "description": "Build additional retirement corpus with tax-free PPF investments", "link": "/{lang}/ppf-calculator" },
-      { "name": "Loan Optimizer", "description": "Manage and settle loans before retirement to maximize pension income", "link": "/{lang}/loan-optimizer" }
+      {
+        "name": "Retirement Corpus Calculator",
+        "description": "Calculate total retirement corpus needed considering your UPS pension income",
+        "link": "/{lang}/retirement-corpus-calculator"
+      },
+      {
+        "name": "NPS Calculator",
+        "description": "Plan additional retirement savings through National Pension Scheme",
+        "link": "/{lang}/nps-calculator"
+      },
+      {
+        "name": "Tax Regime Calculator",
+        "description": "Optimize your tax liability on pension and other retirement income",
+        "link": "/{lang}/tax-regime-calculator"
+      },
+      {
+        "name": "PPF Calculator",
+        "description": "Build additional retirement corpus with tax-free PPF investments",
+        "link": "/{lang}/ppf-calculator"
+      },
+      {
+        "name": "Loan Optimizer",
+        "description": "Manage and settle loans before retirement to maximize pension income",
+        "link": "/{lang}/loan-optimizer"
+      }
     ]
   },
   "disclaimer": {
     "title": "Disclaimer",
     "body": "This is an informational tool and not financial advice. Pension amounts are estimates and may vary. Please consult your employer or a financial advisor for official calculations and advice."
-  }
+  },
+  "seo_sources": [
+    {
+      "label": "Ministry of Finance / PIB – Unified Pension Scheme (UPS) Notification",
+      "url": "https://pib.gov.in/"
+    },
+    {
+      "label": "PFRDA – NPS & UPS Framework",
+      "url": "https://www.pfrda.org.in/"
+    }
+  ],
+  "seo_sections": [
+    {
+      "id": "ups-vs-nps-vs-ops",
+      "title": "UPS vs NPS vs OPS: Key Differences for Central Government Employees",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Unified Pension Scheme (UPS) blends the assured 50% pension promise of the Old Pension Scheme (OPS) with the contributory funding discipline of the National Pension System (NPS). Use the 7th CPC Pay Level presets above to test your exact Basic Pay + DA."
+        },
+        {
+          "type": "table",
+          "caption": "UPS vs NPS vs OPS Comparison",
+          "headers": [
+            "Parameter",
+            "Unified Pension Scheme (UPS)",
+            "National Pension System (NPS)",
+            "Old Pension Scheme (OPS)"
+          ],
+          "rows": [
+            [
+              "Employee Contribution",
+              "10% of (Basic + DA)",
+              "10% of (Basic + DA)",
+              "0% (Non-contributory)"
+            ],
+            [
+              "Govt Contribution",
+              "18.5% of (Basic + DA)",
+              "14% of (Basic + DA)",
+              "Funded from Govt budget"
+            ],
+            [
+              "Assured Monthly Pension",
+              "50% of avg last 12 months Basic (for 25+ yrs service)",
+              "Market-linked (40% mandatory annuity)",
+              "50% of last drawn Basic + DA"
+            ],
+            [
+              "Minimum Guaranteed Pension",
+              "₹10,000/month (after min 10 yrs service)",
+              "None (market-dependent)",
+              "Fixed minimum slab"
+            ],
+            [
+              "Family Pension",
+              "60% of employee's pension + DR",
+              "Depends on annuity option chosen",
+              "30%–50% of last pay + DR"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare your UPS pension against market-linked retirement scenarios in our <a href=\"/{lang}/nps-calculator\" class=\"text-primary underline\">NPS Calculator</a>, <a href=\"/{lang}/epf-calculator\" class=\"text-primary underline\">EPF + EPS Calculator</a>, and <a href=\"/{lang}/ppf-vs-nps-calculator\" class=\"text-primary underline\">PPF vs NPS Calculator</a>."
+        }
+      ]
+    }
+  ]
 }

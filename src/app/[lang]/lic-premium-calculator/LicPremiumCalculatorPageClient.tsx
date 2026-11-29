@@ -3,6 +3,7 @@
 
 import { LicPremiumCalculator } from "@/components/calculators/LicPremiumCalculator";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import type { Dictionary } from "@/lib/types";
 import type { Locale } from "@/lib/i18n-config";
 import { BarChart2, CheckCircle, Lightbulb, TrendingUp, HelpCircle, FileText, Download, Users, Star, Smile, Search, SlidersHorizontal, Calculator, Clock, GitCompareArrows, StepForward, FileDown, BookUser, Link as LinkIcon } from "lucide-react";
@@ -164,6 +165,7 @@ export default function LicPremiumCalculatorPageClient({
       pageUrl={pageUrl}
     >
       <ArticleContent />
+      <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={params.lang} />
     </CalculatorPageLayout>
   );
 }
