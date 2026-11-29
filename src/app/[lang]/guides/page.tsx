@@ -209,6 +209,14 @@ export default async function GuidesPage({ params }: { params: Promise<{ lang: L
           alt: 'Mutual fund SWP monthly withdrawal guide',
           badge: "Retirement SWP"
         },
+        {
+          title: "Postal Life Insurance (PLI & RPLI) Guide: Santosh, Suraksha & Gram Suraksha",
+          subtitle: "Compare PLI (up to ₹50L) and RPLI (up to ₹10L) bonus rates (₹45–₹76/₹1,000 SA), eligibility, and maturity payouts.",
+          link: `/${lang}/pli-calculator`,
+          image: '/images/Bharat-saver-home-page-top.png',
+          alt: 'Postal Life Insurance PLI and RPLI calculator guide',
+          badge: "PLI & RPLI"
+        },
       ]
     }
   ];

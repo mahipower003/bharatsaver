@@ -76,6 +76,8 @@ export const CATEGORIES: CategoryInfo[] = [
       'ssy-calculator',
       'nsc-calculator',
       'kvp-calculator',
+      'pli-calculator',
+      'rpli-calculator',
       'fd-vs-ppf-calculator',
       'tax-regime-calculator',
     ],

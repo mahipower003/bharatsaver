@@ -499,4 +499,24 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/mutual-fund-screener.png'
   },
+  {
+    slug: 'pli-calculator',
+    title: 'PLI Calculator (Santosh, Suraksha & Sumangal)',
+    description: 'Calculate Postal Life Insurance (PLI) premium, bonus (₹52–₹76/1k) & maturity up to ₹50L.',
+    summary: 'Estimate monthly premiums, vested annual bonuses, and maturity payouts for India Post PLI Santosh, Suraksha, and Sumangal.',
+    icon: ShieldCheck,
+    link_text: 'Calculate PLI',
+    lastModified: '2026-11-29',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'rpli-calculator',
+    title: 'RPLI Calculator (Gram Suraksha & Santosh)',
+    description: 'Calculate Rural Postal Life Insurance (RPLI) bonus & maturity up to ₹10L.',
+    summary: 'Estimate premiums and maturity benefits for India Post RPLI Gram Suraksha, Gram Santosh, and Gram Sumangal.',
+    icon: ShieldCheck,
+    link_text: 'Calculate RPLI',
+    lastModified: '2026-11-29',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
 ];
