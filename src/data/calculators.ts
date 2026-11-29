@@ -299,4 +299,24 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-29',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-jeevan-tarun-calculator',
+    title: 'LIC Jeevan Tarun Calculator',
+    description: 'Estimate Plan 734 / 834 child education payouts (ages 20–24) & age-25 maturity.',
+    summary: 'Compare all 4 LIC Jeevan Tarun survival benefit options, GST-adjusted premiums, and maturity payouts at age 25.',
+    icon: Baby,
+    link_text: 'Calculate Now',
+    lastModified: '2026-11-29',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-amritbaal-calculator',
+    title: 'LIC Amritbaal Calculator',
+    description: 'Calculate Plan 774 / 874 guaranteed child maturity with ₹80/₹1,000 annual additions.',
+    summary: 'Estimate Single Pay or 5/6/7-year Limited Pay premiums and guaranteed maturity for LIC Amritbaal.',
+    icon: Gift,
+    link_text: 'Calculate Now',
+    lastModified: '2026-11-29',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];
