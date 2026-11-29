@@ -279,4 +279,24 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-11-25',
     image: '/images/lic-jeevan-labh-calculator.png'
   },
+  {
+    slug: 'lic-bonus-calculator',
+    title: 'LIC Bonus Calculator',
+    description: 'Calculate annual vested bonus (SRB) and Final Additional Bonus (FAB) for any LIC plan.',
+    summary: 'Estimate your LIC policy annual bonus, vested bonus so far, and projected Final Additional Bonus (FAB) at maturity.',
+    icon: BadgePercent,
+    link_text: 'Calculate Bonus',
+    lastModified: '2026-11-29',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-jeevan-lakshya-calculator',
+    title: 'LIC Jeevan Lakshya Calculator',
+    description: 'Estimate Plan 733 / 933 (Kanyadan) premiums, maturity bonus & 10% family income benefit.',
+    summary: 'Calculate LIC Jeevan Lakshya (Plan 733/933) premiums with 3 premium-free years, maturity returns, and the 10% annual death income benefit.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Now',
+    lastModified: '2026-11-29',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];
