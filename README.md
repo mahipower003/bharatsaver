@@ -11,11 +11,15 @@ npm run dev
 
 ## Verification & Quality Gates
 
+Run the same checks used by GitHub Actions before pushing:
+
 ```bash
+npm ci
 npm run typecheck
-npm run lint
-npx next build
+npm run build
 ```
+
+The production build performs Next.js validation with TypeScript build errors no longer ignored. ESLint is not currently installed in the lockfile, so the CI job is deliberately labelled Typecheck & Production Build rather than claiming to run lint.
 
 ## Architecture Highlights
 - **Routes:** `src/app/[lang]/` (SSG across 5 locales via `generateStaticParams`)
