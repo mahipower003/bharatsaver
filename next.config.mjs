@@ -22,19 +22,51 @@ const nextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'storage.googleapis.com',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
-  async rewrites() {
+  async redirects() {
     return [
       {
-        source: '/sitemap.xml',
-        destination: '/sitemap',
+        source: '/:lang/lic-new-jeevan-anand-calculator',
+        destination: '/:lang/lic-jeevan-anand-calculator',
+        permanent: true,
       },
+    ];
+  },
+  async headers() {
+    return [
       {
-        source: '/hero-image.png',
-        destination: '/hero-image.png',
+        source: '/:path*',
+        headers: [
+          {
+            key: 'X-Content-Type-Options',
+            value: 'nosniff',
+          },
+          {
+            key: 'X-Frame-Options',
+            value: 'SAMEORIGIN',
+          },
+          {
+            key: 'Referrer-Policy',
+            value: 'strict-origin-when-cross-origin',
+          },
+          {
+            key: 'Permissions-Policy',
+            value: 'camera=(), microphone=(), geolocation=()',
+          },
+          {
+            key: 'Strict-Transport-Security',
+            value: 'max-age=63072000; includeSubDomains; preload',
+          },
+        ],
       },
-    ]
+    ];
   },
 };
 
