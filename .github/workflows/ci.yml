@@ -8,7 +8,7 @@ on:
 
 jobs:
   verify:
-    name: Typecheck, Lint & Build
+    name: Typecheck & Production Build
     runs-on: ubuntu-latest
 
     steps:
@@ -28,4 +28,4 @@ jobs:
         run: npm run typecheck
 
       - name: Next.js production build
-        run: npx next build
+        run: npm run build
