@@ -2,23 +2,9 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
-import { Inter, Noto_Sans } from 'next/font/google';
 import { i18nConfig } from '@/lib/i18n-config';
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from 'next/script';
-
-const inter = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-inter',
-});
-
-const noto_sans = Noto_Sans({
-  subsets: ['latin'],
-  weight: ['400', '700'],
-  display: 'swap',
-  variable: '--font-noto-sans',
-});
 
 const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
 
@@ -79,8 +65,14 @@ export default async function RootLayout({
   };
 
   return (
-    <html lang={lang ?? i18nConfig.defaultLocale} suppressHydrationWarning className={`${inter.variable} ${noto_sans.variable}`}>
+    <html lang={lang ?? i18nConfig.defaultLocale} suppressHydrationWarning>
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;700&display=swap"
+        />
         {process.env.NODE_ENV === 'production' && (
           <>
             <Script id="google-tag-manager" strategy="afterInteractive">
