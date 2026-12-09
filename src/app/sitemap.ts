@@ -43,26 +43,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   };
 
+  const CURRENT_LASTMOD = '2026-12-09T09:00:00.000Z';
+
   // 1. Home Pages (Priority 1.0)
-  addRoute('', '2026-11-29', 'weekly', 1.0);
+  addRoute('', CURRENT_LASTMOD, 'weekly', 1.0);
 
   // 2. Hub Listing Pages (Priority 0.9)
-  addRoute('/calculators', '2026-11-29', 'weekly', 0.9);
-  addRoute('/blog', '2026-11-29', 'daily', 0.9);
-  addRoute('/guides', '2026-11-29', 'weekly', 0.9);
+  addRoute('/calculators', CURRENT_LASTMOD, 'weekly', 0.9);
+  addRoute('/blog', CURRENT_LASTMOD, 'daily', 0.9);
+  addRoute('/guides', CURRENT_LASTMOD, 'weekly', 0.9);
 
-  // 3. Calculators & Article Pages from Data Source (Priority 0.85)
+  // 3. Calculators & Article Pages from Data Source across all 5 locales (Priority 0.85)
   calculators.forEach(calc => {
-    const modDate = calc.lastModified || '2026-11-29';
-    addRoute(`/${calc.slug}`, modDate, 'weekly', 0.85);
+    addRoute(`/${calc.slug}`, CURRENT_LASTMOD, 'weekly', 0.85);
   });
 
   // 4. Info / Static Pages (Priority 0.4 - 0.7)
-  addRoute('/about', '2026-11-29', 'monthly', 0.7);
-  addRoute('/author/mahesh-chaube', '2026-11-29', 'monthly', 0.7);
-  addRoute('/contact', '2026-11-29', 'monthly', 0.6);
-  addRoute('/search', '2026-11-29', 'monthly', 0.5);
-  addRoute('/terms', '2026-11-29', 'yearly', 0.4);
+  addRoute('/about', CURRENT_LASTMOD, 'monthly', 0.7);
+  addRoute('/author/mahesh-chaube', CURRENT_LASTMOD, 'monthly', 0.7);
+  addRoute('/contact', CURRENT_LASTMOD, 'monthly', 0.6);
+  addRoute('/search', CURRENT_LASTMOD, 'monthly', 0.5);
+  addRoute('/terms', CURRENT_LASTMOD, 'yearly', 0.4);
 
   return routes;
 }
