@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/pli-calculator`;
-  const dict = (await import("@/dictionaries/en/pli-calculator.json")).default;
+  const dict = (await import(`@/dictionaries/${lang}/pli-calculator.json`).catch(() => import("@/dictionaries/en/pli-calculator.json"))).default;
   const ogImageUrl = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
 
   const softwareSchema = {
@@ -48,7 +48,7 @@ export async function generateMetadata({
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: dict.faqs.map((faq) => ({
+    mainEntity: dict.faqs.map((faq: { question: string; answer: string }) => ({
       "@type": "Question",
       name: faq.question,
       acceptedAnswer: { "@type": "Answer", text: faq.answer },
@@ -72,7 +72,7 @@ export default async function PliCalculatorPage({
 }) {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  const dict = (await import("@/dictionaries/en/pli-calculator.json")).default;
+  const dict = (await import(`@/dictionaries/${lang}/pli-calculator.json`).catch(() => import("@/dictionaries/en/pli-calculator.json"))).default;
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/pli-calculator`;
 
