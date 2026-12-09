@@ -519,4 +519,104 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-09',
     image: '/images/Bharat-saver-home-page-top.png'
   },
+  {
+    slug: 'lic-bima-jyoti-calculator',
+    title: 'LIC Bima Jyoti Calculator (Plan 860 / 760)',
+    description: 'Calculate guaranteed maturity, ₹50/₹1,000 Guaranteed Additions & limited-pay premium.',
+    summary: 'Estimate limited-pay premiums, ₹50 per ₹1,000 annual Guaranteed Additions, and maturity under LIC Bima Jyoti (UIN: 512N339V02).',
+    icon: ShieldCheck,
+    link_text: 'Calculate Bima Jyoti',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'lic-jeevan-azad-calculator',
+    title: 'LIC Jeevan Azad Calculator (Plan 868 / 768)',
+    description: 'Calculate short-PPT premiums (Term − 8 yrs) and guaranteed maturity up to ₹5L.',
+    summary: 'Estimate limited-pay premiums, guaranteed lump sum maturity (₹2L–₹5L), and death cover for LIC Jeevan Azad (UIN: 512N348V01).',
+    icon: ShieldCheck,
+    link_text: 'Calculate Jeevan Azad',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'lic-new-jeevan-shanti-calculator',
+    title: 'LIC New Jeevan Shanti Calculator (Plan 758 / 858)',
+    description: 'Estimate lifelong Single & Joint Life deferred pension after 1–5 year deferment.',
+    summary: 'Calculate monthly, quarterly, half-yearly, or yearly guaranteed annuity under LIC New Jeevan Shanti Plan 758.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Jeevan Shanti',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'lic-jeevan-saral-calculator',
+    title: 'LIC Jeevan Saral Calculator (Plan 165)',
+    description: 'Check Death SA (250× monthly premium), MSA, Loyalty Additions & GSV for existing Plan 165 bonds.',
+    summary: 'Existing policyholder calculator for LIC Jeevan Saral Plan 165 (withdrawn Dec 31, 2014): check maturity, loyalty additions, and surrender floor.',
+    icon: ShieldCheck,
+    link_text: 'Check Jeevan Saral',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'lic-revival-late-fee-calculator',
+    title: 'LIC Revival Late Fee Calculator',
+    description: 'Estimate overdue arrears, 9.5% half-yearly revival interest, GST & DGH requirements.',
+    summary: 'Calculate LIC lapsed policy revival late fee, missed installment arrears, Special Revival Campaign concession, and Form 680 rules.',
+    icon: Calculator,
+    link_text: 'Calculate Revival Fee',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'post-office-rd-calculator',
+    title: 'Post Office RD Calculator (6.7% p.a.)',
+    description: 'Calculate 5-year & 10-year India Post Recurring Deposit maturity with quarterly compounding.',
+    summary: 'Estimate Post Office RD maturity, quarterly compounded interest at 6.7% p.a., default fee rules, and 3-year premature closure value.',
+    icon: Landmark,
+    link_text: 'Calculate Post Office RD',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'post-office-td-calculator',
+    title: 'Post Office TD Calculator (6.9%–7.5%)',
+    description: 'Calculate annual interest payouts across 1, 2, 3, and 5-year India Post Time Deposits.',
+    summary: 'Estimate annual interest credits and Section 80C tax eligibility for 1-yr (6.9%), 2-yr (7.0%), 3-yr (7.1%), and 5-yr (7.5%) Post Office TD.',
+    icon: Landmark,
+    link_text: 'Calculate Post Office TD',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'gratuity-calculator',
+    title: 'Gratuity Calculator India (15/26 & ₹20L Tax)',
+    description: 'Calculate employee gratuity under 15/26, 15/30 & Fixed-Term Employee pro-rata rules.',
+    summary: 'Compute exact gratuity payout with 6-month rounding rule, FTE 1-year eligibility, and ₹20 lakh Section 10(10) tax exemption.',
+    icon: Calculator,
+    link_text: 'Calculate Gratuity',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'hra-exemption-calculator',
+    title: 'HRA Exemption Calculator (Sec 10(13A))',
+    description: 'Calculate tax-exempt HRA for Metro (50%) & Non-Metro (40%) cities under Old vs New Regimes.',
+    summary: 'Compute all three Rule 2A limbs, exempt vs taxable HRA, landlord ₹1L PAN rule, and Old vs New Tax Regime comparison.',
+    icon: Calculator,
+    link_text: 'Calculate HRA Exemption',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
+  {
+    slug: 'lic-bima-ratna-calculator',
+    title: 'LIC Bima Ratna Calculator (Plan 864 / 764)',
+    description: 'Calculate step-up Guaranteed Additions (₹50/₹55/₹60), dual 25% survival payouts & maturity.',
+    summary: 'Estimate Guaranteed Additions, money-back survival payouts, and 50% + GA maturity value for LIC Bima Ratna (UIN: 512N345V02).',
+    icon: ShieldCheck,
+    link_text: 'Calculate Bima Ratna',
+    lastModified: '2026-12-09',
+    image: '/images/Bharat-saver-home-page-top.png'
+  },
 ];

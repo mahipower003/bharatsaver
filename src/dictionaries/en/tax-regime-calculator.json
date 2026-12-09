@@ -54,7 +54,7 @@
   },
   "checklist": {
     "title": "Which Regime Should You Choose?",
-    "body": "<ul><li><strong>Choose the Old Regime if:</strong> You have significant deductions like HRA, home loan interest, and utilize the full 80C limit. Typically, if your total deductions are above ₹2.5 - ₹3.75 lakh, the old regime is often better.</li><li><strong>Choose the New Regime if:</strong> You have few or no deductions, prefer simplicity, and want lower tax rates at most income levels without the hassle of tracking investments for tax purposes.</li></ul>"
+    "body": "<ul><li><strong>Choose the Old Regime if:</strong> You have significant deductions like <a href='/{lang}/hra-exemption-calculator' class='text-primary hover:underline'>HRA exemption</a>, home loan interest, and utilize the full 80C limit. Typically, if your total deductions are above ₹2.5 - ₹3.75 lakh, the old regime is often better.</li><li><strong>Choose the New Regime if:</strong> You have few or no deductions, prefer simplicity, and want lower tax rates at most income levels without the hassle of tracking investments for tax purposes (remember that statutory retirement exemptions like <a href='/{lang}/gratuity-calculator' class='text-primary hover:underline'>Gratuity under Sec 10(10)</a> apply under both regimes).</li></ul>"
   },
   "how_we_calculate": {
     "title": "How We Calculate Your Tax",

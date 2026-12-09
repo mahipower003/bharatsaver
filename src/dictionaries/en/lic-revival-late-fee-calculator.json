@@ -1,0 +1,159 @@
+{
+  "meta_title": "LIC Revival Late Fee Calculator 2026 – Interest & Arrears",
+  "meta_description": "Calculate LIC policy revival late fee at ~9.5% half-yearly compounding, missed arrear premiums, GST, campaign concession & Form 680 DGH rules.",
+  "og_title": "LIC Revival Late Fee & Interest Calculator | BharatSaver",
+  "og_description": "Estimate arrear premiums, late fee interest (~9.5% p.a. compounded half-yearly), GST, and special revival campaign discounts on lapsed LIC policies.",
+  "h1": "LIC Revival Late Fee Calculator — Interest, Arrears & Campaign Rules",
+  "hero_subtitle": "Estimate overdue arrear premiums, half-yearly compounded revival interest (~9.5% p.a.), GST, and Form 680 (DGH) requirements for lapsed LIC policies.",
+  "faqs": [
+    {
+      "question": "How long after a policy lapses can I revive an LIC policy?",
+      "answer": "For most traditional non-linked LIC policies, you can revive a lapsed policy within 5 consecutive years from the date of the First Unpaid Premium (FUP), provided the policy has not reached its maturity date."
+    },
+    {
+      "question": "Is there any late fee during the LIC grace period?",
+      "answer": "No. LIC offers a grace period of 15 days for monthly mode policies and 30 days for quarterly, half-yearly, and yearly policies from the due date. Paying within the grace period attracts zero late fee."
+    },
+    {
+      "question": "What interest rate does LIC charge on lapsed policy revival?",
+      "answer": "LIC generally charges revival interest around 9.5% per annum compounded half-yearly (subject to periodic LIC circulars and the specific policy's terms), plus applicable GST on the late fee and overdue premiums."
+    },
+    {
+      "question": "When is Form 680 (Declaration of Good Health) or a medical test required?",
+      "answer": "If a policy has been lapsed for more than 6 months, LIC requires Form 680 (Declaration of Good Health / DGH). Depending on the policyholder's age, Sum Assured, and duration of lapse (especially over 1–3 years), LIC may also call for medical reports at your cost."
+    },
+    {
+      "question": "What discount does an LIC Special Revival Campaign offer?",
+      "answer": "During periodic Special Revival Campaigns, LIC typically grants concessions on late-fee interest—historically around 30% (capped around ₹3,000 to ₹5,000 depending on total receivable premium slab) and up to 100% for micro-insurance plans. Campaigns do not waive medical or DGH requirements."
+    },
+    {
+      "question": "Are ULIPs covered under LIC Special Revival Campaigns?",
+      "answer": "Typically no. LIC Special Revival Campaigns normally apply to specific eligible traditional plans and exclude ULIPs or high-risk special schemes, subject to the exact circular issued for that campaign window."
+    },
+    {
+      "question": "What is Loan-cum-Revival in LIC?",
+      "answer": "If your lapsed policy has already acquired sufficient surrender value (typically 2–3+ years of premiums paid depending on plan), you can use the policy's loan eligibility to fund the revival arrears instead of paying cash upfront—provided the loan covers the revival quote."
+    },
+    {
+      "question": "Where can I check my exact day-wise LIC revival quotation?",
+      "answer": "Log in to the official LIC Customer Portal (ebiz.licindia.in) or visit your servicing home branch with your policy number. Because interest accrues daily on half-yearly compounding slabs, only LIC's system generates the exact final rupee payable on your payment date."
+    }
+  ],
+  "sections": [
+    {
+      "id": "revival-overview",
+      "title": "How LIC Revival Late Fee Works and What This Calculator Estimates",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When an LIC premium goes unpaid beyond the <strong>15-day (monthly)</strong> or <strong>30-day (quarterly, half-yearly, yearly) grace period</strong>, the policy moves into a lapsed state—suspending full life risk cover until revived. Fortunately, traditional LIC plans let you restore full policy benefits within <strong>5 years from the First Unpaid Premium (FUP)</strong> date before maturity."
+        },
+        {
+          "type": "paragraph",
+          "text": "To revive the policy, you pay all overdue arrear premiums together with revival interest. The BharatSaver LIC Revival Late Fee Calculator above uses LIC's standard <strong>half-yearly compounding formula (~9.5% p.a. default, editable)</strong> across each missed installment, applies optional Special Revival Campaign concession presets, adds 18% GST on late fee interest, and flags whether <strong>Form 680 (Declaration of Good Health)</strong> applies."
+        },
+        {
+          "type": "alert",
+          "variant": "info",
+          "title": "Important Calculator Scope & Circular Notice",
+          "text": "Exact LIC revival interest rates and late-fee concessions vary slightly by plan generation, ULIP vs traditional rules, and active LIC circulars (including day-count conventions and GST treatment on base premiums). Always verify the final rupee quote on the official LIC Customer Portal or home branch before remitting payment."
+        }
+      ]
+    },
+    {
+      "id": "revival-rules-table",
+      "title": "LIC Grace Period, Revival Window, and Underwriting Rules",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "LIC Lapsed Policy Revival Framework",
+          "headers": ["Condition / Stage", "Standard LIC Rule"],
+          "rows": [
+            ["Grace Period (Monthly Mode)", "15 days from due date — ₹0 late fee"],
+            ["Grace Period (Qtr / Half-Yr / Yearly)", "30 days from due date — ₹0 late fee"],
+            ["Revival Window (Traditional Plans)", "Up to 5 years from First Unpaid Premium (FUP), before maturity"],
+            ["Standard Revival Interest Rate", "~9.5% p.a. compounded half-yearly (circular-dependent)"],
+            ["Under 6 Months Lapse", "Usually arrears + late fee + GST; DGH normally not required"],
+            ["Over 6 Months Lapse", "Mandatory Form 680 (DGH); medical tests if Sum Assured/age/lapse triggers underwriting"],
+            ["Special Revival Campaign Discount", "Typically ~30% concession on late fee (capped ₹3,000–₹5,000); 100% on micro-insurance; NO medical waiver"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revival-examples",
+      "title": "Step-by-Step Revival Late Fee Examples (Illustrative)",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Illustrative Example 1: Yearly Premium ₹25,000 Overdue by 14 Months (No Campaign)",
+          "points": [
+            "Missed Installments: 2 yearly installments (Month 0 and Month 12 overdue by 14 months and 2 months respectively)",
+            "Total Arrear Base Premiums: 2 × ₹25,000 = ₹50,000",
+            "Interest at 9.5% p.a. compounded half-yearly: ~₹2,830 on 1st installment + ~₹390 on 2nd installment = ~₹3,220",
+            "GST at 18% on Late Fee: ~₹580",
+            "Estimated Total Revival Payable: ~₹53,800 (plus applicable premium GST; Form 680 DGH required since lapse > 6 months)"
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Illustrative Example 2: Half-Yearly Premium ₹15,000 Overdue by 20 Months (With 30% Campaign Concession)",
+          "points": [
+            "Missed Installments: 4 half-yearly installments (20, 14, 8, and 2 months overdue)",
+            "Total Arrear Base Premiums: 4 × ₹15,000 = ₹60,000",
+            "Gross Revival Interest (~9.5% p.a.): ~₹5,450",
+            "Campaign Concession (30%): −₹1,635 (within standard ₹3,000–₹5,000 cap)",
+            "Net Late Fee + 18% GST: ~₹3,815 + ~₹687 = ~₹4,502; Estimated Total: ~₹64,502"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revival-types",
+      "title": "4 Ways to Revive or Salvage a Lapsed LIC Policy",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Ordinary Revival:</strong> Pay all overdue premiums plus late fee and submit Form 680 / medical reports if lapsed beyond 6 months.",
+            "<strong>Special Revival Campaign:</strong> Wait for LIC's periodic revival window (announced on licindia.in) to save roughly 30% on late-fee interest, though medical checks still apply.",
+            "<strong>Loan-cum-Revival:</strong> If your policy has already acquired surrender value, use <a href=\"/{lang}/lic-loan-calculator\" class=\"text-primary underline hover:text-primary/80\">LIC Policy Loan Eligibility</a> to pay the revival dues directly from the policy's loan value.",
+            "<strong>Installment Revival:</strong> If paying a 2-to-4-year backlog at once is tough, LIC branches allow splitting arrears into installments under specific conditions so risk cover restarts immediately."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Not sure whether reviving a low-yield policy is better than leaving it paid-up or surrendering? First check your exact status using our <a href=\"/{lang}/lic-policy-status\" class=\"text-primary underline hover:text-primary/80\">LIC Policy Status Guide</a>, compute its <a href=\"/{lang}/lic-paid-up-value\" class=\"text-primary underline hover:text-primary/80\">Paid-Up Value</a> and <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline hover:text-primary/80\">Surrender Value</a>, and test its remaining return with our <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline hover:text-primary/80\">LIC IRR Calculator</a> before paying arrears. You can also inspect <a href=\"/{lang}/lic-jeevan-saral-calculator\" class=\"text-primary underline hover:text-primary/80\">Plan 165 Jeevan Saral rules</a> or <a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline hover:text-primary/80\">Bima Jyoti</a> if comparing plans."
+        }
+      ]
+    },
+    {
+      "id": "revival-mistakes",
+      "title": "Common Mistakes When Reviving a Lapsed LIC Policy",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Paying Only the Base Premiums Without Interest Quote:</strong> Depositing old premium amounts via UPI or bank transfer will not revive a lapsed policy; LIC requires the exact day-wise late fee plus GST and underwriting clearance.",
+            "<strong>Missing the 5-Year Cutoff From FUP:</strong> Once 5 consecutive years pass from the First Unpaid Premium date, the policy can no longer be revived—only paid-up or surrender claims (if acquired) remain.",
+            "<strong>Assuming Special Revival Campaigns Waive Health Checks:</strong> Campaigns only reduce late-fee interest; Form 680 (DGH) and any triggered medical tests remain mandatory after 6 months of lapse."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official — Policy Revival & Special Revival Campaigns",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "LIC e-Services Customer Portal — Online Revival Quotation",
+      "url": "https://ebiz.licindia.in/"
+    },
+    {
+      "label": "IRDAI — Policyholder Protection & Grace Period Norms",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
+}

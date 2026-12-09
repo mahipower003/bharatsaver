@@ -1,0 +1,177 @@
+{
+  "meta_title": "Post Office RD Calculator 2026 (6.7%) – Maturity & Interest",
+  "meta_description": "Calculate Post Office RD maturity & quarterly interest at 6.7% p.a. Check ₹100 min deposit, ₹1 default fee, 3-yr premature exit & 5-yr extension rules.",
+  "og_title": "Post Office RD Calculator 2026 (6.7% p.a.) | BharatSaver",
+  "og_description": "Estimate India Post Recurring Deposit maturity value, interest earned, and 3-year premature closure value at 6.7% p.a.",
+  "h1": "Post Office RD Calculator (6.7% p.a.) — Maturity, Interest & Rules",
+  "hero_subtitle": "Calculate your 5-year (60 months) or 10-year extended India Post National Savings Recurring Deposit maturity with quarterly compounding.",
+  "faqs": [
+    {
+      "question": "What is the current Post Office RD interest rate in 2026?",
+      "answer": "The Ministry of Finance-notified interest rate on the National Savings Recurring Deposit (RD) account is 6.7% per annum, compounded quarterly (reviewed quarterly by the Central Government)."
+    },
+    {
+      "question": "What is the minimum and maximum monthly deposit in Post Office RD?",
+      "answer": "You can start a Post Office RD with as little as ₹100 per month (and in multiples of ₹10 thereafter). There is no upper ceiling on the monthly deposit amount."
+    },
+    {
+      "question": "What happens if I miss a monthly Post Office RD installment?",
+      "answer": "A default fee of ₹1 per ₹100 denomination is charged for each defaulted month. If there are more than 4 regular defaults, the account becomes discontinued—though you can revive it within 2 months of the 4th default."
+    },
+    {
+      "question": "Can I close my Post Office RD before 5 years?",
+      "answer": "Yes, premature closure is permitted only after completing 3 years from the date of account opening (via Form-2). However, the interest payable drops to the Post Office Savings Account rate (4.0% p.a. simple interest) instead of 6.7%."
+    },
+    {
+      "question": "Is Post Office RD eligible for Section 80C tax deduction?",
+      "answer": "No. Post Office RD deposits do not qualify for Section 80C tax deduction, and the total interest earned is taxable at your applicable income tax slab rate."
+    },
+    {
+      "question": "Can I extend a Post Office RD after 5 years?",
+      "answer": "Yes. By submitting Form-3 at your post office before or at maturity, you can extend the RD for another 5 years—either continuing monthly deposits or holding the accumulated balance untouched at the original contract rate."
+    },
+    {
+      "question": "How is Post Office RD different from Post Office Time Deposit (TD)?",
+      "answer": "Post Office RD builds a corpus through fixed monthly installments over 5 years with quarterly compounding, whereas Post Office TD is a single lump-sum deposit (1, 2, 3, or 5 years) whose interest is paid out annually."
+    },
+    {
+      "question": "Can I take a loan against my Post Office RD account?",
+      "answer": "Yes. After completing 1 year (12 monthly deposits) without default, you can avail a loan of up to 50% of the balance standing in your RD account, repayable in lump sum or installments."
+    }
+  ],
+  "sections": [
+    {
+      "id": "po-rd-overview",
+      "title": "What Is Post Office RD and How Does BharatSaver's Calculator Work?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you want to build ₹3 lakh to ₹7 lakh over five years without worrying about stock market swings—or locking a huge lump sum on day one—the <strong>India Post National Savings Recurring Deposit (RD)</strong> is one of the simplest ways to do it. You put away a fixed sum every month for 60 months, and the Government of India backs your money at <strong>6.7% per annum, compounded quarterly</strong>."
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead of doing messy quarter-by-quarter math in Excel, plug your monthly saving into the BharatSaver Post Office RD Calculator above. In one click, you can compare the standard 5-year maturity against a 10-year (5+5) extension, check how much interest you actually earn, and see what happens if you have to break the account early after 3 years."
+        }
+      ]
+    },
+    {
+      "id": "po-rd-rules",
+      "title": "Key Rules: Deposit Limits, Due Dates, Default Fee & Extension",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "India Post Recurring Deposit (RD) Official Rules (2026)",
+          "headers": ["Parameter", "Official India Post Rule"],
+          "rows": [
+            ["Current Interest Rate", "6.7% p.a. (compounded quarterly; govt-reviewed quarterly)"],
+            ["Minimum Monthly Deposit", "₹100/month (multiples of ₹10 thereafter)"],
+            ["Maximum Monthly Deposit", "No upper limit"],
+            ["Standard Tenure", "5 years (60 monthly installments)"],
+            ["Extension Option", "Extendable by another 5 years via Form-3 (with or without deposits)"],
+            ["Monthly Due Dates", "15th of month (if opened 1st–15th) | Last working day (if opened 16th–end)"],
+            ["Default Penalty", "₹1 per ₹100 denomination per defaulted month; discontinued after >4 defaults"],
+            ["Premature Closure", "Allowed after 3 years; earns 4.0% p.a. Post Office SB rate"],
+            ["Loan Facility", "Up to 50% of balance after 12 regular installments"],
+            ["Tax Treatment", "No Section 80C deduction; interest is taxable at slab rate"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Note how monthly deposits differ from lump-sum accounts: in a lump-sum <a href=\"/{lang}/post-office-td-calculator\" class=\"text-primary underline hover:text-primary/80\">Post Office Time Deposit (TD)</a> or <a href=\"/{lang}/nsc-calculator\" class=\"text-primary underline hover:text-primary/80\">NSC</a>, your entire money earns interest from Day 1. In an RD, your first month's deposit earns interest for 60 months, your second for 59 months, and your last for just 1 month."
+        }
+      ]
+    },
+    {
+      "id": "po-rd-examples",
+      "title": "Worked Post Office RD Maturity Examples (6.7% p.a.)",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Illustrative Example 1: ₹5,000/Month for 5 Years",
+          "points": [
+            "Monthly Deposit: ₹5,000 × 60 months = ₹3,00,000 Total Principal",
+            "Interest Earned (6.7% p.a. quarterly compounded): ~₹56,829",
+            "Maturity Value After 5 Years: ~₹3,56,829"
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Illustrative Example 2: ₹10,000/Month Extended to 10 Years (5+5 Yrs)",
+          "points": [
+            "5-Year Standard Maturity: ₹6,00,000 deposited + ~₹1,13,659 interest = ~₹7,13,659",
+            "10-Year Extended Maturity (continuing ₹10,000/mo at 6.7%): ₹12,00,000 deposited + ~₹5,08,546 interest = ~₹17,08,546",
+            "Tax Note: Since annual interest stays moderate on ₹5k–₹10k RDs, bank-style 10% TDS isn't deducted at post offices on RD, though you must report accrued/received interest in your ITR."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "po-rd-comparison",
+      "title": "Post Office RD vs Bank RD vs PPF & Post Office TD",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Post Office RD vs Bank RD vs PPF",
+          "headers": ["Feature", "Post Office RD (6.7%)", "Major Bank RD (~6.25%–7.0%)", "PPF (7.1% Q4 FY26)"],
+          "rows": [
+            ["Safety / Backing", "100% Sovereign Guarantee (Govt of India)", "DICGC insured up to ₹5 lakh", "100% Sovereign Guarantee"],
+            ["Lock-In / Tenure", "5 years (premature exit after 3 yrs at 4%)", "6 months to 10 years (1% penalty)", "15 years (partial withdrawal Yr 7+)"],
+            ["Tax Deduction (80C)", "No", "No", "Yes (up to ₹1.5L, Old Regime)"],
+            ["Interest Taxability", "Taxable at slab rate", "Taxable + 10% TDS above threshold", "100% Tax-Free (EEE)"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you already sit in the 20% or 30% income tax slab and don't need liquidity for 15 years, <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline hover:text-primary/80\">PPF at 7.1% tax-free</a> beats Post Office RD on post-tax returns. If you want a lump-sum sovereign option, compare <a href=\"/{lang}/post-office-td-calculator\" class=\"text-primary underline hover:text-primary/80\">Post Office TD (up to 7.5%)</a>, <a href=\"/{lang}/kvp-calculator\" class=\"text-primary underline hover:text-primary/80\">KVP (7.5%)</a>, <a href=\"/{lang}/post-office-mis-calculator\" class=\"text-primary underline hover:text-primary/80\">Post Office MIS (7.4%)</a>, and <a href=\"/{lang}/scss-calculator\" class=\"text-primary underline hover:text-primary/80\">SCSS (8.2%)</a>, or view all savings tools on our <a href=\"/{lang}/calculators\" class=\"text-primary underline hover:text-primary/80\">BharatSaver Calculators Hub</a>."
+        }
+      ]
+    },
+    {
+      "id": "po-rd-quick-chart",
+      "title": "Quick-Reference Post Office RD Maturity Table (5 Years vs 10 Years at 6.7%)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Estimated India Post RD Maturity by Monthly Deposit",
+          "headers": ["Monthly Deposit", "5-Yr Principal", "5-Yr Maturity (~6.7%)", "10-Yr Extended Maturity (~6.7%)"],
+          "rows": [
+            ["₹1,000 / month", "₹60,000", "~₹71,366", "~₹1,70,855"],
+            ["₹2,500 / month", "₹1,50,000", "~₹1,78,415", "~₹4,27,137"],
+            ["₹5,000 / month", "₹3,00,000", "~₹3,56,829", "~₹8,54,273"],
+            ["₹10,000 / month", "₹6,00,000", "~₹7,13,659", "~₹17,08,546"],
+            ["₹20,000 / month", "₹12,00,000", "~₹14,27,318", "~₹34,17,092"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "po-rd-mistakes",
+      "title": "4 Common Post Office RD Mistakes That Cost You Interest",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Confusing the Due Date Window:</strong> Accounts opened between the 1st and 15th must be funded by the 15th of every subsequent month; accounts opened from the 16th onward are due by the last working day. Missing the window triggers a ₹1 per ₹100 default penalty.",
+            "<strong>Letting More Than 4 Defaults Pile Up:</strong> Five missed months automatically discontinue your RD. Unless you revive it within 2 months of the 4th default, no further deposits are allowed.",
+            "<strong>Breaking the Account in Year 3 or 4 Unnecessarily:</strong> Closing before 5 years wipes out the 6.7% rate and recalculates everything at the 4.0% Savings Account rate. If cash is tight for a few months, a 50% RD loan is often cheaper than forfeiting 2.7% annual yield.",
+            "<strong>Forgetting to Report Interest in ITR:</strong> Post offices do not deduct 10% bank-style TDS on RD interest, which tricks many savers into thinking RD interest is tax-free. It is taxable at your slab rate every year or on maturity depending on your accounting method."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ready to test your exact monthly budget? Scroll back up to the <a href=\"#top\" class=\"text-primary underline hover:text-primary/80\">Post Office RD Calculator</a> and lock in a monthly target that fits your cashflow."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "India Post Official — National Savings Recurring Deposit Account",
+      "url": "https://www.indiapost.gov.in/"
+    },
+    {
+      "label": "Ministry of Finance (DEA) — Small Savings Interest Rates Notification",
+      "url": "https://dea.gov.in/"
+    }
+  ]
+}

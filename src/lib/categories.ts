@@ -45,6 +45,12 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-child-plan',
       'lic-term-insurance',
       'calculate-lic-maturity-amount',
+      'lic-bima-jyoti-calculator',
+      'lic-jeevan-azad-calculator',
+      'lic-new-jeevan-shanti-calculator',
+      'lic-jeevan-saral-calculator',
+      'lic-revival-late-fee-calculator',
+      'lic-bima-ratna-calculator',
     ],
   },
   {
@@ -63,6 +69,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'apy-calculator',
       'ups-pension-calculator',
       'retirement-corpus-calculator',
+      'gratuity-calculator',
     ],
   },
   {
@@ -80,6 +87,9 @@ export const CATEGORIES: CategoryInfo[] = [
       'rpli-calculator',
       'fd-vs-ppf-calculator',
       'tax-regime-calculator',
+      'post-office-rd-calculator',
+      'post-office-td-calculator',
+      'hra-exemption-calculator',
     ],
   },
   {

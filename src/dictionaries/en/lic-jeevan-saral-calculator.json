@@ -1,0 +1,148 @@
+{
+  "meta_title": "LIC Jeevan Saral Calculator (165) – Maturity & Surrender",
+  "meta_description": "Check LIC Jeevan Saral (Plan 165, withdrawn Dec 2014) Death Sum Assured (250× monthly premium), Maturity Sum Assured, Loyalty Additions & GSV surrender rules.",
+  "og_title": "LIC Jeevan Saral (Plan 165) Existing Policy Calculator | BharatSaver",
+  "og_description": "Estimate Maturity Sum Assured, Loyalty Additions, Death SA (250× monthly premium), and surrender options for existing LIC Jeevan Saral Plan 165 holders.",
+  "h1": "LIC Jeevan Saral Calculator (Plan 165) — Maturity, Loyalty & Surrender Guide",
+  "hero_subtitle": "For existing Plan 165 policyholders (withdrawn Dec 31, 2014): check your 250× Death Sum Assured, Maturity Sum Assured formula, Loyalty Additions, and GSV vs SSV exit options.",
+  "faqs": [
+    {
+      "question": "Can I buy a new LIC Jeevan Saral (Plan 165) policy today?",
+      "answer": "No. LIC permanently withdrew Jeevan Saral (Plan 165, UIN: 512N222V01) from new sales on December 31, 2014. All calculations and guides on this page apply strictly to existing policyholders whose policies are active or paid-up."
+    },
+    {
+      "question": "Why is my Jeevan Saral Maturity Sum Assured lower than my Death Sum Assured?",
+      "answer": "In Plan 165, Death Sum Assured is fixed uniformly at 250 times the monthly basic premium regardless of entry age. Because insurance mortality charges rise sharply after age 40, LIC deducted higher risk costs when computing the Maturity Sum Assured (MSA) table for older buyers—causing MSA to drop below Death SA or even below total premiums paid at higher ages."
+    },
+    {
+      "question": "How is the Death Benefit calculated in LIC Jeevan Saral?",
+      "answer": "On death during the policy term (in-force), the nominee receives: (1) Death Sum Assured = 250 × Monthly Basic Premium, (2) Return of all basic premiums paid excluding the first policy year and any rider premiums, plus (3) Loyalty Additions, if declared after 10 completed policy years."
+    },
+    {
+      "question": "When do Loyalty Additions apply in LIC Jeevan Saral?",
+      "answer": "Policies become eligible for Loyalty Additions upon maturity or death only after completing 10 full policy years. Loyalty Additions are declared as a percentage of Maturity Sum Assured based on LIC's annual valuation."
+    },
+    {
+      "question": "Should older Jeevan Saral policyholders surrender or continue to maturity?",
+      "answer": "Never surrender blindly without checking both figures from your home LIC branch. Request a written Special Surrender Value (SSV) quote and compare it with remaining premiums plus projected maturity (MSA + Loyalty Addition). In the final 2–4 years before maturity, Loyalty Additions often make continuing better than exiting early."
+    },
+    {
+      "question": "Does LIC Jeevan Saral allow partial surrender?",
+      "answer": "Yes. One unique feature of Plan 165 was partial surrender after completing 3 full policy years, letting you withdraw part of the Maturity Sum Assured while reducing future premiums proportionately."
+    },
+    {
+      "question": "How is Guaranteed Surrender Value (GSV) calculated in Plan 165?",
+      "answer": "After paying premiums for at least 3 full years, GSV equals 30% of the total basic premiums paid excluding the first year's premium and any rider/extra premiums. LIC pays whichever is higher between GSV and SSV."
+    },
+    {
+      "question": "Where can I find my exact Maturity Sum Assured (MSA)?",
+      "answer": "Check Page 1 (Policy Schedule) of your original LIC Jeevan Saral bond—it prints both 'Death Benefit Sum Assured' and 'Maturity Sum Assured' explicitly, or view your policy details on the LIC Customer Portal."
+    }
+  ],
+  "sections": [
+    {
+      "id": "jeevan-saral-status",
+      "title": "Plan 165 Status & Why Existing Policyholders Use This Calculator",
+      "blocks": [
+        {
+          "type": "alert",
+          "variant": "warning",
+          "title": "Withdrawn Policy Notice (Closed Dec 31, 2014)",
+          "text": "<strong>LIC Jeevan Saral (Table 165, UIN: 512N222V01)</strong> is <strong>no longer sold</strong>. LIC withdrew this plan from new business on December 31, 2014. Existing policies issued prior to withdrawal remain legally valid and continue earning Loyalty Additions until maturity or claim."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because Jeevan Saral priced premiums in multiples of ₹250 per month rather than choosing a Sum Assured first, thousands of Indian policyholders who bought Plan 165 between 2004 and 2014 still search how their maturity payout and surrender value work—especially those nearing 15- to 25-year maturities in 2026 and beyond. Use the BharatSaver LIC Jeevan Saral Calculator above to estimate your exact <strong>250× Death Sum Assured</strong>, check how entry age impacts Maturity Sum Assured, and see your Guaranteed Surrender floor."
+        }
+      ]
+    },
+    {
+      "id": "death-vs-maturity",
+      "title": "Why Death Sum Assured and Maturity Sum Assured Differ in Plan 165",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Standard LIC endowment plans tie both death and maturity benefits to one Basic Sum Assured. Jeevan Saral broke that convention by letting policyholders pick any monthly premium and fixing <strong>Death Sum Assured = 250 × Monthly Basic Premium</strong> for every age from 12 to 60."
+        },
+        {
+          "type": "paragraph",
+          "text": "To keep the plan actuarially viable, LIC built a separate <strong>Maturity Sum Assured (MSA)</strong> table scaled by your entry age and chosen term (10 to 35 years). Younger entrants (ages 20–35) paid low mortality cost, leaving most of their premium to compound into a higher MSA. Entrants aged 45–60 carried steep mortality charges out of the same premium—which caused the printed MSA on their bond to sit noticeably below their total cumulative premiums."
+        },
+        {
+          "type": "table",
+          "caption": "Age Impact Illustration: ₹2,000/Month Premium Across 20-Year Term",
+          "headers": ["Metric (₹2,000/mo, 20-Yr Term)", "Entry Age 30 (Illustrative)", "Entry Age 48 (Illustrative)"],
+          "rows": [
+            ["Total Premium Paid (20 yrs)", "₹4,80,000", "₹4,80,000"],
+            ["Death Sum Assured (250 × ₹2,000)", "₹5,00,000 (+ ROP + LA)", "₹5,00,000 (+ ROP + LA)"],
+            ["Maturity Sum Assured (MSA Trend)", "Higher than total premium", "Significantly lower than total premium"],
+            ["Loyalty Addition Eligibility", "From Year 10 onwards", "From Year 10 onwards"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Jeevan Saral Calculation Examples",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Illustrative Example: ₹2,500/Month Policy Held for 15 Years (Entry Age 32)",
+          "points": [
+            "Monthly Basic Premium: ₹2,500 (₹30,000/year; ₹4,50,000 over 15 years)",
+            "Exact Death Sum Assured: 250 × ₹2,500 = ₹6,25,000",
+            "On Death (say Year 12): Nominee gets ₹6,25,000 + ₹3,30,000 (premiums paid excl. Year 1) + declared Loyalty Additions",
+            "On Maturity (Year 15): Printed Maturity Sum Assured (on policy bond) + Loyalty Addition declared for 15-year term"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Before making any surrender or revival decision on an old Plan 165 bond, compare your policy's surrender payout using our <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline hover:text-primary/80\">LIC Surrender Value Calculator</a> (which features a dedicated Plan 165 surrender check) and test your real compound return on our <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline hover:text-primary/80\">LIC IRR / XIRR Calculator</a>."
+        }
+      ]
+    },
+    {
+      "id": "surrender-partial-revival",
+      "title": "Surrender (GSV vs SSV), Partial Surrender, Loan & Revival Options",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Full Surrender (After 3 Full Years):</strong> LIC pays the higher of Guaranteed Surrender Value (30% of basic premiums paid excluding Year 1 and riders) or Special Surrender Value (calculated on reduced MSA + Loyalty Addition factor). Older policies approaching Year 12–15 often receive higher SSV than GSV.",
+            "<strong>Partial Surrender Option:</strong> Plan 165 permits withdrawing a portion of accumulated value after 3 full policy years without terminating the contract—useful if you only need partial liquidity.",
+            "<strong>Auto-Cover & Paid-Up Protection:</strong> After 3 full years of premiums, if premiums stop temporarily, Plan 165 carries an auto-cover facility (up to 1 year) and later converts into a paid-up policy.",
+            "<strong>Policy Loan & Revival:</strong> If you need cash temporarily, check <a href=\"/{lang}/lic-loan-calculator\" class=\"text-primary underline hover:text-primary/80\">LIC Policy Loan Eligibility</a> instead of surrendering. If your Plan 165 policy lapsed within the last 5 years, estimate overdue charges with our <a href=\"/{lang}/lic-revival-late-fee-calculator\" class=\"text-primary underline hover:text-primary/80\">LIC Revival Late Fee Calculator</a> and verify current status via our <a href=\"/{lang}/lic-policy-status\" class=\"text-primary underline hover:text-primary/80\">LIC Policy Status Guide</a>."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To see how your Jeevan Saral bond compares with LIC's current active plans, check <a href=\"/{lang}/lic-maturity-calculator\" class=\"text-primary underline hover:text-primary/80\">LIC Maturity Calculator</a> or <a href=\"/{lang}/lic-plan-comparison\" class=\"text-primary underline hover:text-primary/80\">LIC Plan Comparison</a>."
+        }
+      ]
+    },
+    {
+      "id": "jeevan-saral-mistakes",
+      "title": "3 Mistakes Existing Jeevan Saral Policyholders Should Avoid",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Confusing Death Sum Assured (250×) With Maturity Value:</strong> Many policyholders assume ₹5,00,000 Death Sum Assured printed on page 1 is also their guaranteed maturity payout. Always check the separate Maturity Sum Assured (MSA) figure printed on your bond.",
+            "<strong>Surrendering in Year 10–14 Without Checking SSV:</strong> Loyalty Additions apply after 10 completed policy years. Surrendering purely on GSV (30% of premiums) without requesting LIC's Special Surrender Value quote can leave money on the table.",
+            "<strong>Letting a Mature Policy Lapse Before Final Years:</strong> If only 2–3 premiums remain, paying them or taking a policy loan to keep the contract active often protects your final Loyalty Addition payout."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India — Customer Servicing & Withdrawn Plan Information",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI — Life Insurance Policy Surrender & Policyholder Protection",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
+}
