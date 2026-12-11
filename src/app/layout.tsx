@@ -67,6 +67,7 @@ export default async function RootLayout({
   return (
     <html lang={lang ?? i18nConfig.defaultLocale} suppressHydrationWarning>
       <head>
+        <meta name="google-adsense-account" content="ca-pub-6935097890040585" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link

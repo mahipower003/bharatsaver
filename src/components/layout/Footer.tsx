@@ -157,7 +157,22 @@ export function Footer({ lang, dictionary }: FooterProps) {
               </li>
               <li>
                 <Link href={`/${lang}/terms`} className="text-muted-foreground hover:text-primary transition-colors">
-                  Terms & Conditions
+                  Terms &amp; Conditions
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${lang}/privacy-policy`} className="text-muted-foreground hover:text-primary transition-colors">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${lang}/disclaimer`} className="text-muted-foreground hover:text-primary transition-colors">
+                  Financial Disclaimer
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${lang}/contact`} className="text-muted-foreground hover:text-primary transition-colors">
+                  Contact Us
                 </Link>
               </li>
               <li>

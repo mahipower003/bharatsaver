@@ -43,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   };
 
-  const CURRENT_LASTMOD = '2026-12-09T09:00:00.000Z';
+  const CURRENT_LASTMOD = '2026-12-11T09:00:00.000Z';
 
   // 1. Home Pages (Priority 1.0)
   addRoute('', CURRENT_LASTMOD, 'weekly', 1.0);
@@ -64,6 +64,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   addRoute('/contact', CURRENT_LASTMOD, 'monthly', 0.6);
   addRoute('/search', CURRENT_LASTMOD, 'monthly', 0.5);
   addRoute('/terms', CURRENT_LASTMOD, 'yearly', 0.4);
+  addRoute('/privacy-policy', CURRENT_LASTMOD, 'yearly', 0.4);
+  addRoute('/disclaimer', CURRENT_LASTMOD, 'yearly', 0.4);
 
   return routes;
 }
