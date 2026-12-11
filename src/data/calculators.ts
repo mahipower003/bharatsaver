@@ -26,7 +26,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Premium Calculator to instantly estimate premiums for popular plans. Enter your age, sum assured, and term to get accurate results for your life insurance needs.',
     icon: ShieldCheck,
     link_text: 'Calculate Premium',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-premium-calculator.png'
   },
   {
@@ -36,7 +36,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Jeevan Umang calculator to estimate premiums, guaranteed survival benefits, and maturity value. Compare different PPT options and download your results.',
     icon: ShieldCheck,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-jeevan-umang-calculator.png'
   },
   {
@@ -46,7 +46,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Jeevan Utsav calculator to estimate premiums, guaranteed additions, Regular vs Flexi Income, and death benefit. Compare PPT 5–16 years and download results.',
     icon: Gift,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-jeevan-utsav-calculator.png'
   },
   {
@@ -56,7 +56,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Jeevan Anand calculator (Plan 915) to estimate premiums, maturity, surrender and paid-up values. Includes worked examples, bonus & FAB inputs, PDF download.',
     icon: ShieldCheck,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-jeevan-anand-calculator.png'
   },
   {
@@ -66,7 +66,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use this free LIC Jeevan Labh 936 calculator to instantly estimate maturity benefits, yearly/monthly premiums, bonus rates, and returns. Includes surrender value info and plan comparisons.',
     icon: ShieldCheck,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-jeevan-labh-calculator.png'
   },
   {
@@ -76,7 +76,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use LIC Single Premium Endowment Calculator online free to estimate your premium, maturity value, bonus & tax benefits. Plan 917/717 one-time investment returns explained.',
     icon: PiggyBank,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-single-premium-calculator.png'
   },
   {
@@ -86,7 +86,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Maturity Calculator to estimate the final maturity value, including bonuses, for your endowment and traditional plans. Download a PDF summary of your results.',
     icon: Calculator,
     link_text: 'Calculate Maturity',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -96,7 +96,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Surrender Value Calculator to find the Guaranteed (GSV) and Special Surrender Value (SSV) for your policy. Understand the financial implications before you surrender.',
     icon: FileText,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-surrender-value-calculator.png'
   },
   {
@@ -106,7 +106,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free PPF Calculator to estimate how much you\'ll get from your Public Provident Fund (PPF) investment over time. Get instant results for maturity amount, total interest earned, and a year-wise breakdown, all using current government interest rates.',
     icon: Landmark,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/calculate-ppf-online.png'
   },
   {
@@ -116,7 +116,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free Sukanya Samriddhi Yojana (SSY) Calculator to calculate returns, maturity amount, and tax benefits for your daughter\'s future. Uses latest interest rates.',
     icon: Baby,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/calculate-ssy-online.png'
   },
   {
@@ -126,7 +126,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free National Pension System (NPS) Calculator to estimate your retirement corpus, monthly pension, and tax benefits in India. Plan for a secure retirement.',
     icon: TrendingUp,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/nps-calculator-online.png'
   },
   {
@@ -136,7 +136,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Our free Atal Pension Yojana (APY) Calculator helps you find your required monthly contribution for a desired pension amount. Secure your future with a government-backed pension.',
     icon: Shield,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/APY-Calculator-online.png'
   },
   {
@@ -146,7 +146,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Compare returns on Fixed Deposit (FD) lump-sum investments vs recurring Public Provident Fund (PPF) contributions with our free calculator. Make an informed investment decision.',
     icon: ArrowRightLeft,
     link_text: 'Compare Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/fdvspf-calculator-online.png'
   },
   {
@@ -156,7 +156,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free calculator to compare your income tax liability under the Old and New tax regimes in India and find out which is better for you for the current assessment year.',
     icon: FileText,
     link_text: 'Compare Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Old vs New Tax Regime Calculator.png'
   },
   {
@@ -166,7 +166,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Plan for your retirement by calculating the total corpus required for your post-retirement life based on your financial goals. Use our free retirement calculator.',
     icon: Target,
     link_text: 'Plan Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/retirement-corpus-calculator.png'
   },
   {
@@ -176,7 +176,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free Loan Optimization Calculator to calculate your EMI and see how extra payments (prepayment) can help you reduce your loan tenure and save interest.',
     icon: BadgePercent,
     link_text: 'Optimize Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Loan Optimization Calculator.png'
   },
   {
@@ -186,7 +186,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Check for portfolio overlap in your mutual funds to ensure proper diversification. Use our free Mutual Fund Overlap Calculator for Indian funds.',
     icon: Layers,
     link_text: 'Check Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Mutual Fund Overlap Calculator.png'
   },
   {
@@ -196,7 +196,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free UPS Pension Calculator to estimate your monthly pension, family pension and lump sum under the Unified Pension Scheme.',
     icon: Building,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/UPS Pension Scheme Calculator.png'
   },
   {
@@ -206,7 +206,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free mutual fund screener to filter and compare direct funds by returns, risk, AUM, expense ratio and holdings. Includes overlap check, SIP planner & downloadable CSV.',
     icon: Filter,
     link_text: 'Find Funds',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/PPF-NPS-FD-SSY-Scheme-selector.png'
   },
   {
@@ -216,7 +216,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Child Plan Calculator to estimate premiums, maturity benefits, and returns for child insurance policies. Plan for your child\'s future with confidence.',
     icon: Baby,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-child-plan-calculator.png'
   },
   {
@@ -226,7 +226,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Term Insurance Calculator to estimate premiums and coverage for term life insurance. Compare different term options and find the best plan for your needs.',
     icon: Shield,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-term-insurance-calculator.png'
   },
   {
@@ -236,7 +236,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Use our free LIC Loan Calculator to instantly check your loan eligibility, estimate interest rates (9-10%), and plan your repayment against your LIC policy surrender value.',
     icon: Landmark,
     link_text: 'Calculate Loan',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-surrender-value-calculator.png'
   },
   {
@@ -246,7 +246,7 @@ export const calculators: CalculatorType[] = [
     summary: 'In 2026, should you invest in an LIC policy or an equity SIP? Use our free calculator to compare estimated returns, understand risk and liquidity, and see the exact tax implications to make the right choice.',
     icon: ArrowRightLeft,
     link_text: 'Compare Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-surrender-value-calculator.png'
   },
   {
@@ -256,7 +256,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Learn the exact formula for calculating your LIC maturity payout, including Reversionary Bonuses, Final Additional Bonus, and the Section 10(10D) tax benefits. Use our free tool to see your payout.',
     icon: Target,
     link_text: 'Read Guide',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -266,7 +266,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Choosing between a Life Insurance Corporation (LIC) policy and the Public Provident Fund (PPF)? Compare estimated returns, tax benefits (EEE vs 10(10D)), and find out which fits your goals.',
     icon: GitCompareArrows,
     link_text: 'Compare Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-vs-ppf-returns-chart.png'
   },
   {
@@ -286,7 +286,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate your LIC policy annual bonus, vested bonus so far, and projected Final Additional Bonus (FAB) at maturity.',
     icon: BadgePercent,
     link_text: 'Calculate Bonus',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -296,7 +296,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Calculate LIC Jeevan Lakshya (Plan 733/933) premiums with 3 premium-free years, maturity returns, and the 10% annual death income benefit.',
     icon: ShieldCheck,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -306,7 +306,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Compare all 4 LIC Jeevan Tarun survival benefit options, GST-adjusted premiums, and maturity payouts at age 25.',
     icon: Baby,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -316,7 +316,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate Single Pay or 5/6/7-year Limited Pay premiums and guaranteed maturity for LIC Amritbaal.',
     icon: Gift,
     link_text: 'Calculate Now',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -326,7 +326,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Calculate the real IRR / XIRR percentage of your LIC endowment, money-back, or whole-life policy.',
     icon: TrendingUp,
     link_text: 'Check IRR %',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -336,7 +336,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Complete guide for NRIs managing LIC policies from USA, UAE, Singapore & UK including NRE GST exemption and surrender rules.',
     icon: FileText,
     link_text: 'Read Guide',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-surrender-value-calculator.png'
   },
   {
@@ -346,7 +346,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate quarterly interest payouts at 8.2% p.a., 5-year vs 8-year total interest, and Form 15H TDS limits for SCSS.',
     icon: Landmark,
     link_text: 'Calculate Quarterly Payout',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/calculate-ppf-online.png'
   },
   {
@@ -356,7 +356,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Check your exact monthly payout from Post Office Monthly Income Scheme at 7.4% p.a. and compare against SCSS & Bank FD.',
     icon: PiggyBank,
     link_text: 'Calculate Monthly Income',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/calculate-ppf-online.png'
   },
   {
@@ -366,7 +366,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate NSC maturity at 7.7% p.a. compounded annually with year-wise Section 80C deemed reinvestment breakdown.',
     icon: Landmark,
     link_text: 'Calculate NSC',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/calculate-ppf-online.png'
   },
   {
@@ -376,7 +376,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Calculate when your KVP lump-sum doubles in 115 months at 7.5% p.a. with year-by-year compounding.',
     icon: TrendingUp,
     link_text: 'Calculate KVP',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/calculate-ppf-online.png'
   },
   {
@@ -386,7 +386,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Side-by-side comparison of PPF (EEE 100% tax-free) and NPS Tier-1 (60% lump sum + 40% annuity pension) up to age 60.',
     icon: GitCompareArrows,
     link_text: 'Compare PPF vs NPS',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/calculate-ppf-online.png'
   },
   {
@@ -396,7 +396,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Project your EPF retirement corpus using EPFO monthly running-balance compounding, salary hikes, VPF, and ₹2.5L tax cap.',
     icon: Landmark,
     link_text: 'Calculate EPF',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/calculate-ppf-online.png'
   },
   {
@@ -406,7 +406,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Simulate Systematic Withdrawal Plan (SWP) monthly income, annual inflation step-up, and remaining balance.',
     icon: TrendingUp,
     link_text: 'Calculate SWP',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/retirement-calc-og.png'
   },
   {
@@ -416,7 +416,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate premiums, 125% Sum Assured death benefit, and maturity returns for LIC New Endowment Plan 714 and Plan 914.',
     icon: ShieldCheck,
     link_text: 'Calculate Endowment',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -426,7 +426,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate 15-year PPT premiums, 20% survival payouts at Years 5, 10, 15, and 40% + bonus maturity for LIC Money Back 20 Years.',
     icon: PiggyBank,
     link_text: 'Calculate Money Back',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -436,7 +436,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Side-by-side comparison of LIC top 7 plans on annual premium, PPT, payout type, and true tax-free IRR.',
     icon: GitCompareArrows,
     link_text: 'Compare LIC Plans',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -446,7 +446,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Check plan-by-plan LIC Simple Reversionary Bonus rates per ₹1,000 Sum Assured, slab step-ups, and Final Additional Bonus rules.',
     icon: FileText,
     link_text: 'View Bonus Rates',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-bonus-rates-banner.png'
   },
   {
@@ -456,7 +456,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Calculate reduced Paid-Up Sum Assured and vested bonus when you stop paying premiums after 2–3 years.',
     icon: ShieldCheck,
     link_text: 'Calculate Paid-Up',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-paid-up-value-banner.png'
   },
   {
@@ -466,7 +466,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Step-by-step guide to check your LIC policy status, premium due date, and lapse status without visiting a branch.',
     icon: ShieldCheck,
     link_text: 'Check Policy Status',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-status-check-online.png'
   },
   {
@@ -476,7 +476,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Download LIC annual and single premium receipts instantly via the LIC Customer Portal, Pay Direct, or WhatsApp.',
     icon: FileText,
     link_text: 'Download Receipt',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/about us.png'
   },
   {
@@ -486,7 +486,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Real Rupee comparison showing how Term Insurance + Equity Mutual Fund SIP compares against traditional LIC plans.',
     icon: ArrowRightLeft,
     link_text: 'Compare Wealth',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/lic-vs-mutual-fund-banner.png'
   },
   {
@@ -496,7 +496,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate monthly premiums, vested annual bonuses, and maturity payouts for India Post PLI Santosh, Suraksha, and Sumangal.',
     icon: ShieldCheck,
     link_text: 'Calculate PLI',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -506,7 +506,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate premiums and maturity benefits for India Post RPLI Gram Suraksha, Gram Santosh, and Gram Sumangal.',
     icon: ShieldCheck,
     link_text: 'Calculate RPLI',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -516,7 +516,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate limited-pay premiums, ₹50 per ₹1,000 annual Guaranteed Additions, and maturity under LIC Bima Jyoti (UIN: 512N339V02).',
     icon: ShieldCheck,
     link_text: 'Calculate Bima Jyoti',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -526,7 +526,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate limited-pay premiums, guaranteed lump sum maturity (₹2L–₹5L), and death cover for LIC Jeevan Azad (UIN: 512N348V01).',
     icon: ShieldCheck,
     link_text: 'Calculate Jeevan Azad',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -536,7 +536,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Calculate monthly, quarterly, half-yearly, or yearly guaranteed annuity under LIC New Jeevan Shanti Plan 758.',
     icon: ShieldCheck,
     link_text: 'Calculate Jeevan Shanti',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -546,7 +546,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Existing policyholder calculator for LIC Jeevan Saral Plan 165 (withdrawn Dec 31, 2014): check maturity, loyalty additions, and surrender floor.',
     icon: ShieldCheck,
     link_text: 'Check Jeevan Saral',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -556,7 +556,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Calculate LIC lapsed policy revival late fee, missed installment arrears, Special Revival Campaign concession, and Form 680 rules.',
     icon: Calculator,
     link_text: 'Calculate Revival Fee',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -566,7 +566,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate Post Office RD maturity, quarterly compounded interest at 6.7% p.a., default fee rules, and 3-year premature closure value.',
     icon: Landmark,
     link_text: 'Calculate Post Office RD',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -576,7 +576,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate annual interest credits and Section 80C tax eligibility for 1-yr (6.9%), 2-yr (7.0%), 3-yr (7.1%), and 5-yr (7.5%) Post Office TD.',
     icon: Landmark,
     link_text: 'Calculate Post Office TD',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -586,7 +586,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Compute exact gratuity payout with 6-month rounding rule, FTE 1-year eligibility, and ₹20 lakh Section 10(10) tax exemption.',
     icon: Calculator,
     link_text: 'Calculate Gratuity',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -596,7 +596,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Compute all three Rule 2A limbs, exempt vs taxable HRA, landlord ₹1L PAN rule, and Old vs New Tax Regime comparison.',
     icon: Calculator,
     link_text: 'Calculate HRA Exemption',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
   {
@@ -606,7 +606,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate Guaranteed Additions, money-back survival payouts, and 50% + GA maturity value for LIC Bima Ratna (UIN: 512N345V02).',
     icon: ShieldCheck,
     link_text: 'Calculate Bima Ratna',
-    lastModified: '2026-12-09',
+    lastModified: '2026-12-11',
     image: '/images/Bharat-saver-home-page-top.png'
   },
 ];
