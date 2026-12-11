@@ -100,7 +100,6 @@ export const CATEGORIES: CategoryInfo[] = [
     iconName: 'Layers',
     slugs: [
       'mutual-fund-screener',
-      'mutual-fund-scheme-selector',
       'mutual-fund-overlap-calculator',
       'lic-vs-sip-calculator',
       'lic-vs-mutual-fund',

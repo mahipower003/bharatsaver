@@ -29,15 +29,16 @@ export const LOCALE_LANGUAGE_MAP: Record<Locale, string> = {
  * @param path - Page path without locale prefix, e.g. "/ppf-calculator"
  */
 export function buildAlternates(lang: Locale, path: string): Metadata['alternates'] {
-  const canonicalUrl = `${SITE_URL}/${lang}${path}`;
+  const cleanPath = path ? (path.startsWith('/') ? path : `/${path}`) : '';
+  const canonicalUrl = `${SITE_URL}/${lang}${cleanPath}`;
 
   const languages = i18nConfig.locales.reduce((acc, locale) => {
-    acc[LOCALE_LANGUAGE_MAP[locale as Locale]] = `${SITE_URL}/${locale}${path}`;
+    acc[LOCALE_LANGUAGE_MAP[locale as Locale]] = `${SITE_URL}/${locale}${cleanPath}`;
     return acc;
   }, {} as Record<string, string>);
 
   // x-default should always point to the English version
-  languages['x-default'] = `${SITE_URL}/en${path}`;
+  languages['x-default'] = `${SITE_URL}/en${cleanPath}`;
 
   return {
     canonical: canonicalUrl,
@@ -55,10 +56,11 @@ export function buildOpenGraph(
   description: string,
   ogImageUrl: string
 ): Metadata['openGraph'] {
+  const cleanPath = path ? (path.startsWith('/') ? path : `/${path}`) : '';
   return {
     title,
     description,
-    url: `${SITE_URL}/${lang}${path}`,
+    url: `${SITE_URL}/${lang}${cleanPath}`,
     siteName: 'BharatSaver',
     images: [{ url: ogImageUrl, width: 1200, height: 630, alt: title }],
     locale: LOCALE_LANGUAGE_MAP[lang] ?? 'en_IN',

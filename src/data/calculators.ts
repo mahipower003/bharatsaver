@@ -490,16 +490,6 @@ export const calculators: CalculatorType[] = [
     image: '/images/lic-vs-mutual-fund-banner.png'
   },
   {
-    slug: 'mutual-fund-scheme-selector',
-    title: 'Mutual Fund Scheme Selector',
-    description: 'Filter and shortlist Indian equity, hybrid, and debt mutual funds by goal.',
-    summary: 'Choose the right mutual fund category based on investment horizon, risk appetite, and tax treatment.',
-    icon: Filter,
-    link_text: 'Select Scheme',
-    lastModified: '2026-12-09',
-    image: '/images/mutual-fund-screener.png'
-  },
-  {
     slug: 'pli-calculator',
     title: 'PLI Calculator (Santosh, Suraksha & Sumangal)',
     description: 'Calculate Postal Life Insurance (PLI) premium, bonus (₹52–₹76/1k) & maturity up to ₹50L.',
