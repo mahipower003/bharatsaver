@@ -11,7 +11,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "sitemap": "node scripts/generate-sitemap.js"
+    "sitemap": "node scripts/generate-sitemap.js",
+    "indexnow": "node scripts/ping-indexnow.mjs"
   },
   "dependencies": {
     "@genkit-ai/googleai": "^1.14.1",
