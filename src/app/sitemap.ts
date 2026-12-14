@@ -62,7 +62,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   addRoute('/about', CURRENT_LASTMOD, 'monthly', 0.7);
   addRoute('/author/mahesh-chaube', CURRENT_LASTMOD, 'monthly', 0.7);
   addRoute('/contact', CURRENT_LASTMOD, 'monthly', 0.6);
-  addRoute('/search', CURRENT_LASTMOD, 'monthly', 0.5);
   addRoute('/terms', CURRENT_LASTMOD, 'yearly', 0.4);
   addRoute('/privacy-policy', CURRENT_LASTMOD, 'yearly', 0.4);
   addRoute('/disclaimer', CURRENT_LASTMOD, 'yearly', 0.4);
