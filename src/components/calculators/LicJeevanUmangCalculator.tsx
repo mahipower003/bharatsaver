@@ -457,7 +457,7 @@ export function LicJeevanUmangCalculator({ dictionary }: { dictionary: any }) {
                 <span>Premium Payment Options (1st Year vs 2nd Year GST)</span>
               </CardTitle>
               <CardDescription className="text-xs sm:text-sm">
-                Includes 4.5% GST load for Year 1 and reduced 2.25% GST for Year 2 to Year {result.ppt}.
+                Includes 0% GST load for Year 1 and reduced 0% GST for Year 2 to Year {result.ppt}.
               </CardDescription>
             </CardHeader>
             <CardContent className="p-3.5 sm:p-6 pt-2 sm:pt-4">
@@ -467,9 +467,9 @@ export function LicJeevanUmangCalculator({ dictionary }: { dictionary: any }) {
                     <tr className="bg-muted border-b">
                       <th className="p-3 font-semibold">Payment Mode</th>
                       <th className="p-3 font-semibold">Base Premium</th>
-                      <th className="p-3 font-semibold">1st Year GST (4.5%)</th>
+                      <th className="p-3 font-semibold">1st Year GST (0%)</th>
                       <th className="p-3 font-semibold text-emerald-700 dark:text-emerald-400">1st Year Total</th>
-                      <th className="p-3 font-semibold">2nd Yr Onwards (2.25%)</th>
+                      <th className="p-3 font-semibold">2nd Yr Onwards (0%)</th>
                     </tr>
                   </thead>
                   <tbody>

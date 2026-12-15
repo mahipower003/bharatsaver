@@ -142,12 +142,12 @@ export function LicNewEndowmentCalculator() {
         <CardContent className="space-y-4">
           <div className="grid grid-cols-2 gap-3">
             <div className="rounded-lg bg-background p-3.5 border">
-              <p className="text-xs text-muted-foreground">1st Year Premium (4.5% GST)</p>
+              <p className="text-xs text-muted-foreground">1st Year Premium (0% GST)</p>
               <p className="text-xl font-bold text-primary mt-1">{formatINR(result.firstYearTotal)}</p>
               <p className="text-xs text-muted-foreground mt-0.5">~{formatINR(result.firstYearTotal / 12)}/mo</p>
             </div>
             <div className="rounded-lg bg-background p-3.5 border">
-              <p className="text-xs text-muted-foreground">2nd+ Year Premium (2.25% GST)</p>
+              <p className="text-xs text-muted-foreground">2nd+ Year Premium (0% GST)</p>
               <p className="text-xl font-bold text-foreground mt-1">{formatINR(result.renewalYearTotal)}</p>
               <p className="text-xs text-muted-foreground mt-0.5">Total Paid: {formatINR(result.totalPremiumPaid)}</p>
             </div>

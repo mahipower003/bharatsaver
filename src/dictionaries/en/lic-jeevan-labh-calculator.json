@@ -12,7 +12,7 @@
     "calculate_button": "Calculate Premium & Maturity Returns",
     "calculating": "Calculating Jeevan Labh Returns...",
     "results": {
-      "note": "Disclaimer: All values are estimates. GST @4.5% (1st year) & 2.25% (2nd year onwards) included. Bonus rates are illustrative based on recent LIC declarations."
+      "note": "Disclaimer: All values are estimates. GST @0% (1st year) & 0% (2nd year onwards) included. Bonus rates are illustrative based on recent LIC declarations."
     }
   },
   "article": {
@@ -82,7 +82,7 @@
             "type": "list",
             "items": [
               "<strong>Limited PPT Visualization:</strong> Instantly see how many years of premium payments you save (e.g. pay 16 years for a 25-year policy).",
-              "<strong>Dual Plan 736/936 Accuracy:</strong> Replicates official LIC tabular rates with 1st-year (4.5%) and 2nd-year (2.25%) GST brackets.",
+              "<strong>Dual Plan 736/936 Accuracy:</strong> Replicates official LIC tabular rates with 1st-year (0%) and 2nd-year (0%) GST brackets.",
               "<strong>Granular Maturity Breakdown:</strong> Displays Basic Sum Assured, Simple Reversionary Bonus (SRB), and Final Additional Bonus (FAB) separately.",
               "<strong>Optional Riders Support:</strong> Programmed with Accidental Death & Disability Benefit (ADDB), Term Assurance, and Premium Waiver Benefit (PWB) riders."
             ]
@@ -112,7 +112,7 @@
         "content": [
           {
             "type": "paragraph",
-            "text": "Sample yearly premiums for a **₹10 Lakh Sum Assured** across different entry ages and policy terms (including 1st year GST @ 4.5%):"
+            "text": "Sample yearly premiums for a **₹10 Lakh Sum Assured** across different entry ages and policy terms (including 1st year GST @ 0%):"
           },
           {
             "type": "table",

@@ -18,7 +18,7 @@
     "calculate_button": "Calculate Premium & 8% Survival Income",
     "calculating": "Calculating Jeevan Umang Returns...",
     "results": {
-      "note": "Disclaimer: All values are estimates based on official LIC Plan 745 tabular rates and past declared bonus rates. GST @4.5% (1st year) & 2.25% (2nd year onwards) included."
+      "note": "Disclaimer: All values are estimates based on official LIC Plan 745 tabular rates and past declared bonus rates. GST @0% (1st year) & 0% (2nd year onwards) included."
     }
   },
   "sections": [
@@ -68,7 +68,7 @@
             ],
             [
               "GST Tax Loading",
-              "4.5% in 1st Year | 2.25% in 2nd Year onwards"
+              "0% (exempt w.e.f. Sept 22, 2025) | 0% in 2nd Year onwards"
             ],
             [
               "Loan & Surrender Eligibility",
@@ -89,15 +89,15 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "The table below illustrates sample 1st year premiums (with 4.5% GST) and guaranteed annual survival pension payouts for a <strong>₹10 Lakh Basic Sum Assured</strong> across common entry ages:"
+          "text": "The table below illustrates sample 1st year premiums (with 0% GST) and guaranteed annual survival pension payouts for a <strong>₹10 Lakh Basic Sum Assured</strong> across common entry ages:"
         },
         {
           "type": "table",
           "headers": [
             "Entry Age",
             "PPT Selected",
-            "1st Year Premium (4.5% GST)",
-            "2nd Yr+ Premium (2.25% GST)",
+            "1st Year Premium (0% GST)",
+            "2nd Yr+ Premium (0% GST)",
             "Guaranteed Annual Income (Post-PPT)"
           ],
           "rows": [
@@ -167,8 +167,8 @@
         },
         {
           "type": "structured_content",
-          "heading": "2. Modal Rebates & GST Loading (4.5% vs 2.25%)",
-          "body": "A 2% discount is applied for Annual payment mode (1% for Half-Yearly). First-year premiums carry a 4.5% GST load. Renewal premiums for year 2 through PPT carry a reduced 2.25% GST load."
+          "heading": "2. Modal Rebates & GST Loading (0% vs 0%)",
+          "body": "A 2% discount is applied for Annual payment mode (1% for Half-Yearly). First-year premiums carry a 0% GST load. Renewal premiums for year 2 through PPT carry a reduced 0% GST load."
         },
         {
           "type": "structured_content",

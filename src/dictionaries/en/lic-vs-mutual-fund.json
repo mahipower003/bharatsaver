@@ -63,7 +63,7 @@
           "items": [
             {
               "title": "Scenario 1: Priya invests ₹10,000/month in an LIC Endowment Plan",
-              "text": "Priya buys a traditional LIC Endowment Plan. Her ₹1,20,000 annual premium gives her:<br/><br/>- <strong>Sum Assured (Life Cover):</strong> ~₹12 Lakhs to ₹15 Lakhs<br/>- <strong>Policy Term:</strong> 20 Years<br/>- <strong>IRR (Internal Rate of Return):</strong> 4.5% to 5.5% per annum<br/>- <strong>Total Premium Paid:</strong> ₹24,00,000<br/>- <strong>Estimated Maturity Amount:</strong> ₹36 Lakhs to ₹44 Lakhs<br/><br/>At age 50, Priya gets approximately <strong>₹40 Lakhs</strong>."
+              "text": "Priya buys a traditional LIC Endowment Plan. Her ₹1,20,000 annual premium gives her:<br/><br/>- <strong>Sum Assured (Life Cover):</strong> ~₹12 Lakhs to ₹15 Lakhs<br/>- <strong>Policy Term:</strong> 20 Years<br/>- <strong>IRR (Internal Rate of Return):</strong> 0% to 5.5% per annum<br/>- <strong>Total Premium Paid:</strong> ₹24,00,000<br/>- <strong>Estimated Maturity Amount:</strong> ₹36 Lakhs to ₹44 Lakhs<br/><br/>At age 50, Priya gets approximately <strong>₹40 Lakhs</strong>."
             },
             {
               "title": "Scenario 2: Priya splits — ₹1,000/month Term Insurance + ₹9,000/month Mutual Fund SIP",
@@ -83,7 +83,7 @@
             ["<strong>Monthly Investment</strong>", "₹10,000", "₹10,000", "Tie"],
             ["<strong>Life Cover</strong>", "₹12–15 Lakhs", "₹1 Crore", "Mutual Fund Route (6.5× more)"],
             ["<strong>Corpus at 20 Years</strong>", "~₹40 Lakhs", "~₹90 Lakhs", "Mutual Fund Route"],
-            ["<strong>Effective Return</strong>", "4.5%–5.5% IRR (see <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>maturity returns</a>)", "12% CAGR (Historical)", "Mutual Fund Route"],
+            ["<strong>Effective Return</strong>", "0%–5.5% IRR (see <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>maturity returns</a>)", "12% CAGR (Historical)", "Mutual Fund Route"],
             ["<strong>Flexibility</strong>", "Locked-in; surrender penalties", "Pause/stop/withdraw anytime", "Mutual Fund Route"],
             ["<strong>Transparency</strong>", "Low — opaque bonus system", "High — daily NAV published", "Mutual Fund Route"],
             ["<strong>Wealth Gap at Maturity</strong>", "—", "₹50 Lakhs more wealth", "Mutual Fund Route"]

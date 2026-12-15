@@ -166,13 +166,13 @@ export function LicAmritbaalCalculator() {
             <div className="grid grid-cols-2 gap-3">
               <div className="rounded-lg bg-background p-3.5 border">
                 <p className="text-xs text-muted-foreground">
-                  {result.isSingle ? 'One-Time Single Premium (4.5% GST)' : '1st Year Annual Premium (4.5% GST)'}
+                  {result.isSingle ? 'One-Time Single Premium (0% GST)' : '1st Year Annual Premium (0% GST)'}
                 </p>
                 <p className="text-xl font-bold text-primary mt-1">{formatINR(result.firstYearTotal)}</p>
               </div>
               <div className="rounded-lg bg-background p-3.5 border">
                 <p className="text-xs text-muted-foreground">
-                  {result.isSingle ? 'Renewal Premium' : '2nd+ Year Premium (2.25% GST)'}
+                  {result.isSingle ? 'Renewal Premium' : '2nd+ Year Premium (0% GST)'}
                 </p>
                 <p className="text-xl font-bold text-foreground mt-1">
                   {result.isSingle ? '₹0' : formatINR(result.renewalYearTotal)}

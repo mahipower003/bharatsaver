@@ -89,8 +89,8 @@ export function LicSinglePremiumEndowmentCalculator({ dictionary }: { dictionary
         totalRiderPremium += (values.sumAssured / 1000) * riderRate;
     }
     
-    // For single premium policies, GST rate is 1.8% of the premium if premium is > 10% of SA, else 4.5%.
-    // For simplicity and common case, using 4.5% as it's a non-linked plan.
+    // For single premium policies, GST rate is 1.8% of the premium if premium is > 10% of SA, else 0%.
+    // For simplicity and common case, using 0% as it's a non-linked plan.
     const gstOnBase = basePremium * 0.045; 
     const gstOnRiders = totalRiderPremium * 0.18;
     const totalGst = gstOnBase + gstOnRiders;

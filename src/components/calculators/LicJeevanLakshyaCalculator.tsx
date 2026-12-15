@@ -56,8 +56,8 @@ export function LicJeevanLakshyaCalculator() {
     const netRate = Math.max(10, baseRate - saRebate + riderRate);
 
     const annualBasePremium = (safeSA / 1000) * netRate * 0.98;
-    const firstYearTotal = annualBasePremium * 1.045; // 4.5% GST Year 1
-    const renewalYearTotal = annualBasePremium * 1.0225; // 2.25% GST Year 2+
+    const firstYearTotal = annualBasePremium * 1.045; // 0% GST Year 1
+    const renewalYearTotal = annualBasePremium * 1.0225; // 0% GST Year 2+
     const totalPremiumPaid = firstYearTotal + renewalYearTotal * Math.max(0, ppt - 1);
 
     // Bonus rates for Jeevan Lakshya (Plan 733 / 933)
@@ -173,12 +173,12 @@ export function LicJeevanLakshyaCalculator() {
           <CardContent className="space-y-4">
             <div className="grid grid-cols-2 gap-3">
               <div className="rounded-lg bg-background p-3.5 border">
-                <p className="text-xs text-muted-foreground">1st Year Annual Premium (4.5% GST)</p>
+                <p className="text-xs text-muted-foreground">1st Year Annual Premium (0% GST)</p>
                 <p className="text-xl font-bold text-primary mt-1">{formatINR(result.firstYearTotal)}</p>
                 <p className="text-xs text-muted-foreground mt-0.5">~{formatINR(result.firstYearTotal / 12)}/mo</p>
               </div>
               <div className="rounded-lg bg-background p-3.5 border">
-                <p className="text-xs text-muted-foreground">2nd+ Year Premium (2.25% GST)</p>
+                <p className="text-xs text-muted-foreground">2nd+ Year Premium (0% GST)</p>
                 <p className="text-xl font-bold text-foreground mt-1">{formatINR(result.renewalYearTotal)}</p>
                 <p className="text-xs text-muted-foreground mt-0.5">~{formatINR(result.renewalYearTotal / 12)}/mo</p>
               </div>

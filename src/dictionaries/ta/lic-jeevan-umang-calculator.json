@@ -82,7 +82,7 @@
         "title": "How the LIC Jeevan Umang Calculator Works",
         "description": "The formulas and assumptions behind your benefit calculation.",
         "content": [
-            { "type": "structured_content", "heading": "Premium Calculation", "body": "The calculator uses LIC's base premium rates based on your age, sum assured, and PPT. It then applies standard modal loading factors for non-yearly payments and adds GST (4.5% 1st year, 2.25% thereafter)." },
+            { "type": "structured_content", "heading": "Premium Calculation", "body": "The calculator uses LIC's base premium rates based on your age, sum assured, and PPT. It then applies standard modal loading factors for non-yearly payments and adds GST (0% 1st year, 0% thereafter)." },
             { "type": "structured_content", "heading": "Survival & Maturity Benefits", "body": "The primary benefit is the <strong>annual survival income</strong>, which is a guaranteed <strong>8% of your Basic Sum Assured</strong>, paid every year after your premium term ends, until you reach age 100. The maturity benefit, paid at age 100, includes the Sum Assured, vested bonuses, and any Final Additional Bonus (FAB)." }
         ]
       },

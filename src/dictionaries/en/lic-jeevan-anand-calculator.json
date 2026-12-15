@@ -15,7 +15,7 @@
     "addb_rider_label": "Accidental Death & Disability Benefit (AD&DB) Rider",
     "term_rider_label": "Term Assurance Rider",
     "assumptions_title": "Double Death Benefit & Tax Inclusion Note",
-    "assumptions_body": "Calculations incorporate official LIC Table 715 tabular rates, High Sum Assured rebates, modal payment discounts, 1st Year GST (4.5%), and 2nd Year Onwards GST (2.25%). Vested Simple Reversionary Bonuses (~₹42–₹48/₹1000 SA) and Final Additional Bonuses (~₹20–₹250/₹1000 SA) reflect historical LIC declarations.",
+    "assumptions_body": "Calculations incorporate official LIC Table 715 tabular rates, High Sum Assured rebates, modal payment discounts, 1st Year GST (0%), and 2nd Year Onwards GST (0%). Vested Simple Reversionary Bonuses (~₹42–₹48/₹1000 SA) and Final Additional Bonuses (~₹20–₹250/₹1000 SA) reflect historical LIC declarations.",
     "pdf_button": "Print / Save PDF Report",
     "results_note": "Disclaimer: Returns and bonuses are illustrative based on historical LIC Table 715 declarations. Official policy terms are subject to LIC underwriting and IRDAI regulations."
   },
@@ -75,11 +75,11 @@
               ],
               [
                 "1st Year GST Rate",
-                "4.5% on Base Premium + 18% on Optional Riders"
+                "0% on Base Premium + 18% on Optional Riders"
               ],
               [
                 "2nd Year Onwards GST",
-                "2.25% on Base Premium + 18% on Optional Riders"
+                "0% on Base Premium + 18% on Optional Riders"
               ],
               [
                 "High SA Rebate",
@@ -211,15 +211,15 @@
             "items": [
               {
                 "title": "Case Study 1: Age 25 Young Professional (₹10 Lakh Cover, 25 Year Term)",
-                "body": "<p><strong>Profile:</strong> Age 25, Non-smoker, Sum Assured: ₹10,00,000, Term: 25 Years.</p><p><strong>Actuarial Calculations:</strong><br/>- 1st Year Premium (4.5% GST): ₹45,120 / year<br/>- 2nd Year Onwards Premium (2.25% GST): ₹44,150 / year<br/>- Total Premium Paid Over 25 Years: ₹11,04,720<br/>- Basic Sum Assured: ₹10,00,000<br/>- Vested Bonus (₹48/₹1000 × 25 yrs): ₹12,00,000<br/>- Final Additional Bonus (FAB ₹150/₹1000): ₹1,50,000<br/>- <strong>Total Maturity Payout at Age 50: ₹23,50,000 (Tax-Free)</strong><br/>- <strong>Post-Maturity Benefit:</strong> ₹10,00,000 Basic Sum Assured paid to nominee upon demise after Age 50.<br/>- <strong>Tax-Free Internal Rate of Return (IRR): ~6.15% p.a.</strong></p>"
+                "body": "<p><strong>Profile:</strong> Age 25, Non-smoker, Sum Assured: ₹10,00,000, Term: 25 Years.</p><p><strong>Actuarial Calculations:</strong><br/>- 1st Year Premium (0% GST): ₹45,120 / year<br/>- 2nd Year Onwards Premium (0% GST): ₹44,150 / year<br/>- Total Premium Paid Over 25 Years: ₹11,04,720<br/>- Basic Sum Assured: ₹10,00,000<br/>- Vested Bonus (₹48/₹1000 × 25 yrs): ₹12,00,000<br/>- Final Additional Bonus (FAB ₹150/₹1000): ₹1,50,000<br/>- <strong>Total Maturity Payout at Age 50: ₹23,50,000 (Tax-Free)</strong><br/>- <strong>Post-Maturity Benefit:</strong> ₹10,00,000 Basic Sum Assured paid to nominee upon demise after Age 50.<br/>- <strong>Tax-Free Internal Rate of Return (IRR): ~6.15% p.a.</strong></p>"
               },
               {
                 "title": "Case Study 2: Age 35 Family Earner (₹25 Lakh Cover, 20 Year Term)",
-                "body": "<p><strong>Profile:</strong> Age 35, Sum Assured: ₹25,00,000, Term: 20 Years.</p><p><strong>Actuarial Calculations:</strong><br/>- 1st Year Premium (4.5% GST): ₹1,42,500 / year<br/>- 2nd Year Onwards Premium (2.25% GST): ₹1,39,430 / year<br/>- Total Premium Paid Over 20 Years: ₹27,91,670<br/>- Basic Sum Assured: ₹25,00,000<br/>- Vested Bonus (₹45/₹1000 × 20 yrs): ₹22,50,000<br/>- Final Additional Bonus (FAB ₹70/₹1000): ₹1,75,000<br/>- <strong>Total Maturity Payout at Age 55: ₹49,25,000 (Tax-Free)</strong><br/>- <strong>Post-Maturity Benefit:</strong> ₹25,00,000 cover continues till death.<br/>- <strong>Tax-Free IRR: ~5.95% p.a.</strong></p>"
+                "body": "<p><strong>Profile:</strong> Age 35, Sum Assured: ₹25,00,000, Term: 20 Years.</p><p><strong>Actuarial Calculations:</strong><br/>- 1st Year Premium (0% GST): ₹1,42,500 / year<br/>- 2nd Year Onwards Premium (0% GST): ₹1,39,430 / year<br/>- Total Premium Paid Over 20 Years: ₹27,91,670<br/>- Basic Sum Assured: ₹25,00,000<br/>- Vested Bonus (₹45/₹1000 × 20 yrs): ₹22,50,000<br/>- Final Additional Bonus (FAB ₹70/₹1000): ₹1,75,000<br/>- <strong>Total Maturity Payout at Age 55: ₹49,25,000 (Tax-Free)</strong><br/>- <strong>Post-Maturity Benefit:</strong> ₹25,00,000 cover continues till death.<br/>- <strong>Tax-Free IRR: ~5.95% p.a.</strong></p>"
               },
               {
                 "title": "Case Study 3: Age 45 Estate Legacy Planning (₹50 Lakh Cover, 15 Year Term)",
-                "body": "<p><strong>Profile:</strong> Age 45, Sum Assured: ₹50,00,000, Term: 15 Years.</p><p><strong>Actuarial Calculations:</strong><br/>- 1st Year Premium (4.5% GST): ₹4,15,200 / year<br/>- 2nd Year Onwards Premium (2.25% GST): ₹4,06,260 / year<br/>- Total Premium Paid Over 15 Years: ₹61,02,840<br/>- Basic Sum Assured: ₹50,00,000<br/>- Vested Bonus (₹42/₹1000 × 15 yrs): ₹31,50,000<br/>- Final Additional Bonus (FAB ₹20/₹1000): ₹1,00,000<br/>- <strong>Total Maturity Payout at Age 60: ₹82,50,000 (Tax-Free)</strong><br/>- <strong>Post-Maturity Cover:</strong> ₹50,00,000 estate cover passed to heirs.<br/>- <strong>Tax-Free IRR: ~5.80% p.a.</strong></p>"
+                "body": "<p><strong>Profile:</strong> Age 45, Sum Assured: ₹50,00,000, Term: 15 Years.</p><p><strong>Actuarial Calculations:</strong><br/>- 1st Year Premium (0% GST): ₹4,15,200 / year<br/>- 2nd Year Onwards Premium (0% GST): ₹4,06,260 / year<br/>- Total Premium Paid Over 15 Years: ₹61,02,840<br/>- Basic Sum Assured: ₹50,00,000<br/>- Vested Bonus (₹42/₹1000 × 15 yrs): ₹31,50,000<br/>- Final Additional Bonus (FAB ₹20/₹1000): ₹1,00,000<br/>- <strong>Total Maturity Payout at Age 60: ₹82,50,000 (Tax-Free)</strong><br/>- <strong>Post-Maturity Cover:</strong> ₹50,00,000 estate cover passed to heirs.<br/>- <strong>Tax-Free IRR: ~5.80% p.a.</strong></p>"
               }
             ]
           }

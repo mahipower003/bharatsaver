@@ -161,8 +161,8 @@ export function LicPremiumCalculator({ dictionary }: { dictionary: any }) {
 
     const totalYearlyPremiumBase = baseYearlyPremium + riderPremium;
 
-    // GST Rates: 0% GST Reform 2026 for pure term insurance! For traditional: 4.5% first year / 2.25% renewal
-    const gstRate = selectedPlan.isTerm ? 0 : 0.045;
+    // GST Rates: 0% GST on all individual life insurance policies (effective 22 September 2025 per Finance Ministry)
+    const gstRate = 0;
 
     const modes = [
       { mode: 'Yearly (2% Rebate)', factor: 1, modalRebate: 0.02 },
@@ -535,9 +535,9 @@ export function LicPremiumCalculator({ dictionary }: { dictionary: any }) {
               <div className="p-4 rounded-xl border bg-card shadow-sm space-y-1">
                 <p className="text-xs font-semibold text-muted-foreground">GST Tax Rate</p>
                 <p className="text-2xl font-bold text-blue-600 dark:text-blue-400">
-                  {result.isTerm ? '0% GST' : '4.5% / 2.25%'}
+                  0% GST
                 </p>
-                <p className="text-xs text-muted-foreground">{result.isTerm ? '2026 GST 2.0 Exempt' : 'Standard LIC GST'}</p>
+                <p className="text-xs text-muted-foreground">Individual Life Policy Exempt (Sept 2025)</p>
               </div>
             </div>
 

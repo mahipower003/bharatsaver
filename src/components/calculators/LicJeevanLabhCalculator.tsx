@@ -476,7 +476,7 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 sm:p-4">
                 <h4 className="font-bold text-xs sm:text-sm text-slate-900 dark:text-white mb-3">
-                  First Year Premium (4.5% GST Included)
+                  First Year Premium (0% GST Included)
                 </h4>
                 <div className="overflow-x-auto -mx-1 px-1 sm:mx-0 sm:px-0">
                   <Table>
@@ -504,7 +504,7 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
 
               <div className="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5 sm:p-4">
                 <h4 className="font-bold text-xs sm:text-sm text-slate-900 dark:text-white mb-3">
-                  2nd Year Onward Renewal Premium (2.25% GST Included)
+                  2nd Year Onward Renewal Premium (0% GST Included)
                 </h4>
                 <div className="overflow-x-auto -mx-1 px-1 sm:mx-0 sm:px-0">
                   <Table>

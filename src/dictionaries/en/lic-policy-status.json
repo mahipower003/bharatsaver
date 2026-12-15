@@ -245,7 +245,7 @@
           "items": [
             "<strong>Mistake 1: Not Updating Your Contact Details.</strong> If you change your phone number or email and don't update it via the 'Help Us To Serve You Better' link on the LIC portal, you will stop receiving renewal reminders and OTPs, leading directly to a lapsed policy.",
             "<strong>Mistake 2: Confusing 'Grace Period' with 'Lapsed'.</strong> Many people panic when they miss a due date. However, LIC offers a grace period (15 days for monthly, 30 days for others). Your policy is still 'In-Force' during this time. It only enters a 'Lapsed' status after the grace period completely expires.",
-            "<strong>Mistake 3: Entering GST in the Premium Field.</strong> When registering on the portal or checking status via Pay Direct, you must enter your <em>base</em> installment premium. If you include the 4.5% or 2.25% GST in your entry, the database will throw a 'Data Mismatch' error."
+            "<strong>Mistake 3: Entering GST in the Premium Field.</strong> When registering on the portal or checking status via Pay Direct, you must enter your <em>base</em> installment premium. If you include the 0% or 0% GST in your entry, the database will throw a 'Data Mismatch' error."
           ]
         }
       ]

@@ -394,15 +394,15 @@ export function LicNewJeevanAnandCalculator({ dictionary }: { dictionary: any })
             <div>
               <h3 className="font-bold text-lg text-slate-900 dark:text-slate-100 mb-3 flex items-center gap-2">
                 <Calendar className="h-5 w-5 text-emerald-600" />
-                Multi-Modal Premium Breakdown (1st Year GST 4.5% vs 2nd Year Onwards 2.25%)
+                Multi-Modal Premium Breakdown (1st Year GST 0% vs 2nd Year Onwards 0%)
               </h3>
               <div className="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-800">
                 <Table>
                   <TableHeader className="bg-slate-100 dark:bg-slate-800">
                     <TableRow>
                       <TableHead className="font-bold">Payment Mode</TableHead>
-                      <TableHead className="text-right font-bold">1st Year Premium (4.5% GST)</TableHead>
-                      <TableHead className="text-right font-bold">2nd Year Onwards (2.25% GST)</TableHead>
+                      <TableHead className="text-right font-bold">1st Year Premium (0% GST)</TableHead>
+                      <TableHead className="text-right font-bold">2nd Year Onwards (0% GST)</TableHead>
                       <TableHead className="text-right font-bold">Total Over Term</TableHead>
                     </TableRow>
                   </TableHeader>
@@ -553,7 +553,7 @@ export function LicNewJeevanAnandCalculator({ dictionary }: { dictionary: any })
                 <Printer className="mr-2 h-4 w-4" /> Save / Download PDF Report
               </Button>
             </div>
-            <p className="text-xs text-center text-muted-foreground mt-2">{dictionary?.results_note || "Disclaimer: Figures include 4.5% 1st yr GST and 2.25% 2nd yr GST. Bonus & FAB declarations are illustrative based on historical LIC bonus trends."}</p>
+            <p className="text-xs text-center text-muted-foreground mt-2">{dictionary?.results_note || "Disclaimer: Figures include 0% 1st yr GST and 0% 2nd yr GST. Bonus & FAB declarations are illustrative based on historical LIC bonus trends."}</p>
           </CardContent>
         </Card>
       )}

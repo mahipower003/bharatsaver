@@ -567,7 +567,7 @@ export function JeevanUtsavCalculator({ dictionary }: { dictionary: any }) {
                   <div className="bg-primary/10 p-4 rounded-xl border border-primary/20 text-center">
                     <p className="text-xs font-medium text-muted-foreground uppercase tracking-wider">1st Year Premium</p>
                     <p className="text-2xl font-extrabold text-primary mt-1">{formatCurrency(result.totalFirstYearPremium)}</p>
-                    <p className="text-[11px] text-muted-foreground mt-1">Incl. 4.5% GST ({form.getValues().mode})</p>
+                    <p className="text-[11px] text-muted-foreground mt-1">Incl. 0% GST ({form.getValues().mode})</p>
                   </div>
 
                   <div className="bg-card p-4 rounded-xl border text-center shadow-sm">
