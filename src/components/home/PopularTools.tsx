@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { calculators } from '@/data/calculators';
 import type { Locale } from '@/lib/i18n-config';
 import type { Dictionary } from '@/lib/types';
-import { ArrowRight, Loader2, ShieldCheck, TrendingUp, Landmark, Layers, BadgePercent } from 'lucide-react';
+import { ArrowRight, Loader2, ShieldCheck, TrendingUp, Landmark, Layers, BadgePercent, Search, X } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { CATEGORIES, CategoryId, getCalculatorsByCategory } from '@/lib/categories';
 
@@ -24,6 +24,7 @@ const categoryIcons = {
 
 export function PopularTools({ lang, dictionary }: PopularToolsProps) {
   const [activeCategory, setActiveCategory] = useState<string>('all');
+  const [searchQuery, setSearchQuery] = useState<string>('');
   const [loadingCalculator, setLoadingCalculator] = useState<string | null>(null);
 
   const handleClick = (slug: string) => {
@@ -40,6 +41,31 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
           <p className="mt-4 text-lg text-muted-foreground">
             {dictionary?.subtitle || 'Explore our suite of 2026 financial calculators organized by goal and policy category.'}
           </p>
+        </div>
+
+        {/* Instant Calculator Search Box */}
+        <div className="max-w-xl mx-auto mb-6">
+          <div className="relative">
+            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground pointer-events-none" />
+            <input
+              type="search"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search calculators (e.g., LIC surrender, PPF, SSY, APY, SIP, tax)..."
+              aria-label="Search financial calculators"
+              className="w-full rounded-xl border border-input bg-card pl-10 pr-10 py-3 text-sm text-foreground shadow-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                aria-label="Clear search"
+                className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1 text-muted-foreground hover:bg-muted hover:text-foreground"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            )}
+          </div>
         </div>
 
         {/* Category Bucket Filter Buttons */}
@@ -77,7 +103,14 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
         {/* Display Category Buckets */}
         <div className="space-y-16">
           {CATEGORIES.filter((cat) => activeCategory === 'all' || activeCategory === cat.id).map((cat) => {
-            const catCalculators = getCalculatorsByCategory(cat.id);
+            const q = searchQuery.trim().toLowerCase();
+            const catCalculators = getCalculatorsByCategory(cat.id).filter((t) => {
+              if (!q) return true;
+              const dictTool = dictionary?.tools?.find((dt) => dt.slug === t.slug);
+              const title = (dictTool?.title || t.title || '').toLowerCase();
+              const summary = (dictTool?.summary || dictTool?.description || t.description || '').toLowerCase();
+              return title.includes(q) || summary.includes(q) || t.slug.toLowerCase().includes(q);
+            });
             const CategoryIcon = categoryIcons[cat.id] || ShieldCheck;
 
             if (catCalculators.length === 0) return null;
