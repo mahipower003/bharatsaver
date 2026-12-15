@@ -1,6 +1,5 @@
-
 {
-  "h1": "Loan Optimization Calculator India 2025 — EMI, Prepayment & Refinance Savings",
+  "h1": "Loan Optimization Calculator India 2026 — EMI, Prepayment & Refinance Savings",
   "summary": "This guide + interactive calculator helps you answer: How can I minimize total interest, reduce my EMI or tenure, and make the best choice between prepaying, refinancing, or investing my surplus?",
   "title": "Loan Optimization Calculator",
   "form_description": "Enter your loan details to calculate your EMI and see how prepayments can impact your loan.",
@@ -68,12 +67,32 @@
   },
   "comparison_table": {
     "title": "Prepay vs. Invest: Decision Matrix",
-    "headers": ["Factor", "Prepay Loan", "Invest Surplus"],
+    "headers": [
+      "Factor",
+      "Prepay Loan",
+      "Invest Surplus"
+    ],
     "rows": [
-      ["Return", "Guaranteed & Risk-Free (equal to loan rate)", "Market-linked & Variable (<a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual funds</a>, <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FDs/PPF</a>, etc.)"],
-      ["Psychological Benefit", "High (peace of mind, debt-free sooner)", "Lower (market volatility can cause stress)"],
-      ["Liquidity", "Low (money is locked in the asset)", "High (investments can be liquidated quickly)"],
-      ["Tax Benefit", "80C interest deduction available (Section 24b for self-occupied property) - use <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax calculator</a>", "Depends on instrument (LTCG on equity, tax-free growth in <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, etc.)"]
+      [
+        "Return",
+        "Guaranteed & Risk-Free (equal to loan rate)",
+        "Market-linked & Variable (<a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual funds</a>, <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FDs/PPF</a>, etc.)"
+      ],
+      [
+        "Psychological Benefit",
+        "High (peace of mind, debt-free sooner)",
+        "Lower (market volatility can cause stress)"
+      ],
+      [
+        "Liquidity",
+        "Low (money is locked in the asset)",
+        "High (investments can be liquidated quickly)"
+      ],
+      [
+        "Tax Benefit",
+        "80C interest deduction available (Section 24b for self-occupied property) - use <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax calculator</a>",
+        "Depends on instrument (LTCG on equity, tax-free growth in <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, etc.)"
+      ]
     ]
   },
   "refinance": {
