@@ -49,6 +49,28 @@ export function Hero({ lang, dictionary }: HeroProps) {
                 </Link>
               </Button>
             </div>
+            <div className="pt-2">
+              <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-2">
+                Explore by Goal · Verified against RBI, PFRDA & LIC rules
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { label: 'Calculate LIC Benefits', href: '#lic-insurance' },
+                  { label: 'Save Tax', href: '#tax-savings' },
+                  { label: 'Plan Retirement', href: '#pension-retirement' },
+                  { label: 'Compare Investments', href: '#mutual-funds' },
+                  { label: 'Manage Loans', href: '#loans-credit' },
+                ].map((goal) => (
+                  <a
+                    key={goal.href}
+                    href={goal.href}
+                    className="rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-foreground hover:border-primary hover:text-primary transition-colors"
+                  >
+                    {goal.label}
+                  </a>
+                ))}
+              </div>
+            </div>
           </div>
           <div className="relative hidden md:block">
             <Card className="overflow-hidden rounded-2xl border-2 shadow-xl bg-card">
