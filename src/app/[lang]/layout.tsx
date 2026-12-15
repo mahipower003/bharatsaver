@@ -23,7 +23,7 @@ export default async function LocaleLayout({
   return (
     <div className="flex min-h-screen flex-col">
       <Header lang={lang} dictionary={dictionary.header} />
-      <main className="flex flex-1 flex-col container mx-auto px-4 md:px-6">
+      <main className="flex flex-1 flex-col container mx-auto px-4 md:px-6 pb-20 md:pb-0">
         <Suspense fallback={<Loading />}>
           {children}
         </Suspense>
