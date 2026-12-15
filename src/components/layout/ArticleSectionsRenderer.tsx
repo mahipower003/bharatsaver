@@ -3,6 +3,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { AlertTriangle, BookOpen, CheckCircle, ExternalLink } from 'lucide-react';
 import type { Locale } from '@/lib/i18n-config';
+import { YesBankPopClubBanner } from '@/components/campaigns/YesBankPopClubBanner';
 
 export type ArticleBlock =
   | { type: 'paragraph'; text: string }
@@ -35,10 +36,14 @@ export function ArticleSectionsRenderer({
 }) {
   if (!sections?.length) return null;
 
+  const earlyBannerIndex = sections.length >= 4 ? Math.max(1, Math.floor(sections.length * 0.25)) : -1;
+  const midBannerIndex = sections.length >= 6 ? Math.floor(sections.length * 0.5) : -1;
+
   return (
     <div className="mt-10 space-y-8 print-hide">
-      {sections.map((section) => (
-        <Card key={section.id} id={section.id} className="shadow-sm">
+      {sections.map((section, sectionIdx) => (
+        <div key={section.id} className="space-y-8">
+        <Card id={section.id} className="shadow-sm">
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-xl sm:text-2xl font-bold">
               <BookOpen className="h-5 w-5 text-primary shrink-0" />
@@ -146,6 +151,10 @@ export function ArticleSectionsRenderer({
             })}
           </CardContent>
         </Card>
+        {earlyBannerIndex > 0 && sectionIdx === earlyBannerIndex && (
+          <YesBankPopClubBanner layout="compact" slotId="article_25_percent" />
+        )}
+        </div>
       ))}
 
       {sources && sources.length > 0 && (

@@ -1,5 +1,6 @@
 import { ReactNode } from "react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { YesBankPopClubBanner } from "@/components/campaigns/YesBankPopClubBanner";
 import { AuthorCard } from "@/components/layout/AuthorCard";
 import { FooterCta } from "@/components/layout/FooterCta";
 import { CalculatorActions } from "@/components/layout/CalculatorActions";
@@ -112,6 +113,8 @@ export function CalculatorPageLayout({
         )}
 
         {/* Dynamic Descriptive Content */}
+        <YesBankPopClubBanner layout="horizontal" slotId="layout_after_calculator" />
+
         <div className="space-y-8 sm:space-y-12">
           {children}
         </div>

@@ -8,6 +8,8 @@ import Loading from './loading';
 import { ScrollToTopButton } from '@/components/layout/ScrollToTopButton';
 import { ScrollToBottomButton } from '@/components/layout/ScrollToBottomButton';
 import { LeadCaptureModal } from '@/components/layout/LeadCaptureModal';
+import { YesBankPopClubExitPopup } from '@/components/campaigns/YesBankPopClubExitPopup';
+import { YesBankPopClubStickyMobile } from '@/components/campaigns/YesBankPopClubStickyMobile';
 
 export default async function LocaleLayout({
   children,
@@ -30,6 +32,8 @@ export default async function LocaleLayout({
       <ScrollToTopButton />
       <ScrollToBottomButton />
       <LeadCaptureModal />
+      <YesBankPopClubExitPopup />
+      <YesBankPopClubStickyMobile />
     </div>
   );
 }
