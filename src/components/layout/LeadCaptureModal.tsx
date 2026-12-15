@@ -17,7 +17,10 @@ const QUICK_TOPICS = [
   'Other Policy Question',
 ];
 
+const LEAD_CAPTURE_POPUP_ENABLED = false;
+
 export function LeadCaptureModal() {
+  if (!LEAD_CAPTURE_POPUP_ENABLED) return null;
   const [isOpen, setIsOpen] = useState(false);
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
