@@ -106,9 +106,8 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
             const q = searchQuery.trim().toLowerCase();
             const catCalculators = getCalculatorsByCategory(cat.id).filter((t) => {
               if (!q) return true;
-              const dictTool = dictionary?.tools?.find((dt) => dt.slug === t.slug);
-              const title = (dictTool?.title || t.title || '').toLowerCase();
-              const summary = (dictTool?.summary || dictTool?.description || t.description || '').toLowerCase();
+              const title = (t.title || '').toLowerCase();
+              const summary = (t.summary || t.description || '').toLowerCase();
               return title.includes(q) || summary.includes(q) || t.slug.toLowerCase().includes(q);
             });
             const CategoryIcon = categoryIcons[cat.id] || ShieldCheck;
