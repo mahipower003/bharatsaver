@@ -46,11 +46,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "When an LIC premium goes unpaid beyond the <strong>15-day (monthly)</strong> or <strong>30-day (quarterly, half-yearly, yearly) grace period</strong>, the policy moves into a lapsed state—suspending full life risk cover until revived. Fortunately, traditional LIC plans let you restore full policy benefits within <strong>5 years from the First Unpaid Premium (FUP)</strong> date before maturity."
+          "text": "If your LIC premium went unpaid past the <strong>15-day (monthly)</strong> or <strong>30-day (quarterly, half-yearly, yearly) grace period</strong>, don't worry—you haven't lost everything. For most traditional LIC plans, you can revive a lapsed policy within <strong>5 years from your First Unpaid Premium (FUP)</strong> date before maturity."
         },
         {
           "type": "paragraph",
-          "text": "To revive the policy, you pay all overdue arrear premiums together with revival interest. The BharatSaver LIC Revival Late Fee Calculator above uses LIC's standard <strong>half-yearly compounding formula (~9.5% p.a. default, editable)</strong> across each missed installment, applies optional Special Revival Campaign concession presets, adds 18% GST on late fee interest, and flags whether <strong>Form 680 (Declaration of Good Health)</strong> applies."
+          "text": "I built this calculator using LIC's standard <strong>9.5% p.a. half-yearly compounding</strong> formula across each missed installment, plus optional Special Revival Campaign discounts and Form 680 (DGH) checks. Before you pay, you can also verify your <a href=\"/{lang}/lic-policy-status\" class=\"text-primary underline\">LIC policy status</a> or compare reviving vs exiting on our <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value Calculator</a>."
         },
         {
           "type": "alert",
