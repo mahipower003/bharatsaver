@@ -55,8 +55,8 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
     {
       icon: Mail,
       title: "Email",
-      value: "maheshchaube333@gmail.com",
-      href: "mailto:maheshchaube333@gmail.com",
+      value: "contact@bharatsaver.com",
+      href: "mailto:contact@bharatsaver.com",
     },
     {
       icon: Phone,
