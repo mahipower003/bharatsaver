@@ -173,7 +173,7 @@ export function YesBankPopClubBanner({
         </a>
       </div>
 
-      <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+      <div className="mt-4 hidden sm:grid grid-cols-2 gap-2.5 sm:grid-cols-4">
         {YES_BANK_POP_CLUB_CONFIG.highlights.map((item) => (
           <div
             key={item.label}
