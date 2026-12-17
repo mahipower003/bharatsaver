@@ -86,22 +86,23 @@ export function CalculatorPageLayout({
       )}
       
       <div className="mx-auto max-w-5xl px-3 sm:px-6 lg:px-8">
-        <div className="text-center mb-6 sm:mb-8">
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight font-headline break-words" dangerouslySetInnerHTML={{__html: h1}}></h1>
-          <div className="bs-byline justify-center text-center mt-3 text-xs sm:text-sm text-muted-foreground flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <div className="text-center mb-4 sm:mb-8">
+          <h1 className="text-xl sm:text-3xl md:text-4xl font-bold tracking-tight font-headline break-words" dangerouslySetInnerHTML={{__html: h1}}></h1>
+          <div className="bs-byline justify-center text-center mt-2 text-xs sm:text-sm text-muted-foreground flex flex-wrap items-center gap-1.5 sm:gap-2">
             <span className="bs-author">By <strong className="text-foreground">Mahesh Chaube</strong></span>
-            <span className="bs-creds">, CFP</span>
             <span className="bs-sep hidden sm:inline">|</span>
             <span className="bs-updated">Last updated: <time dateTime={lastUpdated}>{lastUpdated}</time></span>
-            <div className="bs-reviewed w-full sm:w-auto mt-1 sm:mt-0 text-xs">Reviewed by <strong className="text-foreground">Laveena Vijayi</strong> — BharatSaver Editorial Team</div>
+            <div className="bs-reviewed hidden sm:block w-full sm:w-auto mt-1 sm:mt-0 text-xs">Reviewed by <strong className="text-foreground">Laveena Vijayi</strong> — BharatSaver Editorial Team</div>
           </div>
-          <div className="mt-3 text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed" dangerouslySetInnerHTML={{__html: description}}></div>
-          <CalculatorActions />
+          <div className="hidden sm:block mt-3 text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed" dangerouslySetInnerHTML={{__html: description}}></div>
         </div>
         
         {/* The Interactive Calculator Component */}
-        <div className="mb-6 sm:mb-8">
+        <div className="mb-4 sm:mb-8">
           {calculator}
+        </div>
+        <div className="mb-6 flex justify-center">
+          <CalculatorActions />
         </div>
 
         {/* Fixed Aspect-Ratio AdSense Wrapper (Prevents CLS) */}
