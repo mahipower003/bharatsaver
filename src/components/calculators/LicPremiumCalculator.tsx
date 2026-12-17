@@ -700,6 +700,48 @@ export function LicPremiumCalculator({ dictionary }: { dictionary: any }) {
           </div>
         </CardContent>
       </Card>
+
+      {/* Transparent Calculation Methodology & Assumptions */}
+      <Card className="border shadow-sm bg-card">
+        <CardHeader className="pb-3">
+          <CardTitle className="text-base sm:text-lg font-bold">
+            How This Estimate Was Calculated (Methodology &amp; Assumptions)
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="text-xs sm:text-sm text-muted-foreground space-y-2">
+          <div className="overflow-x-auto rounded-lg border">
+            <Table>
+              <TableHeader className="bg-muted/40">
+                <TableRow>
+                  <TableHead className="font-semibold">Component</TableHead>
+                  <TableHead className="font-semibold">Basis &amp; Official Rule</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                <TableRow>
+                  <TableCell className="font-medium text-foreground">Rate Source</TableCell>
+                  <TableCell>Indicative LIC tabular rates per ₹1,000 Basic Sum Assured by entry age &amp; policy term.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell className="font-medium text-foreground">Payment Mode Rebate</TableCell>
+                  <TableCell>2% rebate on Yearly mode, 1% on Half-Yearly mode, 0% on Quarterly &amp; Monthly NACH.</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell className="font-medium text-foreground">GST Treatment</TableCell>
+                  <TableCell>0% GST on eligible individual life insurance policies (effective 22 Sept 2025).</TableCell>
+                </TableRow>
+                <TableRow>
+                  <TableCell className="font-medium text-foreground">Guaranteed vs Illustrative</TableCell>
+                  <TableCell>Basic Sum Assured is guaranteed; SRB &amp; FAB bonuses are illustrative based on past LIC declarations.</TableCell>
+                </TableRow>
+              </TableBody>
+            </Table>
+          </div>
+          <p className="pt-1 text-[11px] leading-relaxed">
+            <strong>Independent Tool Notice:</strong> BharatSaver is an independent calculation and comparison tool. Final premiums and policy terms are subject to LIC underwriting and your official LIC branch illustration.
+          </p>
+        </CardContent>
+      </Card>
     </div>
   );
 }
