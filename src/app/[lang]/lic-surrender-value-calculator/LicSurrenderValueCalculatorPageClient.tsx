@@ -108,6 +108,7 @@ export default function LicSurrenderValueCalculatorPageClient({
           <h2 className="text-xl font-bold text-gray-800 dark:text-gray-100 mb-4">Related LIC Calculators</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
             {[
+              { href: `/${params.lang}/lic-premium-calculator`, label: "LIC Premium Calculator" },
               { href: `/${params.lang}/lic-jeevan-labh-calculator`, label: "Jeevan Labh Calculator" },
               { href: `/${params.lang}/lic-maturity-calculator`, label: "LIC Maturity Calculator" },
               { href: `/${params.lang}/lic-jeevan-anand-calculator`, label: "Jeevan Anand Calculator" },

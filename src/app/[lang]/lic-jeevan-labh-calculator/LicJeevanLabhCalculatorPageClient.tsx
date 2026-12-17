@@ -139,6 +139,9 @@ export default function LicJeevanLabhCalculatorPageClient({
               Confused between <strong>Plan 936</strong> and <strong>Plan 736</strong>?
             </span>
             <div className="flex flex-wrap gap-3">
+              <Link href={`/${params.lang}/lic-premium-calculator`} className="font-semibold text-primary hover:underline">
+                Calculate your LIC premium →
+              </Link>
               <Link href={`/${params.lang}/lic-jeevan-labh-936-vs-736`} className="font-semibold text-primary hover:underline">
                 Compare Plan 936 vs 736 →
               </Link>
