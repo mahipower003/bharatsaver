@@ -97,7 +97,7 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "The 'surrender value' is the cash amount LIC pays you if you decide to prematurely terminate your policy. To be eligible for a payout, you generally need to have paid full premiums for at least two or three years. There are two critical numbers to watch:"
+          "text": "The 'surrender value' is the cash amount LIC pays you if you exit your policy before maturity. Eligibility depends on your policy's issue date: under IRDAI's 2024 surrender norms, newer policies (issued on or after 1 October 2024) qualify for a <strong>Special Surrender Value (SSV) after completing just 1 full policy year</strong> of premium payments. Older policies issued before those norms generally require <strong>2 full years</strong> of premiums (3 years for some legacy plans) to acquire a Guaranteed Surrender Value (GSV). Always check these two figures:"
         },
         {
           "type": "list",
@@ -183,13 +183,15 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "Before you take the cash, be aware of the tax implications. The taxability of your surrender value depends entirely on how long you held the policy:"
+          "text": "Surrendering a policy does <strong>not</strong> automatically become tax-free after 5 years. Tax treatment depends on your policy type (traditional vs. ULIP), issue date, and premium caps under the Income-tax Act:"
         },
         {
           "type": "list",
           "items": [
-            "<strong>Surrendered After 5 Years:</strong> The surrender amount is completely tax-free under Section 10(10D) of the Income Tax Act.",
-            "<strong>Surrendered Before 5 Years:</strong> The surrender value becomes fully taxable. It will be added to your 'Income from Other Sources' and taxed at your applicable slab rate. Furthermore, any tax deductions you claimed under Section 80C in previous years will be reversed and taxed."
+            "<strong>Section 80C(5) Deduction Reversal (2 Years vs. 5 Years):</strong> For <strong>traditional life insurance plans</strong> (endowment, money-back, whole life), terminating or surrendering before completing <strong>2 full policy years</strong> reverses prior Section 80C deductions claimed — they are added back to your taxable income in the year of surrender. For <strong>ULIPs</strong>, the lock-in / reversal threshold is <strong>5 years</strong>.",
+            "<strong>Section 10(10D) Conditions (Not Automatic After 5 Years):</strong> Even after 2 or 5 years, surrender proceeds are tax-free <em>only</em> if all applicable Section 10(10D) conditions are met — including annual premium ≤ <strong>10% of Basic Sum Assured</strong> (for policies issued on/after 1 April 2012), the <strong>₹5 lakh aggregate annual premium cap</strong> for non-ULIP policies issued on/after 1 April 2023, and the <strong>₹2.5 lakh aggregate annual premium cap</strong> for ULIPs issued on/after 1 February 2021.",
+            "<strong>When Surrender Proceeds Are Taxable &amp; TDS (Section 194DA):</strong> If a traditional policy fails Section 10(10D), the net gain (payout minus total premiums paid) is taxed under <em>Income from Other Sources</em> at your slab rate (ULIPs failing the cap are taxed as capital gains). For taxable payouts of <strong>₹1 lakh or more</strong>, LIC deducts <strong>2% TDS on the net income</strong> (20% on gross if PAN is not linked).",
+            "<strong>Single Premium Policies:</strong> Single premium endowment plans generally fail the 10% Sum Assured rule, so net surrender/maturity gains are typically taxable. <em>Because exact taxability depends on your policy issue date and aggregate premiums across insurers, confirm with a Chartered Accountant (CA) against the current Income-tax Act.</em>"
           ]
         },
         {
@@ -299,5 +301,11 @@
     }
   ],
   "og_title": "LIC सरेंडर वैल्यू कैलकुलेटर 2026 — सभी प्लान",
-  "og_description": "LIC पॉलिसी बंद करने पर कितना पैसा मिलेगा? GSV, SSV और पेड-अप विकल्प की तुरंत तुलना करें।"
+  "og_description": "LIC पॉलिसी बंद करने पर कितना पैसा मिलेगा? GSV, SSV और पेड-अप विकल्प की तुरंत तुलना करें।",
+  "seo_sources": [
+    {
+      "label": "Income Tax Department – Section 10(10D), 80C(5) & 194DA",
+      "url": "https://www.incometaxindia.gov.in/"
+    }
+  ]
 }
