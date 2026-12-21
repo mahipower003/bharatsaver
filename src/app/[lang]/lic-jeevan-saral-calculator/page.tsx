@@ -25,7 +25,7 @@ export async function generateMetadata({
       () => import("@/dictionaries/en/lic-jeevan-saral-calculator.json")
     )
   ).default;
-  const ogImageUrl = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
+  const ogImageUrl = `${siteUrl}/images/lic-paid-up-value-banner.png`;
 
   const softwareSchema = {
     "@context": "https://schema.org",
@@ -43,21 +43,12 @@ export async function generateMetadata({
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     headline: dict.meta_title,
     description: dict.meta_description,
-    author: { "@type": "Person", name: "Mahesh Chaube, CFP", url: `${siteUrl}/${lang}/author/mahesh-chaube` },
+    author: { "@type": "Person", name: "Mahesh Chaube", url: `${siteUrl}/${lang}/author/mahesh-chaube` },
     publisher: { "@type": "Organization", name: "BharatSaver", logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` } },
     datePublished: "2026-12-09",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-21",
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: (dict.faqs || []).map((faq: { question: string; answer: string }) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: { "@type": "Answer", text: faq.answer },
-    })),
-  };
 
   return {
     title: dict.meta_title,
@@ -66,7 +57,7 @@ export async function generateMetadata({
     openGraph: buildOpenGraph(lang, "/lic-jeevan-saral-calculator", dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
     other: {
-      "application/ld+json": JSON.stringify([softwareSchema, articleSchema, faqSchema]),
+      "application/ld+json": JSON.stringify([softwareSchema, articleSchema]),
     },
   };
 }

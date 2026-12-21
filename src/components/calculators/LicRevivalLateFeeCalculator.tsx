@@ -48,8 +48,10 @@ export function LicRevivalLateFeeCalculator() {
 
     const concessionAmount = (grossInterest * discount) / 100;
     const netLateFee = Math.max(0, grossInterest - concessionAmount);
-    const gstOnLateFee = netLateFee * 0.18;
-    const totalRevivalAmount = totalArrearPremium + netLateFee + gstOnLateFee;
+    // Individual life insurance policies (including revival arrears & late fee) attract 0% GST effective 22 Sep 2025
+    const gstOnLateFee = 0;
+    const oldGst18 = netLateFee * 0.18;
+    const totalRevivalAmount = totalArrearPremium + netLateFee;
 
     const requiresDGH = months > 6;
     const overFiveYearsLimit = months >= 60;
@@ -63,6 +65,7 @@ export function LicRevivalLateFeeCalculator() {
       concessionAmount,
       netLateFee,
       gstOnLateFee,
+      oldGst18,
       totalRevivalAmount,
       requiresDGH,
       overFiveYearsLimit,
@@ -184,10 +187,10 @@ export function LicRevivalLateFeeCalculator() {
           </div>
 
           <div className="rounded-lg bg-muted/50 border p-4">
-            <p className="text-xs font-medium text-muted-foreground">Net Late Fee + 18% GST</p>
-            <p className="text-2xl font-bold mt-1">{formatINR(results.netLateFee + results.gstOnLateFee)}</p>
-            <p className="text-xs text-muted-foreground mt-1">
-              Interest {formatINR(results.netLateFee)} + GST {formatINR(results.gstOnLateFee)}
+            <p className="text-xs font-medium text-muted-foreground">Net Late Fee (0% GST)</p>
+            <p className="text-2xl font-bold mt-1">{formatINR(results.netLateFee)}</p>
+            <p className="text-xs text-emerald-700 dark:text-emerald-400 mt-1">
+              ₹0 GST (saves {formatINR(results.oldGst18)} vs old 18%)
             </p>
           </div>
 
@@ -203,7 +206,7 @@ export function LicRevivalLateFeeCalculator() {
         <Alert>
           <Info className="h-4 w-4" />
           <AlertDescription className="text-xs">
-            LIC charges revival interest (typically ~9.5% p.a. compounded half-yearly, subject to active LIC circular and policy plan terms) plus applicable GST on late fee and overdue premiums. Revival concession caps (e.g., ₹3,000–₹5,000) vary by campaign. Confirm your exact day-wise revival quote on the LIC Customer Portal or home branch.
+            LIC charges revival interest (typically ~9.5% p.a. compounded half-yearly, subject to active LIC circular and policy plan terms). Under India&apos;s GST reform effective 22 Sep 2025, eligible individual life insurance policies attract <strong>0% GST</strong> on revival arrears and late fees. Revival concession caps (e.g., ₹3,000–₹5,000) vary by campaign. Confirm your exact day-wise quote on the LIC Customer Portal or home branch.
           </AlertDescription>
         </Alert>
       </CardContent>

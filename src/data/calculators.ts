@@ -516,8 +516,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate limited-pay premiums, ₹50 per ₹1,000 annual Guaranteed Additions, and maturity under LIC Bima Jyoti (UIN: 512N339V02).',
     icon: ShieldCheck,
     link_text: 'Calculate Bima Jyoti',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/lic-jeevan-labh-calculator.png'
   },
   {
     slug: 'lic-jeevan-azad-calculator',
@@ -526,8 +526,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate limited-pay premiums, guaranteed lump sum maturity (₹2L–₹5L), and death cover for LIC Jeevan Azad (UIN: 512N348V01).',
     icon: ShieldCheck,
     link_text: 'Calculate Jeevan Azad',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/lic-child-plan-calculator.png'
   },
   {
     slug: 'lic-new-jeevan-shanti-calculator',
@@ -536,8 +536,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Calculate monthly, quarterly, half-yearly, or yearly guaranteed annuity under LIC New Jeevan Shanti Plan 758.',
     icon: ShieldCheck,
     link_text: 'Calculate Jeevan Shanti',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/nps-calculator-online.png'
   },
   {
     slug: 'lic-jeevan-saral-calculator',
@@ -546,8 +546,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Existing policyholder calculator for LIC Jeevan Saral Plan 165 (withdrawn Dec 31, 2014): check maturity, loyalty additions, and surrender floor.',
     icon: ShieldCheck,
     link_text: 'Check Jeevan Saral',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/lic-paid-up-value-banner.png'
   },
   {
     slug: 'lic-revival-late-fee-calculator',
@@ -556,8 +556,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Calculate LIC lapsed policy revival late fee, missed installment arrears, Special Revival Campaign concession, and Form 680 rules.',
     icon: Calculator,
     link_text: 'Calculate Revival Fee',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/lic-status-check-online.png'
   },
   {
     slug: 'post-office-rd-calculator',
@@ -566,8 +566,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate Post Office RD maturity, quarterly compounded interest at 6.7% p.a., default fee rules, and 3-year premature closure value.',
     icon: Landmark,
     link_text: 'Calculate Post Office RD',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/calculate-ppf-online.png'
   },
   {
     slug: 'post-office-td-calculator',
@@ -576,8 +576,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate annual interest credits and Section 80C tax eligibility for 1-yr (6.9%), 2-yr (7.0%), 3-yr (7.1%), and 5-yr (7.5%) Post Office TD.',
     icon: Landmark,
     link_text: 'Calculate Post Office TD',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/fdvspf-calculator-online.png'
   },
   {
     slug: 'gratuity-calculator',
@@ -586,8 +586,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Compute exact gratuity payout with 6-month rounding rule, FTE 1-year eligibility, and ₹20 lakh Section 10(10) tax exemption.',
     icon: Calculator,
     link_text: 'Calculate Gratuity',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/retirement-corpus-calculator.png'
   },
   {
     slug: 'hra-exemption-calculator',
@@ -596,8 +596,8 @@ export const calculators: CalculatorType[] = [
     summary: 'Compute all three Rule 2A limbs, exempt vs taxable HRA, landlord ₹1L PAN rule, and Old vs New Tax Regime comparison.',
     icon: Calculator,
     link_text: 'Calculate HRA Exemption',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/Old vs New Tax Regime Calculator.png'
   },
   {
     slug: 'lic-bima-ratna-calculator',
@@ -606,7 +606,7 @@ export const calculators: CalculatorType[] = [
     summary: 'Estimate Guaranteed Additions, money-back survival payouts, and 50% + GA maturity value for LIC Bima Ratna (UIN: 512N345V02).',
     icon: ShieldCheck,
     link_text: 'Calculate Bima Ratna',
-    lastModified: '2026-12-11',
-    image: '/images/Bharat-saver-home-page-top.png'
+    lastModified: '2026-12-21',
+    image: '/images/lic-maturity-calculator.png'
   },
 ];

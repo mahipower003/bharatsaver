@@ -115,6 +115,8 @@ export default function LicSurrenderValueCalculatorPageClient({
               { href: `/${params.lang}/lic-maturity-calculator`, label: "LIC Maturity Calculator" },
               { href: `/${params.lang}/lic-jeevan-anand-calculator`, label: "Jeevan Anand Calculator" },
               { href: `/${params.lang}/lic-paid-up-value`, label: "Paid-Up Value Calculator" },
+              { href: `/${params.lang}/lic-revival-late-fee-calculator`, label: "LIC Revival Late Fee" },
+              { href: `/${params.lang}/lic-jeevan-saral-calculator`, label: "Jeevan Saral (Plan 165)" },
               { href: `/${params.lang}/lic-loan-calculator`, label: "LIC Loan Calculator" },
               { href: `/${params.lang}/lic-jeevan-umang-calculator`, label: "Jeevan Umang Calculator" },
             ].map((item) => (

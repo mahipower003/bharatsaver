@@ -1,14 +1,14 @@
 {
   "meta_title": "LIC Revival Late Fee Calculator 2026 – Interest & Arrears",
-  "meta_description": "Calculate LIC policy revival late fee at ~9.5% half-yearly compounding, missed arrear premiums, GST, campaign concession & Form 680 DGH rules.",
+  "meta_description": "Calculate LIC policy revival late fee at ~9.5% p.a. with 0% GST (Sep 2025 reform), missed arrears, campaign discount & Form 680 DGH rules.",
   "og_title": "LIC Revival Late Fee & Interest Calculator | BharatSaver",
-  "og_description": "Estimate arrear premiums, late fee interest (~9.5% p.a. compounded half-yearly), GST, and special revival campaign discounts on lapsed LIC policies.",
+  "og_description": "Estimate arrear premiums, ~9.5% revival interest, 0% GST (post-Sep 2025), and campaign discounts on lapsed LIC policies.",
   "h1": "LIC Revival Late Fee Calculator — Interest, Arrears & Campaign Rules",
-  "hero_subtitle": "Estimate overdue arrear premiums, half-yearly compounded revival interest (~9.5% p.a.), GST, and Form 680 (DGH) requirements for lapsed LIC policies.",
+  "hero_subtitle": "Estimate overdue arrear premiums, half-yearly compounded revival interest (~9.5% p.a.), 0% GST (effective 22 Sep 2025), and Form 680 (DGH) requirements.",
   "faqs": [
     {
       "question": "How long after a policy lapses can I revive an LIC policy?",
-      "answer": "For most traditional non-linked LIC policies, you can revive a lapsed policy within 5 consecutive years from the date of the First Unpaid Premium (FUP), provided the policy has not reached its maturity date."
+      "answer": "LIC generally charges revival interest around 9.5% per annum compounded half-yearly (subject to active LIC circulars and policy terms). Under India's GST reform effective 22 Sep 2025, eligible individual life insurance policies attract 0% GST on revival arrears and late fees."
     },
     {
       "question": "Is there any late fee during the LIC grace period?",
@@ -67,15 +67,39 @@
         {
           "type": "table",
           "caption": "LIC Lapsed Policy Revival Framework",
-          "headers": ["Condition / Stage", "Standard LIC Rule"],
+          "headers": [
+            "Condition / Stage",
+            "Standard LIC Rule"
+          ],
           "rows": [
-            ["Grace Period (Monthly Mode)", "15 days from due date — ₹0 late fee"],
-            ["Grace Period (Qtr / Half-Yr / Yearly)", "30 days from due date — ₹0 late fee"],
-            ["Revival Window (Traditional Plans)", "Up to 5 years from First Unpaid Premium (FUP), before maturity"],
-            ["Standard Revival Interest Rate", "~9.5% p.a. compounded half-yearly (circular-dependent)"],
-            ["Under 6 Months Lapse", "Usually arrears + late fee + GST; DGH normally not required"],
-            ["Over 6 Months Lapse", "Mandatory Form 680 (DGH); medical tests if Sum Assured/age/lapse triggers underwriting"],
-            ["Special Revival Campaign Discount", "Typically ~30% concession on late fee (capped ₹3,000–₹5,000); 100% on micro-insurance; NO medical waiver"]
+            [
+              "Grace Period (Monthly Mode)",
+              "15 days from due date — ₹0 late fee"
+            ],
+            [
+              "Grace Period (Qtr / Half-Yr / Yearly)",
+              "30 days from due date — ₹0 late fee"
+            ],
+            [
+              "Revival Window (Traditional Plans)",
+              "Up to 5 years from First Unpaid Premium (FUP), before maturity"
+            ],
+            [
+              "Standard Revival Interest Rate",
+              "~9.5% p.a. compounded half-yearly (circular-dependent)"
+            ],
+            [
+              "Under 6 Months Lapse",
+              "Usually arrears + late fee + GST; DGH normally not required"
+            ],
+            [
+              "Over 6 Months Lapse",
+              "Mandatory Form 680 (DGH); medical tests if Sum Assured/age/lapse triggers underwriting"
+            ],
+            [
+              "Special Revival Campaign Discount",
+              "Typically ~30% concession on late fee (capped ₹3,000–₹5,000); 100% on micro-insurance; NO medical waiver"
+            ]
           ]
         }
       ]
@@ -91,8 +115,8 @@
             "Missed Installments: 2 yearly installments (Month 0 and Month 12 overdue by 14 months and 2 months respectively)",
             "Total Arrear Base Premiums: 2 × ₹25,000 = ₹50,000",
             "Interest at 9.5% p.a. compounded half-yearly: ~₹2,830 on 1st installment + ~₹390 on 2nd installment = ~₹3,220",
-            "GST at 18% on Late Fee: ~₹580",
-            "Estimated Total Revival Payable: ~₹53,800 (plus applicable premium GST; Form 680 DGH required since lapse > 6 months)"
+            "GST on Individual Policy & Late Fee: ₹0 (0% GST effective 22 Sep 2025)",
+            "Estimated Total Revival Payable: ~₹53,220 (Form 680 DGH required since lapse > 6 months)"
           ]
         },
         {
@@ -103,7 +127,7 @@
             "Total Arrear Base Premiums: 4 × ₹15,000 = ₹60,000",
             "Gross Revival Interest (~9.5% p.a.): ~₹5,450",
             "Campaign Concession (30%): −₹1,635 (within standard ₹3,000–₹5,000 cap)",
-            "Net Late Fee + 18% GST: ~₹3,815 + ~₹687 = ~₹4,502; Estimated Total: ~₹64,502"
+            "Net Late Fee (0% GST): ~₹3,815; Estimated Total: ~₹63,815"
           ]
         }
       ]
