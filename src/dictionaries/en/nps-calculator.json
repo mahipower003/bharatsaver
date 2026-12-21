@@ -1,7 +1,7 @@
 {
-  "meta_title": "NPS Calculator 2026 — National Pension System Corpus & Pension",
-  "meta_description": "Use our NPS calculator to plan your retirement. Enter contribution, expected returns and retirement age to get corpus & monthly pension estimates.",
-  "h1": "NPS Calculator 2026 — National Pension System Corpus & Pension",
+  "meta_title": "NPS Calculator 2026: Corpus, Pension & 80CCD(2) 14% Rule",
+  "meta_description": "Calculate your NPS retirement corpus & monthly pension. Compare 80/20 non-govt vs 60/40 exit, 14% 80CCD(2) New Regime tax savings & year-wise chart.",
+  "h1": "NPS Calculator 2026 — Corpus, Monthly Pension & 14% 80CCD(2) Tax",
   "description": "Use our free <a href=\"https://www.pfrda.org.in/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:underline\">National Pension System (NPS)</a> Calculator to estimate your retirement corpus, monthly pension, and tax benefits in India. Plan for a secure retirement.",
   "last_updated": "Rates updated:",
   "title": "National Pension System (NPS) Calculator",
@@ -75,19 +75,19 @@
       "Annuity Rate: 6% p.a."
     ],
     "calculation_steps": "<h4>Calculation:</h4><p>Over 30 years, the total invested amount is ₹21,60,000. With a 9% return, the magic of compounding grows this into a substantial corpus.</p>",
-    "result": "The total corpus at age 60 will be approximately <strong>₹1.14 Crores</strong>.",
-    "annuity_intro": "From this corpus, 40% (₹45.58 Lakhs) must be used to purchase an annuity. The remaining 60% (₹68.37 Lakhs) can be withdrawn as a tax-free lump sum.",
-    "annuity_result": "The annuity portion will then generate an estimated monthly pension of <strong>₹22,790</strong>.",
+    "result": "The total corpus at age 60 will be approximately <strong>₹1.11 Crores (₹1,10,66,844)</strong>.",
+    "annuity_intro": "Under the standard 60/40 split, 40% (<strong>₹44.27 Lakhs</strong>) buys an annuity and 60% (<strong>₹66.40 Lakhs</strong>) is withdrawn tax-free under Section 10(12A).",
+    "annuity_result": "At a 6% annuity rate, the annuity portion generates an estimated monthly pension of <strong>₹22,134</strong>.",
     "disclaimer": "This is an illustrative example. Actual returns are not guaranteed and depend on market performance."
   },
   "tax_benefits": {
     "title": "Tax Benefits of NPS",
     "intro": "NPS offers significant tax advantages, making it an attractive retirement planning tool. Understand how to optimize your tax position using our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a> to compare NPS benefits with other investments.",
     "points": [
-      "<strong>Section 80CCD(1):</strong> Deduction up to ₹1.5 lakh (part of 80C limit). Compare with <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a> and <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a> tax benefits.",
-      "<strong>Section 80CCD(1B):</strong> Additional deduction of up to ₹50,000, over and above the 80C limit.",
-      "<strong>Section 80CCD(2):</strong> Deduction on employer's contribution (up to 10% of basic + DA). Plan with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>.",
-      "<strong>Withdrawal:</strong> 60% of the corpus withdrawn at retirement is tax-free. Use <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a> to plan post-retirement taxes."
+      "<strong>Section 80CCD(1) (Old Regime):</strong> Deduction up to ₹1.5 lakh (within the combined 80C cap). Compare with <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a> and <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF</a>.",
+      "<strong>Section 80CCD(1B) (Old Regime):</strong> Extra deduction of up to ₹50,000 over and above Section 80C.",
+      "<strong>Section 80CCD(2) (New &amp; Old Regime):</strong> Employer contribution is deductible up to <strong>14% of Basic + DA</strong> across both government and private sectors under the New Tax Regime (combined ₹7.5 lakh annual cap with EPF/superannuation).",
+      "<strong>Retirement Exit u/s 10(12A):</strong> Up to <strong>60% of the Tier-I corpus</strong> is tax-free as a lump sum. Compare your post-tax options with our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a>."
     ]
   },
   "rules": {
@@ -110,8 +110,8 @@
       ]
     },
     "withdrawal": {
-      "title": "Withdrawal at Retirement (Age 60)",
-      "body": "At age 60, you can withdraw up to 60% of the corpus as a tax-free lump sum. A minimum of 40% must be used to purchase an annuity, which will provide a monthly pension."
+      "title": "Withdrawal & Exit Rules (Age 60 & Deferment up to 75)",
+      "body": "If your Tier-I corpus is <strong>₹8 lakh or less</strong>, you can withdraw 100% as a lump sum. Above ₹8 lakh, <strong>non-government subscribers</strong> can opt for up to 80% lump sum and min. 20% annuity (government subscribers stay at 60/40). Under Section 10(12A), up to <strong>60% lump sum is tax-free</strong>; any lump sum above 60% and monthly annuity pension are taxed at your slab rate. You can also opt for Systematic Lumpsum Withdrawal (SLW) or defer exit up to age 75."
     }
   },
   "comparison": {

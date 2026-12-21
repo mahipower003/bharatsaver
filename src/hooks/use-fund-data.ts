@@ -6,7 +6,7 @@ import type { RawFund } from '@/lib/overlap-calculator';
 // We are now importing the JSON data directly.
 // This is more reliable as it's bundled with the app,
 // avoiding potential network or file path issues during build/runtime.
-import fundData from '@/data/tickertape_top_holdings.json';
+import fundData from '@/data/screener_funds.json';
 
 export function useFundData() {
   const [allFunds, setAllFunds] = useState<RawFund[]>([]);

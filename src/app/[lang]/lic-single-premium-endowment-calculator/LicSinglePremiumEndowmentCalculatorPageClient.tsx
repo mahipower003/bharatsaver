@@ -9,7 +9,9 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { CheckCircle, HelpCircle, ShieldCheck, TrendingUp, SlidersHorizontal, BarChart2, StepForward, GitCompareArrows, FileText, Users } from "lucide-react";
+import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
+import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 
 function getIcon(iconName: string) {
     switch (iconName) {
@@ -40,21 +42,8 @@ export default function LicSinglePremiumEndowmentCalculatorPageClient({
     const siteUrl = 'https://bharatsaver.com';
     const pageUrl = `${siteUrl}/${params.lang}/lic-single-premium-endowment-calculator`;
 
-    const faqItems = pageDict.article.sections.find((s:any) => s.id === 'faq')?.content[0]?.items ?? [];
-    const faqSchema = {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": faqItems.map((faq: {q: string; a: string}) => ({
-        "@type": "Question",
-        "name": faq.q,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": faq.a.replace(/<[^>]*>/g, '') // Strip HTML for schema
-        }
-      }))
-    };
-    
-    const howToSteps = pageDict.article.sections.find((s:any) => s.id === 'how-to-use')?.content[0]?.items ?? [];
+  const faqItems = pageDict.article.sections.find((s:any) => s.id === 'faq')?.content[0]?.items ?? [];
+  const howToSteps = pageDict.article.sections.find((s:any) => s.id === 'how-to-use')?.content.find((c:any) => c.type === 'steps')?.items ?? [];
     const howToSchema = {
         "@context": "https://schema.org",
         "@type": "HowTo",
@@ -177,14 +166,19 @@ export default function LicSinglePremiumEndowmentCalculatorPageClient({
 
   const faqs = faqItems.map((f: {q: string; a: string}) => ({ question: f.q, answer: f.a }));
 
+  const tocSections = (pageDict.article.sections || [])
+    .filter((s: any) => s.id && s.title && s.id !== 'faq')
+    .map((s: any) => ({ id: s.id, title: s.title }));
+  const layoutPageDict = { ...pageDict, sections: tocSections };
+
   return (
     <CalculatorPageLayout
       lang={params.lang}
       dictionary={dictionary}
-      pageDict={pageDict}
+      pageDict={layoutPageDict}
       h1={pageDict.h1}
       description={pageDict.description}
-      lastUpdated="November 2026"
+      lastUpdated="December 2026"
       calculator={
         <div id="calculator-widget">
           <LicSinglePremiumEndowmentCalculator dictionary={pageDict.tool} />
@@ -196,6 +190,28 @@ export default function LicSinglePremiumEndowmentCalculatorPageClient({
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([howToSchema, financialProductSchema]) }} />
       <ArticleContent />
+      <ArticleSectionsRenderer sections={(pageDict as any).seo_sections} sources={(pageDict as any).seo_sources} lang={params.lang} />
+      <div className="mt-8">
+        <h2 className="text-xl font-bold mb-4">Related LIC Calculators</h2>
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+          {[
+            { href: `/${params.lang}/lic-premium-calculator`, label: "LIC Premium Calculator" },
+            { href: `/${params.lang}/lic-maturity-calculator`, label: "LIC Maturity Calculator" },
+            { href: `/${params.lang}/lic-jeevan-labh-calculator`, label: "Jeevan Labh (936/736)" },
+            { href: `/${params.lang}/lic-jeevan-anand-calculator`, label: "Jeevan Anand (915/715)" },
+            { href: `/${params.lang}/lic-surrender-value-calculator`, label: "Surrender Value Calculator" },
+            { href: `/${params.lang}/lic-term-insurance`, label: "LIC Term Insurance" },
+          ].map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="block p-3 bg-blue-50 hover:bg-blue-100 dark:bg-blue-950/40 dark:hover:bg-blue-900/50 border border-blue-200 dark:border-blue-800 rounded-lg text-sm font-medium text-blue-700 dark:text-blue-300 transition-colors text-center"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </div>
+      </div>
       {pageDict.article?.conclusion && (
         <Card className="shadow-lg mt-8 bg-primary/10 border-primary/20">
           <CardHeader>

@@ -17,25 +17,12 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     const title = pageDict.meta_title;
     const description = pageDict.meta_description;
 
-    const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
-    const faqItems = faqSection?.content?.find((c: any) => c.type === 'faq')?.items || [];
-    const faqSchema = faqItems.length ? {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": faqItems.map((item: any) => ({
-        "@type": "Question",
-        "name": item.q,
-        "acceptedAnswer": { "@type": "Answer", "text": item.a }
-      }))
-    } : null;
-
     return {
         title,
         description,
         alternates: buildAlternates(lang, '/lic-single-premium-endowment-calculator'),
         openGraph: buildOpenGraph(lang, '/lic-single-premium-endowment-calculator', pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
         twitter: buildTwitterCard(pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
-        ...(faqSchema ? { other: { 'application/ld+json': JSON.stringify(faqSchema) } } : {}),
     };
 }
 

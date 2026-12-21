@@ -15,7 +15,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     const title = pageDict.meta?.title || "LIC Term Insurance Plans 2026 — Premium, Benefits & Comparison";
     const description = pageDict.meta?.description || "Compare LIC term insurance plans — Jeevan Amar & Tech Term. Get premium quotes for ₹50L–₹1Cr cover. Free 2026 guide.";
     const ogImage = `${siteUrl}/images/lic-term-insurance-calculator.png`;
-    const schemas = [pageDict.article_schema, pageDict.faq_schema, pageDict.how_to_schema].filter(Boolean);
 
     return {
         title,
@@ -23,7 +22,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
         alternates: buildAlternates(lang, '/lic-term-insurance'),
         openGraph: buildOpenGraph(lang, '/lic-term-insurance', title, description, ogImage),
         twitter: buildTwitterCard(title, description, ogImage),
-        ...(schemas.length > 0 ? { other: { 'application/ld+json': JSON.stringify(schemas) } } : {}),
     };
 }
 

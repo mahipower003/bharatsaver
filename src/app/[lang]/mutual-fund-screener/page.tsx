@@ -18,45 +18,43 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const pageUrl = `${siteUrl}/${lang}/mutual-fund-screener`;
 
   const softwareSchema = {
-    "@context":"https://schema.org",
-    "@type":"SoftwareApplication",
-    "name": "Mutual Fund Scheme Selector 2025 India",
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Mutual Fund Screener & Overlap Checker 2026 India",
     "url": pageUrl,
-    "applicationCategory":"FinanceApplication",
-    "operatingSystem":"Web",
-    "description":"Use our free mutual fund screener to filter and compare direct funds by returns, risk, AUM, expense ratio and holdings. Includes overlap check, SIP planner & downloadable CSV.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "description": dict.meta_description,
     "offers": {
-      "@type":"Offer",
+      "@type": "Offer",
       "url": pageUrl,
-      "price":"0",
-      "priceCurrency":"INR"
+      "price": "0",
+      "priceCurrency": "INR"
     }
   };
 
-  const articleSchema = dict.article_schema;
-  articleSchema.mainEntityOfPage = {
-      "@type": "WebPage",
-      "@id": pageUrl
+  const articleSchema = {
+    ...dict.article_schema,
+    dateModified: '2026-12-21',
+    mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
+    author: { ...dict.article_schema?.author, url: `${siteUrl}/${lang}/author/mahesh-chaube` },
+    publisher: {
+      ...dict.article_schema?.publisher,
+      logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` },
+    },
   };
-   articleSchema.author.url = `${siteUrl}/${lang}/author/mahesh-chaube`;
-   articleSchema.publisher.logo["@id"] = `${siteUrl}/icon.svg`;
 
-
-  const faqSchema = dict.faq_json_ld;
   const howToSchema = dict.how_to_schema;
-  
+  const ogImage = `${siteUrl}/images/mutual-fund-overlap.png`;
+
   return {
     title: dict.meta_title,
     description: dict.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/mutual-fund-screener`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    alternates: buildAlternates(lang, '/mutual-fund-screener'),
+    openGraph: buildOpenGraph(lang, '/mutual-fund-screener', dict.meta_title, dict.meta_description, ogImage),
+    twitter: buildTwitterCard(dict.meta_title, dict.meta_description, ogImage),
     other: {
-      'application/ld+json': JSON.stringify([softwareSchema, articleSchema, howToSchema]),
+      'application/ld+json': JSON.stringify([softwareSchema, articleSchema, howToSchema].filter(Boolean)),
     },
   };
 }
@@ -70,19 +68,30 @@ export default async function MutualFundScreenerPage({ params }: { params: Promi
   const pageUrl = `${siteUrl}/${lang}/mutual-fund-screener`;
 
   const mappedFaqs = dict.faq?.questions ? dict.faq.questions.map((f: any) => ({ question: f.q, answer: f.a })) : [];
+  const tocSections = [
+    { id: 'how-it-works', title: dict.how_it_works.h2 },
+    { id: 'step-by-step', title: dict.step_by_step.h2 },
+    { id: 'screener-examples', title: dict.screener_examples.h2 },
+    { id: 'compare-funds', title: dict.compare_funds.h2 },
+    { id: 'portfolio-hygiene', title: dict.portfolio_hygiene.h2 },
+    { id: 'methodology', title: dict.methodology.h2 },
+  ];
+  const fullDict = { ...dict, sections: tocSections };
 
   return (
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
-      pageDict={dict}
+      pageDict={fullDict}
       h1={dict.h1}
       description={dict.intro}
-      lastUpdated="November 2026"
+      lastUpdated="December 2026"
       calculator={
         <section id="interactive-selector">
-          <h2 className="text-3xl font-bold font-headline text-center mb-6">{dict.interactive_tool.h2}</h2>
-          <div></div>
+          <h2 className="text-2xl sm:text-3xl font-bold font-headline text-center mb-2">{dict.interactive_tool.h2}</h2>
+          {dict.interactive_tool?.guide && (
+            <p className="text-sm text-muted-foreground text-center max-w-2xl mx-auto mb-5" dangerouslySetInnerHTML={{ __html: dict.interactive_tool.guide }} />
+          )}
           <MutualFundScreenerTool />
         </section>
       }
@@ -91,7 +100,7 @@ export default async function MutualFundScreenerPage({ params }: { params: Promi
       pageUrl={pageUrl}
     >
         <div className="space-y-12 print-hide">
-          <Card>
+          <Card id="how-it-works" className="scroll-mt-24">
             <CardHeader>
                 <CardTitle className="flex items-center gap-3 text-3xl font-bold font-headline">
                     <BookOpen className="h-8 w-8 text-primary" />
@@ -108,7 +117,7 @@ export default async function MutualFundScreenerPage({ params }: { params: Promi
             </CardContent>
           </Card>
 
-          <Card>
+          <Card id="step-by-step" className="scroll-mt-24">
             <CardHeader>
                 <CardTitle className="flex items-center gap-3 text-3xl font-bold font-headline">
                     <ListOrdered className="h-8 w-8 text-primary" />
@@ -120,7 +129,7 @@ export default async function MutualFundScreenerPage({ params }: { params: Promi
             </CardContent>
           </Card>
 
-          <Card>
+          <Card id="screener-examples" className="scroll-mt-24">
             <CardHeader>
                 <CardTitle className="flex items-center gap-3 text-3xl font-bold font-headline">
                     <Wand2 className="h-8 w-8 text-primary" />
@@ -161,7 +170,7 @@ export default async function MutualFundScreenerPage({ params }: { params: Promi
                 </CardContent>
             </Card>
 
-          <Card>
+          <Card id="compare-funds" className="scroll-mt-24">
             <CardHeader>
                 <CardTitle className="flex items-center gap-3 text-3xl font-bold font-headline">
                     <GitCompareArrows className="h-8 w-8 text-primary" />
@@ -185,7 +194,7 @@ export default async function MutualFundScreenerPage({ params }: { params: Promi
               </CardContent>
             </Card>
 
-           <Card>
+           <Card id="portfolio-hygiene" className="scroll-mt-24">
             <CardHeader>
                 <CardTitle className="flex items-center gap-3 text-3xl font-bold font-headline">
                     <HeartPulse className="h-8 w-8 text-primary" />

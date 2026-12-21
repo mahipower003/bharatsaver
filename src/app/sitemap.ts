@@ -43,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   };
 
-  const CURRENT_LASTMOD = '2026-12-11T09:00:00.000Z';
+  const CURRENT_LASTMOD = '2026-12-21T05:00:00.000Z';
 
   // 1. Home Pages (Priority 1.0)
   addRoute('', CURRENT_LASTMOD, 'weekly', 1.0);

@@ -54,7 +54,7 @@ const ContentRenderer = ({ content, lang }: { content: any[]; lang: Locale }) =>
                             ))}
                         </ol>;
                     case 'calculator':
-                        return <LicTermInsuranceCalculator key={idx} />;
+                        return null; // Rendered above the fold inside CalculatorPageLayout's calculator slot
                     case 'cta_card':
                         return (
                             <Card key={idx} className="bg-primary/10 border-primary/20 text-center p-6">
@@ -125,7 +125,8 @@ export default function LicTermInsuranceGuideClient({
         publisher: { ...pageDict.article_schema?.publisher, logo: { "@type": "ImageObject", "url": `${siteUrl}/icon.svg` } }
     };
 
-    const schemas = [pageDict.how_to_schema, pageDict.faq_schema, articleSchema, breadcrumbSchema].filter(Boolean);
+    // CalculatorPageLayout emits single canonical BreadcrumbList & FAQPage schemas — keep only Article + HowTo here
+    const schemas = [pageDict.how_to_schema, articleSchema].filter(Boolean);
 
     return (
         <CalculatorPageLayout
@@ -134,8 +135,12 @@ export default function LicTermInsuranceGuideClient({
             pageDict={pageDict}
             h1={pageDict.h1}
             description={pageDict.byline || ""}
-            lastUpdated="November 2026"
-            calculator={null}
+            lastUpdated="December 2026"
+            calculator={
+                <div id="calculator-widget">
+                    <LicTermInsuranceCalculator />
+                </div>
+            }
             faqs={faqs}
             faqTitle="Frequently Asked Questions"
             pageUrl={pageUrl}

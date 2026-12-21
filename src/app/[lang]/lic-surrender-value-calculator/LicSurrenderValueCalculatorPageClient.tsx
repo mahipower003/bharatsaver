@@ -109,6 +109,8 @@ export default function LicSurrenderValueCalculatorPageClient({
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
             {[
               { href: `/${params.lang}/lic-premium-calculator`, label: "LIC Premium Calculator" },
+              { href: `/${params.lang}/lic-single-premium-endowment-calculator`, label: "Single Premium (Plan 717)" },
+              { href: `/${params.lang}/lic-term-insurance`, label: "LIC Term Insurance (954/876)" },
               { href: `/${params.lang}/lic-jeevan-labh-calculator`, label: "Jeevan Labh Calculator" },
               { href: `/${params.lang}/lic-maturity-calculator`, label: "LIC Maturity Calculator" },
               { href: `/${params.lang}/lic-jeevan-anand-calculator`, label: "Jeevan Anand Calculator" },

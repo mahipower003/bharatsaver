@@ -21,6 +21,15 @@ export type RawFund = {
   fetched_at_unix?: number;
   fund_name: string;
   aum?: number;
+  category?: string;
+  risk_level?: string;
+  min_sip?: number;
+  top_sector?: string;
+  sectors?: { name: string; weight: number }[];
+  data_date?: string;
+  ter_2026?: number;
+  cagr_3y?: number;
+  cagr_5y?: number;
   coverage_pct?: number | null;
   constituents_count?: number;
   constituents?: Constituent[] | null;

@@ -1,8 +1,8 @@
 {
-  "meta_title": "PPF Calculator 2026 (7.1%): Maturity, 5th Rule & 15+5",
-  "meta_description": "Calculate PPF maturity at 7.1% tax-free with 5-year block extensions (20/25/30 yrs). Learn the 5th-of-month deposit rule and compare vs FD & NPS.",
-  "h1": "PPF Calculator 2026 — 15+5+5 Year Block Extension & 5th-of-Month Rule",
-  "description": "Use our free PPF Calculator to estimate your Public Provident Fund maturity amount, total interest earned, and year-wise investment breakdown. Updated with the latest interest rates.",
+  "meta_title": "PPF Calculator 2026 (7.1% EEE): Maturity & 5th-Day Rule",
+  "meta_description": "Calculate PPF maturity at 7.1% tax-free (Q3 FY 2026–27). Simulate the 5th-of-month rule loss & 15+5+5 extension blocks with year-wise table & CSV.",
+  "h1": "PPF Calculator 2026 (7.1%) — 15+5+5 Extension & 5th-of-Month Rule",
+  "description": "See exactly how much your Public Provident Fund grows at the official <strong>7.1% p.a. (Q3 FY 2026–27, EEE tax-free)</strong> rate. Switch between yearly & monthly deposits, test how much the <strong>5th-of-month rule</strong> saves you, and simulate 5-year block extensions.",
   "last_updated": "Rates updated:",
   "title": "Public Provident Fund (PPF) Calculator",
   "annual_investment_label": "Yearly Investment Amount",
@@ -106,6 +106,10 @@
       ],
       "rows": [
         [
+          "Jul 2024 - Dec 2026 (Q3 FY 26–27)",
+          "7.1%"
+        ],
+        [
           "Apr 2024 - Jun 2024",
           "7.1%"
         ],
@@ -205,7 +209,15 @@
     },
     {
       "question": "Is the maturity value of PPF completely tax-free?",
-      "answer": "Yes, under the current tax laws, the entire maturity amount, including principal and interest, is exempt from income tax."
+      "answer": "Yes, under both the Old and New Tax Regimes, PPF interest earned each year and the final maturity amount are 100% exempt from income tax. Only the Section 80C deduction on deposits (up to ₹1.5 Lakh/year) requires opting for the Old Tax Regime."
+    },
+    {
+      "question": "How much interest do I lose if I deposit into PPF after the 5th of April?",
+      "answer": "PPF calculates monthly interest on the lowest balance between the 5th and the end of each month. Depositing ₹1,50,000 after April 5 instead of on/before April 5 loses one full month of interest (~₹887 that year), which compounds into roughly ₹22,475 lost over 15 years and ₹56,946 lost over 25 years."
+    },
+    {
+      "question": "How does the PPF 15+5+5 year block extension work?",
+      "answer": "After completing 15 financial years, you can extend your PPF in unlimited 5-year blocks — either without fresh deposits (default, still earning 7.1% tax-free) or with fresh deposits by submitting Form H within 1 year of maturity."
     }
   ],
   "conclusion": {

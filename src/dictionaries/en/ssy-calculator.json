@@ -1,6 +1,6 @@
 {
   "h1": "SSY Calculator 2026 (8.2%) — Age 18 50% Withdrawal & Maturity",
-  "description": "Use our free SSY Calculator 2025 to estimate maturity, total interest and year-wise projection (8.2% current rate). Supports annual & monthly deposits. Export results as CSV.",
+  "description": "Use my free SSY Calculator 2026 to estimate your daughter's Sukanya Samriddhi Yojana maturity at the official <strong>8.2% p.a. (Q3 FY 2026–27, EEE tax-free)</strong> rate. Switch yearly/monthly deposits, simulate 50% withdrawal at age 18, and export CSV.",
   "title": "Sukanya Samriddhi Yojana (SSY) Calculator",
   "investment_mode": "Investment Mode",
   "yearly_mode": "Yearly",
@@ -58,10 +58,10 @@
         "Girl's Age at Start: <strong>5 years</strong>",
         "Interest Rate: <strong>8.2%</strong>"
       ],
-      "result": "Based on this, the maturity amount at age 26 (after 21 years) will be approximately <strong>₹69,80,473</strong>."
+      "result": "Based on deposits made on/before April 5 each year (start-of-year compounding), the maturity amount at age 26 (after 21 years) is approximately <strong>₹71,82,119</strong>. (If deposits are made at the end of each financial year, it comes to ~₹67.42 lakh.)"
     },
-    "timing_note": "<strong>Note:</strong> Our calculator assumes the investment is made at the beginning of each financial year for simplicity. The actual amount can vary slightly based on the exact date of deposit.",
-    "snapshot_title": "Year-wise Snapshot",
+    "timing_note": "<strong>Note:</strong> Our calculator assumes the annual deposit is made on or before April 5 of each financial year to earn full-year interest. Exact maturity depends on your deposit dates and future government rate revisions.",
+    "snapshot_title": "Year-wise Snapshot (Start-of-Year Deposits @ 8.2%)",
     "table": {
       "headers": [
         "End of Year",
@@ -82,22 +82,22 @@
           "15",
           "20",
           "₹1,50,000",
-          "₹3,48,460",
-          "₹46,03,622"
+          "₹3,39,215",
+          "₹44,75,989"
         ],
         [
           "16",
           "21",
           "₹0",
-          "₹3,77,497",
-          "₹49,81,119"
+          "₹3,67,031",
+          "₹48,43,020"
         ],
         [
           "21",
           "26",
           "₹0",
-          "₹5,29,788",
-          "₹69,80,473"
+          "₹5,44,301",
+          "₹71,82,119"
         ]
       ]
     },
@@ -194,6 +194,10 @@
       ],
       "rows": [
         [
+          "Jul 2024 - Dec 2026 (Q3 FY 26–27)",
+          "8.2%"
+        ],
+        [
           "Apr 2024 - Jun 2024",
           "8.2%"
         ],
@@ -274,8 +278,8 @@
       }
     ]
   },
-  "meta_title": "SSY Calculator 2026 (8.2% Tax-Free) – Age 18 50% Withdrawal & 21-Yr Maturity",
-  "meta_description": "Calculate Sukanya Samriddhi Yojana (SSY) maturity at 8.2% p.a. Simulate 50% partial withdrawal at age 18 for higher education and 21-year tax-free corpus.",
+  "meta_title": "SSY Calculator 2026 (8.2%): Maturity & Age-18 Withdrawal",
+  "meta_description": "Calculate Sukanya Samriddhi Yojana (SSY) 21-yr maturity at 8.2% EEE. Switch yearly/monthly deposits & simulate 50% age-18 college withdrawal instantly.",
   "seo_sources": [
     {
       "label": "India Post – Sukanya Samriddhi Account Rules",

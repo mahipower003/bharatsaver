@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title,
     description,
-    openGraph: buildOpenGraph(lang, path, 'SSY Calculator 2026 — Sukanya Samriddhi Yojana Returns', 'Plan your daughter\'s future with the SSY calculator. Updated with current SSY interest rate and download/export options.', ogImageUrl),
+    openGraph: buildOpenGraph(lang, path, title, description, ogImageUrl),
     twitter: buildTwitterCard(title, description, ogImageUrl),
     alternates: buildAlternates(lang, path),
   };
@@ -62,7 +62,7 @@ export default async function SsyCalculatorPage({ params }: { params: Promise<{ 
       pageDict={fullPageDict}
       h1={pageDict.h1}
       description={pageDict.description}
-      lastUpdated="November 2026"
+      lastUpdated="December 2026"
       calculator={<SsyCalculator dictionary={pageDict} />}
       faqs={pageDict.faqs}
       faqTitle={pageDict.faq_title}

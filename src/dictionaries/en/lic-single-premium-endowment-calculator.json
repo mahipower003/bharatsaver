@@ -1,20 +1,20 @@
 {
-  "meta_title": "LIC Single Premium Endowment Calculator 2026 — Plan 917/717 Maturity & Returns",
-  "meta_description": "Calculate LIC Single Premium Endowment Plan 917/717 returns, maturity amount & guaranteed additions. One-time premium, lifelong cover. Free online calculator.",
-  "h1": "LIC Single Premium Endowment Calculator (Plan 917/717/817)",
-  "description": "Looking for a secure one-time investment that offers guaranteed returns, insurance coverage, and tax benefits? The LIC Single Premium Endowment Plan is a popular choice. Use our free LIC Single Premium Endowment Calculator to see exactly what you'll pay and what you could get back.",
+  "meta_title": "LIC Single Premium Endowment Calculator 2026 (Plan 717)",
+  "meta_description": "Calculate LIC Single Premium Endowment Plan 717 & 917 premium (0% GST), maturity, IRR, GSV & 10(10D) tax status. Free instant calculator with real rates.",
+  "h1": "LIC Single Premium Endowment Calculator 2026 (Plan 717 & 917)",
+  "description": "Have a lump sum you want to put to work with a single payment and life cover? Use my free LIC Plan 717 (and legacy Plan 917) calculator to check your exact one-time premium (0% GST), maturity estimate, pre-tax IRR, surrender value, and Section 10(10D) tax check.",
   "tool": {
     "title": "LIC Single Premium Endowment Calculator",
-    "form_description": "Enter your details to get an instant premium and maturity estimate.",
-    "age_label": "Your Age (90 days - 65 years)",
+    "form_description": "Adjust age, policy term, and sum assured to see instant Plan 717/917 quotes with 0% GST.",
+    "age_label": "Your Age (30 days - 65 years)",
     "term_label": "Policy Term (10-25 years)",
-    "sum_assured_label": "Sum Assured (₹)",
+    "sum_assured_label": "Basic Sum Assured (₹)",
     "calculate_button": "Calculate Benefits",
     "calculating": "Calculating...",
     "addb_rider_label": "Accidental Death & Disability Benefit Rider",
     "term_rider_label": "Term Assurance Rider",
     "results": {
-      "note": "Disclaimer: All values are estimates. Bonus rates are illustrative and not guaranteed."
+      "note": "Disclaimer: All values are illustrative estimates using LIC Plan 717 sample tabular rates (excl. high-SA rebate). Bonus rates (SRB & FAB) are non-guaranteed."
     }
   },
   "article": {
@@ -22,11 +22,50 @@
       {
         "id": "what-is-plan",
         "icon": "HelpCircle",
-        "title": "What is LIC Single Premium Endowment Plan (917/717/817)?",
+        "title": "What is LIC Single Premium Endowment Plan (Plan 717 vs Legacy 917)?",
         "content": [
           {
             "type": "paragraph",
-            "text": "The LIC Single Premium Endowment Plan (UIN: 512N283V03) is a straightforward savings-cum-protection plan where you pay the premium only once at the start of the policy. It's a hassle-free, one-time investment that provides a combination of guaranteed savings and life insurance coverage. Compare this with our <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC premium calculator</a> for other payment options and our <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>LIC maturity calculator</a> to estimate your final benefits. At the end of the policy term, you receive a lump sum maturity amount, and your family is protected with a death benefit throughout the term. It's an ideal solution for those who have a lump sum amount and want to secure it for a future goal."
+            "text": "The <strong>LIC Single Premium Endowment Plan 717</strong> (UIN: 512N283V03) is LIC's active one-time-payment, non-linked, participating savings-cum-protection plan. It replaced the withdrawn <strong>Plan 917</strong> (UIN: 512N283V02) and older Plan 817 under revised IRDAI rules — so if you're buying a new policy today, Plan 717 is the version you get."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Feature",
+              "Plan 717 (Active)",
+              "Plan 917 (Withdrawn)"
+            ],
+            "rows": [
+              [
+                "UIN",
+                "512N283V03",
+                "512N283V02"
+              ],
+              [
+                "Min Entry Age",
+                "30 days (completed)",
+                "90 days (completed)"
+              ],
+              [
+                "Min Sum Assured",
+                "₹1,00,000",
+                "₹50,000"
+              ],
+              [
+                "Death Cover Multiple",
+                "1.25× (< 50 yrs) | 1.10× (50+ yrs)",
+                "1.25× across all ages"
+              ],
+              [
+                "GST on Individual Policy",
+                "0% (effective 22 Sep 2025)",
+                "0% for eligible individual terms"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Compare this with my <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC premium calculator</a> for regular-pay plans and <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>LIC maturity calculator</a> to check other endowment options."
           }
         ]
       },
@@ -38,12 +77,12 @@
           {
             "type": "list",
             "items": [
-              "<strong>Entry Age:</strong> 90 days (completed) to 65 years",
-              "<strong>Policy Term:</strong> 10 to 25 years",
-              "<strong>Premium Payment:</strong> Single Pay Only",
-              "<strong>Sum Assured:</strong> Minimum ₹50,000 (No upper limit)",
-              "<strong>Riders:</strong> Accidental Death & Disability Benefit Rider and a New Term Assurance Rider are available.",
-              "<strong>Tax Benefits:</strong> Premium paid can be claimed under Section 80C. Maturity may be tax-free under Section 10(10D) subject to conditions."
+              "<strong>Entry Age (Plan 717):</strong> 30 days (completed) to 65 years (nearer birthday). Max maturity age is 75 years.",
+              "<strong>Policy Term:</strong> 10 to 25 years (Age + Term ≤ 75).",
+              "<strong>Premium Payment:</strong> Single Pay Only — <strong>0% GST</strong> on individual life policies &amp; riders effective 22 Sep 2025.",
+              "<strong>Basic Sum Assured:</strong> Minimum ₹1,00,000 under Plan 717 (no upper limit, subject to underwriting).",
+              "<strong>Riders:</strong> Accidental Death &amp; Disability Benefit Rider and New Term Assurance Rider (from age 18).",
+              "<strong>Tax Caveat:</strong> Under Section 80C (Old Regime), deduction is capped at <strong>10% of Basic SA</strong>. Because single premium is ~50–80% of SA, maturity/surrender gains are usually <strong>taxable as per slab</strong> (with 2% TDS u/s 194DA if payout ≥ ₹1L)."
             ]
           }
         ]
@@ -90,7 +129,7 @@
             "items": [
               {
                 "title": "Example IRR Calculation:",
-                "body": "<strong>One-Time Premium:</strong> ₹2.87 lakh<br><strong>Maturity Value:</strong> ₹8.62 lakh (after 15 years)<br><strong>Effective IRR:</strong> ~5.3% per annum (tax-free).<br>This directly answers 'LIC single premium return calculator' queries by showing the real, compounded return."
+                "body": "<strong>Basic Sum Assured:</strong> ₹5,00,000 (Age 30, Term 15 yrs)<br><strong>One-Time Premium (0% GST):</strong> ₹3,34,325 (at ₹668.65 per ₹1,000 SA, before high-SA rebate)<br><strong>Guaranteed Maturity Portion:</strong> ₹5,00,000 (Basic SA)<br><strong>Est. Non-Guaranteed Bonus (SRB ₹39 + FAB ₹20):</strong> ₹3,02,500<br><strong>Total Est. Maturity:</strong> ₹8,02,500<br><strong>Pre-Tax IRR:</strong> <strong>6.01% p.a.</strong> (note: since premium &gt; 10% of SA, maturity gain is typically taxable at your income slab)."
               }
             ]
           }
@@ -108,80 +147,77 @@
           {
             "type": "table",
             "headers": [
-              "Sum Assured",
-              "Premium (approx)",
+              "Sum Assured (Age 30)",
+              "One-Time Premium (0% GST)",
               "Term",
-              "Maturity (approx)",
-              "IRR"
+              "Est. Maturity (SA+SRB+FAB)",
+              "Pre-Tax IRR"
             ],
             "rows": [
               [
                 "₹5 Lakh",
-                "₹2.87L",
-                "15Y",
-                "₹8.62L",
-                "5.3%"
+                "₹3,34,325",
+                "15 Yrs",
+                "₹8,02,500",
+                "6.01%"
               ],
               [
                 "₹10 Lakh",
-                "₹5.8L",
-                "20Y",
-                "₹19L",
-                "5.5%"
+                "₹5,87,800",
+                "20 Yrs",
+                "₹19,50,000",
+                "6.18%"
               ],
               [
                 "₹25 Lakh",
-                "₹14.5L",
-                "25Y",
-                "₹52L",
-                "5.6%"
+                "₹12,67,375",
+                "25 Yrs",
+                "₹59,37,500",
+                "6.37%"
               ],
               [
                 "₹1 Crore",
-                "₹58-60L",
-                "20Y",
-                "₹1.9–2 Cr",
-                "5.7%"
+                "₹50,69,500",
+                "25 Yrs",
+                "₹2,37,50,000",
+                "6.37%"
               ]
-            ]
+            ],
+            "footer": "Computed using LIC Plan 717 published sample tabular rates interpolated by age & term (before high-SA rebate) and illustrative SRB (₹39/₹44/₹49) + FAB (₹20/₹70/₹150). Bonuses are non-guaranteed."
           }
         ]
       },
       {
         "id": "bonus-rates-chart",
         "icon": "BarChart2",
-        "title": "LIC Single Premium Bonus Rate Chart (Past 5 Years)",
+        "title": "LIC Plan 717 Simple Reversionary Bonus Rates (by Term & SA Slab)",
         "content": [
           {
             "type": "paragraph",
-            "text": "Bonus rates are declared annually by LIC and are a key component of your returns. While not guaranteed, historical rates offer a strong indication."
+            "text": "Bonus rates are declared annually by LIC based on its actuarial valuation and depend on both your <strong>policy term</strong> and <strong>Sum Assured slab</strong> (policies of ₹5 Lakh+ earn ₹1 extra per ₹1,000 SA). Remember: bonuses are non-guaranteed."
           },
           {
             "type": "table",
             "headers": [
-              "Financial Year",
-              "Bonus per ₹1,000 SA (Avg.)"
+              "Policy Term Bracket",
+              "SA Below ₹5 Lakh",
+              "SA ₹5 Lakh & Above"
             ],
             "rows": [
               [
-                "2023-24",
-                "₹44"
+                "10 to 15 Years",
+                "₹38 per ₹1,000 SA",
+                "₹39 per ₹1,000 SA"
               ],
               [
-                "2022-23",
-                "₹42"
+                "16 to 20 Years",
+                "₹43 per ₹1,000 SA",
+                "₹44 per ₹1,000 SA"
               ],
               [
-                "2021-22",
-                "₹41"
-              ],
-              [
-                "2020-21",
-                "₹40"
-              ],
-              [
-                "2019-20",
-                "₹40"
+                "21 Years & Above",
+                "₹48 per ₹1,000 SA",
+                "₹49 per ₹1,000 SA"
               ]
             ]
           }
@@ -201,7 +237,7 @@
             "items": [
               {
                 "title": "Scenario: ₹1 Crore Sum Assured",
-                "body": "<strong>Inputs:</strong> Age: 35, Term: 20 years, Sum Assured: ₹1 Crore.<br/><strong>Single Premium:</strong> Approx. ₹58-60 Lakhs (one-time).<br/><strong>Estimated Maturity:</strong> ~₹1.9 to ₹2.0 Crore (tax-free, if SA ≥ 10× premium)."
+                "body": "<strong>Inputs:</strong> Age: 35, Term: 20 years, Sum Assured: ₹1 Crore.<br/><strong>Single Premium (0% GST):</strong> Approx. ₹59.40 Lakhs (one-time, before high-SA rebate).<br/><strong>Estimated Maturity:</strong> ~₹1.95 Crore (SRB + FAB non-guaranteed).<br/><strong>Tax Note:</strong> Since the single premium exceeds 10% of SA, net maturity gain is typically taxable at your slab rate (with 2% TDS u/s 194DA). Death benefit remains 100% tax-free."
               }
             ]
           }
@@ -210,26 +246,18 @@
       {
         "id": "surrender-value",
         "icon": "TrendingUp",
-        "title": "Surrender Value Explained",
+        "title": "Surrender Value & Policy Loan Rules (Plan 717)",
         "content": [
           {
             "type": "paragraph",
-            "text": "You can surrender the policy after one full year. The value you receive depends on two factors:"
+            "text": "Under Plan 717, you can surrender the policy anytime after completion of the free-look period, and loan access unlocks after 3 months (or free-look period, whichever is later). Payout is the higher of GSV or SSV — check your exact estimate using my <a href='/{lang}/lic-surrender-value-calculator' class='text-primary hover:underline'>LIC surrender value calculator</a>."
           },
           {
             "type": "list",
             "items": [
-              "<strong>Guaranteed Surrender Value (GSV):</strong> A percentage of the single premium paid (excluding riders/taxes). It's 75% in the first year and 90% thereafter.",
-              "<strong>Special Surrender Value (SSV):</strong> This is a higher value that also depends on the vested bonuses and is determined by LIC based on their performance."
-            ]
-          },
-          {
-            "type": "examples",
-            "items": [
-              {
-                "title": "Surrender Value Example",
-                "body": "If you paid a <strong>₹5 Lakh premium</strong> and surrender the policy after 5 years, your surrender value might be around <strong>₹3.2 Lakh</strong> (illustrative). This provides a liquidity option if needed."
-              }
+              "<strong>Guaranteed Surrender Value (GSV):</strong> <strong>75%</strong> of base single premium in Years 1–3, and <strong>90%</strong> from Year 4 onwards (excluding riders/taxes), plus GSV factor on vested bonuses.",
+              "<strong>Special Surrender Value (SSV):</strong> Determined by LIC based on policy duration and valuation assumptions — often higher than GSV in later years.",
+              "<strong>Loan Limit (% of Surrender Value):</strong> Up to <strong>50%</strong> in Years 1–5, <strong>60%</strong> in Years 6–9, and <strong>80%</strong> from Year 10 onwards."
             ]
           }
         ]
@@ -246,8 +274,10 @@
           {
             "type": "list",
             "items": [
-              "<strong>Section 80C:</strong> Premiums paid qualify for deduction up to ₹1.5 Lakh.",
-              "<strong>Section 10(10D):</strong> Maturity is tax-free <strong>only if the Sum Assured is at least 10 times the single premium paid</strong>."
+              "<strong>Section 80C (Old Tax Regime only):</strong> Deduction is capped at <strong>10% of Basic Sum Assured</strong> (subject to the overall ₹1.5 Lakh limit) — NOT the entire single premium.",
+              "<strong>Section 10(10D) Maturity Rule:</strong> For policies issued after 1 April 2012, maturity is tax-free only if the premium does not exceed <strong>10% of Basic SA</strong> (plus the ₹5L aggregate annual premium cap for policies issued on/after 1 April 2023). Since Plan 717 single premiums are ~50–80% of SA, <strong>maturity &amp; surrender gains are usually taxable</strong> as Income from Other Sources at your slab rate.",
+              "<strong>Section 194DA TDS:</strong> LIC deducts <strong>2% TDS on the net gain</strong> (payout minus premium paid) when total payout is ₹1 Lakh or more (20% on gross payout if PAN is missing).",
+              "<strong>Death Benefit:</strong> Always <strong>100% tax-free</strong> under Section 10(10D)."
             ]
           },
           {
@@ -347,7 +377,7 @@
               ],
               [
                 "Returns",
-                "~5-6% (Tax-Free*)",
+                "~6.0–6.4% (Pre-tax*)",
                 "~7% (Taxable)",
                 "~7.1% (Tax-Free)",
                 "~5.5% (Tax-Free)"
@@ -390,20 +420,20 @@
             "type": "faq",
             "items": [
               {
-                "q": "What is the difference between LIC Single Premium Endowment Plan 917 and 717?",
-                "a": "There is no major difference. Plan 717 was the offline version, and Plan 917 (and previously 817) are the online versions. The underlying structure and benefits are identical. Our LIC single premium endowment plan calculator online free applies to all these plan numbers."
+                "q": "What is the difference between LIC Single Premium Endowment Plan 717 and 917?",
+                "a": "Plan 917 (UIN: 512N283V02) was withdrawn and replaced by Plan 717 (UIN: 512N283V03) under updated IRDAI regulations. Plan 717 lowered the minimum entry age from 90 days to 30 days, raised the minimum Sum Assured from ₹50,000 to ₹1,00,000, changed the death benefit multiple for entry ages 50+ from 1.25× to 1.10×, and updated GSV/loan percentages. Older Plan 817 and 917 policies continue under their original policy terms."
               },
               {
-                "q": "What is the return on a ₹5 lakh / ₹10 lakh single premium policy?",
-                "a": "For a ₹5 Lakh policy with a 15-year term, the maturity is around ₹8.62 Lakh (IRR ~5.3%). For a ₹10 Lakh policy over 20 years, the maturity could be around ₹19 Lakh. Use our <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>LIC maturity calculator</a> for precise estimates based on your age and term. You can also compare using our <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF calculator</a> to see how these returns stack up."
+                "q": "What is the return on a ₹5 lakh or ₹10 lakh single premium policy?",
+                "a": "At age 30 (using Plan 717 sample rates and 0% GST), a ₹5 Lakh SA for 15 years costs roughly ₹3,34,325 one-time and estimates ~₹8,02,500 at maturity (~6.01% pre-tax IRR). A ₹10 Lakh SA for 20 years costs roughly ₹5,87,800 and estimates ~₹19,50,000 (~6.18% pre-tax IRR). Bonuses are non-guaranteed, and post-tax returns depend on your tax slab."
               },
               {
-                "q": "Is the maturity of LIC single premium plan tax-free under 10(10D)?",
-                "a": "Yes, but with a critical condition for its tax benefit: the maturity is tax-free only if the Sum Assured is at least 10 times the single premium you paid. If the premium is higher relative to the Sum Assured, the proceeds may become taxable."
+                "q": "Is the maturity of LIC Single Premium Endowment Plan tax-free under Section 10(10D)?",
+                "a": "Usually no. Under Section 10(10D), maturity is tax-free only if the premium paid is 10% or less of the Basic Sum Assured. Because a single premium endowment payment is typically 50%–80% of SA, net maturity gains (payout minus premium) are taxable at your income slab, with 2% TDS under Section 194DA if payout is ₹1 Lakh or more. Death benefits remain 100% tax-free."
               },
               {
-                "q": "What is the IRR of LIC Single Premium Endowment Plan?",
-                "a": "The Internal Rate of Return (IRR) for this plan typically ranges from 5% to 6%, depending on the policyholder's age and the chosen term. This return is often tax-free, making it competitive."
+                "q": "Is GST applicable on LIC Single Premium Endowment Plan 717 in 2026?",
+                "a": "No. Effective 22 September 2025, GST on eligible individual life insurance policies (including attached riders) was reduced to 0%. You pay only the base single premium and any optional rider premium."
               },
               {
                 "q": "Can NRIs invest in LIC single premium plan?",
@@ -431,6 +461,16 @@
       "body": "The LIC Single Premium Endowment Plan offers a unique blend of safety, savings, and security in a single, hassle-free payment. It's a powerful tool for achieving specific financial goals without the burden of yearly commitments. Use our LIC Single Premium Endowment Calculator online free now and get instant premium & maturity estimates tailored for you. <br/><br/><strong>Complete Your Financial Planning:</strong> Use our <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>LIC maturity calculator</a> to estimate your final benefits, <a href='/{lang}/lic-surrender-value-calculator' class='text-primary hover:underline'>LIC surrender value calculator</a> for early exit scenarios, and <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> for comprehensive retirement planning. <br/><br/><strong>Explore Other LIC Plans:</strong> Compare with our <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline'>Jeevan Umang calculator</a>, <a href='/{lang}/lic-jeevan-labh-calculator' class='text-primary hover:underline'>Jeevan Labh calculator</a>, <a href='/{lang}/lic-jeevan-anand-calculator' class='text-primary hover:underline'>Jeevan Anand calculator</a>, <a href='/{lang}/jeevan-utsav-calculator' class='text-primary hover:underline'>Jeevan Utsav calculator</a>, and <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC premium calculator</a> to see all plan options. <br/><br/><strong>Compare Investment Options:</strong> Use our <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF calculator</a> to compare returns, explore <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF returns</a>, and use our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a> to optimize your tax planning. Check our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> and <a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>mutual fund overlap calculator</a> if considering a diversified portfolio. <br/><br/><strong>Debt & Retirement Planning:</strong> Use our <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> for debt management and explore government schemes like <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>APY</a>, <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS</a>, and <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY</a> for additional retirement income streams."
     }
   },
-  "og_title": "LIC Single Premium Endowment Calculator 2026 — Plan 917/717",
-  "og_description": "Free LIC Single Premium Endowment maturity calculator for Plans 917 and 717. One-time premium, guaranteed additions & full cover."
+  "og_title": "LIC Single Premium Endowment Calculator 2026 (Plan 717)",
+  "og_description": "Calculate LIC Plan 717 & 917 one-time premium (0% GST), maturity, pre-tax IRR, surrender value & Section 10(10D) tax status instantly.",
+  "seo_sources": [
+    {
+      "label": "LIC of India — Single Premium Endowment Plan (Plan 717, UIN: 512N283V03)",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Income Tax Department — Section 10(10D) & Section 194DA TDS Rules",
+      "url": "https://www.incometaxindia.gov.in/"
+    }
+  ]
 }
