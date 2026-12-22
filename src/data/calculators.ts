@@ -709,4 +709,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-22',
     image: '/images/lic-term-insurance-calculator.png'
   },
+  {
+    slug: 'lic-jeevan-kiran-calculator',
+    title: 'LIC Jeevan Kiran Calculator (Plan 870 — Withdrawn)',
+    description: 'Withdrawn 1 Jan 2025: existing maturity, 0% renewal GST, 5-yr settlement & ROP vs pure term + SIP math.',
+    summary: "Existing policyholder servicing & TROP opportunity-cost calculator (UIN: 512N353V01): base refund, unrefunded 4.5%/2.25% GST & no-loan rules.",
+    icon: ShieldCheck,
+    link_text: 'Check Plan 870',
+    lastModified: '2026-12-22',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
 ];
