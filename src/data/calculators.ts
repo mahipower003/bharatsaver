@@ -679,4 +679,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-22',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-nav-jeevan-shree-calculator',
+    title: 'LIC Nav Jeevan Shree Calculator (Plan 912)',
+    description: 'Calculate 8.5%–9.5% cumulative GA, PPT 6/8/10/12/15 yrs, Option I (7×) vs II (10×) & 10(10D) IRR.',
+    summary: "Active limited-premium guaranteed endowment calculator (UIN: 512N387V02): tiered 8.50%/9.00%/9.50% cumulative GA, 0% GST & tax checks.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 912',
+    lastModified: '2026-12-22',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];

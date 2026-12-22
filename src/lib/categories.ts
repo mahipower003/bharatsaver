@@ -58,6 +58,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-5-lakh-tax-free-guide',
       'lic-new-jeevan-sathi-calculator',
       'lic-new-jeevan-sathi-limited-calculator',
+      'lic-nav-jeevan-shree-calculator',
     ],
   },
   {
