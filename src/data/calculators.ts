@@ -689,4 +689,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-22',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-digi-term-calculator',
+    title: 'LIC Digi Term Calculator (Plan 876)',
+    description: 'Official ₹50L/20Y brochure premiums, Level vs Increasing SA (2×), 18%→0% GST savings & installment rules.',
+    summary: "Online-only pure risk term plan calculator (UIN: 512N356V02): 24 exact brochure samples, Increasing SA curve, URPV & Digi Term vs Tech-Term.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Digi Term',
+    lastModified: '2026-12-22',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
 ];
