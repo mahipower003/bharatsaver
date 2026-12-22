@@ -719,4 +719,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-22',
     image: '/images/lic-term-insurance-calculator.png'
   },
+  {
+    slug: 'lic-jeevan-raksha-calculator',
+    title: 'LIC Jeevan Raksha Calculator (Plan 894)',
+    description: 'Launched 7 Sep 2026: ₹5L–₹24L pure term, 7.5%/3% online rebate, Accident Rider 3× cap & 0% GST.',
+    summary: "Pure-risk term plan calculator (UIN: 512N368V01, NOT old Jeevan Rakshak 827): online rebate savings, installment gates & Plan 894 vs 859 vs 876.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 894',
+    lastModified: '2026-12-22',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
 ];
