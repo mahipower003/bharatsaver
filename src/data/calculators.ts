@@ -729,4 +729,24 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-22',
     image: '/images/lic-term-insurance-calculator.png'
   },
+  {
+    slug: 'lic-jeevan-akshay-vii-calculator',
+    title: 'LIC Jeevan Akshay-VII Calculator (Plan 857)',
+    description: 'Compare all 10 immediate annuity options A–J, Age 60 rates, 1.8%→0% GST & SCSS vs POMIS.',
+    summary: "Immediate annuity pension calculator (UIN: 512N337V07): official A–D rates, post-tax slab check, Options F/J 95% surrender & 50%-annuity loan caps.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 857',
+    lastModified: '2026-12-22',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-saral-pension-calculator',
+    title: 'LIC Saral Pension Calculator (Plan 862)',
+    description: 'Official Age 60 rates (₹62,300/₹61,600), 95% critical illness surrender, 6-mo loan & 0% GST.',
+    summary: "IRDAI-standardized immediate annuity (UIN: 512N342V05): Single vs Joint Life (both 100% ROP), post-tax yield & Plan 862 vs 857.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 862',
+    lastModified: '2026-12-22',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];
