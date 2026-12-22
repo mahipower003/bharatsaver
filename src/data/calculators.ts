@@ -699,4 +699,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-22',
     image: '/images/lic-term-insurance-calculator.png'
   },
+  {
+    slug: 'lic-saral-jeevan-bima-calculator',
+    title: 'LIC Saral Jeevan Bima Calculator (Plan 859)',
+    description: 'Official Age 30/₹5L brochure rates, 45-day waiting period, 70% cancellation value & 0% GST savings.',
+    summary: "IRDAI-standardized ₹5L–₹25L term plan calculator (UIN: 512N341V01): modal loadings (+2%/+3%), 10× AP death floor & 80%/90% suicide rule.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 859',
+    lastModified: '2026-12-22',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
 ];

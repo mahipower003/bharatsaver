@@ -60,6 +60,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-new-jeevan-sathi-limited-calculator',
       'lic-nav-jeevan-shree-calculator',
       'lic-digi-term-calculator',
+      'lic-saral-jeevan-bima-calculator',
     ],
   },
   {
