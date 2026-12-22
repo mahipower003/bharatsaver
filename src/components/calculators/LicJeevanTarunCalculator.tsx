@@ -56,9 +56,10 @@ export function LicJeevanTarunCalculator() {
     const pwbRate = pwbRider ? 1.8 : 0;
     const netRate = Math.max(15, baseRate - saRebate + pwbRate);
 
-    const annualBase = (safeSA / 1000) * netRate * 0.98;
-    const firstYearPremium = annualBase * 1.045;
-    const renewalPremium = annualBase * 1.0225;
+    const annualBase = Math.round((safeSA / 1000) * netRate * 0.98);
+    // 0% GST on eligible individual life insurance policies effective 22 September 2025
+    const firstYearPremium = annualBase;
+    const renewalPremium = annualBase;
     const totalPremiumPaid = firstYearPremium + renewalPremium * Math.max(0, ppt - 1);
 
     // Survival benefits (ages 20, 21, 22, 23, 24)

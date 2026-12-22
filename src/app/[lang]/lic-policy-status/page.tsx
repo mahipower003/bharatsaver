@@ -15,38 +15,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     const pageDict = (await import(`@/dictionaries/${lang}/lic-policy-status.json`)).default;
 
     const title = pageDict.meta_title || "LIC Policy Status Check Online (2026) – Portal, SMS & WhatsApp Guide";
-    const description = pageDict.meta_description || "Learn how to check your LIC policy status instantly via online portal, SMS, WhatsApp, or phone. Ensure your life cover is active and track your returns.";
+    const description = pageDict.meta_description || "Learn how to check your LIC policy status instantly via online portal, SMS, WhatsApp, or phone. Ensure your life cover is active and track your returns.";
 
-    const articleSchema = {
-      "@context":"https://schema.org",
-      "@type":"Article",
-      "mainEntityOfPage":{"@type":"WebPage","@id": pageUrl},
-      "headline": title,
-      "description": description,
-      "author":{"@type":"Person","name":"Mahesh Chaube, CFP","url":`${siteUrl}/author/mahesh-chaube`},
-      "publisher":{"@type":"Organization","name":"BharatSaver","logo":{"@type":"ImageObject","url":`${siteUrl}/icon.svg`}},
-      "datePublished":"2026-05-16",
-      "dateModified": "2026-11-29",
-      "reviewedBy": {
-        "@type": "Person",
-        "name": "Laveena Vijayi",
-        "jobTitle": "Senior Financial Research Analyst"
-      }
-    };
-
-    const faqSection = pageDict.sections.find((s: any) => s.id === 'faq');
-    const faqSchema = faqSection ? {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": faqSection.content[0].items.map((item: any) => ({
-        "@type": "Question",
-        "name": item.q,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": item.a
-        }
-      }))
-    } : null;
+    const faqSection = pageDict.sections.find((s: any) => s.id === 'faq');
 
     return {
         title,
@@ -58,10 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
                 return acc;
             }, {} as Record<string, string>),
         },
-        other: {
-          'application/ld+json': JSON.stringify(faqSchema ? [articleSchema, faqSchema] : articleSchema)
-        }
-    };
+            };
 }
 
 export default async function LicPolicyStatusPage({ params }: { params: Promise<{ lang: Locale }> }) {
@@ -79,12 +47,51 @@ export default async function LicPolicyStatusPage({ params }: { params: Promise<
         ]
     };
     
-    return (
+    
+  const faqSection = pageDict.sections.find((s: any) => s.id === 'faq');
+  const title = pageDict.meta_title || "LIC Policy Status Check Online (2026) – Portal, SMS & WhatsApp Guide";
+  const description = pageDict.meta_description || "Learn how to check your LIC policy status instantly via online portal, SMS, WhatsApp, or phone. Ensure your life cover is active and track your returns.";
+
+
+    const articleSchema = {
+      "@context":"https://schema.org",
+      "@type":"Article",
+      "mainEntityOfPage":{"@type":"WebPage","@id": pageUrl},
+      "headline": title,
+      "description": description,
+      "author":{"@type":"Person","name":"Mahesh Chaube","url":`${siteUrl}/author/mahesh-chaube`},
+      "publisher":{"@type":"Organization","name":"BharatSaver","logo":{"@type":"ImageObject","url":`${siteUrl}/icon.svg`}},
+      "datePublished":"2026-05-16",
+      "dateModified": "2026-11-29",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Laveena Vijayi",
+        "jobTitle": "Senior Financial Research Analyst"
+      }
+    };
+
+    const faqSchema = faqSection ? {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqSection.content[0].items.map((item: any) => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": item.a
+        }
+      }))
+    } : null;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([articleSchema].filter(Boolean)) }} />
+
         <LicPolicyStatusPageClient
             params={{ lang }}
             dictionary={dictionary}
             pageDict={pageDict}
             breadcrumbSchema={breadcrumbSchema}
         />
-    );
+        </>
+  );
 }

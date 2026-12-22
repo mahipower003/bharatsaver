@@ -25,6 +25,32 @@ export async function generateMetadata({
   const dict = (await import("@/dictionaries/en/lic-jeevan-lakshya-calculator.json")).default;
   const ogImageUrl = `${siteUrl}/images/lic-maturity-calculator.png`;
 
+
+
+
+
+  return {
+    title: dict.meta_title,
+    description: dict.meta_description,
+    alternates: buildAlternates(lang, "/lic-jeevan-lakshya-calculator"),
+    openGraph: buildOpenGraph(lang, "/lic-jeevan-lakshya-calculator", dict.og_title, dict.og_description, ogImageUrl),
+    twitter: buildTwitterCard(dict.og_title, dict.og_description, ogImageUrl),
+      };
+}
+
+export default async function LicJeevanLakshyaCalculatorPage({
+  params,
+}: {
+  params: Promise<{ lang: Locale }>;
+}) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const dict = (await import("@/dictionaries/en/lic-jeevan-lakshya-calculator.json")).default;
+  const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
+  const pageUrl = `${siteUrl}/${lang}/lic-jeevan-lakshya-calculator`;
+
+  
+
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -53,46 +79,15 @@ export async function generateMetadata({
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     headline: dict.meta_title,
     description: dict.meta_description,
-    author: { "@type": "Person", name: "Mahesh Chaube, CFP", url: `${siteUrl}/${lang}/author/mahesh-chaube` },
+    author: { "@type": "Person", name: "Mahesh Chaube", url: `${siteUrl}/${lang}/author/mahesh-chaube` },
     publisher: { "@type": "Organization", name: "BharatSaver", logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` } },
     datePublished: "2026-11-29",
     dateModified: "2026-11-29",
   };
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: dict.faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: { "@type": "Answer", text: faq.answer },
-    })),
-  };
-
-  return {
-    title: dict.meta_title,
-    description: dict.meta_description,
-    alternates: buildAlternates(lang, "/lic-jeevan-lakshya-calculator"),
-    openGraph: buildOpenGraph(lang, "/lic-jeevan-lakshya-calculator", dict.og_title, dict.og_description, ogImageUrl),
-    twitter: buildTwitterCard(dict.og_title, dict.og_description, ogImageUrl),
-    other: {
-      "application/ld+json": JSON.stringify([softwareSchema, howToSchema, articleSchema, faqSchema]),
-    },
-  };
-}
-
-export default async function LicJeevanLakshyaCalculatorPage({
-  params,
-}: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const dict = (await import("@/dictionaries/en/lic-jeevan-lakshya-calculator.json")).default;
-  const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
-  const pageUrl = `${siteUrl}/${lang}/lic-jeevan-lakshya-calculator`;
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, howToSchema, articleSchema].filter(Boolean)) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -155,5 +150,6 @@ export default async function LicJeevanLakshyaCalculatorPage({
         </Card>
       </div>
     </CalculatorPageLayout>
+      </>
   );
 }

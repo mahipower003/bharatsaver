@@ -609,4 +609,74 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-21',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-new-childrens-money-back-calculator',
+    title: "LIC New Children's Money Back Plan 732 Calculator",
+    description: 'Calculate Plan 732 (ex-932) premiums, age 18/20/22 survival payouts, 0% GST & age-25 maturity IRR.',
+    summary: "Estimate LIC's New Children's Money Back Plan 732 (UIN: 512N296V03) premiums, official HSA/mode rebates, guaranteed 20% payouts at 18/20/22, and age-25 maturity.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 732',
+    lastModified: '2026-12-22',
+    image: '/images/lic-child-plan-calculator.png'
+  },
+  {
+    slug: 'lic-bima-shree-calculator',
+    title: 'LIC Bima Shree Calculator (Plan 748 / Legacy 948)',
+    description: 'Calculate Bima Shree premiums across 14–28 yr terms, ₹50/₹55 GA, dual 10(10D) checks & IRR.',
+    summary: "Verified calculator for LIC's Bima Shree Plan 748 (UIN: 512N316V03, ex-948): 21 brochure anchor premiums, survival payouts, 0% GST savings, and guaranteed IRR.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Bima Shree',
+    lastModified: '2026-12-22',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-bima-platinum-calculator',
+    title: 'LIC Bima Platinum Calculator (Plan 770)',
+    description: 'Calculate Plan 770 10% Regular & 70% Booster Income, cumulative ₹70 GA, 10(10D) trap & IRR.',
+    summary: "Estimate LIC's Bima Platinum Plan 770 (UIN: 512N397V01, open 7 Sep 2026 – 31 Mar 2027) guaranteed income, booster payout, cumulative GA, and 10(10D) tax status.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Bima Platinum',
+    lastModified: '2026-12-22',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-bima-lakshmi-calculator',
+    title: 'LIC Bima Lakshmi Calculator (Plan 881 — Women Plan)',
+    description: 'Calculate Options A/B/C, 7% cumulative GA over 25 yrs, Female Critical Illness & IRR.',
+    summary: "Women-exclusive LIC Bima Lakshmi Plan 881 (UIN: 512N389V01): compare Option A/B/C survival payouts, 25Y maturity, 0% GST savings & Section 10(10D) status.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Bima Lakshmi',
+    lastModified: '2026-12-22',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-5-lakh-tax-free-guide',
+    title: 'Which LIC Plan Is Tax Free Above ₹5 Lakh? (10(10D) Guide)',
+    description: 'Compare Bima Shree, Bima Ratna, Jeevan Utsav, Jeevan Labh, Bima Platinum & Bima Lakshmi under ₹5L & 10% tax rules.',
+    summary: 'HNI Section 10(10D) comparison covering the ₹5 lakh non-ULIP cap, 10% Sum Assured rule, post-tax IRR drag, and pre-Apr 2023 grandfathering.',
+    icon: ShieldCheck,
+    link_text: 'Read ₹5L Tax Guide',
+    lastModified: '2026-12-22',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-new-jeevan-sathi-calculator',
+    title: 'LIC New Jeevan Sathi Calculator (Plan 888 — Joint Life)',
+    description: 'Calculate exact ₹70/₹1,000 Guaranteed Additions, Option I vs II death cover, 75%/90% GSV & 10(10D) tax status.',
+    summary: "Single-premium joint-life endowment calculator for married couples (UIN: 512N393V01): exact Guaranteed Additions, 1st/2nd/simultaneous death scenarios & 0% GST.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 888',
+    lastModified: '2026-12-22',
+    image: '/images/lic-single-premium-calculator.png'
+  },
+  {
+    slug: 'lic-new-jeevan-sathi-limited-calculator',
+    title: 'LIC New Jeevan Sathi Limited Premium (Plan 889)',
+    description: 'Calculate 7% cumulative GA, PPT 5/10/15 yrs, built-in first-death waiver, Option I/II & 10(10D) tax.',
+    summary: "Limited-premium joint-life endowment calculator (UIN: 512N394V01): 7% cumulative Guaranteed Additions, first-death base premium waiver & 0% GST.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 889',
+    lastModified: '2026-12-22',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];

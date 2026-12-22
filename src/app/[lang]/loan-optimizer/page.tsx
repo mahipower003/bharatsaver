@@ -20,7 +20,34 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const { lang } = await params;
   const pageDict = (await import(`@/dictionaries/${lang}/loan-optimization-calculator.json`)).default;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  const pageUrl = `${siteUrl}/${lang}/loan-optimizer`;
+
+  return {
+    title: "Home Loan Prepayment Calculator 2026 — EMI Reduction & Prepay vs SIP | BharatSaver",
+    description: "Calculate how home loan prepayment cuts your EMI or loan tenure, and compare prepaying your loan vs investing surplus in an equity SIP. Download amortization CSV.",
+    alternates: {
+      canonical: pageUrl,
+      languages: i18nConfig.locales.reduce((acc, locale) => {
+        acc[locale] = `${siteUrl}/${locale}/loan-optimizer`;
+        return acc;
+      }, {} as Record<string, string>),
+    },
+      };
+}
+
+export default async function LoanOptimizerPage({ params }: { params: Promise<{ lang: Locale }>}) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const pageDict = (await import(`@/dictionaries/${lang}/loan-optimization-calculator.json`)).default;
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  
+  const comparisonData = pageDict.comparison_table;
   const pageUrl = `${siteUrl}/${lang}/loan-optimizer`;
+  
+  const mappedFaqs = pageDict.faq?.faqs ? pageDict.faq.faqs.map((f: any) => ({ question: f.q, answer: f.a })) : [];
+
+  
+
   
   const softwareSchema = {
     "@context":"https://schema.org",
@@ -37,6 +64,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       "priceCurrency":"INR"
     }
   };
+
   
   const articleSchema = {
     "@context": "https://schema.org",
@@ -49,7 +77,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     "description": "This guide + interactive calculator helps you answer: How can I minimize total interest, reduce my EMI or tenure, and make the best choice between prepaying, refinancing, or investing my surplus?",
     "author": {
       "@type": "Person",
-      "name": "Mahesh Chaube, CFP",
+      "name": "Mahesh Chaube",
       "url": `${siteUrl}/${lang}/author/mahesh-chaube`,
     },
     "publisher": {
@@ -68,35 +96,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     "datePublished": "2024-08-01",
     "dateModified": "2026-11-29"
   };
-
-  return {
-    title: "Home Loan Prepayment Calculator 2026 — EMI Reduction & Prepay vs SIP | BharatSaver",
-    description: "Calculate how home loan prepayment cuts your EMI or loan tenure, and compare prepaying your loan vs investing surplus in an equity SIP. Download amortization CSV.",
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/loan-optimizer`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
-    other: {
-      'application/ld+json': JSON.stringify([softwareSchema, articleSchema]),
-    },
-  };
-}
-
-export default async function LoanOptimizerPage({ params }: { params: Promise<{ lang: Locale }>}) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const pageDict = (await import(`@/dictionaries/${lang}/loan-optimization-calculator.json`)).default;
-  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
-  
-  const comparisonData = pageDict.comparison_table;
-  const pageUrl = `${siteUrl}/${lang}/loan-optimizer`;
-  
-  const mappedFaqs = pageDict.faq?.faqs ? pageDict.faq.faqs.map((f: any) => ({ question: f.q, answer: f.a })) : [];
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, articleSchema].filter(Boolean)) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -234,6 +237,7 @@ export default async function LoanOptimizerPage({ params }: { params: Promise<{ 
           </CardContent>
         </Card>
     </CalculatorPageLayout>
+      </>
   );
 }
 

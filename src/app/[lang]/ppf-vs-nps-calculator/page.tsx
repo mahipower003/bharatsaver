@@ -23,25 +23,7 @@ export async function generateMetadata({
   const dict = (await import("@/dictionaries/en/ppf-vs-nps-calculator.json")).default;
   const ogImageUrl = `${siteUrl}/images/calculate-ppf-online.png`;
 
-  const softwareSchema = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "PPF vs NPS Comparison Calculator",
-    url: pageUrl,
-    applicationCategory: "FinanceApplication",
-    operatingSystem: "Web",
-    offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
-  };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: dict.faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: { "@type": "Answer", text: faq.answer },
-    })),
-  };
 
   return {
     title: dict.meta_title,
@@ -49,8 +31,7 @@ export async function generateMetadata({
     alternates: buildAlternates(lang, "/ppf-vs-nps-calculator"),
     openGraph: buildOpenGraph(lang, "/ppf-vs-nps-calculator", dict.og_title, dict.og_description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title, dict.og_description, ogImageUrl),
-    other: { "application/ld+json": JSON.stringify([softwareSchema, faqSchema]) },
-  };
+      };
 }
 
 export default async function PpfVsNpsCalculatorPage({
@@ -64,7 +45,21 @@ export default async function PpfVsNpsCalculatorPage({
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/ppf-vs-nps-calculator`;
 
+  
+
+  const softwareSchema = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: "PPF vs NPS Comparison Calculator",
+    url: pageUrl,
+    applicationCategory: "FinanceApplication",
+    operatingSystem: "Web",
+    offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+  };
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -100,5 +95,6 @@ export default async function PpfVsNpsCalculatorPage({
         </Card>
       </div>
     </CalculatorPageLayout>
+      </>
   );
 }

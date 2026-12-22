@@ -32,77 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const retirementDict = (await import(`@/dictionaries/${lang}/retirement-corpus-calculator.json`)).default;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/retirement-corpus-calculator`;
-  const ogImageUrl = `${siteUrl}/images/retirement-calc-og.png`;
-  
-  const softwareSchema = {
-    "@context":"https://schema.org",
-    "@type":"SoftwareApplication",
-    "name":"Retirement Corpus Calculator",
-    "url": pageUrl,
-    "applicationCategory":"FinanceApplication",
-    "operatingSystem":"Web",
-    "description":"India-specific retirement corpus calculator with inflation, pre/post-ret returns and SIP estimate.",
-    "offers":{
-      "@type":"Offer",
-      "price":"0",
-      "priceCurrency":"INR"
-    }
-  };
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": retirementDict.faqs?.map((faq: { question: string; answer: string; }) => ({
-        "@type": "Question",
-        "name": faq.question,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": faq.answer
-        }
-    })) || []
-  };
-
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": pageUrl
-    },
-    "headline": retirementDict.h1,
-    "description": retirementDict.meta_description,
-    "image": ogImageUrl,
-    "author": {
-      "@type": "Person",
-      "name": "Mahesh Chaube, CFP",
-      "url": `${siteUrl}/${lang}/author/mahesh-chaube`,
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "BharatSaver",
-      "logo": {
-        "@type": "ImageObject",
-        "url": `${siteUrl}/icon.svg`
-      }
-    },
-    "review": {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Laveena Vijayi",
-          "jobTitle": "Finance Editor"
-        },
-        "reviewBody": "This calculator provides a comprehensive and accurate retirement projection based on India-specific factors. The inclusion of worked examples and sensitivity analysis makes it an invaluable tool for financial planning."
-    },
-    "about": ["Retirement Planning", "SIP Calculator", "Retirement Corpus India"],
-    "datePublished": "2024-07-22",
-    "dateModified": "2026-11-29"
-  };
+  const ogImageUrl = `${siteUrl}/images/retirement-calc-og.png`;
 
   return {
     title: retirementDict.meta_title,
@@ -110,10 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     alternates: buildAlternates(lang, '/retirement-corpus-calculator'),
     openGraph: buildOpenGraph(lang, '/retirement-corpus-calculator', retirementDict.og_title || retirementDict.meta_title, retirementDict.og_description || retirementDict.meta_description, ogImageUrl),
     twitter: buildTwitterCard(retirementDict.og_title || retirementDict.meta_title, retirementDict.og_description || retirementDict.meta_description, ogImageUrl),
-    other: {
-      'application/ld+json': JSON.stringify([softwareSchema, articleSchema, faqSchema]),
-    },
-  };
+      };
 }
 
 export default async function RetirementCorpusCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
@@ -166,7 +93,71 @@ export default async function RetirementCorpusCalculatorPage({ params }: { param
     return row;
   });
 
+  
+  const ogImageUrl = `${siteUrl}/images/retirement-calc-og.png`;
+
+  
+  const softwareSchema = {
+    "@context":"https://schema.org",
+    "@type":"SoftwareApplication",
+    "name":"Retirement Corpus Calculator",
+    "url": pageUrl,
+    "applicationCategory":"FinanceApplication",
+    "operatingSystem":"Web",
+    "description":"India-specific retirement corpus calculator with inflation, pre/post-ret returns and SIP estimate.",
+    "offers":{
+      "@type":"Offer",
+      "price":"0",
+      "priceCurrency":"INR"
+    }
+  };
+
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": pageUrl
+    },
+    "headline": retirementDict.h1,
+    "description": retirementDict.meta_description,
+    "image": ogImageUrl,
+    "author": {
+      "@type": "Person",
+      "name": "Mahesh Chaube",
+      "url": `${siteUrl}/${lang}/author/mahesh-chaube`,
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "BharatSaver",
+      "logo": {
+        "@type": "ImageObject",
+        "url": `${siteUrl}/icon.svg`
+      }
+    },
+    "review": {
+        "@type": "Review",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Laveena Vijayi",
+          "jobTitle": "Finance Editor"
+        },
+        "reviewBody": "This calculator provides a comprehensive and accurate retirement projection based on India-specific factors. The inclusion of worked examples and sensitivity analysis makes it an invaluable tool for financial planning."
+    },
+    "about": ["Retirement Planning", "SIP Calculator", "Retirement Corpus India"],
+    "datePublished": "2024-07-22",
+    "dateModified": "2026-11-29"
+  };
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, articleSchema].filter(Boolean)) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -403,6 +394,7 @@ export default async function RetirementCorpusCalculatorPage({ params }: { param
             </CardContent>
         </Card>}
     </CalculatorPageLayout>
+      </>
   );
 }
 

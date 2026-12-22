@@ -13,7 +13,24 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ lang: Locale }> }): Promise<Metadata> {
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  const pagePath = `lic-premium-calculator`;
+  
+  return {
+    title: "LIC Premium Calculator 2026 — ₹5L, ₹10L & ₹25L Policy Premiums | BharatSaver",
+    description: "Calculate LIC premiums & maturity for ₹5 Lakh, ₹10 Lakh, ₹25 Lakh & ₹50 Lakh policies across Jeevan Labh, Jeevan Anand, Jeevan Umang & Utsav. 0% GST (2026 rules) & Hindi/Tamil support.",
+    alternates: buildAlternates(lang, `/${pagePath}`),
+      };
+}
+
+export default async function LicPremiumCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const pageDict = { ...(await import(`@/dictionaries/${lang}/lic-premium-calculator.json`)).default };
+
+  
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pagePath = `lic-premium-calculator`;
+
   
   const articleSchema = {
     "@context": "https://schema.org",
@@ -26,9 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     "description": "Free online LIC Premium Calculator to estimate premiums and maturity returns for Jeevan Labh (936), New Jeevan Anand (915), Jeevan Umang (945), Jeevan Utsav (871) & Term Insurance. Includes 0% GST reform rules.",
     "author": {
       "@type": "Person",
-      "name": "Mahesh Chaube",
-      "jobTitle": "Certified Financial Planner (CFP)",
-      "url": `${siteUrl}/${lang}/author/mahesh-chaube`
+      "name": "Mahesh Chaube",      "url": `${siteUrl}/${lang}/author/mahesh-chaube`
     },
     "publisher": {
       "@type": "Organization",
@@ -47,6 +62,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       "url": "https://www.linkedin.com/in/laveena-vijayi/"
     }
   };
+
 
   const howToSchema = {
     "@context": "https://schema.org",
@@ -81,44 +97,29 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     ]
   };
 
+
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "BharatSaver Universal LIC Premium Calculator Engine",
     "operatingSystem": "Web",
     "applicationCategory": "FinanceApplication",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "ratingCount": "14250"
-    },
+    
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "INR"
     }
   };
-  
-  return {
-    title: "LIC Premium Calculator 2026 — ₹5L, ₹10L & ₹25L Policy Premiums | BharatSaver",
-    description: "Calculate LIC premiums & maturity for ₹5 Lakh, ₹10 Lakh, ₹25 Lakh & ₹50 Lakh policies across Jeevan Labh, Jeevan Anand, Jeevan Umang & Utsav. 0% GST (2026 rules) & Hindi/Tamil support.",
-    alternates: buildAlternates(lang, `/${pagePath}`),
-    other: {
-      'application/ld+json': JSON.stringify([articleSchema, howToSchema, softwareSchema]),
-    }
-  };
-}
-
-export default async function LicPremiumCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const pageDict = { ...(await import(`@/dictionaries/${lang}/lic-premium-calculator.json`)).default };
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([articleSchema, howToSchema, softwareSchema].filter(Boolean)) }} />
+
     <LicPremiumCalculatorPageClient
         params={{ lang }}
         dictionary={dictionary}
         pageDict={pageDict}
     />
+      </>
   );
 }

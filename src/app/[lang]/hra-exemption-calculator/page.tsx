@@ -27,6 +27,35 @@ export async function generateMetadata({
   ).default;
   const ogImageUrl = `${siteUrl}/images/Old vs New Tax Regime Calculator.png`;
 
+
+
+
+  return {
+    title: dict.meta_title,
+    description: dict.meta_description,
+    alternates: buildAlternates(lang, "/hra-exemption-calculator"),
+    openGraph: buildOpenGraph(lang, "/hra-exemption-calculator", dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
+    twitter: buildTwitterCard(dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
+      };
+}
+
+export default async function HraExemptionCalculatorPage({
+  params,
+}: {
+  params: Promise<{ lang: Locale }>;
+}) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const dict = (
+    await import(`@/dictionaries/${lang}/hra-exemption-calculator.json`).catch(
+      () => import("@/dictionaries/en/hra-exemption-calculator.json")
+    )
+  ).default;
+  const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
+  const pageUrl = `${siteUrl}/${lang}/hra-exemption-calculator`;
+
+  
+
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -48,36 +77,10 @@ export async function generateMetadata({
     datePublished: "2026-12-09",
     dateModified: "2026-12-21",
   };
-
-
-  return {
-    title: dict.meta_title,
-    description: dict.meta_description,
-    alternates: buildAlternates(lang, "/hra-exemption-calculator"),
-    openGraph: buildOpenGraph(lang, "/hra-exemption-calculator", dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
-    twitter: buildTwitterCard(dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
-    other: {
-      "application/ld+json": JSON.stringify([softwareSchema, articleSchema]),
-    },
-  };
-}
-
-export default async function HraExemptionCalculatorPage({
-  params,
-}: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const dict = (
-    await import(`@/dictionaries/${lang}/hra-exemption-calculator.json`).catch(
-      () => import("@/dictionaries/en/hra-exemption-calculator.json")
-    )
-  ).default;
-  const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
-  const pageUrl = `${siteUrl}/${lang}/hra-exemption-calculator`;
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, articleSchema].filter(Boolean)) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -114,5 +117,6 @@ export default async function HraExemptionCalculatorPage({
         </Card>
       </div>
     </CalculatorPageLayout>
+      </>
   );
 }

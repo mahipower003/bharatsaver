@@ -11,7 +11,34 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/lic-jeevan-umang-calculator`;
-  const pageDict = (await import(`@/dictionaries/${lang}/lic-jeevan-umang-calculator.json`).catch(() => import(`@/dictionaries/en/lic-jeevan-umang-calculator.json`))).default;
+  const pageDict = (await import(`@/dictionaries/${lang}/lic-jeevan-umang-calculator.json`).catch(() => import(`@/dictionaries/en/lic-jeevan-umang-calculator.json`))).default;
+
+  const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
+  const faqItems = faqSection?.content?.find((c: any) => c.type === 'faq')?.items || [];
+
+  return {
+    title: pageDict.meta_title,
+    description: pageDict.meta_description,
+    alternates: {
+      canonical: pageUrl,
+      languages: i18nConfig.locales.reduce((acc, locale) => {
+        acc[locale] = `${siteUrl}/${locale}/lic-jeevan-umang-calculator`;
+        return acc;
+      }, {} as Record<string, string>),
+    },
+      };
+}
+
+export default async function JeevanUmangCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const pageDict = { ...(await import(`@/dictionaries/${lang}/lic-jeevan-umang-calculator.json`).catch(() => import(`@/dictionaries/en/lic-jeevan-umang-calculator.json`))).default };
+
+  
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  const pageUrl = `${siteUrl}/${lang}/lic-jeevan-umang-calculator`;
+  const faqItems = pageDict.sections?.find((s: any) => s.id === 'faq')?.content?.find((c: any) => c.type === 'faq')?.items || [];
+
 
   const howToSchema = {
     "@context": "https://schema.org",
@@ -24,6 +51,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       { "@type": "HowToStep", "name": "Calculate & View 8% Survival Pension", "text": "View 1st year/2nd year GST premiums, guaranteed annual 8% survival income schedule, and age-100 maturity wealth." }
     ]
   };
+
 
   const financialProductSchema = {
     "@context": "https://schema.org",
@@ -42,6 +70,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     }
   };
 
+
   const softwareAppSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -55,8 +84,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     }
   };
 
-  const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
-  const faqItems = faqSection?.content?.find((c: any) => c.type === 'faq')?.items || [];
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -70,33 +97,15 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       }
     }))
   };
-
-  return {
-    title: pageDict.meta_title,
-    description: pageDict.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/lic-jeevan-umang-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
-    other: {
-      'application/ld+json': JSON.stringify([howToSchema, financialProductSchema, softwareAppSchema, faqSchema]),
-    },
-  };
-}
-
-export default async function JeevanUmangCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const pageDict = { ...(await import(`@/dictionaries/${lang}/lic-jeevan-umang-calculator.json`).catch(() => import(`@/dictionaries/en/lic-jeevan-umang-calculator.json`))).default };
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([howToSchema, financialProductSchema, softwareAppSchema].filter(Boolean)) }} />
+
     <LicJeevanUmangCalculatorPageClient
       params={{ lang }}
       dictionary={dictionary}
       pageDict={pageDict}
     />
+      </>
   );
 }

@@ -12,33 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     const pageDict = (await import(`@/dictionaries/${lang}/jeevan-utsav-calculator.json`).catch(() => import(`@/dictionaries/en/jeevan-utsav-calculator.json`))).default;
     const siteUrl = 'https://bharatsaver.com';
     const pageUrl = `${siteUrl}/${lang}/jeevan-utsav-calculator`;
-    const ogImageUrl = `${siteUrl}/images/lic-jeevan-utsav-calculator.png`;
-
-    const howToSchema = pageDict.how_to_schema;
-    const articleSchema = {
-        ...pageDict.article_schema,
-        mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
-        publisher: {
-            ...pageDict.article_schema.publisher,
-            logo: { "@type": "ImageObject", "url": `${siteUrl}/icon.svg` }
-        }
-    };
-    const faqSchema = pageDict.faq_schema;
-
-    const webAppSchema = {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "LIC Jeevan Utsav Plan 771 & 883 Calculator",
-        "operatingSystem": "All",
-        "applicationCategory": "FinanceApplication",
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR"
-        },
-        "description": pageDict.meta_description,
-        "url": pageUrl
-    };
+    const ogImageUrl = `${siteUrl}/images/lic-jeevan-utsav-calculator.png`;
 
     return {
         title: pageDict.meta_title,
@@ -58,10 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
           "locale": lang === 'en' ? 'en_IN' : lang,
           type: 'website',
         },
-        other: {
-            'application/ld+json': JSON.stringify([webAppSchema, howToSchema, articleSchema, faqSchema]),
-        },
-    };
+            };
 }
 
 
@@ -70,11 +41,48 @@ export default async function JeevanUtsavCalculatorPage({ params }: { params: Pr
     const dictionary = await getDictionary(lang);
     const pageDict = (await import(`@/dictionaries/${lang}/jeevan-utsav-calculator.json`).catch(() => import(`@/dictionaries/en/jeevan-utsav-calculator.json`))).default;
     
-    return (
+    
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  const pageUrl = `${siteUrl}/${lang}/jeevan-utsav-calculator`;
+
+
+    const howToSchema = pageDict.how_to_schema;
+
+    const articleSchema = {
+        ...pageDict.article_schema,
+        mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
+        publisher: {
+            ...pageDict.article_schema.publisher,
+            logo: { "@type": "ImageObject", "url": `${siteUrl}/icon.svg` }
+        }
+    };
+
+    const faqSchema = pageDict.faq_schema;
+
+
+    const webAppSchema = {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "LIC Jeevan Utsav Plan 771 & 883 Calculator",
+        "operatingSystem": "All",
+        "applicationCategory": "FinanceApplication",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+        },
+        "description": pageDict.meta_description,
+        "url": pageUrl
+    };
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([webAppSchema, howToSchema, articleSchema].filter(Boolean)) }} />
+
         <JeevanUtsavCalculatorPageClient 
             params={{ lang }}
             dictionary={dictionary}
             pageDict={pageDict}
         />
-    );
+        </>
+  );
 }

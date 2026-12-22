@@ -21,31 +21,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   }
 
   const title = pageDict.meta_title;
-  const description = pageDict.meta_description;
+  const description = pageDict.meta_description;
 
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
-    "headline": title,
-    "description": description,
-    "image": `${siteUrl}/images/lic-paid-up-value-banner.png`,
-    "author": { "@type": "Person", "name": "Mahesh Chaube, CFP", "url": `${siteUrl}/author/mahesh-chaube` },
-    "publisher": { "@type": "Organization", "name": "BharatSaver", "logo": { "@type": "ImageObject", "url": `${siteUrl}/icon.svg` } },
-    "datePublished": "2026-05-31",
-    "dateModified": "2026-11-29",
-  };
-
-  const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
-  const faqSchema = faqSection ? {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": faqSection.content[0].items.map((item: any) => ({
-      "@type": "Question",
-      "name": item.q,
-      "acceptedAnswer": { "@type": "Answer", "text": item.a }
-    }))
-  } : null;
+  const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
 
   const ogImageUrl = `${siteUrl}/images/lic-paid-up-value-banner.png`;
 
@@ -55,10 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     alternates: buildAlternates(lang, '/lic-paid-up-value'),
     openGraph: buildOpenGraph(lang, '/lic-paid-up-value', pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
     twitter: buildTwitterCard(pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
-    other: {
-      'application/ld+json': JSON.stringify(faqSchema ? [articleSchema, faqSchema] : articleSchema)
-    }
-  };
+      };
 }
 
 export default async function LicPaidUpValuePage({ params }: { params: Promise<{ lang: Locale }> }) {
@@ -84,12 +59,44 @@ export default async function LicPaidUpValuePage({ params }: { params: Promise<{
     ]
   };
 
+  
+  const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
+  const title = pageDict.meta_title;
+  const description = pageDict.meta_description;
+
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
+    "headline": title,
+    "description": description,
+    "image": `${siteUrl}/images/lic-paid-up-value-banner.png`,
+    "author": { "@type": "Person", "name": "Mahesh Chaube", "url": `${siteUrl}/author/mahesh-chaube` },
+    "publisher": { "@type": "Organization", "name": "BharatSaver", "logo": { "@type": "ImageObject", "url": `${siteUrl}/icon.svg` } },
+    "datePublished": "2026-05-31",
+    "dateModified": "2026-11-29",
+  };
+
+  const faqSchema = faqSection ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqSection.content[0].items.map((item: any) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": { "@type": "Answer", "text": item.a }
+    }))
+  } : null;
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([articleSchema].filter(Boolean)) }} />
+
     <LicPaidUpValueClient
       params={{ lang }}
       dictionary={dictionary}
       pageDict={pageDict}
       breadcrumbSchema={breadcrumbSchema}
     />
+      </>
   );
 }

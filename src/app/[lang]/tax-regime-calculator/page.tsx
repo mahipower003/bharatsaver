@@ -20,7 +20,42 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const pageDict = (await import(`@/dictionaries/${lang}/tax-regime-calculator.json`)).default;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/tax-regime-calculator`;
+  const ogImageUrl = `${siteUrl}/images/tax-regime-calculator-online.png`;
+
+  return {
+    title: pageDict.meta_title,
+    description: pageDict.meta_description,
+    openGraph: {
+      title: pageDict.meta_title,
+      description: pageDict.meta_description,
+      url: pageUrl,
+      images: [{ url: ogImageUrl, width: 1200, height: 630, alt: 'BharatSaver Tax Regime Calculator' }],
+      "locale": lang === 'en' ? 'en_IN' : lang,
+      type: 'website',
+    },
+    twitter: buildTwitterCard(pageDict.meta_title, pageDict.meta_description, ogImageUrl),
+    alternates: {
+      canonical: pageUrl,
+      languages: i18nConfig.locales.reduce((acc, locale) => {
+        acc[locale] = `${siteUrl}/${locale}/tax-regime-calculator`;
+        return acc;
+      }, {} as Record<string, string>),
+    },
+      };
+}
+
+export default async function TaxRegimeCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const pageDict = { ...(await import(`@/dictionaries/${lang}/tax-regime-calculator.json`)).default };
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  
+  const comparisonData = pageDict.comparison_table;
+  const pageUrl = `${siteUrl}/${lang}/tax-regime-calculator`;
+
+  
   const ogImageUrl = `${siteUrl}/images/tax-regime-calculator-online.png`;
+
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -34,7 +69,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     "image": ogImageUrl,
     "author": {
       "@type": "Person",
-      "name": "Mahesh Chaube, CFP",
+      "name": "Mahesh Chaube",
       "url": `${siteUrl}/${lang}/author/mahesh-chaube`,
       "sameAs": "https://www.linkedin.com/in/mahi003/"
     },
@@ -65,6 +100,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     "dateModified": "2026-11-29"
   };
 
+
   const softwareSchema = {
     "@context":"https://schema.org",
     "@type":"SoftwareApplication",
@@ -80,42 +116,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       "priceCurrency":"INR"
     }
   };
-
-  return {
-    title: pageDict.meta_title,
-    description: pageDict.meta_description,
-    openGraph: {
-      title: pageDict.meta_title,
-      description: pageDict.meta_description,
-      url: pageUrl,
-      images: [{ url: ogImageUrl, width: 1200, height: 630, alt: 'BharatSaver Tax Regime Calculator' }],
-      "locale": lang === 'en' ? 'en_IN' : lang,
-      type: 'website',
-    },
-    twitter: buildTwitterCard(pageDict.meta_title, pageDict.meta_description, ogImageUrl),
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/tax-regime-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
-    other: {
-      'application/ld+json': JSON.stringify([articleSchema, softwareSchema]),
-    },
-  };
-}
-
-export default async function TaxRegimeCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const pageDict = { ...(await import(`@/dictionaries/${lang}/tax-regime-calculator.json`)).default };
-  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
-  
-  const comparisonData = pageDict.comparison_table;
-  const pageUrl = `${siteUrl}/${lang}/tax-regime-calculator`;
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([articleSchema, softwareSchema].filter(Boolean)) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -300,6 +304,7 @@ export default async function TaxRegimeCalculatorPage({ params }: { params: Prom
         </Card>}
 
     </CalculatorPageLayout>
+      </>
   );
 }
 

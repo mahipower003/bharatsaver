@@ -23,16 +23,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const title = pageDict.meta_title;
   const description = pageDict.meta_description;
 
-  const articleSchema = buildArticleSchema({
-    lang,
-    path,
-    headline: title || 'PPF Calculator 2026 (7.1%) — Calculate PPF Maturity & 15+5 Extension',
-    description,
-    ogImageUrl,
-    datePublished: '2024-07-28',
-    dateModified: '2026-12-21',
-    about: ['Public Provident Fund', 'PPF Calculator', 'PPF Interest Rate', 'PPF 5th of Month Rule'],
-  });
 
   return {
     title,
@@ -40,10 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     openGraph: buildOpenGraph(lang, path, title, description, ogImageUrl),
     twitter: buildTwitterCard(title, description, ogImageUrl),
     alternates: buildAlternates(lang, path),
-    other: {
-      'application/ld+json': JSON.stringify(articleSchema),
-    },
-  };
+      };
 }
 
 export default async function PpfCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
@@ -69,7 +56,26 @@ export default async function PpfCalculatorPage({ params }: { params: Promise<{ 
 
   const fullPageDict = { ...pageDict, sections };
 
+  
+  const path = '/ppf-calculator';
+  const ogImageUrl = `${siteUrl}/images/calculate-ppf-online.png`;
+  const title = pageDict.meta_title;
+  const description = pageDict.meta_description;
+
+  const articleSchema = buildArticleSchema({
+    lang,
+    path,
+    headline: title || 'PPF Calculator 2026 (7.1%) — Calculate PPF Maturity & 15+5 Extension',
+    description,
+    ogImageUrl,
+    datePublished: '2024-07-28',
+    dateModified: '2026-12-21',
+    about: ['Public Provident Fund', 'PPF Calculator', 'PPF Interest Rate', 'PPF 5th of Month Rule'],
+  });
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -324,5 +330,6 @@ export default async function PpfCalculatorPage({ params }: { params: Promise<{ 
         )}
       </div>
     </CalculatorPageLayout>
+      </>
   );
 }

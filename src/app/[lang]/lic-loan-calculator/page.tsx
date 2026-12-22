@@ -15,18 +15,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     const title = pageDict.meta_title || pageDict.h1;
     const description = pageDict.meta_description || pageDict.description;
     const ogImageUrl = `${siteUrl}/images/lic-surrender-value-calculator.png`;
-
-    const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
-    const faqItems = faqSection?.content?.find((c: any) => c.type === 'faq')?.items || [];
-    const faqSchema = faqItems.length ? {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": faqItems.map((item: any) => ({
-        "@type": "Question",
-        "name": item.q,
-        "acceptedAnswer": { "@type": "Answer", "text": item.a }
-      }))
-    } : null;
+  const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
+  const faqItems = faqSection?.content?.find((c: any) => c.type === 'faq')?.items || [];
 
     return {
         title,
@@ -34,8 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
         alternates: buildAlternates(lang, '/lic-loan-calculator'),
         openGraph: buildOpenGraph(lang, '/lic-loan-calculator', pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
         twitter: buildTwitterCard(pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
-        ...(faqSchema ? { other: { 'application/ld+json': JSON.stringify(faqSchema) } } : {}),
-    };
+            };
 }
 
 export default async function LicLoanCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
@@ -45,11 +34,27 @@ export default async function LicLoanCalculatorPage({ params }: { params: Promis
     // Fallback to english dictionary if the translation is not available for this page
     const pageDict = (await import(`@/dictionaries/${lang}/lic-loan-calculator.json`).catch(() => import(`@/dictionaries/en/lic-loan-calculator.json`))).default;
     
-    return (
+    
+  const faqSection = pageDict.sections?.find((s: any) => s.id === 'faq');
+  const faqItems = faqSection?.content?.find((c: any) => c.type === 'faq')?.items || [];
+
+    const faqSchema = faqItems.length ? {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqItems.map((item: any) => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": { "@type": "Answer", "text": item.a }
+      }))
+    } : null;
+  return (
+    <>
+
         <LicLoanCalculatorPageClient 
             params={{ lang }}
             dictionary={dictionary}
             pageDict={pageDict}
         />
-    );
+        </>
+  );
 }

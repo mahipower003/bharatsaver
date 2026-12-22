@@ -17,6 +17,25 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/mutual-fund-screener`;
 
+  const ogImage = `${siteUrl}/images/mutual-fund-overlap.png`;
+
+  return {
+    title: dict.meta_title,
+    description: dict.meta_description,
+    alternates: buildAlternates(lang, '/mutual-fund-screener'),
+    openGraph: buildOpenGraph(lang, '/mutual-fund-screener', dict.meta_title, dict.meta_description, ogImage),
+    twitter: buildTwitterCard(dict.meta_title, dict.meta_description, ogImage),
+  };
+}
+
+export default async function MutualFundScreenerPage({ params }: { params: Promise<{ lang: Locale }> }) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const dict = (await import(`@/dictionaries/${lang}/mutual-fund-screener.json`)).default;
+  const authorCardDict = dictionary.author_card;
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  const pageUrl = `${siteUrl}/${lang}/mutual-fund-screener`;
+
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -45,27 +64,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   };
 
   const howToSchema = dict.how_to_schema;
-  const ogImage = `${siteUrl}/images/mutual-fund-overlap.png`;
-
-  return {
-    title: dict.meta_title,
-    description: dict.meta_description,
-    alternates: buildAlternates(lang, '/mutual-fund-screener'),
-    openGraph: buildOpenGraph(lang, '/mutual-fund-screener', dict.meta_title, dict.meta_description, ogImage),
-    twitter: buildTwitterCard(dict.meta_title, dict.meta_description, ogImage),
-    other: {
-      'application/ld+json': JSON.stringify([softwareSchema, articleSchema, howToSchema].filter(Boolean)),
-    },
-  };
-}
-
-export default async function MutualFundScreenerPage({ params }: { params: Promise<{ lang: Locale }> }) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const dict = (await import(`@/dictionaries/${lang}/mutual-fund-screener.json`)).default;
-  const authorCardDict = dictionary.author_card;
-  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
-  const pageUrl = `${siteUrl}/${lang}/mutual-fund-screener`;
 
   const mappedFaqs = dict.faq?.questions ? dict.faq.questions.map((f: any) => ({ question: f.q, answer: f.a })) : [];
   const tocSections = [
@@ -79,7 +77,12 @@ export default async function MutualFundScreenerPage({ params }: { params: Promi
   const fullDict = { ...dict, sections: tocSections };
 
   return (
-    <CalculatorPageLayout
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, articleSchema, howToSchema].filter(Boolean)) }}
+      />
+      <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
       pageDict={fullDict}
@@ -297,6 +300,7 @@ export default async function MutualFundScreenerPage({ params }: { params: Promi
 
         </div>
     </CalculatorPageLayout>
+    </>
   );
 }
 

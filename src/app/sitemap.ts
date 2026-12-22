@@ -55,7 +55,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // 3. Calculators & Article Pages from Data Source across all 5 locales (Priority 0.85)
   calculators.forEach(calc => {
-    addRoute(`/${calc.slug}`, CURRENT_LASTMOD, 'weekly', 0.85);
+    const modDate = calc.lastModified ? `${calc.lastModified}T05:00:00.000Z` : CURRENT_LASTMOD;
+    addRoute(`/${calc.slug}`, modDate, 'weekly', 0.85);
   });
 
   // 4. Info / Static Pages (Priority 0.4 - 0.7)

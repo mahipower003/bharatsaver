@@ -81,7 +81,7 @@
           },
           {
             "type": "paragraph",
-            "text": "To give you complete transparency, we developed this <strong>Universal LIC Premium Calculator Engine</strong>. Designed by Certified Financial Planners (CFPs) using official LIC actuarial rate tables and the latest IRDAI regulatory guidelines, this tool gives you instant, precision quotes across all active and legacy LIC policy plans."
+            "text": "To give you complete transparency, we developed this <strong>Universal LIC Premium Calculator Engine</strong>. Built using official LIC actuarial rate tables and the latest IRDAI regulatory guidelines, this tool gives you instant estimates across active and legacy LIC policy plans."
           }
         ]
       },
@@ -144,6 +144,54 @@
                 "5 to 16 Yrs",
                 "₹5,00,000",
                 "Flexi income plan: Guaranteed 10% annual income after PPT."
+              ],
+              [
+                "<a href='/{lang}/lic-new-childrens-money-back-calculator' class='text-primary font-bold hover:underline'>New Children's Money Back (Plan 732 / 932)</a>",
+                "0 to 12 Yrs",
+                "25 - Age Yrs",
+                "Same as Term",
+                "₹2,00,000",
+                "Child money-back: 20% at ages 18, 20 & 22 + 40% & bonus at 25."
+              ],
+              [
+                "<a href='/{lang}/lic-bima-shree-calculator' class='text-primary font-bold hover:underline'>Bima Shree (Plan 748 / 948)</a>",
+                "8 to 55 Yrs",
+                "14 to 28 Yrs",
+                "Term - 4 Yrs",
+                "₹10,00,000",
+                "HNI money-back: ₹50/₹55 GA during PPT + 2 survival payouts."
+              ],
+              [
+                "<a href='/{lang}/lic-bima-platinum-calculator' class='text-primary font-bold hover:underline'>Bima Platinum (Plan 770)</a>",
+                "30 Days to 55 Yrs",
+                "17 to 40 Yrs",
+                "7, 10, 12, 15, 18 Yrs",
+                "₹3,00,000",
+                "Guaranteed 10% income + 70% booster + cum. ₹70/₹1k GA (till 31 Mar 2027)."
+              ],
+              [
+                "<a href='/{lang}/lic-bima-lakshmi-calculator' class='text-primary font-bold hover:underline'>Bima Lakshmi (Plan 881)</a>",
+                "18 to 50 Yrs (Women)",
+                "25 Yrs (Fixed)",
+                "7 to 15 Yrs",
+                "₹2,00,000",
+                "Women-only: Options A/B/C + 7% cum. GA + Female CI Rider."
+              ],
+              [
+                "<a href='/{lang}/lic-new-jeevan-sathi-calculator' class='text-primary font-bold hover:underline'>New Jeevan Sathi (Plan 888)</a>",
+                "18 to 60 Yrs (Opt I) / 35 (Opt II)",
+                "10–25 Yrs (Opt I) / 10–15 (Opt II)",
+                "Single Pay",
+                "₹3,00,000",
+                "Joint-life for married couples: ₹70/₹1k GA + Option I (1.25×) / II (10×)."
+              ],
+              [
+                "<a href='/{lang}/lic-new-jeevan-sathi-limited-calculator' class='text-primary font-bold hover:underline'>New Jeevan Sathi Ltd. (Plan 889)</a>",
+                "18 to 50 Yrs (both lives)",
+                "10 to 25 Yrs",
+                "5, 10, or 15 Yrs",
+                "₹3,00,000",
+                "Joint-life: 7% cum. GA + built-in first-death base premium waiver."
               ]
             ]
           }

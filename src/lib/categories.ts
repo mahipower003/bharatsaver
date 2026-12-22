@@ -51,6 +51,13 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-jeevan-saral-calculator',
       'lic-revival-late-fee-calculator',
       'lic-bima-ratna-calculator',
+      'lic-new-childrens-money-back-calculator',
+      'lic-bima-shree-calculator',
+      'lic-bima-platinum-calculator',
+      'lic-bima-lakshmi-calculator',
+      'lic-5-lakh-tax-free-guide',
+      'lic-new-jeevan-sathi-calculator',
+      'lic-new-jeevan-sathi-limited-calculator',
     ],
   },
   {

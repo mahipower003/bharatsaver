@@ -25,43 +25,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const pageUrl = `${siteUrl}/${lang}/mutual-fund-overlap-calculator`;
   
   const title = dict.meta_title;
-  const description = dict.meta_description;
+  const description = dict.meta_description;
 
-  const softwareSchema = {
-    "@context":"https://schema.org",
-    "@type":"SoftwareApplication",
-    "name":"Mutual Fund Overlap Calculator",
-    "url": pageUrl,
-    "applicationCategory":"FinanceApplication",
-    "operatingSystem":"Web",
-    "description":"Compare holdings across mutual funds in India and compute weighted overlap."
-  };
-
-  const articleSchema = {
-    "@context":"https://schema.org",
-    "@type":"Article",
-    "headline": dict.h1,
-    "author":{"@type":"Person","name":"Mahesh Chaube","jobTitle":"CFP","url":`${siteUrl}/${lang}/author/mahesh-chaube`},
-    "datePublished":"2025-09-01","dateModified": "2026-11-29",
-    "publisher":{"@type":"Organization","name":"BharatSaver","logo":{"@type":"ImageObject","url":`${siteUrl}/icon.svg`}}
-  };
-  
-
-  const faqSchema = dict.faq?.faqs?.length ? {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": dict.faq.faqs.map((f: any) => ({
-      "@type": "Question",
-      "name": f.q,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": f.a
-      }
-    }))
-  } : null;
-
-  const ogImageUrl = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
-  const schemas = faqSchema ? [articleSchema, softwareSchema, faqSchema] : [articleSchema, softwareSchema];
+  const ogImageUrl = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
 
   return {
     title: title,
@@ -69,10 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     alternates: buildAlternates(lang, '/mutual-fund-overlap-calculator'),
     openGraph: buildOpenGraph(lang, '/mutual-fund-overlap-calculator', dict.og_title || title, dict.og_description || description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title || title, dict.og_description || description, ogImageUrl),
-    other: {
-      'application/ld+json': JSON.stringify(schemas),
-    },
-  };
+      };
 }
 
 export default async function MutualFundOverlapCalculatorPage({ params }: { params: Promise<{ lang: Locale }>}) {
@@ -86,7 +49,35 @@ export default async function MutualFundOverlapCalculatorPage({ params }: { para
   
   const mappedFaqs = dict.faq?.faqs ? dict.faq.faqs.map((f: any) => ({ question: f.q, answer: f.a })) : [];
 
+  
+  const description = dict.meta_description;
+
+
+  const softwareSchema = {
+    "@context":"https://schema.org",
+    "@type":"SoftwareApplication",
+    "name":"Mutual Fund Overlap Calculator",
+    "url": pageUrl,
+    "applicationCategory":"FinanceApplication",
+    "operatingSystem":"Web",
+    "description":"Compare holdings across mutual funds in India and compute weighted overlap."
+  };
+
+
+  const articleSchema = {
+    "@context":"https://schema.org",
+    "@type":"Article",
+    "headline": dict.h1,
+    "author":{"@type":"Person","name":"Mahesh Chaube","jobTitle":"CFP","url":`${siteUrl}/${lang}/author/mahesh-chaube`},
+    "datePublished":"2025-09-01","dateModified": "2026-11-29",
+    "publisher":{"@type":"Organization","name":"BharatSaver","logo":{"@type":"ImageObject","url":`${siteUrl}/icon.svg`}}
+  };
+
+  const schemas = [articleSchema, softwareSchema];
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -214,5 +205,6 @@ export default async function MutualFundOverlapCalculatorPage({ params }: { para
             </Card>
             <ArticleSectionsRenderer sections={(dict as any).seo_sections} sources={(dict as any).seo_sources} lang={lang} />
     </CalculatorPageLayout>
+      </>
   );
 }

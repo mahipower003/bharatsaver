@@ -15,7 +15,30 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
 
     // Extract FAQs dynamically for FAQPage schema
     const faqSection = pageDict.article?.sections?.find((s: any) => s.id === 'faq');
-    const faqItems = faqSection?.content?.find((c: any) => c.type === 'faq')?.items || [];
+    const faqItems = pageDict.article?.sections?.find((s: any) => s.id === 'faq')?.content?.find((c: any) => c.type === 'faq')?.items || [];
+
+    return {
+        title: pageDict.meta_title || "LIC New Jeevan Anand Calculator (Plan 715 / 915) — Premium & Double Death Cover",
+        description: pageDict.meta_description || "Calculate exact LIC New Jeevan Anand (Plan 715/915) premiums, 1st & 2nd year GST, maturity payouts, and post-maturity lifelong cover.",
+        alternates: {
+            canonical: pageUrl,
+            languages: i18nConfig.locales.reduce((acc, locale) => {
+                acc[locale] = `${siteUrl}/${locale}/lic-jeevan-anand-calculator`;
+                return acc;
+            }, {} as Record<string, string>),
+        },
+            };
+}
+
+export default async function LicJeevanAnandCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
+    const { lang } = await params;
+    const dictionary = await getDictionary(lang);
+    const pageDict = (await import(`@/dictionaries/${lang}/lic-jeevan-anand-calculator.json`).catch(() => import(`@/dictionaries/en/lic-jeevan-anand-calculator.json`))).default;
+
+    
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  const faqItems = pageDict.article?.sections?.find((s: any) => s.id === 'faq')?.content?.find((c: any) => c.type === 'faq')?.items || [];
+
 
     const faqSchema = {
         "@context": "https://schema.org",
@@ -29,6 +52,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
             }
         }))
     };
+
 
     const financialProductSchema = {
         "@context": "https://schema.org",
@@ -48,6 +72,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
         }
     };
 
+
     const softwareAppSchema = {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
@@ -61,6 +86,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
         }
     };
 
+
     const howToSchema = {
         "@context": "https://schema.org",
         "@type": "HowTo",
@@ -73,43 +99,26 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
         ]
     };
 
+
     const articleSchema = {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": pageDict.meta_title || "LIC New Jeevan Anand Calculator (Plan 715 / 915)",
-        "author": { "@type": "Person", "name": "Mahesh Chaube, CFP", "jobTitle": "Certified Financial Planner" },
+        "author": { "@type": "Person", "name": "Mahesh Chaube", "jobTitle": "Certified Financial Planner" },
         "publisher": { "@type": "Organization", "name": "BharatSaver", "logo": { "@type": "ImageObject", "url": `${siteUrl}/logo.png` } },
         "datePublished": "2024-09-15",
         "dateModified": "2026-11-29",
         "reviewedBy": { "@type": "Person", "name": "Laveena Vijayi", "jobTitle": "Senior Financial Research Analyst, BharatSaver" }
     };
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([financialProductSchema, softwareAppSchema, howToSchema, articleSchema].filter(Boolean)) }} />
 
-    return {
-        title: pageDict.meta_title || "LIC New Jeevan Anand Calculator (Plan 715 / 915) — Premium & Double Death Cover",
-        description: pageDict.meta_description || "Calculate exact LIC New Jeevan Anand (Plan 715/915) premiums, 1st & 2nd year GST, maturity payouts, and post-maturity lifelong cover.",
-        alternates: {
-            canonical: pageUrl,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/lic-jeevan-anand-calculator`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
-        other: {
-            'application/ld+json': JSON.stringify([faqSchema, financialProductSchema, softwareAppSchema, howToSchema, articleSchema]),
-        },
-    };
-}
-
-export default async function LicJeevanAnandCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
-    const { lang } = await params;
-    const dictionary = await getDictionary(lang);
-    const pageDict = (await import(`@/dictionaries/${lang}/lic-jeevan-anand-calculator.json`).catch(() => import(`@/dictionaries/en/lic-jeevan-anand-calculator.json`))).default;
-
-    return (
         <LicJeevanAnandCalculatorPageClient 
             params={{ lang }}
             dictionary={dictionary}
             pageDict={pageDict}
         />
-    );
+        </>
+  );
 }

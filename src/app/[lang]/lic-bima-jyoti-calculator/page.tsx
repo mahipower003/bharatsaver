@@ -27,6 +27,35 @@ export async function generateMetadata({
   ).default;
   const ogImageUrl = `${siteUrl}/images/lic-jeevan-labh-calculator.png`;
 
+
+
+
+  return {
+    title: dict.meta_title,
+    description: dict.meta_description,
+    alternates: buildAlternates(lang, "/lic-bima-jyoti-calculator"),
+    openGraph: buildOpenGraph(lang, "/lic-bima-jyoti-calculator", dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
+    twitter: buildTwitterCard(dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
+      };
+}
+
+export default async function LicBimaJyotiCalculatorPage({
+  params,
+}: {
+  params: Promise<{ lang: Locale }>;
+}) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const dict = (
+    await import(`@/dictionaries/${lang}/lic-bima-jyoti-calculator.json`).catch(
+      () => import("@/dictionaries/en/lic-bima-jyoti-calculator.json")
+    )
+  ).default;
+  const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
+  const pageUrl = `${siteUrl}/${lang}/lic-bima-jyoti-calculator`;
+
+  
+
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -48,36 +77,10 @@ export async function generateMetadata({
     datePublished: "2026-12-09",
     dateModified: "2026-12-21",
   };
-
-
-  return {
-    title: dict.meta_title,
-    description: dict.meta_description,
-    alternates: buildAlternates(lang, "/lic-bima-jyoti-calculator"),
-    openGraph: buildOpenGraph(lang, "/lic-bima-jyoti-calculator", dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
-    twitter: buildTwitterCard(dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
-    other: {
-      "application/ld+json": JSON.stringify([softwareSchema, articleSchema]),
-    },
-  };
-}
-
-export default async function LicBimaJyotiCalculatorPage({
-  params,
-}: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-bima-jyoti-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-bima-jyoti-calculator.json")
-    )
-  ).default;
-  const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
-  const pageUrl = `${siteUrl}/${lang}/lic-bima-jyoti-calculator`;
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, articleSchema].filter(Boolean)) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -114,5 +117,6 @@ export default async function LicBimaJyotiCalculatorPage({
         </Card>
       </div>
     </CalculatorPageLayout>
+      </>
   );
 }

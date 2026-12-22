@@ -25,27 +25,7 @@ export async function generateMetadata({
   const dict = (await import("@/dictionaries/en/nri-lic-policy-guide.json")).default;
   const ogImageUrl = `${siteUrl}/images/lic-surrender-value-calculator.png`;
 
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
-    headline: dict.meta_title,
-    description: dict.meta_description,
-    author: { "@type": "Person", name: "Mahesh Chaube, CFP", url: `${siteUrl}/${lang}/author/mahesh-chaube` },
-    publisher: { "@type": "Organization", name: "BharatSaver", logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` } },
-    datePublished: "2026-11-29",
-    dateModified: "2026-11-29",
-  };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: dict.faqs.map((faq) => ({
-      "@type": "Question",
-      name: faq.question,
-      acceptedAnswer: { "@type": "Answer", text: faq.answer },
-    })),
-  };
 
   return {
     title: dict.meta_title,
@@ -53,8 +33,7 @@ export async function generateMetadata({
     alternates: buildAlternates(lang, "/nri-lic-policy-guide"),
     openGraph: buildOpenGraph(lang, "/nri-lic-policy-guide", dict.og_title, dict.og_description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title, dict.og_description, ogImageUrl),
-    other: { "application/ld+json": JSON.stringify([articleSchema, faqSchema]) },
-  };
+      };
 }
 
 export default async function NriLicPolicyGuidePage({
@@ -68,7 +47,23 @@ export default async function NriLicPolicyGuidePage({
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/nri-lic-policy-guide`;
 
+  
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
+    headline: dict.meta_title,
+    description: dict.meta_description,
+    author: { "@type": "Person", name: "Mahesh Chaube", url: `${siteUrl}/${lang}/author/mahesh-chaube` },
+    publisher: { "@type": "Organization", name: "BharatSaver", logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` } },
+    datePublished: "2026-11-29",
+    dateModified: "2026-11-29",
+  };
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -157,5 +152,6 @@ export default async function NriLicPolicyGuidePage({
         </Card>
       </div>
     </CalculatorPageLayout>
+      </>
   );
 }

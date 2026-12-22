@@ -19,7 +19,34 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const { lang } = await params;
   const dict = (await import(`@/dictionaries/${lang}/ups-pension-calculator.json`)).default;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  const pageUrl = `${siteUrl}/${lang}/ups-pension-calculator`;
+
+  return {
+    title: dict.meta_title,
+    description: dict.meta_description,
+    alternates: {
+      canonical: pageUrl,
+      languages: i18nConfig.locales.reduce((acc, locale) => {
+        acc[locale] = `${siteUrl}/${locale}/ups-pension-calculator`;
+        return acc;
+      }, {} as Record<string, string>),
+    },
+       };
+}
+
+export default async function UpsPensionCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const dict = (await import(`@/dictionaries/${lang}/ups-pension-calculator.json`)).default;
+  const workedExamples = dict.worked_examples;
+
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/ups-pension-calculator`;
+
+  const mappedFaqs = dict.faqs ? dict.faqs.map((f: any) => ({ question: f.q, answer: f.a })) : [];
+
+  
+
 
   const softwareSchema = {
     "@context": "https://schema.org",
@@ -35,6 +62,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     }
   };
 
+
   const articleSchema = {
       "@context": "https://schema.org",
       "@type": "Article",
@@ -47,7 +75,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       "dateModified": "2026-11-29",
       "author": {
         "@type": "Person",
-        "name": "Mahesh Chaube, CFP",
+        "name": "Mahesh Chaube",
         "url": `${siteUrl}/${lang}/author/mahesh-chaube`
       },
       "publisher": {
@@ -59,6 +87,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
         }
       }
   };
+
   
   const howToSchema = {
     "@context":"https://schema.org",
@@ -72,35 +101,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       {"@type":"HowToStep","name":"Step 4","text":"Show family pension and commuted lump sum if applicable."}
     ]
   };
-
-  return {
-    title: dict.meta_title,
-    description: dict.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/ups-pension-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
-     other: {
-      'application/ld+json': JSON.stringify([softwareSchema, articleSchema, howToSchema]),
-    },
-  };
-}
-
-export default async function UpsPensionCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const dict = (await import(`@/dictionaries/${lang}/ups-pension-calculator.json`)).default;
-  const workedExamples = dict.worked_examples;
-
-  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
-  const pageUrl = `${siteUrl}/${lang}/ups-pension-calculator`;
-
-  const mappedFaqs = dict.faqs ? dict.faqs.map((f: any) => ({ question: f.q, answer: f.a })) : [];
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, articleSchema, howToSchema].filter(Boolean)) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -225,5 +229,6 @@ export default async function UpsPensionCalculatorPage({ params }: { params: Pro
             <ArticleSectionsRenderer sections={(dict as any).seo_sections} sources={(dict as any).seo_sources} lang={lang} />
         </div>
     </CalculatorPageLayout>
+      </>
   );
 }

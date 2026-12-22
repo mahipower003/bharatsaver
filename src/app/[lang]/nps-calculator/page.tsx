@@ -22,16 +22,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const title = pageDict.meta_title;
   const description = pageDict.meta_description;
 
-  const articleSchema = buildArticleSchema({
-    lang,
-    path,
-    headline: title || 'NPS Calculator 2026 — Corpus, Pension & 80CCD(2) 14%',
-    description,
-    ogImageUrl,
-    datePublished: '2024-07-26',
-    dateModified: '2026-12-21',
-    about: ['National Pension System', 'NPS Calculator', 'Section 80CCD(2)', 'Retirement Planning'],
-  });
 
   return {
     title,
@@ -39,10 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     openGraph: buildOpenGraph(lang, path, title, description, ogImageUrl),
     twitter: buildTwitterCard(title, description, ogImageUrl),
     alternates: buildAlternates(lang, path),
-    other: {
-      'application/ld+json': JSON.stringify(articleSchema),
-    },
-  };
+      };
 }
 
 export default async function NpsCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
@@ -64,7 +51,26 @@ export default async function NpsCalculatorPage({ params }: { params: Promise<{ 
 
   const fullPageDict = { ...pageDict, sections };
 
+  
+  const path = '/nps-calculator';
+  const ogImageUrl = `${siteUrl}/images/nps-calculator-online.png`;
+  const title = pageDict.meta_title;
+  const description = pageDict.meta_description;
+
+  const articleSchema = buildArticleSchema({
+    lang,
+    path,
+    headline: title || 'NPS Calculator 2026 — Corpus, Pension & 80CCD(2) 14%',
+    description,
+    ogImageUrl,
+    datePublished: '2024-07-26',
+    dateModified: '2026-12-21',
+    about: ['National Pension System', 'NPS Calculator', 'Section 80CCD(2)', 'Retirement Planning'],
+  });
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+
     <CalculatorPageLayout
       lang={lang}
       dictionary={dictionary}
@@ -242,5 +248,6 @@ export default async function NpsCalculatorPage({ params }: { params: Promise<{ 
         </Card>
       </div>
     </CalculatorPageLayout>
+      </>
   );
 }

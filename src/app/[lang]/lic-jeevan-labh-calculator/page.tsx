@@ -12,7 +12,28 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/lic-jeevan-labh-calculator`;
-  const pageDict = (await import(`@/dictionaries/${lang}/lic-jeevan-labh-calculator.json`)).default;
+  const pageDict = (await import(`@/dictionaries/${lang}/lic-jeevan-labh-calculator.json`)).default;
+
+  const ogImageUrl = `${siteUrl}/images/lic-jeevan-labh-calculator.png`;
+
+  return {
+    title: pageDict.meta_title,
+    description: pageDict.meta_description,
+    alternates: buildAlternates(lang, '/lic-jeevan-labh-calculator'),
+    openGraph: buildOpenGraph(lang, '/lic-jeevan-labh-calculator', pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
+    twitter: buildTwitterCard(pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
+      };
+}
+
+export default async function LicJeevanLabhCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
+  const { lang } = await params;
+  const dictionary = await getDictionary(lang);
+  const pageDict = { ...(await import(`@/dictionaries/${lang}/lic-jeevan-labh-calculator.json`)).default };
+
+  
+  const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
+  const pageUrl = `${siteUrl}/${lang}/lic-jeevan-labh-calculator`;
+
 
   const howToSchema = {
     "@context": "https://schema.org",
@@ -25,6 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       { "@type": "HowToStep", "name": "Calculate & View Returns", "text": "View 1st year/2nd year GST premiums, PPT timeline, and tax-free maturity returns." }
     ]
   };
+
 
   const financialProductSchema = {
     "@context": "https://schema.org",
@@ -43,6 +65,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     }
   };
 
+
   const softwareAppSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -55,31 +78,15 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       "priceCurrency": "INR"
     }
   };
-
-  const ogImageUrl = `${siteUrl}/images/lic-jeevan-labh-calculator.png`;
-
-  return {
-    title: pageDict.meta_title,
-    description: pageDict.meta_description,
-    alternates: buildAlternates(lang, '/lic-jeevan-labh-calculator'),
-    openGraph: buildOpenGraph(lang, '/lic-jeevan-labh-calculator', pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
-    twitter: buildTwitterCard(pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
-    other: {
-      'application/ld+json': JSON.stringify([howToSchema, financialProductSchema, softwareAppSchema]),
-    },
-  };
-}
-
-export default async function LicJeevanLabhCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
-  const { lang } = await params;
-  const dictionary = await getDictionary(lang);
-  const pageDict = { ...(await import(`@/dictionaries/${lang}/lic-jeevan-labh-calculator.json`)).default };
-
   return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([howToSchema, financialProductSchema, softwareAppSchema].filter(Boolean)) }} />
+
     <LicJeevanLabhCalculatorPageClient
       params={{ lang }}
       dictionary={dictionary}
       pageDict={pageDict}
     />
+      </>
   );
 }
