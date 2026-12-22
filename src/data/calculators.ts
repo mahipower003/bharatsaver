@@ -511,12 +511,12 @@ export const calculators: CalculatorType[] = [
   },
   {
     slug: 'lic-bima-jyoti-calculator',
-    title: 'LIC Bima Jyoti Calculator (Plan 860 / 760)',
-    description: 'Calculate guaranteed maturity, ₹50/₹1,000 Guaranteed Additions & limited-pay premium.',
-    summary: 'Estimate limited-pay premiums, ₹50 per ₹1,000 annual Guaranteed Additions, and maturity under LIC Bima Jyoti (UIN: 512N339V02).',
+    title: 'LIC New Bima Jyoti Calculator (Plan 890 / 760 / 860)',
+    description: 'Compare active Plan 890 (6% cumulative GA) vs legacy Plan 760/860 (₹50/₹1,000 GA), 0% GST & IRR.',
+    summary: 'Calculate active LIC New Bima Jyoti Plan 890 (UIN: 512N395V01) and legacy Plans 760/860 maturity, cumulative GA, 10(10D) tax status & real IRR.',
     icon: ShieldCheck,
     link_text: 'Calculate Bima Jyoti',
-    lastModified: '2026-12-21',
+    lastModified: '2026-12-22',
     image: '/images/lic-jeevan-labh-calculator.png'
   },
   {
