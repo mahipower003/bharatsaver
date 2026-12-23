@@ -65,6 +65,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-jeevan-raksha-calculator',
       'lic-jeevan-akshay-vii-calculator',
       'lic-saral-pension-calculator',
+      'lic-new-pension-plus-calculator',
     ],
   },
   {

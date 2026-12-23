@@ -749,4 +749,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-22',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-new-pension-plus-calculator',
+    title: 'LIC New Pension Plus Calculator (Plan 867)',
+    description: 'ULIP pension corpus at 4%/8%/10% with exact Online vs Offline charges, GA, 0% GST & NPS gap.',
+    summary: "Active unit-linked pension calculator (UIN: 512L347V01): 4 funds, 1.35% FMC, Guaranteed Additions, 60% commutation vs annuity & Plan 867 vs NPS.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 867',
+    lastModified: '2026-12-22',
+    image: '/images/retirement-corpus-calculator.png'
+  },
 ];
