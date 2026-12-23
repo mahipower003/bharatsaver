@@ -779,4 +779,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-23',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-index-plus-calculator',
+    title: 'LIC Index Plus Calculator (Plan 873)',
+    description: 'Nifty 50 & Nifty 100 ULIP returns at 4%/8%/10% with dual-slab GA, Mortality Refund & 0% GST.',
+    summary: "Index-linked ULIP calculator (UIN: 512L354V01): Flexi Growth & Flexi Smart Growth funds, 1.35% FMC, 100% mortality refund & 10(10D) check.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Index Plus',
+    lastModified: '2026-12-23',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];
