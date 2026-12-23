@@ -759,4 +759,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-22',
     image: '/images/retirement-corpus-calculator.png'
   },
+  {
+    slug: 'lic-new-jeevan-dhara-ii-calculator',
+    title: 'LIC New Jeevan Dhara-II Calculator (Plan 892)',
+    description: 'Deferred annuity across 11 options: official Age 45 samples, Age 60 illustrations, ROP, GSV floor, loan & 0% GST.',
+    summary: "Active deferred annuity calculator (UIN: 512N398V01): regular Options 1–9 & single Options 10–11, official sample rates, early ROP schedules, GSV floor, liquidity & exact quote override.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 892',
+    lastModified: '2026-12-23',
+    image: '/images/retirement-corpus-calculator.png'
+  },
 ];

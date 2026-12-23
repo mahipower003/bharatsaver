@@ -33,6 +33,7 @@ export const licPlans: LicPlanGroup[] = [
             { value: "new_jeevan_amar", "label": "LIC's New Jeevan Amar (955)" },
             { value: "saral_jeevan_bima", "label": "LIC's Saral Jeevan Bima (859)" },
             { value: "new_pension_plus", "label": "LIC's New Pension Plus (867)" },
+            { value: "new_jeevan_dhara_ii", "label": "LIC's New Jeevan Dhara-II (892)" },
             { value: "jeevan_akshay_vii", "label": "LIC's Jeevan Akshay-VII (857)" },
             { value: "new_jeevan_shanti", "label": "LIC’s New Jeevan Shanti (858)" },
             { value: "saral_pension", "label": "LIC's Saral Pension (862)" },
