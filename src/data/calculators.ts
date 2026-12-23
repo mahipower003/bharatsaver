@@ -799,4 +799,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-23',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-micro-bachat-calculator',
+    title: 'LIC Micro Bachat Calculator (Plan 751 / 951)',
+    description: 'Micro-insurance endowment (₹1L–₹2L SA): Age 30/15Y ₹5,385 sample, Auto Cover, Loan & 0% GST.',
+    summary: "Active micro-insurance calculator (UIN: 512N329V03): guaranteed BSA maturity, Loyalty Additions, Auto Cover & 0% GST savings.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Micro Bachat',
+    lastModified: '2026-12-23',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];

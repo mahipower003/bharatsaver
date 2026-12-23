@@ -70,6 +70,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-siip-calculator',
       'lic-index-plus-calculator',
       'lic-protection-plus-calculator',
+      'lic-micro-bachat-calculator',
     ],
   },
   {
