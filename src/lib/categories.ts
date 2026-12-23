@@ -69,6 +69,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-new-jeevan-dhara-ii-calculator',
       'lic-siip-calculator',
       'lic-index-plus-calculator',
+      'lic-protection-plus-calculator',
     ],
   },
   {

@@ -789,4 +789,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-23',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-protection-plus-calculator',
+    title: 'LIC Protection Plus Calculator (Plan 886)',
+    description: 'ULIP maturity at 4%/8%/10% across 6 funds, 5/7/10/15 yr PPT, 100% Mortality Refund & 0% GST.',
+    summary: "Flexible-PPT ULIP calculator (UIN: 512L361V01): 6 funds, Online vs Offline fees, 100% mortality refund & Section 10(10D) 10x SA check.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 886',
+    lastModified: '2026-12-23',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];
