@@ -1,0 +1,75 @@
+{
+  "meta_title": "LIC New Cancer Cover Calculator (Plan 908 / 905) — Payouts & 0% GST",
+  "meta_description": "Calculate LIC New Cancer Cover (Plan 908, ex-905) Early Stage (25% + 3y waiver) & Major Stage (100% + 1%/mo × 10 yrs) payouts, Option I vs II & 0% GST.",
+  "og_title": "LIC New Cancer Cover (Plan 908 / 905) Calculator",
+  "og_description": "Simulate Option I (Level) vs Option II (Increasing +10%/yr up to 150%), Early & Major Stage cancer payouts, and 0% GST savings.",
+  "h1": "LIC New Cancer Cover Calculator (Plan 908 / 905): Stage Payouts & Income Benefit",
+  "hero_subtitle": "Simulate Early Stage (25% + 3-yr waiver) and Major Stage (100% + 1% monthly income for 10 years) payouts under LIC New Cancer Cover (Plan 908, replacing Plan 905).",
+  "faqs": [
+    {
+      "question": "What is the difference between LIC Cancer Cover Plan 905 and Plan 908?",
+      "answer": "Plan 905 (UIN: 512N314) was withdrawn and replaced by LIC's New Cancer Cover (Plan 908). Plan 908 covers ages 18–65, terms of 10–15 years, and Sum Insured from ₹15 lakh to ₹50 lakh, with the same Early Stage (25% + 3-yr waiver) and Major Stage (100% + 1%/mo for 10 years) structure."
+    },
+    {
+      "question": "How does Option II (Increasing Sum Insured) work?",
+      "answer": "Under Option II, your Sum Insured increases by 10% of the Basic Sum Insured each year for the first 5 policy years (up to 150%) or until the first diagnosis of cancer, whichever is earlier."
+    },
+    {
+      "question": "Is there any maturity or death benefit in LIC New Cancer Cover?",
+      "answer": "No. It is a pure-risk fixed-benefit health insurance plan. If no covered cancer is diagnosed during the policy term, nothing is payable on maturity or death, and there is no surrender value or loan."
+    },
+    {
+      "question": "What is the waiting period in LIC New Cancer Cover?",
+      "answer": "There is a 180-day waiting period from the date of risk commencement or revival. Claims diagnosed within 180 days are not payable."
+    },
+    {
+      "question": "Are premiums eligible for Section 80D and 0% GST?",
+      "answer": "Yes. Premiums qualify for health insurance deduction under Section 80D, and individual health insurance policies became exempt (0% GST) effective 22 September 2025."
+    }
+  ],
+  "sections": [
+    {
+      "id": "snapshot",
+      "title": "LIC New Cancer Cover (Plan 908 / 905) at a Glance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<strong>LIC's New Cancer Cover (Plan 908, replacing withdrawn Plan 905)</strong> is a non-linked, non-participating, fixed-benefit health insurance plan. It pays lump-sum and monthly income benefits on diagnosis of specified Early or Major Stage cancer, regardless of actual hospital bills."
+        },
+        {
+          "type": "table",
+          "caption": "LIC New Cancer Cover (Plan 908) — Official Parameters",
+          "headers": ["Parameter", "Official Rule (licindia.in)"],
+          "rows": [
+            ["Plan / Legacy", "Plan 908 (Active) · Replaces withdrawn Plan 905 (UIN: 512N314)"],
+            ["Entry Age & Policy Term", "18 to 65 years · Policy Term / PPT: 10 to 15 years (908)"],
+            ["Basic Sum Insured", "₹15,00,000 to ₹50,00,000 (Plan 908)"],
+            ["Early Stage Payout", "25% of applicable SI + 3-year Premium Waiver"],
+            ["Major Stage Payout", "100% of applicable SI (less Early Stage claim) + 1%/mo for 10 years"],
+            ["Waiting Period & Tax", "180 days · Section 80D eligible · 0% GST (eff. 22 Sep 2025)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": "Compare Other Protection Plans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pair cancer cover with pure life protection in <a href='/{lang}/lic-digi-term-calculator' class='text-primary underline hover:text-primary/80'>LIC Digi Term (Plan 876)</a> or <a href='/{lang}/lic-term-insurance' class='text-primary underline hover:text-primary/80'>LIC Tech Term (Plan 954 / 854)</a>."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official — New Cancer Cover (Plan 908) / Cancer Cover (Plan 905) Brochure",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Department of Financial Services — 0% GST on Individual Health & Life Insurance (eff. 22 Sep 2025)",
+      "url": "https://financialservices.gov.in/"
+    }
+  ]
+}

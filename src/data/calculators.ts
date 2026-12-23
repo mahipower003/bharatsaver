@@ -819,4 +819,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-23',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-new-cancer-cover-calculator',
+    title: 'LIC New Cancer Cover Calculator (Plan 908 / 905)',
+    description: 'Early Stage (25% + 3y waiver) & Major Stage (100% + 1%/mo × 10 yrs) payouts, Option I vs II & 0% GST.',
+    summary: "Fixed-benefit cancer cover simulator (Plan 908 / ex-905): Level vs Increasing (+10%/yr) SI, 180-day wait, Section 80D & 0% GST.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Cancer Cover',
+    lastModified: '2026-12-23',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
 ];
