@@ -769,4 +769,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-23',
     image: '/images/retirement-corpus-calculator.png'
   },
+  {
+    slug: 'lic-siip-calculator',
+    title: 'LIC SIIP Calculator (Plan 752 / 852)',
+    description: 'ULIP maturity at 4%/8%/10% with Online vs Offline fees, Guaranteed Additions, Mortality Refund & 0% GST.',
+    summary: "Regular-premium ULIP calculator (UIN: 512L334V02): 4 funds, Y6+ admin, 1.35% FMC, 100% mortality refund & Section 10(10D) ₹2.5L check.",
+    icon: ShieldCheck,
+    link_text: 'Calculate LIC SIIP',
+    lastModified: '2026-12-23',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];

@@ -1,0 +1,128 @@
+{
+  "meta_title": "LIC SIIP Calculator (Plan 752 / 852) — Returns, Charges & 0% GST",
+  "meta_description": "Calculate LIC SIIP (Plan 752, UIN 512L334V02) maturity at 4%, 8% & 10% with exact Online vs Offline charges, Guaranteed Additions, Mortality Refund & 0% GST.",
+  "og_title": "LIC SIIP (Plan 752 / 852) Calculator — ULIP Returns & Charges",
+  "og_description": "Model exact allocation fees, Y6+ admin charges, 1.35% FMC, Guaranteed Additions, 100% mortality refund, and Section 10(10D) tax status for LIC SIIP.",
+  "h1": "LIC SIIP Calculator (Plan 752 / 852): ULIP Maturity, Charges & Mortality Refund",
+  "hero_subtitle": "Estimate your LIC SIIP (UIN: 512L334V02) maturity corpus with official Online vs Offline allocation charges, Y6+ admin fees, 1.35% FMC, Guaranteed Additions, and 100% mortality charge refund.",
+  "faqs": [
+    {
+      "question": "What is the difference between LIC SIIP Plan 752 and Plan 852?",
+      "answer": "Plan 852 was the original LIC SIIP filing. Plan 752 (UIN: 512L334V02) is the active, updated version of the same Systematic Investment Insurance Plan with revised IRDAI-compliant disclosures. Core mechanics—4 funds, Guaranteed Additions (5%–25%), and Refund of Mortality Charges—remain intact."
+    },
+    {
+      "question": "Is LIC SIIP maturity tax-free under Section 10(10D)?",
+      "answer": "Only if two conditions are met: (1) Entry age is under 55 (so Basic Sum Assured is 10× Annualized Premium, satisfying the 10% rule; age 55+ gets 7× and is taxable), and (2) aggregate annual premiums across all ULIPs bought on or after 1 February 2021 do not exceed ₹2,50,000 in any financial year."
+    },
+    {
+      "question": "How does the Refund of Mortality Charges work in LIC SIIP?",
+      "answer": "If all due premiums are paid and the policyholder survives to maturity, LIC refunds 100% of the standard mortality charges deducted during the policy term along with the maturity benefit. Extra underwriting mortality charges and taxes (if any) are excluded, and the refund is not available on surrender."
+    },
+    {
+      "question": "How did the 22 September 2025 0% GST reform affect LIC SIIP?",
+      "answer": "Under Notification No. 16/2025-Central Tax (Rate), individual life and ULIP charges moved from 18% GST to 0% GST effective 22 September 2025. On a 20-year ₹1 lakh/year online policy at 8% gross return, removing 18% GST on charges adds ₹1,46,257 to your projected maturity value."
+    },
+    {
+      "question": "Why is Online SIIP better than Offline SIIP?",
+      "answer": "Online SIIP on licindia.in charges 3.0% (Year 1), 2.0% (Years 2–5), and 1.0% (Year 6+) — ₹26,000 total over 20 years on ₹1L/yr. Offline through an agent charges 8.0% (Year 1), 5.5% (Years 2–5), and 3.0% (Year 6+) — ₹75,000 total. That ₹49,000 fee difference compounds to ₹1,12,490 extra maturity corpus at 8% gross."
+    },
+    {
+      "question": "What are the Guaranteed Additions in LIC SIIP?",
+      "answer": "For in-force policies, LIC adds 5% of one Annualized Premium at Year 6, 10% at Year 10, 15% at Year 15, 20% at Year 20, and 25% at Year 25. Over a 25-year term, cumulative Guaranteed Additions equal 75% of one Annualized Premium."
+    },
+    {
+      "question": "Can I take a loan or make partial withdrawals in LIC SIIP?",
+      "answer": "Policy loans are not permitted. Partial withdrawals are allowed only after the 5-year lock-in period, subject to minimum balance rules."
+    },
+    {
+      "question": "Should I buy LIC SIIP or a Term Plan + Mutual Fund SIP?",
+      "answer": "If you want pure wealth creation plus high life cover, a separate Term Plan + Direct Mutual Fund SIP typically delivers higher net returns because direct equity funds have lower expense ratios (~0.5%–1% vs SIIP's 1.35% FMC + allocation + Y6+ admin charges) and no 5-year lock-in. SIIP suits buyers who specifically want LIC's ULIP structure with Guaranteed Additions and Mortality Refund."
+    }
+  ],
+  "sections": [
+    {
+      "id": "snapshot",
+      "title": "LIC SIIP (Plan 752 / 852) at a Glance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<strong>LIC's SIIP (Systematic Investment Insurance Plan, Plan No. 752, legacy Plan 852, UIN: 512L334V02)</strong> is a non-participating, regular-premium, unit-linked individual life insurance plan. Unlike traditional LIC endowment policies, your returns are market-linked across four segregated funds—meaning maturity value is <strong>not guaranteed</strong>."
+        },
+        {
+          "type": "table",
+          "caption": "LIC SIIP (Plan 752) — Official Eligibility & Key Parameters",
+          "headers": ["Parameter", "Official Rule (licindia.in)"],
+          "rows": [
+            ["Plan / Legacy / UIN", "Plan 752 (ex-852) · UIN: 512L334V02 · Regular-Premium ULIP"],
+            ["Entry Age", "90 days (completed) to 65 years"],
+            ["Policy Term & Maturity Age", "10 to 25 years · Max Maturity Age: 85 years"],
+            ["Minimum Premium", "Yearly: ₹40,000 · Half-Yearly: ₹21,000 · Quarterly: ₹10,500 · Monthly (NACH): ₹3,500"],
+            ["Basic Sum Assured", "10× Annualized Premium (Age < 55) · 7× Annualized Premium (Age ≥ 55)"],
+            ["Lock-In & Loan", "5-year mandatory lock-in · Policy loans are NOT permitted"],
+            ["GST on Charges", "0% effective 22 Sep 2025 (previously 18% on ULIP charges)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charges-and-ga",
+      "title": "Official Charges, Guaranteed Additions & Mortality Refund",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "LIC SIIP (Plan 752) — Premium Allocation Charge (% of Premium)",
+          "headers": ["Policy Year", "Offline (Agents/Brokers)", "Online (licindia.in)"],
+          "rows": [
+            ["Year 1", "8.00%", "3.00%"],
+            ["Years 2 to 5", "5.50%", "2.00%"],
+            ["Year 6 onwards", "3.00%", "1.00%"]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Policy Administration Charge:</strong> Nil during Years 1–5. From Year 6 onwards, ₹150/month escalating at 5% p.a. from Year 7 (capped at ₹500/month).",
+            "<strong>Fund Management Charge (FMC):</strong> 1.35% p.a. across all 4 active funds (Bond, Secured, Balanced, Growth); 0.50% p.a. on Discontinued Policy Fund.",
+            "<strong>Guaranteed Additions (% of Annualized Premium):</strong> Year 6: 5% · Year 10: 10% · Year 15: 15% · Year 20: 20% · Year 25: 25% (total 75% over 25 years).",
+            "<strong>Refund of Mortality Charges:</strong> On survival to maturity with all due premiums paid, LIC refunds 100% of standard mortality charges deducted during the term."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked Example: Age 30, ₹1,00,000/yr, 20-Year Term (8% Gross)",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Online vs Offline SIIP (Illustrative, NOT Guaranteed)",
+          "text": "Total premiums paid: ₹20,00,000. Basic Sum Assured (10×): ₹10,00,000. Guaranteed Additions (Years 6, 10, 15, 20): ₹50,000. Online Allocation Charge: ₹26,000 vs Offline: ₹75,000. Policy Admin (Y6–20): ₹38,841. FMC (1.35%): ₹4,51,347. Mortality Refund at Maturity: ₹5,182. At 8% gross return, Online builds ₹40,98,624 (6.43% net IRR) while Offline builds ₹39,86,134 (6.19% net IRR) — ₹1,12,490 less. Removing 18% GST on charges (eff. 22 Sep 2025) adds ₹1,46,257 to the Online maturity corpus."
+        }
+      ]
+    },
+    {
+      "id": "tax-and-comparison",
+      "title": "Section 10(10D) Tax Rules & SIIP vs Mutual Fund SIP",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under Section 10(10D), SIIP maturity is tax-free only if your entry age is below 55 (10× Sum Assured) and your aggregate annual ULIP premiums across policies bought on or after 1 February 2021 do not exceed ₹2,50,000. Compare SIIP against a pure <a href='/{lang}/lic-vs-sip-calculator' class='text-primary underline hover:text-primary/80'>Term Plan + Mutual Fund SIP</a> or <a href='/{lang}/lic-new-pension-plus-calculator' class='text-primary underline hover:text-primary/80'>LIC New Pension Plus (Plan 867)</a> before committing."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official — SIIP (Plan 752, UIN: 512L334V02) Sales Brochure",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Department of Financial Services / GST Council — 0% GST on Individual Life & ULIP Policies (eff. 22 Sep 2025)",
+      "url": "https://financialservices.gov.in/"
+    },
+    {
+      "label": "Income Tax Department — Section 10(10D) & ULIP ₹2.5 Lakh Cap",
+      "url": "https://www.incometax.gov.in/"
+    }
+  ]
+}
