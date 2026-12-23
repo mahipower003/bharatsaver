@@ -30,6 +30,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-amritbaal-calculator',
       'lic-new-endowment-calculator',
       'lic-money-back-20-years-calculator',
+      'lic-money-back-25-years-calculator',
       'lic-single-premium-endowment-calculator',
       'lic-maturity-calculator',
       'lic-bonus-calculator',

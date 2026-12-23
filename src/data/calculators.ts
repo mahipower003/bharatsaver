@@ -430,6 +430,16 @@ export const calculators: CalculatorType[] = [
     image: '/images/lic-maturity-calculator.png'
   },
   {
+    slug: 'lic-money-back-25-years-calculator',
+    title: 'LIC Money Back 25 Yrs Calculator (721/921)',
+    description: 'Plan 721 payouts: 15% at Years 5, 10, 15, 20 and 40% + bonus maturity at Year 25.',
+    summary: 'Estimate 20-year PPT premiums (0% GST), guaranteed vs bonus-based returns, death cover (125% SA) and IRR for LIC New Money Back 25 Years (UIN 512N278V03).',
+    icon: PiggyBank,
+    link_text: 'Calculate Money Back 25',
+    lastModified: '2026-12-23',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
     slug: 'lic-plan-comparison',
     title: 'LIC Plan Comparison Tool',
     description: 'Compare Jeevan Labh, Jeevan Anand, Umang, Utsav, Lakshya, Endowment & Money Back.',

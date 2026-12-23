@@ -82,6 +82,9 @@ export default async function LicMoneyBack20CalculatorPage({
             <Link href={`/${lang}/lic-plan-comparison`} className="rounded-lg border px-4 py-2 text-sm font-medium text-primary hover:bg-primary/5">
               Compare All LIC Plans Side-by-Side →
             </Link>
+            <Link href={`/${lang}/lic-money-back-25-years-calculator`} className="rounded-lg border px-4 py-2 text-sm font-medium text-primary hover:bg-primary/5">
+              Need a longer term? Money Back 25 Years (Plan 721) →
+            </Link>
             <Link href={`/${lang}/lic-surrender-value-calculator`} className="rounded-lg border px-4 py-2 text-sm font-medium text-primary hover:bg-primary/5">
               Money Back Surrender Value →
             </Link>
