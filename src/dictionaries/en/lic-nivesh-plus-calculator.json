@@ -1,0 +1,77 @@
+{
+  "meta_title": "LIC Nivesh Plus Calculator (Plan 749) — Single-Premium ULIP & 0% GST",
+  "meta_description": "Calculate LIC Nivesh Plus (Plan 749, UIN 512L317V02) maturity at 4%, 8% & 10% with Option 1 (1.25×) vs Option 2 (10×), Guaranteed Additions & 0% GST.",
+  "og_title": "LIC Nivesh Plus (Plan 749) Calculator — Single-Premium ULIP",
+  "og_description": "Model Online (1.5%) vs Offline (3.3%) allocation fees, 1.35% FMC, Guaranteed Additions (3%–7%), and Section 10(10D) tax status for LIC Plan 749.",
+  "h1": "LIC Nivesh Plus Calculator (Plan 749): Single-Premium ULIP Returns & Tax",
+  "hero_subtitle": "Estimate your LIC Nivesh Plus (UIN: 512L317V02) maturity corpus with Option 1 (1.25×) vs Option 2 (10×), Online vs Offline allocation charges, Guaranteed Additions, and 0% GST savings.",
+  "faqs": [
+    {
+      "question": "What is LIC Nivesh Plus (Plan 749)?",
+      "answer": "LIC's Nivesh Plus (Plan 749, UIN: 512L317V02) is a non-participating, single-premium, unit-linked individual life insurance plan. You pay a one-time lump sum (minimum ₹1,25,000) for a 10–25 year term across four investment funds with Nil Policy Administration Charges."
+    },
+    {
+      "question": "What is the difference between Option 1 (1.25×) and Option 2 (10×)?",
+      "answer": "Option 1 gives Basic Sum Assured equal to 1.25× Single Premium (entry age 90 days to 70 years, max maturity 85) and its maturity gains are taxable because it fails the 10% Sum Assured rule. Option 2 gives 10× Single Premium (entry age 90 days to 35 years, max maturity 50) and qualifies for Section 10(10D) tax-free maturity if your aggregate annual ULIP premiums do not exceed ₹2,50,000."
+    },
+    {
+      "question": "How do Guaranteed Additions work in LIC Nivesh Plus?",
+      "answer": "For in-force policies, LIC adds 3% of Single Premium at Year 6, 4% at Year 10, 5% at Year 15, 6% at Year 20, and 7% at Year 25 (25% total over 25 years)."
+    },
+    {
+      "question": "How did the 22 September 2025 0% GST reform affect Plan 749?",
+      "answer": "Individual ULIP charges moved from 18% GST to 0% GST effective 22 September 2025. On a ₹5 lakh online policy over 15 years at 8% gross return (Option 1), removing 18% GST on charges adds ₹50,230 to your projected maturity corpus."
+    }
+  ],
+  "sections": [
+    {
+      "id": "snapshot",
+      "title": "LIC Nivesh Plus (Plan 749) at a Glance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<strong>LIC's Nivesh Plus (Plan No. 749, UIN: 512L317V02)</strong> is a single-premium ULIP with <strong>Nil Policy Administration Charges</strong>, one-time allocation charges (1.50% Online vs 3.30% Offline), and milestone Guaranteed Additions."
+        },
+        {
+          "type": "table",
+          "caption": "LIC Nivesh Plus (Plan 749) — Official Parameters",
+          "headers": ["Parameter", "Official Rule (licindia.in)"],
+          "rows": [
+            ["Plan / UIN / Type", "Plan 749 · UIN: 512L317V02 · Single-Premium ULIP"],
+            ["Minimum Single Premium", "₹1,25,000 (No upper limit)"],
+            ["Policy Term", "10 to 25 years"],
+            ["Option 1 (1.25× SA)", "Entry 90 days–70 yrs · Max Maturity 85 yrs · Maturity taxable"],
+            ["Option 2 (10× SA)", "Entry 90 days–35 yrs · Max Maturity 50 yrs · Tax-free if ≤ ₹2.5L"],
+            ["Guaranteed Additions", "Y6: 3% · Y10: 4% · Y15: 5% · Y20: 6% · Y25: 7% of Single Premium"],
+            ["GST on Charges", "0% effective 22 Sep 2025 (previously 18% on ULIP charges)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked Example: ₹5,00,000 Single Premium Online, 15-Year Term (8% Gross)",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Option 1 (1.25×) vs Option 2 (10×) Tax & Return Math",
+          "text": "On ₹5,00,000 Online (1.50% allocation = ₹7,500) over 15 years at 8% gross return: Guaranteed Additions total ₹60,000 (12%), FMC drag is ₹1,71,200, mortality is ₹453, and projected maturity reaches ₹13,53,702 (6.87% net CAGR) — ₹50,230 higher than under the old 18% GST regime."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official — Nivesh Plus (Plan 749, UIN: 512L317V02) Sales Brochure",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Department of Financial Services — 0% GST on Individual Life & ULIP Policies (eff. 22 Sep 2025)",
+      "url": "https://financialservices.gov.in/"
+    },
+    {
+      "label": "Income Tax Department — Section 10(10D) & ULIP ₹2.5 Lakh Cap",
+      "url": "https://www.incometax.gov.in/"
+    }
+  ]
+}

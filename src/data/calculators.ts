@@ -829,4 +829,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-23',
     image: '/images/lic-term-insurance-calculator.png'
   },
+  {
+    slug: 'lic-nivesh-plus-calculator',
+    title: 'LIC Nivesh Plus Calculator (Plan 749)',
+    description: 'Single-premium ULIP maturity at 4%/8%/10% with Option 1 (1.25×) vs 2 (10×), GA (3%–7%) & 0% GST.',
+    summary: "Single-premium ULIP calculator (UIN: 512L317V02): Nil admin, 1.5%/3.3% allocation, 1.35% FMC, GA & Section 10(10D) ₹2.5L check.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Nivesh Plus',
+    lastModified: '2026-12-23',
+    image: '/images/lic-single-premium-calculator.png'
+  },
 ];
