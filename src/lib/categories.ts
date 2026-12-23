@@ -71,6 +71,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-index-plus-calculator',
       'lic-protection-plus-calculator',
       'lic-micro-bachat-calculator',
+      'lic-jan-suraksha-calculator',
     ],
   },
   {

@@ -809,4 +809,14 @@ export const calculators: CalculatorType[] = [
     lastModified: '2026-12-23',
     image: '/images/lic-maturity-calculator.png'
   },
+  {
+    slug: 'lic-jan-suraksha-calculator',
+    title: 'LIC Jan Suraksha Calculator (Plan 880)',
+    description: 'Micro-insurance limited pay (Term − 5) with 4% annual Guaranteed Additions, Auto Cover & 0% GST.',
+    summary: "Active micro-insurance calculator (UIN: 512N388V01): ₹1L–₹2L BSA, 4% annual GA, Auto Cover, Policy Loan & 0% GST savings.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 880',
+    lastModified: '2026-12-23',
+    image: '/images/lic-maturity-calculator.png'
+  },
 ];
