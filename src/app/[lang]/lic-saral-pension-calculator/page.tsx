@@ -122,6 +122,9 @@ export default async function LicSaralPensionCalculatorPage({
             <CardTitle className="text-lg">Compare Pension &amp; Retirement Tools</CardTitle>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-3 text-sm">
+            <Link href={`/${lang}/lic-smart-pension-calculator`} className="text-primary underline hover:text-primary/80">
+              LIC Smart Pension (Plan 879 · 21 Options &amp; Liquidity)
+            </Link>
             <Link href={`/${lang}/lic-jeevan-akshay-vii-calculator`} className="text-primary underline hover:text-primary/80">
               LIC Jeevan Akshay-VII (Plan 857 · 10 Options)
             </Link>

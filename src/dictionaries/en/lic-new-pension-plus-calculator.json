@@ -5,6 +5,19 @@
   "og_description": "Model exact allocation charges, policy admin fees, 1.35% FMC drag, Guaranteed Additions, 60% commutation vs annuity payout, and Plan 867 vs NPS Tier 1.",
   "h1": "LIC New Pension Plus Calculator (Plan 867): Exact ULIP Charges, Guaranteed Additions & Pension Split",
   "hero_subtitle": "Estimate your Plan 867 (UIN: 512L347V01) retirement corpus with LIC's official Online vs Offline allocation fees, Y1–5 admin formula, 1.35% FMC drag, Guaranteed Additions, and 0% GST savings.",
+  "faq_title": "LIC New Pension Plus (Plan 867) FAQs",
+  "related_title": "Compare Pension, Annuity & Retirement Tools",
+  "related_links": [
+    { "href": "lic-smart-pension-calculator", "label": "LIC Smart Pension (Plan 879 — Active Immediate Annuity)" },
+    { "href": "lic-new-jeevan-dhara-ii-calculator", "label": "LIC New Jeevan Dhara-II (Plan 892 — Deferred Annuity)" },
+    { "href": "lic-saral-pension-calculator", "label": "LIC Saral Pension (Plan 862 — 100% ROP)" },
+    { "href": "lic-new-jeevan-shanti-calculator", "label": "LIC New Jeevan Shanti (758 / 858 — Deferred)" },
+    { "href": "lic-jeevan-akshay-vii-calculator", "label": "LIC Jeevan Akshay-VII (Plan 857 — Legacy)" },
+    { "href": "lic-index-plus-calculator", "label": "LIC Index Plus (Plan 873 — Nifty ULIP)" },
+    { "href": "nps-calculator", "label": "NPS Calculator (0.09% FMC)" },
+    { "href": "retirement-corpus-calculator", "label": "Retirement Corpus Calculator" },
+    { "href": "swp-calculator", "label": "SWP Calculator" }
+  ],
   "faqs": [
     {
       "question": "Is LIC New Pension Plus (Plan 867) still active in 2026?",
@@ -36,7 +49,7 @@
     },
     {
       "question": "Can I take a loan against LIC New Pension Plus?",
-      "answer": "No. Policy loans are not allowed under Plan 867 because it is a unit-linked pension accumulation plan. If you need loan eligibility on a guaranteed annuity later, compare immediate annuity options like LIC Saral Pension (Plan 862) or LIC Jeevan Akshay-VII (Plan 857)."
+      "answer": "No. Policy loans are not allowed under Plan 867 because it is a unit-linked pension accumulation plan. Once your policy vests and you convert the mandatory corpus into an immediate annuity such as LIC Smart Pension (Plan 879, Options F/J) or LIC Saral Pension (Plan 862), loan eligibility applies under that annuity policy's rules."
     },
     {
       "question": "What happens if the policyholder dies before vesting age?",
@@ -202,7 +215,7 @@
           "type": "list",
           "items": [
             "<strong>During Accumulation (Old Tax Regime):</strong> Regular and Single premiums qualify under <strong>Section 80CCC</strong> (part of the combined ₹1.5 lakh Section 80CCE cap). No Section 80CCC deduction is available under the New Tax Regime.",
-            "<strong>Annuity Income After Vesting:</strong> Every rupee of pension received from the annuity you buy — whether via <a href='/{lang}/lic-jeevan-akshay-vii-calculator' class='text-primary underline hover:text-primary/80'>LIC Jeevan Akshay-VII (Plan 857)</a>, <a href='/{lang}/lic-saral-pension-calculator' class='text-primary underline hover:text-primary/80'>LIC Saral Pension (Plan 862)</a>, or deferred <a href='/{lang}/lic-new-jeevan-shanti-calculator' class='text-primary underline hover:text-primary/80'>LIC New Jeevan Shanti (758/858)</a> — or deferred <a href='/{lang}/lic-new-jeevan-dhara-ii-calculator' class='text-primary underline hover:text-primary/80'>LIC New Jeevan Dhara-II (Plan 892)</a> — is fully taxable at your income slab rate.",
+            "<strong>Annuity Income After Vesting:</strong> Every rupee of pension received from the annuity you buy — whether via active immediate annuity <a href='/{lang}/lic-smart-pension-calculator' class='text-primary underline hover:text-primary/80'>LIC Smart Pension (Plan 879)</a>, <a href='/{lang}/lic-saral-pension-calculator' class='text-primary underline hover:text-primary/80'>LIC Saral Pension (Plan 862)</a>, legacy <a href='/{lang}/lic-jeevan-akshay-vii-calculator' class='text-primary underline hover:text-primary/80'>LIC Jeevan Akshay-VII (Plan 857)</a>, or deferred <a href='/{lang}/lic-new-jeevan-shanti-calculator' class='text-primary underline hover:text-primary/80'>LIC New Jeevan Shanti (758/858)</a> and <a href='/{lang}/lic-new-jeevan-dhara-ii-calculator' class='text-primary underline hover:text-primary/80'>LIC New Jeevan Dhara-II (Plan 892)</a> — is fully taxable at your income slab rate.",
             "<strong>Partial Withdrawal Tiers (After 5 Years, Max 3×):</strong> Permitted only for children's higher education/marriage, house purchase/construction, critical illness of self/spouse, or IRDAI-permitted causes. Caps: Regular 10% (AP &lt; ₹50k), 15% (₹50k–&lt;₹1L), 25% (≥₹1L); Single 10% (&lt;₹2L), 15% (₹2L–&lt;₹5L), 25% (≥₹5L). Must leave ≥1× AP (Regular) or ≥30% of Single Premium.",
             "<strong>Death Benefit Floor:</strong> Higher of Unit Fund Value or <strong>105% of total premiums paid</strong> (less any partial withdrawals in the 2 years before death). Nominee may take lump sum, buy an annuity, or opt for instalments."
           ]

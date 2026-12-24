@@ -122,6 +122,9 @@ export default async function LicJeevanAkshayCalculatorPage({
             <CardTitle className="text-lg">Related Pension &amp; Retirement Calculators</CardTitle>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-3 text-sm">
+            <Link href={`/${lang}/lic-smart-pension-calculator`} className="text-primary underline hover:text-primary/80">
+              LIC Smart Pension (Plan 879 — Active Immediate Annuity)
+            </Link>
             <Link href={`/${lang}/lic-new-jeevan-shanti-calculator`} className="text-primary underline hover:text-primary/80">
               LIC New Jeevan Shanti (758 / 858 — Deferred)
             </Link>

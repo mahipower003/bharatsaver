@@ -780,6 +780,16 @@ export const calculators: CalculatorType[] = [
     image: '/images/retirement-corpus-calculator.png'
   },
   {
+    slug: 'lic-smart-pension-calculator',
+    title: 'LIC Smart Pension Calculator (Plan 879)',
+    description: 'Immediate annuity across 21 options (A–J), 60% Liquidity Option, NPS +3% boost & 0% GST.',
+    summary: "Active single-premium immediate annuity calculator (UIN: 512N386V01): Age 60 Option A ₹85,000 sample, 21 single/joint options, 5-yr 60% liquidity & post-tax vs SCSS.",
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 879',
+    lastModified: '2026-12-23',
+    image: '/images/retirement-corpus-calculator.png'
+  },
+  {
     slug: 'lic-siip-calculator',
     title: 'LIC SIIP Calculator (Plan 752 / 852)',
     description: 'ULIP maturity at 4%/8%/10% with Online vs Offline fees, Guaranteed Additions, Mortality Refund & 0% GST.',

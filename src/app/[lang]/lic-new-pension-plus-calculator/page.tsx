@@ -8,6 +8,14 @@ import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRend
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
+async function loadDict(lang: string) {
+  return (
+    await import(`@/dictionaries/${lang}/lic-new-pension-plus-calculator.json`).catch(
+      () => import("@/dictionaries/en/lic-new-pension-plus-calculator.json")
+    )
+  ).default;
+}
+
 export async function generateStaticParams() {
   return i18nConfig.locales.map((locale) => ({ lang: locale }));
 }
@@ -19,11 +27,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-new-pension-plus-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-new-pension-plus-calculator.json")
-    )
-  ).default;
+  const dict = await loadDict(lang);
   const ogImageUrl = `${siteUrl}/images/retirement-corpus-calculator.png`;
 
   return {
@@ -53,11 +57,7 @@ export default async function LicNewPensionPlusCalculatorPage({
 }) {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-new-pension-plus-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-new-pension-plus-calculator.json")
-    )
-  ).default;
+  const dict = await loadDict(lang);
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/lic-new-pension-plus-calculator`;
   const ogImageUrl = `${siteUrl}/images/retirement-corpus-calculator.png`;
@@ -79,6 +79,7 @@ export default async function LicNewPensionPlusCalculatorPage({
     headline: dict.meta_title,
     description: dict.meta_description,
     image: ogImageUrl,
+    inLanguage: lang,
     author: {
       "@type": "Person",
       name: "Mahesh Chaube",
@@ -90,8 +91,10 @@ export default async function LicNewPensionPlusCalculatorPage({
       logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` },
     },
     datePublished: "2026-12-22",
-    dateModified: "2026-12-22",
+    dateModified: "2026-12-23",
   };
+
+  const links: { href: string; label: string }[] = dict.related_links || [];
 
   return (
     <CalculatorPageLayout
@@ -103,7 +106,7 @@ export default async function LicNewPensionPlusCalculatorPage({
       lastUpdated="December 2026"
       calculator={<LicNewPensionPlusCalculator />}
       faqs={dict.faqs}
-      faqTitle="LIC New Pension Plus (Plan 867) FAQs"
+      faqTitle={dict.faq_title || "LIC New Pension Plus (Plan 867) FAQs"}
       pageUrl={pageUrl}
     >
       <script
@@ -119,30 +122,20 @@ export default async function LicNewPensionPlusCalculatorPage({
       <div className="mt-8 print-hide">
         <Card className="bg-muted/30">
           <CardHeader>
-            <CardTitle className="text-lg">Compare Pension, Annuity &amp; Retirement Tools</CardTitle>
+            <CardTitle className="text-lg">
+              {dict.related_title || "Compare Pension, Annuity & Retirement Tools"}
+            </CardTitle>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-3 text-sm">
-            <Link href={`/${lang}/nps-calculator`} className="text-primary underline hover:text-primary/80">
-              NPS Calculator (0.09% FMC)
-            </Link>
-            <Link href={`/${lang}/lic-jeevan-akshay-vii-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC Jeevan Akshay-VII (Plan 857 — Immediate)
-            </Link>
-            <Link href={`/${lang}/lic-saral-pension-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC Saral Pension (Plan 862 — 100% ROP)
-            </Link>
-            <Link href={`/${lang}/lic-new-jeevan-shanti-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC New Jeevan Shanti (758 / 858 — Deferred)
-            </Link>
-            <Link href={`/${lang}/retirement-corpus-calculator`} className="text-primary underline hover:text-primary/80">
-              Retirement Corpus Calculator
-            </Link>
-            <Link href={`/${lang}/swp-calculator`} className="text-primary underline hover:text-primary/80">
-              SWP Calculator
-            </Link>
-            <Link href={`/${lang}/lic-plan-comparison`} className="text-primary underline hover:text-primary/80">
-              LIC Plan Comparison
-            </Link>
+            {links.map((l) => (
+              <Link
+                key={l.href}
+                href={`/${lang}/${l.href}`}
+                className="text-primary underline hover:text-primary/80"
+              >
+                {l.label}
+              </Link>
+            ))}
           </CardContent>
         </Card>
       </div>
