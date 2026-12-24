@@ -1,4 +1,6 @@
 import { ReactNode } from "react";
+import Link from "next/link";
+import { FolderOpen, Tag } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { YesBankPopClubBanner } from "@/components/campaigns/YesBankPopClubBanner";
 import { AuthorCard } from "@/components/layout/AuthorCard";
@@ -8,6 +10,7 @@ import { RelatedCalculatorsWidget } from "@/components/layout/RelatedCalculators
 import { InlineLeadBanner } from "@/components/layout/InlineLeadBanner";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { TableOfContents, TocItem } from "@/components/ui/TableOfContents";
+import { getProductGroup, getTaxonomyForSlug, type ProductGroupDefinition } from "@/lib/product-groups";
 import type { Locale } from "@/lib/i18n-config";
 
 interface FAQ {
@@ -45,15 +48,36 @@ export function CalculatorPageLayout({
   tocItems,
 }: CalculatorPageLayoutProps) {
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
-  
+  const slug = pageUrl ? pageUrl.replace(/\/+$/, '').split('/').pop() : undefined;
+  const taxonomy = getTaxonomyForSlug(slug);
+  const primaryGroup = taxonomy ? getProductGroup(taxonomy.primaryGroup) : undefined;
+  const memberGroups = (taxonomy?.groups || [])
+    .map((gid) => getProductGroup(gid))
+    .filter((g): g is ProductGroupDefinition => Boolean(g));
+  const pageTags = taxonomy?.tags || [];
+
+  const breadcrumbItems = primaryGroup
+    ? [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/${lang}` },
+        { '@type': 'ListItem', position: 2, name: 'Calculators', item: `${siteUrl}/${lang}/calculators` },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: primaryGroup.copy[lang]?.shortName || primaryGroup.copy.en.shortName,
+          item: `${siteUrl}/${lang}/category/${primaryGroup.id}`,
+        },
+        { '@type': 'ListItem', position: 4, name: h1, item: pageUrl || `${siteUrl}/${lang}/calculators` },
+      ]
+    : [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/${lang}` },
+        { '@type': 'ListItem', position: 2, name: 'Calculators', item: `${siteUrl}/${lang}/calculators` },
+        { '@type': 'ListItem', position: 3, name: h1, item: pageUrl || `${siteUrl}/${lang}/calculators` },
+      ];
+
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/${lang}` },
-      { '@type': 'ListItem', position: 2, name: 'Calculators', item: `${siteUrl}/${lang}/calculators` },
-      { '@type': 'ListItem', position: 3, name: h1, item: pageUrl || `${siteUrl}/${lang}/calculators` },
-    ],
+    itemListElement: breadcrumbItems,
   };
 
   const faqSchema = faqs && faqs.length > 0 ? {
@@ -94,6 +118,20 @@ export function CalculatorPageLayout({
             <span className="bs-updated">Last updated: <time dateTime={lastUpdated}>{lastUpdated}</time></span>
             <div className="bs-reviewed hidden sm:block w-full sm:w-auto mt-1 sm:mt-0 text-xs">Reviewed by <strong className="text-foreground">Laveena Vijayi</strong> — BharatSaver Editorial Team</div>
           </div>
+          {memberGroups.length > 0 && (
+            <div className="mt-2.5 flex flex-wrap items-center justify-center gap-1.5 text-xs">
+              {memberGroups.map((grp) => (
+                <Link
+                  key={grp.id}
+                  href={`/${lang}/category/${grp.id}`}
+                  className="inline-flex items-center gap-1 rounded-full border border-primary/25 bg-primary/10 px-2.5 py-0.5 font-semibold text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
+                >
+                  <FolderOpen className="h-3 w-3" />
+                  <span>{grp.copy[lang]?.shortName || grp.copy.en.shortName}</span>
+                </Link>
+              ))}
+            </div>
+          )}
           <div className="hidden sm:block mt-3 text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed" dangerouslySetInnerHTML={{__html: description}}></div>
         </div>
         
@@ -134,6 +172,34 @@ export function CalculatorPageLayout({
                   </AccordionItem>
                 ))}
               </Accordion>
+          </div>
+        )}
+
+        {/* Product Category Hubs & Topic Tags */}
+        {(memberGroups.length > 0 || pageTags.length > 0) && (
+          <div className="mt-8 rounded-xl border bg-card p-4 shadow-sm">
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              {memberGroups.map((grp) => (
+                <Link
+                  key={grp.id}
+                  href={`/${lang}/category/${grp.id}`}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 font-semibold text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
+                >
+                  <FolderOpen className="h-3.5 w-3.5" />
+                  <span>{grp.copy[lang]?.title || grp.copy.en.title}</span>
+                </Link>
+              ))}
+              {pageTags.map((tag) => (
+                <span
+                  key={tag}
+                  data-tag={tag}
+                  className="inline-flex items-center gap-1 rounded-full border border-border/70 bg-muted/60 px-2.5 py-1 font-medium text-muted-foreground"
+                >
+                  <Tag className="h-3 w-3 text-primary/70" />
+                  <span>{tag}</span>
+                </span>
+              ))}
+            </div>
           </div>
         )}
 

@@ -1,94 +1,221 @@
 {
-  "meta_title": "LIC Protection Plus Calculator (Plan 886) — ULIP Returns & 0% GST",
-  "meta_description": "Calculate LIC Protection Plus (Plan 886, UIN 512L361V01) maturity at 4%, 8% & 10% across 6 funds, 5/7/10/15 yr PPT, 100% mortality refund & 0% GST.",
-  "og_title": "LIC Protection Plus (Plan 886) Calculator — 6 Funds & Mortality Refund",
-  "og_description": "Model exact Online vs Offline charges, Y6+ admin, 1.35% FMC, 100% mortality charge refund, and Section 10(10D) tax status for LIC Plan 886.",
-  "h1": "LIC Protection Plus Calculator (Plan 886): ULIP Maturity, 6 Funds & Mortality Refund",
-  "hero_subtitle": "Estimate your LIC Protection Plus (UIN: 512L361V01) maturity corpus with flexible 5/7/10/15-year PPTs, 6 investment funds, 100% mortality charge refund, and 0% GST savings.",
-  "faqs": [
-    {
-      "question": "What is LIC Protection Plus (Plan 886)?",
-      "answer": "LIC's Protection Plus (Plan 886, UIN: 512L361V01) is a non-participating, unit-linked individual life insurance plan offering 6 investment funds, flexible Premium Paying Terms (5, 7, 10, or 15 years), top-up options, an optional Linked Accidental Death Benefit Rider, and a 100% Refund of Mortality Charges at maturity."
-    },
-    {
-      "question": "Is LIC Protection Plus maturity tax-free under Section 10(10D)?",
-      "answer": "Be careful here: the default Basic Sum Assured in Plan 886 is 7× Annualized Premium (age < 50) or 5× (age ≥ 50). Both fail the 10× (10% premium-to-SA) rule under Section 10(10D), making maturity gains taxable as capital gains unless you opt for 10×+ Sum Assured (subject to underwriting) AND keep aggregate annual ULIP premiums ≤ ₹2,50,000."
-    },
-    {
-      "question": "How does the Refund of Mortality Charges work in Plan 886?",
-      "answer": "If all due premiums are paid and the life assured survives to maturity, LIC refunds 100% of the standard mortality charges deducted during the policy term along with the Unit Fund Value. Extra underwriting mortality and taxes are excluded, and the refund is not paid on surrender."
-    },
-    {
-      "question": "How did the 22 September 2025 0% GST reform affect Plan 886?",
-      "answer": "Under Notification No. 16/2025-Central Tax (Rate), individual life and ULIP charges moved from 18% GST to 0% GST effective 22 September 2025. On a 20-year / 10-year PPT ₹1 lakh/year online policy at 8% gross return, removing 18% GST on charges adds ₹1,20,755 to your projected maturity corpus."
-    },
-    {
-      "question": "What are the minimum premium and PPT options in LIC Protection Plus?",
-      "answer": "Policy terms are 10, 15, 20, or 25 years, paired with Premium Paying Terms (PPT) of 5, 7, 10, or 15 years. Minimum annualized premium is ₹60,000 for 5/7/10-year PPTs and ₹36,000 for the 15-year PPT."
-    },
-    {
-      "question": "Which 6 investment funds are available in Plan 886?",
-      "answer": "Plan 886 offers Bond Fund, Secured Fund, Balanced Fund, Growth Fund, Flexi Growth Fund (Nifty 100), and Flexi Smart Growth Fund (Nifty 50), all carrying a 1.35% p.a. Fund Management Charge (0.50% p.a. on the Discontinued Policy Fund)."
-    }
+  "meta_title": "LIC Protection Plus Calculator (Plan 886) 2026 – 6 Funds, Limited-Pay & 0% GST",
+  "meta_description": "Calculate LIC Protection Plus (Plan 886, UIN 512L361V01) maturity across 6 funds (incl. Nifty 50/100), 5/7/10/15-yr PPT, 100% Mortality Refund, Online fee savings & 0% GST.",
+  "og_title": "LIC Protection Plus (Plan 886) Calculator — 6 Funds, Limited-Pay ULIP & Tax",
+  "og_description": "Compare 5/7/10/15-yr PPTs, 6 funds, 7× vs 10× Section 10(10D) tax trap, 100% mortality refund, and 0% GST savings on LIC Plan 886.",
+  "h1": "LIC Protection Plus Calculator (Plan 886)",
+  "hero_subtitle": "Simulate LIC's limited-pay ULIP (UIN: 512L361V01) across all 6 debt, active-equity, and Nifty index funds — with 5/7/10/15-year PPTs, 100% mortality refund, 0% GST, and the 7× vs 10× tax check.",
+  "faq_title": "LIC Protection Plus (Plan 886): Common Questions",
+  "related_title": "Compare LIC ULIPs, Term Plans & Mutual Fund SIPs",
+  "related_links": [
+    { "href": "lic-siip-calculator", "label": "LIC SIIP (Plan 752 / 852 — Regular ULIP) Calculator" },
+    { "href": "lic-index-plus-calculator", "label": "LIC Index Plus (Plan 873 — Nifty ULIP) Calculator" },
+    { "href": "lic-nivesh-plus-calculator", "label": "LIC Nivesh Plus (Plan 749 — Single-Premium ULIP) Calculator" },
+    { "href": "lic-new-pension-plus-calculator", "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator" },
+    { "href": "lic-5-lakh-tax-free-guide", "label": "LIC Tax-Free Maturity Guide (₹2.5L ULIP & ₹5L Rules)" },
+    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876) Pure Term Calculator" },
+    { "href": "lic-vs-sip-calculator", "label": "LIC vs Mutual Fund SIP Calculator" },
+    { "href": "lic-plan-comparison", "label": "Compare All LIC Plans Side-by-Side" }
   ],
   "sections": [
     {
-      "id": "snapshot",
-      "title": "LIC Protection Plus (Plan 886) at a Glance",
+      "id": "what-is-protection-plus-886",
+      "title": "What Is LIC's Protection Plus (Plan 886)?",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "<strong>LIC's Protection Plus (Plan No. 886, UIN: 512L361V01)</strong> is a non-participating, unit-linked individual savings plan. It pairs flexible limited-pay terms (5, 7, 10, or 15 years) with 6 market-linked funds and a <strong>100% Refund of Mortality Charges</strong> at maturity."
+          "text": "Both <a href=\"/{lang}/lic-siip-calculator\" class=\"text-primary underline\">LIC SIIP (Plan 752)</a> and <a href=\"/{lang}/lic-index-plus-calculator\" class=\"text-primary underline\">LIC Index Plus (Plan 873)</a> force you to pay premiums for the entire 10–25 year policy term, while <a href=\"/{lang}/lic-nivesh-plus-calculator\" class=\"text-primary underline\">Nivesh Plus (Plan 749)</a> requires one lump sum upfront. <strong>LIC's Protection Plus (Plan No. 886, UIN: 512L361V01)</strong> fills the middle slot: a <strong>limited-premium ULIP</strong> where you pay for just <strong>5, 7, 10, or 15 years</strong> and let your fund compound across <strong>10, 15, 20, or 25 years</strong>."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is also LIC's only ULIP that puts <strong>all 6 segregated funds</strong> — Bond, Secured, Balanced, Growth, Flexi Growth (Nifty 100), and Flexi Smart Growth (Nifty 50) — inside one policy, alongside top-up premium flexibility and a <strong>100% Refund of Mortality Charges</strong> at maturity."
         },
         {
           "type": "table",
-          "caption": "LIC Protection Plus (Plan 886) — Official Eligibility & Key Parameters",
-          "headers": ["Parameter", "Official Rule (licindia.in)"],
+          "caption": "Verified specifications for LIC's Protection Plus (Plan 886, UIN 512L361V01), researched December 2026.",
+          "headers": ["Parameter", "Official Plan 886 Rule"],
           "rows": [
-            ["Plan / UIN / Type", "Plan 886 · UIN: 512L361V01 · Unit-Linked Individual Savings Plan"],
-            ["Entry Age & Max Maturity", "18 to 65 years · Max Maturity Age: 90 years"],
-            ["Policy Term & PPT", "Terms: 10, 15, 20, 25 years · PPT: 5, 7, 10, 15 years"],
-            ["Minimum Annualized Premium", "₹60,000 (PPT 5/7/10 yrs) · ₹36,000 (PPT 15 yrs)"],
-            ["Basic Sum Assured", "7× AP (Age < 50) · 5× AP (Age ≥ 50) · Can opt higher up to 40×"],
-            ["Optional Rider", "LIC's Linked Accidental Death Benefit Rider"],
-            ["GST on Charges", "0% effective 22 Sep 2025 (previously 18% on ULIP charges)"]
+            ["Plan Number / UIN", "<strong>886 / 512L361V01</strong> (Active)"],
+            ["Plan Category", "Unit-Linked, Non-Participating, Limited-Pay Individual Life Savings Plan"],
+            ["Entry Age &amp; Max Maturity", "<strong>18 to 65 years</strong> · Maximum Maturity Age: <strong>90 years</strong>"],
+            ["Policy Terms", "<strong>10, 15, 20, or 25 years</strong>"],
+            ["Premium Paying Terms (PPT)", "<strong>5, 7, 10, or 15 years</strong> (PPT cannot exceed Policy Term)"],
+            ["Minimum Annualized Premium", "<strong>₹60,000/yr</strong> for PPT 5 / 7 / 10 yrs · <strong>₹36,000/yr</strong> for PPT 15 yrs"],
+            ["Base Sum Assured (Minimum)", "<strong>7 × Annualized Premium</strong> (Age &lt; 50) · <strong>5 × Annualized Premium</strong> (Age ≥ 50)"],
+            ["Higher Optional Cover", "Can opt higher cover multiples (up to age-based underwriting limits, e.g. 10× to 40×)"],
+            ["Top-Up Premiums", "Allowed anytime (except last 5 policy years) once due base premiums are paid"],
+            ["GST on ULIP Charges", "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP fees removed)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-7x-vs-10x-tax-trap",
+      "title": "Warning: The Default 7× / 5× Sum Assured Tax Trap",
+      "blocks": [
+        {
+          "type": "alert",
+          "title": "Don't accept the default 7× cover blindly if you want tax-free maturity",
+          "text": "Under Section 10(10D) of the Income-tax Act, a life insurance policy's maturity is tax-exempt only if annual premium does not exceed <strong>10% of Sum Assured</strong> (meaning Sum Assured must be at least <strong>10× Annualized Premium</strong>). Plan 886's default minimum cover is <strong>7× (under age 50) or 5× (age 50+)</strong> — both fail the 10% test! If your annual ULIP premium is ≤ ₹2,50,000 and you want Section 10(10D) tax-free maturity, explicitly select <strong>10× or higher Sum Assured</strong> at proposal stage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Conversely, if you are investing more than <strong>₹2,50,000/year</strong> across ULIPs, Finance Act 2021 makes maturity gains taxable as capital gains regardless of cover multiple — in that case, keeping the lower 7×/5× base cover avoids unnecessary mortality deductions."
+        }
+      ]
+    },
+    {
+      "id": "all-6-funds-and-topups",
+      "title": "All 6 Investment Funds (Debt + Active Equity + Nifty 50/100) & Top-Ups",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because Plan 886 combines SIIP's four funds with Index Plus's two Nifty funds, you can ride <strong>Flexi Smart Growth (Nifty 50)</strong> during your earning years and use your <strong>4 free annual switches</strong> (₹100 thereafter) to shift into <strong>Bond Fund</strong> two years before maturity — a de-risking move that standalone Index Plus (Plan 873) cannot do."
+        },
+        {
+          "type": "table",
+          "caption": "The 6 segregated funds available inside LIC Protection Plus (Plan 886).",
+          "headers": ["Fund Name", "Risk Level", "Equity Band", "Govt. / Corporate Debt", "Money Market"],
+          "rows": [
+            ["<strong>Bond Fund</strong>", "Low", "0%", "60% – 100%", "0% – 40%"],
+            ["<strong>Secured Fund</strong>", "Lower–Medium", "15% – 45%", "45% – 85%", "0% – 40%"],
+            ["<strong>Balanced Fund</strong>", "Medium", "30% – 70%", "30% – 70%", "0% – 40%"],
+            ["<strong>Growth Fund</strong>", "High (Active)", "40% – 100%", "0% – 60%", "0% – 40%"],
+            ["<strong>Flexi Growth Fund</strong>", "Very High (Nifty 100)", "40% – 100%", "0% – 40%", "0% – 40%"],
+            ["<strong>Flexi Smart Growth Fund</strong>", "Very High (Nifty 50)", "40% – 100%", "0% – 40%", "0% – 40%"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Top-Up Premiums:</strong> Unlike SIIP and Index Plus, Plan 886 allows discretionary top-up deposits (except in the final 5 years), each carrying its own 1.25× top-up Sum Assured and individual 5-year ULIP lock-in."
+        }
+      ]
+    },
+    {
+      "id": "charges-and-mortality-refund",
+      "title": "Exact Charges, No Guaranteed Additions & 100% Mortality Refund",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Premium Allocation Charge (only during PPT):</strong> <strong>Online:</strong> 3.0% (Year 1), 2.0% (Years 2–5), 1.0% (Year 6+). <strong>Offline:</strong> 8.0% (Year 1), 5.5% (Years 2–5), 3.0% (Year 6+). Once your 5/7/10/15-year PPT finishes, allocation charges drop to ₹0!",
+            "<strong>Policy Administration Charge:</strong> Nil in Years 1–5; from Year 6 onwards, <strong>₹150/month escalating at 5% p.a.</strong> from Year 7 (capped at ₹500/month).",
+            "<strong>Fund Management Charge (FMC):</strong> <strong>1.35% p.a.</strong> across all 6 active funds (0.50% p.a. on Discontinued Policy Fund).",
+            "<strong>No Guaranteed Additions:</strong> Unlike SIIP (752) or Index Plus (873), Plan 886 does <em>not</em> pay percentage Guaranteed Additions — its main hook is limited-pay flexibility, 6 funds, top-ups, high optional cover multiples, and 100% mortality refund.",
+            "<strong>100% Refund of Mortality Charges:</strong> On surviving to maturity with all due premiums paid, LIC refunds 100% of standard base mortality charges deducted over the term (excluding extra health loadings and rider charges).",
+            "<strong>0% GST (eff. 22 Sep 2025):</strong> Zero GST on all individual ULIP charges."
           ]
         }
       ]
     },
     {
       "id": "worked-example",
-      "title": "Worked Example: Age 30, ₹1,00,000/yr, 20-Yr Term / 10-Yr PPT (8% Gross)",
+      "title": "Worked Calculation Example (Verified Month-by-Month Simulation)",
       "blocks": [
         {
           "type": "example",
-          "title": "Online Protection Plus (Illustrative, NOT Guaranteed)",
-          "text": "Total premiums paid over 10 years: ₹10,00,000. Basic Sum Assured (7×): ₹7,00,000. Online Allocation Charge: ₹16,000. Policy Admin (Y6–20): ₹38,841. FMC (1.35%): ₹3,54,530. Mortality Refund at Maturity: ₹2,459. At 8% gross return, projected maturity reaches ₹26,05,272 (6.27% net IRR) — ₹1,20,755 higher than under the pre-Sep 2025 18% GST regime."
+          "title": "Age 30 · ₹1,00,000/yr · 20-Year Term / 10-Year PPT · Online @ 8% Gross (Illustrative)",
+          "points": [
+            "<strong>Total Outflow:</strong> ₹1,00,000/yr × 10 years = <strong>₹10,00,000</strong> (Years 11–20 require ₹0 premium).",
+            "<strong>Base Cover (Default 7×):</strong> ₹7,00,000 (remember to choose 10× = ₹10L at purchase if you want Section 10(10D) tax exemption!).",
+            "<strong>20-Year Charges (Online):</strong> Allocation (10 yrs) = <strong>₹16,000</strong> · Y6–20 Policy Admin = <strong>₹38,841</strong> · 1.35% FMC = <strong>₹3,54,530</strong> · GST = <strong>₹0</strong>.",
+            "<strong>Mortality Refund at Year 20:</strong> +<strong>₹2,459</strong> refunded on maturity.",
+            "<strong>Projected Maturity (Age 50):</strong> <strong>₹26,05,272</strong> (<strong>6.27% net IRR</strong>) — <strong>₹1,20,755 higher</strong> than under the pre-Sep 2025 18% GST regime."
+          ]
         }
       ]
     },
     {
-      "id": "tax-and-comparison",
-      "title": "Section 10(10D) Tax Warning & Plan Comparison",
+      "id": "liquidity-options-and-riders",
+      "title": "Partial Withdrawals, Cover Changes, Rider & Settlement Option",
       "blocks": [
         {
+          "type": "list",
+          "items": [
+            "<strong>Partial Withdrawals:</strong> Permitted after the 5-year ULIP lock-in (₹100 fee), subject to age- and year-based percentage limits and minimum remaining balance.",
+            "<strong>Flexibility to Alter Life Cover:</strong> Subject to Plan 886 policy conditions and underwriting, policyholders can adjust Sum Assured multiples at specified policy anniversaries as family responsibilities rise or fall.",
+            "<strong>Linked Accidental Death Benefit Rider:</strong> Optional accidental death cover available during the policy term.",
+            "<strong>Settlement Option &amp; No Loan:</strong> Maturity can be drawn in installments over up to 5 years; policy loans are not permitted."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparison-and-verdict",
+      "title": "Protection Plus (886) vs SIIP (752) vs Index Plus (873)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Choosing between LIC's three regular/limited-pay life ULIPs.",
+          "headers": ["Feature", "Protection Plus (886)", "LIC SIIP (752)", "LIC Index Plus (873)"],
+          "rows": [
+            ["Premium Paying Term", "<strong>Limited: 5, 7, 10, or 15 yrs</strong>", "Full term (10–25 yrs)", "Full term (10–25 yrs)"],
+            ["Fund Choices", "<strong>All 6 (Debt + Active + Nifty)</strong>", "4 (Debt + Active Equity)", "2 (Nifty 100 &amp; Nifty 50 only)"],
+            ["Top-Up Facility", "<strong>Yes</strong>", "No", "No"],
+            ["Guaranteed Additions", "None", "5% to 25% (75% total)", "Up to 5% to 30% (90% total)"],
+            ["Default Cover Multiple", "7× (&lt;50) / 5× (≥50); <strong>opt 10×+</strong>", "10× (&lt;55) / 7× (≥55)", "10× (≤50) / 7× (51–60)"]
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "Because the default 7× / 5× Sum Assured fails the 10× rule, Plan 886 maturity gains are taxable unless you opt for 10×+ cover and stay within ₹2,50,000 aggregate annual ULIP premium. Compare Plan 886 with <a href='/{lang}/lic-siip-calculator' class='text-primary underline hover:text-primary/80'>LIC SIIP (Plan 752)</a>, <a href='/{lang}/lic-index-plus-calculator' class='text-primary underline hover:text-primary/80'>LIC Index Plus (Plan 873)</a>, or a pure <a href='/{lang}/lic-vs-sip-calculator' class='text-primary underline hover:text-primary/80'>Term Plan + Mutual Fund SIP</a>."
+          "text": "<strong>Bottom line:</strong> Pick <strong>Plan 886 Online</strong> (and manually set cover to <strong>10×</strong> if investing ≤ ₹2.5L/yr) ONLY when you specifically need a <strong>5, 7, or 10-year limited payment window</strong> or want Nifty index funds + a pure Bond Fund under one roof. If you plan to invest steadily every year for 15–25 years, <a href=\"/{lang}/lic-siip-calculator\" class=\"text-primary underline\">SIIP (752)</a> or <a href=\"/{lang}/lic-index-plus-calculator\" class=\"text-primary underline\">Index Plus (873)</a> gives you extra Guaranteed Additions — and a separate <a href=\"/{lang}/lic-digi-term-calculator\" class=\"text-primary underline\">pure term policy</a> + <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">Direct Mutual Fund SIP</a> remains lowest-cost overall."
         }
       ]
     }
   ],
+  "faqs": [
+    {
+      "question": "What is LIC's Protection Plus (Plan 886)?",
+      "answer": "LIC's Protection Plus (Plan No. 886, UIN: 512L361V01) is a limited-premium unit-linked life insurance plan. You pay premiums for 5, 7, 10, or 15 years for a 10, 15, 20, or 25-year policy term across 6 investment funds (including Nifty 50 and Nifty 100 funds), with top-up facility and 100% Refund of Mortality Charges at maturity."
+    },
+    {
+      "question": "Why can LIC Protection Plus maturity become taxable if I keep default cover?",
+      "answer": "The default minimum Basic Sum Assured in Plan 886 is 7× Annualized Premium (below age 50) or 5× (age 50+). Section 10(10D) tax-free maturity requires annual premium to be within 10% of Sum Assured (at least 10× cover). Unless you explicitly choose 10× or higher Sum Assured AND keep total annual ULIP premiums ≤ ₹2,50,000, maturity gains are taxable."
+    },
+    {
+      "question": "Does LIC Protection Plus pay Guaranteed Additions like SIIP?",
+      "answer": "No. Unlike LIC SIIP (Plan 752) and LIC Index Plus (Plan 873), Plan 886 does not credit milestone Guaranteed Additions. Instead, it offers limited-pay PPTs (5/7/10/15 years), all 6 funds in one policy, top-up premiums, and custom high life-cover multiples."
+    },
+    {
+      "question": "What are the 6 funds available in LIC Protection Plus?",
+      "answer": "You can invest across Bond Fund (0% equity), Secured Fund (15%–45% equity), Balanced Fund (30%–70% equity), Growth Fund (40%–100% active equity), Flexi Growth Fund (Nifty 100), and Flexi Smart Growth Fund (Nifty 50), with 4 free switches every policy year and 1.35% p.a. FMC."
+    },
+    {
+      "question": "What is the minimum premium for Plan 886?",
+      "answer": "For 5-year, 7-year, and 10-year Premium Paying Terms, minimum Annualized Premium is ₹60,000/year. For the 15-year Premium Paying Term, minimum Annualized Premium drops to ₹36,000/year."
+    },
+    {
+      "question": "Are mortality charges refunded at maturity in Plan 886?",
+      "answer": "Yes. Provided all due premiums have been paid and the life assured survives to maturity, 100% of standard base mortality charges deducted over the policy term are refunded along with the Unit Fund Value."
+    },
+    {
+      "question": "How did 0% GST from 22 September 2025 affect Plan 886?",
+      "answer": "Individual ULIP charges moved from 18% GST to 0% GST on 22 September 2025. On a 20-year / 10-year PPT ₹1 lakh/year online policy at 8% gross return, 0% GST adds roughly ₹1,20,755 to projected maturity."
+    },
+    {
+      "question": "Are top-up premiums allowed in LIC Protection Plus?",
+      "answer": "Yes, as long as all due base premiums are paid, you can add top-up premiums anytime except during the final 5 years of the policy term. Each top-up carries a 5-year lock-in and 1.25× top-up life cover."
+    },
+    {
+      "question": "Can I take a loan against LIC Protection Plus?",
+      "answer": "No. Policy loans are not allowed on Plan 886; liquidity after 5 completed policy years is available through partial withdrawals or penalty-free surrender."
+    }
+  ],
   "sources": [
     {
-      "label": "LIC of India Official — Protection Plus (Plan 886, UIN: 512L361V01) Sales Brochure",
+      "label": "LIC of India Official — LIC's Protection Plus (Plan No. 886, UIN: 512L361V01) Product Page & Sales Brochure",
       "url": "https://licindia.in/"
     },
     {
-      "label": "Department of Financial Services / GST Council — 0% GST on Individual Life & ULIP Policies (eff. 22 Sep 2025)",
+      "label": "IRDAI — Insurance Products Regulations 2024 & Unit-Linked Guidelines",
+      "url": "https://irdai.gov.in/"
+    },
+    {
+      "label": "Department of Financial Services, Govt. of India — 0% GST on Individual Life & ULIP Policies (effective 22 September 2025)",
       "url": "https://financialservices.gov.in/"
     },
     {
-      "label": "Income Tax Department — Section 10(10D) & ULIP ₹2.5 Lakh Cap",
+      "label": "Income Tax Department — Section 10(10D) & Finance Act 2021 ₹2.5 Lakh ULIP Cap",
       "url": "https://www.incometax.gov.in/"
     }
   ]

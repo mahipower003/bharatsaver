@@ -8,6 +8,14 @@ import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRend
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
+async function loadDict(lang: string) {
+  return (
+    await import(`@/dictionaries/${lang}/lic-micro-bachat-calculator.json`).catch(
+      () => import("@/dictionaries/en/lic-micro-bachat-calculator.json")
+    )
+  ).default;
+}
+
 export async function generateStaticParams() {
   return i18nConfig.locales.map((locale) => ({ lang: locale }));
 }
@@ -19,11 +27,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-micro-bachat-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-micro-bachat-calculator.json")
-    )
-  ).default;
+  const dict = await loadDict(lang);
   const ogImageUrl = `${siteUrl}/images/lic-maturity-calculator.png`;
 
   return {
@@ -53,11 +57,7 @@ export default async function LicMicroBachatCalculatorPage({
 }) {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-micro-bachat-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-micro-bachat-calculator.json")
-    )
-  ).default;
+  const dict = await loadDict(lang);
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/lic-micro-bachat-calculator`;
   const ogImageUrl = `${siteUrl}/images/lic-maturity-calculator.png`;
@@ -79,6 +79,7 @@ export default async function LicMicroBachatCalculatorPage({
     headline: dict.meta_title,
     description: dict.meta_description,
     image: ogImageUrl,
+    inLanguage: lang,
     author: {
       "@type": "Person",
       name: "Mahesh Chaube",
@@ -90,8 +91,10 @@ export default async function LicMicroBachatCalculatorPage({
       logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` },
     },
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-24",
   };
+
+  const links: { href: string; label: string }[] = dict.related_links || [];
 
   return (
     <CalculatorPageLayout
@@ -103,7 +106,7 @@ export default async function LicMicroBachatCalculatorPage({
       lastUpdated="December 2026"
       calculator={<LicMicroBachatCalculator />}
       faqs={dict.faqs}
-      faqTitle="LIC Micro Bachat (Plan 751 / 951) FAQs"
+      faqTitle={dict.faq_title || "LIC Micro Bachat (Plan 751 / 951) FAQs"}
       pageUrl={pageUrl}
     >
       <script
@@ -119,21 +122,20 @@ export default async function LicMicroBachatCalculatorPage({
       <div className="mt-8 print-hide">
         <Card className="bg-muted/30">
           <CardHeader>
-            <CardTitle className="text-lg">Compare Small-Ticket LIC &amp; Savings Tools</CardTitle>
+            <CardTitle className="text-lg">
+              {dict.related_title || "Compare Small-Ticket LIC & Savings Tools"}
+            </CardTitle>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-3 text-sm">
-            <Link href={`/${lang}/lic-jeevan-azad-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC Jeevan Azad (Plan 868 / 768)
-            </Link>
-            <Link href={`/${lang}/lic-new-endowment-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC New Endowment (Plan 914 / 714)
-            </Link>
-            <Link href={`/${lang}/lic-premium-calculator`} className="text-primary underline hover:text-primary/80">
-              Universal LIC Premium Calculator
-            </Link>
-            <Link href={`/${lang}/lic-plan-comparison`} className="text-primary underline hover:text-primary/80">
-              LIC Plan Comparison
-            </Link>
+            {links.map((l) => (
+              <Link
+                key={l.href}
+                href={`/${lang}/${l.href}`}
+                className="text-primary underline hover:text-primary/80"
+              >
+                {l.label}
+              </Link>
+            ))}
           </CardContent>
         </Card>
       </div>

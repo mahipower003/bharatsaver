@@ -3,6 +3,7 @@ import { getDictionary } from '@/lib/dictionaries';
 import { i18nConfig, type Locale } from '@/lib/i18n-config';
 import type { Metadata } from 'next';
 import { CATEGORIES } from '@/lib/categories';
+import { PRODUCT_GROUPS } from '@/lib/product-groups';
 import { calculators } from '@/data/calculators';
 import Link from 'next/link';
 
@@ -64,9 +65,23 @@ export default async function CalculatorsPage({ params }: { params: Promise<{ la
             </p>
           </div>
 
-          {/* Quick Hub Navigation Links for Crawlers */}
+          {/* Product-Type Category Hub Links for Crawlers & Users */}
+          <div className="flex flex-wrap items-center justify-center gap-2 mb-6 text-xs font-semibold">
+            <span className="text-muted-foreground">Product Hubs:</span>
+            {PRODUCT_GROUPS.map((grp) => (
+              <Link
+                key={grp.id}
+                href={`/${lang}/category/${grp.id}`}
+                className="bg-card hover:bg-primary hover:text-primary-foreground text-foreground px-3 py-1.5 rounded-full border border-primary/25 transition-colors"
+              >
+                {grp.copy[lang]?.shortName || grp.copy.en.shortName}
+              </Link>
+            ))}
+          </div>
+
+          {/* Quick In-Page Section Jump Links */}
           <div className="flex flex-wrap items-center justify-center gap-3 mb-8 text-xs font-semibold">
-            <span className="text-muted-foreground">Category Hubs:</span>
+            <span className="text-muted-foreground">Jump to Section:</span>
             {CATEGORIES.map((cat) => (
               <a
                 key={cat.id}

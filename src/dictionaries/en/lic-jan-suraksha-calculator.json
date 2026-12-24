@@ -1,75 +1,224 @@
 {
-  "meta_title": "LIC Jan Suraksha Calculator (Plan 880) — 4% GA, Maturity & 0% GST",
-  "meta_description": "Calculate LIC Jan Suraksha (Plan 880, UIN 512N388V01) maturity with 4% annual Guaranteed Additions, Limited Pay (Term − 5), Auto Cover & 0% GST.",
-  "og_title": "LIC Jan Suraksha (Plan 880) Calculator",
-  "og_description": "Estimate guaranteed maturity, 4% annual Guaranteed Additions, Auto Cover, Policy Loan & 0% GST savings for LIC Jan Suraksha Plan 880.",
-  "h1": "LIC Jan Suraksha Calculator (Plan 880): 4% Guaranteed Additions & Maturity",
-  "hero_subtitle": "Calculate your LIC Jan Suraksha (UIN: 512N388V01) guaranteed maturity with 4% annual Guaranteed Additions, Limited Pay (Term minus 5 years), and 0% GST savings.",
-  "faqs": [
-    {
-      "question": "What is LIC Jan Suraksha (Plan 880)?",
-      "answer": "LIC's Jan Suraksha (Plan 880, UIN: 512N388V01) is a non-linked, non-participating, individual micro-insurance savings plan offering ₹1,00,000 to ₹2,00,000 Basic Sum Assured, Limited Pay (Policy Term minus 5 years), and 4% annual Guaranteed Additions."
-    },
-    {
-      "question": "How do Guaranteed Additions work in LIC Jan Suraksha?",
-      "answer": "For an in-force policy, Guaranteed Additions accrue at 4% of the Annualized Premium at the end of every policy year throughout the entire Policy Term (12 to 20 years). Over a 15-year term, that equals 60% of one Annualized Premium."
-    },
-    {
-      "question": "What is the Premium Paying Term in Plan 880?",
-      "answer": "Policy Terms range from 12 to 20 years, and the Premium Paying Term (PPT) is always Policy Term minus 5 years (i.e., 7 to 15 years)."
-    },
-    {
-      "question": "Are policy loans and Auto Cover available in LIC Jan Suraksha?",
-      "answer": "Yes. A policy loan is available after paying at least 1 full year's premium, and Auto Cover keeps reduced risk cover active if premiums stop after paying at least 3 full years."
-    },
-    {
-      "question": "How does 0% GST affect LIC Jan Suraksha?",
-      "answer": "Individual life insurance policies became exempt (0% GST) effective 22 September 2025, removing the earlier 4.5% Year-1 and 2.25% renewal GST."
-    }
+  "meta_title": "LIC Jan Suraksha Calculator (Plan 880) 2026 – 4% Guaranteed Additions & 0% GST",
+  "meta_description": "Calculate LIC Jan Suraksha (Plan 880, UIN 512N388V01) 100% guaranteed maturity with 4% annual Guaranteed Additions, Limited Pay (Term − 5), Auto Cover & 0% GST.",
+  "og_title": "LIC Jan Suraksha (Plan 880) Calculator — Guaranteed Micro-Savings & Limited Pay",
+  "og_description": "Estimate ₹1L–₹2L Basic Sum Assured + 4%/yr Guaranteed Additions, 5-year premium holiday, 2-year Auto Cover, 1-year loan, and 0% GST.",
+  "h1": "LIC Jan Suraksha Calculator (Plan 880)",
+  "hero_subtitle": "Check your exact guaranteed maturity, 4% annual Guaranteed Additions, and 5-year premium-free tail under LIC's limited-pay micro-savings plan (UIN: 512N388V01) — with zero bonus guesswork and 0% GST.",
+  "faq_title": "LIC Jan Suraksha (Plan 880): Common Questions",
+  "related_title": "Compare Micro-Insurance & Guaranteed LIC Calculators",
+  "related_links": [
+    { "href": "lic-micro-bachat-calculator", "label": "LIC Micro Bachat (Plan 751 / 951) Calculator" },
+    { "href": "lic-jeevan-azad-calculator", "label": "LIC Jeevan Azad (Plan 868 / 768 — Guaranteed ₹2L–₹5L) Calculator" },
+    { "href": "lic-bima-jyoti-calculator", "label": "LIC New Bima Jyoti (Plan 890 — 6% Cumulative GA) Calculator" },
+    { "href": "lic-saral-jeevan-bima-calculator", "label": "LIC Saral Jeevan Bima (Plan 859) Term Calculator" },
+    { "href": "post-office-rd-calculator", "label": "Post Office RD Calculator" },
+    { "href": "ppf-calculator", "label": "PPF Calculator (7.1% Tax-Free)" },
+    { "href": "lic-premium-calculator", "label": "Universal LIC Premium Calculator" },
+    { "href": "lic-plan-comparison", "label": "Compare All LIC Plans Side-by-Side" }
   ],
   "sections": [
     {
-      "id": "snapshot",
-      "title": "LIC Jan Suraksha (Plan 880) at a Glance",
+      "id": "what-is-jan-suraksha-880",
+      "title": "What Is LIC's Jan Suraksha (Plan 880)?",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "<strong>LIC's Jan Suraksha (Plan No. 880, UIN: 512N388V01)</strong> is a non-linked, non-participating, individual micro-insurance savings plan. Unlike participating plans that depend on discretionary bonuses, Jan Suraksha pays contractual <strong>4% annual Guaranteed Additions</strong>."
+          "text": "If you want a small, affordable LIC policy (₹1,00,000 to ₹2,00,000 Sum Assured) without medical tests, you used to have only one choice: <a href=\"/{lang}/lic-micro-bachat-calculator\" class=\"text-primary underline\">Micro Bachat (Plan 751)</a>, where you pay for the entire term and wait for an uncertain Loyalty Addition at the end. <strong>LIC's Jan Suraksha (Plan No. 880, UIN: 512N388V01)</strong> removes both pain points: you <strong>stop paying premiums 5 years before maturity</strong>, and every rupee of your maturity payout is <strong>100% contractually guaranteed upfront</strong>."
         },
         {
           "type": "table",
-          "caption": "LIC Jan Suraksha (Plan 880) — Official Eligibility & Key Parameters",
-          "headers": ["Parameter", "Official Rule (licindia.in)"],
+          "caption": "Verified specifications for LIC's Jan Suraksha (Plan 880, UIN 512N388V01), researched December 2026.",
+          "headers": ["Parameter", "Official Plan 880 Rule"],
           "rows": [
-            ["Plan / UIN / Type", "Plan 880 · UIN: 512N388V01 · Non-Par Micro-Insurance Savings"],
-            ["Entry Age & Max Maturity", "18 to 55 years · Max Maturity Age: 65 years"],
-            ["Policy Term & PPT", "Term: 12 to 20 years · PPT: Policy Term − 5 years (7 to 15 years)"],
-            ["Basic Sum Assured", "₹1,00,000 to ₹2,00,000 (multiples of ₹5,000)"],
-            ["Guaranteed Additions", "4% of Annualized Premium at the end of every policy year"],
-            ["Auto Cover & Loan", "Auto Cover after 3 full years · Loan after 1 full year"]
+            ["Plan Number / UIN", "<strong>880 / 512N388V01</strong> (Active)"],
+            ["Plan Category", "Non-Linked, Non-Participating, Limited-Pay Life Micro-Insurance Savings Plan"],
+            ["Entry Age", "<strong>18 years (completed) to 55 years</strong> (nearer birthday)"],
+            ["Maximum Maturity Age", "<strong>65 years</strong> (nearer birthday)"],
+            ["Policy Term", "<strong>12 to 20 years</strong>"],
+            ["Premium Paying Term (PPT)", "<strong>Policy Term minus 5 years</strong> (7 to 15 years — last 5 years premium-free)"],
+            ["Basic Sum Assured", "<strong>₹1,00,000 to ₹2,00,000</strong> (multiples of ₹5,000; aggregate cap ₹2L per life)"],
+            ["Medical Examination", "<strong>Not required</strong> for standard healthy lives"],
+            ["Guaranteed Additions", "<strong>4% of Annualized Premium</strong> added at the end of <em>every</em> policy year"],
+            ["Auto Cover &amp; Loan", "Auto Cover after 3 full years (6m / 2y) · Policy Loan after <strong>1 full year</strong>"],
+            ["GST on Premium", "<strong>0%</strong> effective 22 September 2025"]
           ]
         }
       ]
     },
     {
-      "id": "links",
-      "title": "Compare Other Micro-Insurance & LIC Plans",
+      "id": "how-4-percent-guaranteed-additions-work",
+      "title": "How the 4% Annual Guaranteed Additions Actually Work",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Compare Jan Suraksha against <a href='/{lang}/lic-micro-bachat-calculator' class='text-primary underline hover:text-primary/80'>LIC Micro Bachat (Plan 751 / 951)</a>, <a href='/{lang}/lic-jeevan-azad-calculator' class='text-primary underline hover:text-primary/80'>LIC Jeevan Azad (Plan 868 / 768)</a>, or our <a href='/{lang}/lic-plan-comparison' class='text-primary underline hover:text-primary/80'>LIC Plan Comparison tool</a>."
+          "text": "Read the wording carefully — many social-media posts misread \"4% Guaranteed Addition\" as 4% compound interest or 4% of Sum Assured. In Plan 880, LIC credits a <strong>simple 4% of one year's Annualized Premium</strong> (not cumulative premiums, and not Sum Assured) at the end of every policy year throughout the full Policy Term — <strong>including the last 5 years when you pay ₹0 premium</strong>:"
+        },
+        {
+          "type": "table",
+          "caption": "Exact cumulative Guaranteed Additions by Policy Term in Plan 880.",
+          "headers": ["Policy Term", "Premium Paying Term (PPT)", "Annual GA Credit", "Total Accrued GA at Maturity"],
+          "rows": [
+            ["12 Years", "7 Years", "4% of 1 Annualized Premium/yr", "<strong>48%</strong> of 1 Annualized Premium"],
+            ["15 Years", "10 Years", "4% of 1 Annualized Premium/yr", "<strong>60%</strong> of 1 Annualized Premium"],
+            ["18 Years", "13 Years", "4% of 1 Annualized Premium/yr", "<strong>72%</strong> of 1 Annualized Premium"],
+            ["20 Years", "15 Years", "4% of 1 Annualized Premium/yr", "<strong>80%</strong> of 1 Annualized Premium"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At maturity, provided all due premiums were paid, you receive <strong>Basic Sum Assured + Total Accrued Guaranteed Additions</strong>. Nothing depends on future bonus declarations."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Calculation Examples (100% Guaranteed Cashflow Math)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because LIC's age-by-age micro-insurance tabular rate chart is proprietary, paste your exact branch/portal annual quote into the calculator above for exact IRR; below are two verified formula illustrations:"
+        },
+        {
+          "type": "example",
+          "title": "Example 1: Age 30 · ₹1,00,000 Basic Sum Assured · 15-Year Term / 10-Year PPT (Illustrative ₹8,800/yr Quote)",
+          "points": [
+            "<strong>Total Premiums Paid (Years 1–10 only):</strong> ₹8,800 × 10 = <strong>₹88,000</strong> (Years 11–15 are premium-free; GST = ₹0).",
+            "<strong>Guaranteed Additions (15 yrs × 4% of ₹8,800):</strong> 15 × ₹352 = <strong>₹5,280</strong>.",
+            "<strong>100% Guaranteed Maturity at Age 45:</strong> ₹1,00,000 + ₹5,280 = <strong>₹1,05,280</strong>.",
+            "<strong>Death Cover from Day 1:</strong> Higher of ₹1,00,000 or 7 × ₹8,800 (₹61,600) = <strong>₹1,00,000 + accrued GA</strong> (floored at 105% of premiums paid)."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Example 2: Age 35 · ₹2,00,000 Basic Sum Assured · 20-Year Term / 15-Year PPT (Illustrative ₹12,600/yr Quote)",
+          "points": [
+            "<strong>Total Premiums Paid (15 yrs):</strong> ₹12,600 × 15 = <strong>₹1,89,000</strong> (₹0 GST saves ~₹4,550 vs old GST).",
+            "<strong>Guaranteed Additions (20 yrs × 4% of ₹12,600 = 80%):</strong> 20 × ₹504 = <strong>₹10,080</strong>.",
+            "<strong>100% Guaranteed Maturity at Age 55:</strong> ₹2,00,000 + ₹10,080 = <strong>₹2,10,080</strong>."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-cover-loan-and-surrender",
+      "title": "Auto Cover Cushion, 1-Year Loan & Paid-Up Rules",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Auto Cover Period:</strong> Pay at least <strong>3 to &lt;5 full years</strong> and full risk cover stays alive for <strong>6 months</strong> after an unpaid due date; pay <strong>5+ full years</strong> and Auto Cover protects your family for <strong>2 full years</strong>.",
+            "<strong>Surrender &amp; Policy Loan:</strong> Acquires Special Surrender Value and loan eligibility after <strong>1 full year's premium</strong> is paid. On early paid-up conversion, future Guaranteed Additions stop and existing ones adjust per paid-up rules.",
+            "<strong>Mode Rebates &amp; Grace Period:</strong> Yearly/Half-Yearly rebates per official brochure; 30-day grace period for Yearly/Half-Yearly/Quarterly and 15 days for Monthly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tax-treatment",
+      "title": "Tax Treatment & the Short-Term 10% Check",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>0% GST:</strong> Zero GST on premiums from 22 September 2025.",
+            "<strong>Section 10(10D) Check on 12-Year Terms:</strong> On a short 12-year term (7-year PPT), your annual premium on ₹1,00,000 SA can exceed ₹10,000 (10% of Basic SA). If annual premium crosses 10% of Sum Assured, maturity proceeds lose Section 10(10D) exemption (though gains are tiny) and Section 80C deduction caps at 10% of SA. Choosing a <strong>15 to 20-year term</strong> normally keeps annual premium below 10% of SA. Death claims are always 100% tax-free."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jan-suraksha-vs-micro-bachat",
+      "title": "Jan Suraksha (880) vs Micro Bachat (751) vs Jeevan Azad (868)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing LIC's three small-budget savings plans.",
+          "headers": ["Feature", "Jan Suraksha (Plan 880)", "Micro Bachat (Plan 751)", "Jeevan Azad (Plan 868/768)"],
+          "rows": [
+            ["Sum Assured Range", "₹1,00,000 – ₹2,00,000", "₹1,00,000 – ₹2,00,000", "₹2,00,000 – ₹5,00,000"],
+            ["Policy Term", "12 – 20 years", "10 – 15 years", "15 – 20 years"],
+            ["Premium Paying Term", "<strong>Term − 5 years (7–15 yrs)</strong>", "Full term (10–15 yrs)", "<strong>Term − 8 years (7–12 yrs)</strong>"],
+            ["Additions / Bonus", "<strong>Guaranteed 4% of AP/yr</strong>", "Non-guaranteed Loyalty Addition", "Guaranteed Basic SA (lower premium)"],
+            ["Auto Cover", "<strong>Yes (6 mos / 2 yrs)</strong>", "<strong>Yes (6 mos / 2 yrs)</strong>", "No"],
+            ["Max Maturity Age", "65 years", "70 years", "70 years"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Verdict:</strong> Choose <strong>Jan Suraksha (880)</strong> over <a href=\"/{lang}/lic-micro-bachat-calculator\" class=\"text-primary underline\">Micro Bachat (751)</a> when you want a 5-year payment holiday and guaranteed numbers rather than non-guaranteed Loyalty Additions. If your budget allows ₹2L–₹5L cover, compare <a href=\"/{lang}/lic-jeevan-azad-calculator\" class=\"text-primary underline\">LIC Jeevan Azad</a> — and if pure return matters more than bundled micro-cover, pair a <a href=\"/{lang}/post-office-rd-calculator\" class=\"text-primary underline\">Post Office RD (6.7%)</a> with PMJJBY."
+        }
+      ]
+    },
+    {
+      "id": "who-should-buy",
+      "title": "Who Should Consider Plan 880 — and How to Get an Exact Quote",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Best suited for:</strong> First-time rural/semi-urban savers, self-employed workers, and irregular-income households seeking ₹1L–₹2L life cover with no medical exam, 2-year Auto Cover protection, and a 5-year premium holiday before age 65.",
+            "<strong>Skip if:</strong> You need serious breadwinner protection (use <a href=\"/{lang}/lic-saral-jeevan-bima-calculator\" class=\"text-primary underline\">Saral Jeevan Bima Plan 859</a> for ₹5L–₹25L pure term cover instead) or inflation-beating 7%+ returns.",
+            "<strong>How to check your exact IRR:</strong> Obtain your age-specific annual premium from an LIC micro-insurance agent/branch or <code>licindia.in</code> and enter it in the calculator above."
+          ]
         }
       ]
     }
   ],
+  "faqs": [
+    {
+      "question": "What is LIC's Jan Suraksha Plan 880?",
+      "answer": "LIC's Jan Suraksha (Plan No. 880, UIN: 512N388V01) is a non-linked, non-participating, limited-premium micro-insurance savings plan for ages 18 to 55. It offers ₹1,00,000 to ₹2,00,000 Basic Sum Assured over 12 to 20 years, where you pay premiums for Policy Term minus 5 years and earn 4% annual Guaranteed Additions."
+    },
+    {
+      "question": "Is the 4% Guaranteed Addition in Plan 880 calculated on Sum Assured or Annual Premium?",
+      "answer": "It is 4% of one year's Annualized Premium (not Sum Assured, and not cumulative premiums), credited at the end of every policy year throughout the entire 12–20 year Policy Term — including the final 5 premium-free years. Over 15 years it totals 60% of one Annualized Premium; over 20 years it totals 80%."
+    },
+    {
+      "question": "How long do I pay premiums in LIC Jan Suraksha?",
+      "answer": "Your Premium Paying Term (PPT) is always 5 years shorter than your chosen Policy Term. For example, on a 12-year policy you pay for 7 years; on a 15-year policy you pay for 10 years; and on a 20-year policy you pay for 15 years."
+    },
+    {
+      "question": "Is a medical examination needed for LIC Jan Suraksha?",
+      "answer": "No medical examination is required for standard healthy lives between ages 18 and 55 (subject to maximum maturity age 65 and declaration of good health)."
+    },
+    {
+      "question": "What is the Auto Cover period in Plan 880?",
+      "answer": "If you miss a premium after paying 3 to less than 5 full years' premiums, full risk cover automatically continues for 6 months. After paying 5 or more full years' premiums, Auto Cover extends to 2 full years."
+    },
+    {
+      "question": "When can I take a loan or surrender LIC Jan Suraksha?",
+      "answer": "Under IRDAI's 2024 product norms, Plan 880 acquires surrender value and policy loan eligibility after completing 1 full year's premium payment."
+    },
+    {
+      "question": "What is the Death Benefit under LIC Jan Suraksha Plan 880?",
+      "answer": "For an in-force policy, the nominee receives Sum Assured on Death — defined as the higher of Basic Sum Assured or 7 times Annualized Premium (never less than 105% of total premiums paid) — plus all accrued Guaranteed Additions up to the policy year of death."
+    },
+    {
+      "question": "Is GST charged on LIC Jan Suraksha premiums?",
+      "answer": "No. Effective 22 September 2025, GST on individual life insurance policies is 0%."
+    },
+    {
+      "question": "Is LIC Jan Suraksha maturity always tax-free under Section 10(10D)?",
+      "answer": "Maturity is tax-free under Section 10(10D) when your annual premium does not exceed 10% of Basic Sum Assured. Longer 15–20 year terms normally satisfy this 10% limit, whereas short 12-year (7-year PPT) policies can exceed 10% of Sum Assured — our calculator checks that ratio automatically."
+    }
+  ],
   "sources": [
     {
-      "label": "LIC of India Official — Jan Suraksha (Plan 880, UIN: 512N388V01) Sales Brochure",
+      "label": "LIC of India Official — LIC's Jan Suraksha (Plan No. 880, UIN: 512N388V01) Product Page & Sales Brochure",
       "url": "https://licindia.in/"
     },
     {
-      "label": "Department of Financial Services — 0% GST on Individual Life Insurance (eff. 22 Sep 2025)",
+      "label": "IRDAI — Insurance Products Regulations 2024 (Micro-Insurance & Surrender Value Rules)",
+      "url": "https://irdai.gov.in/"
+    },
+    {
+      "label": "Department of Financial Services, Govt. of India — 0% GST on Individual Life Insurance (effective 22 September 2025)",
       "url": "https://financialservices.gov.in/"
+    },
+    {
+      "label": "Income Tax Department — Sections 80C & 10(10D)",
+      "url": "https://www.incometax.gov.in/"
     }
   ]
 }

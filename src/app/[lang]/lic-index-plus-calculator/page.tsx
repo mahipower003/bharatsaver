@@ -8,6 +8,14 @@ import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRend
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
+async function loadDict(lang: string) {
+  return (
+    await import(`@/dictionaries/${lang}/lic-index-plus-calculator.json`).catch(
+      () => import("@/dictionaries/en/lic-index-plus-calculator.json")
+    )
+  ).default;
+}
+
 export async function generateStaticParams() {
   return i18nConfig.locales.map((locale) => ({ lang: locale }));
 }
@@ -19,11 +27,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-index-plus-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-index-plus-calculator.json")
-    )
-  ).default;
+  const dict = await loadDict(lang);
   const ogImageUrl = `${siteUrl}/images/lic-maturity-calculator.png`;
 
   return {
@@ -53,11 +57,7 @@ export default async function LicIndexPlusCalculatorPage({
 }) {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-index-plus-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-index-plus-calculator.json")
-    )
-  ).default;
+  const dict = await loadDict(lang);
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/lic-index-plus-calculator`;
   const ogImageUrl = `${siteUrl}/images/lic-maturity-calculator.png`;
@@ -65,7 +65,7 @@ export default async function LicIndexPlusCalculatorPage({
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "LIC Index Plus (Plan 873) Calculator",
+    name: "LIC Index Plus (Plan 873) Nifty ULIP Calculator",
     url: pageUrl,
     applicationCategory: "FinanceApplication",
     operatingSystem: "Web",
@@ -79,6 +79,7 @@ export default async function LicIndexPlusCalculatorPage({
     headline: dict.meta_title,
     description: dict.meta_description,
     image: ogImageUrl,
+    inLanguage: lang,
     author: {
       "@type": "Person",
       name: "Mahesh Chaube",
@@ -90,8 +91,10 @@ export default async function LicIndexPlusCalculatorPage({
       logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` },
     },
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-24",
   };
+
+  const links: { href: string; label: string }[] = dict.related_links || [];
 
   return (
     <CalculatorPageLayout
@@ -103,7 +106,7 @@ export default async function LicIndexPlusCalculatorPage({
       lastUpdated="December 2026"
       calculator={<LicIndexPlusCalculator />}
       faqs={dict.faqs}
-      faqTitle="LIC Index Plus (Plan 873) FAQs"
+      faqTitle={dict.faq_title || "LIC Index Plus (Plan 873) FAQs"}
       pageUrl={pageUrl}
     >
       <script
@@ -119,27 +122,20 @@ export default async function LicIndexPlusCalculatorPage({
       <div className="mt-8 print-hide">
         <Card className="bg-muted/30">
           <CardHeader>
-            <CardTitle className="text-lg">Compare ULIP, Index &amp; LIC Tools</CardTitle>
+            <CardTitle className="text-lg">
+              {dict.related_title || "Compare ULIP, Index & LIC Tools"}
+            </CardTitle>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-3 text-sm">
-            <Link href={`/${lang}/lic-nivesh-plus-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC Nivesh Plus (Plan 749 — Single-Premium ULIP)
-            </Link>
-            <Link href={`/${lang}/lic-siip-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC SIIP (Plan 752 / 852)
-            </Link>
-            <Link href={`/${lang}/lic-new-pension-plus-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC New Pension Plus (Plan 867)
-            </Link>
-            <Link href={`/${lang}/lic-vs-sip-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC vs Mutual Fund SIP Calculator
-            </Link>
-            <Link href={`/${lang}/lic-maturity-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC Maturity Calculator
-            </Link>
-            <Link href={`/${lang}/lic-plan-comparison`} className="text-primary underline hover:text-primary/80">
-              LIC Plan Comparison
-            </Link>
+            {links.map((l) => (
+              <Link
+                key={l.href}
+                href={`/${lang}/${l.href}`}
+                className="text-primary underline hover:text-primary/80"
+              >
+                {l.label}
+              </Link>
+            ))}
           </CardContent>
         </Card>
       </div>

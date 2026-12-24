@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { calculators } from '@/data/calculators';
+import { PRODUCT_GROUPS } from '@/lib/product-groups';
 import { i18nConfig } from '@/lib/i18n-config';
 
 const SITE_URL = process.env.SITE_URL || 'https://bharatsaver.com';
@@ -43,15 +44,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   };
 
-  const CURRENT_LASTMOD = '2026-12-21T05:00:00.000Z';
+  const CURRENT_LASTMOD = '2026-12-24T05:00:00.000Z';
 
   // 1. Home Pages (Priority 1.0)
   addRoute('', CURRENT_LASTMOD, 'weekly', 1.0);
 
-  // 2. Hub Listing Pages (Priority 0.9)
+  // 2. Hub Listing & Product-Type Category Hub Pages (Priority 0.9)
   addRoute('/calculators', CURRENT_LASTMOD, 'weekly', 0.9);
   addRoute('/blog', CURRENT_LASTMOD, 'daily', 0.9);
   addRoute('/guides', CURRENT_LASTMOD, 'weekly', 0.9);
+  PRODUCT_GROUPS.forEach(group => {
+    addRoute(`/category/${group.id}`, CURRENT_LASTMOD, 'weekly', 0.9);
+  });
 
   // 3. Calculators & Article Pages from Data Source across all 5 locales (Priority 0.85)
   calculators.forEach(calc => {

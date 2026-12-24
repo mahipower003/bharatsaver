@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { i18nConfig, type Locale } from '@/lib/i18n-config';
 import { getDictionary } from '@/lib/dictionaries';
 import { Hero } from '@/components/home/Hero';
+import { ProductCategoryHubs } from '@/components/home/ProductCategoryHubs';
 import { LatestGuides } from '@/components/home/LatestGuides';
 import { HomeTools } from '@/components/home/HomeTools';
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
@@ -39,6 +40,7 @@ export default async function Home({ params }: { params: Promise<{ lang: Locale 
   return (
     <>
       <Hero lang={lang} dictionary={dictionary.home.hero} />
+      <ProductCategoryHubs lang={lang} />
       <HomeTools lang={lang} dictionary={dictionary.home.popular_tools} />
       <LatestGuides lang={lang} dictionary={dictionary.home.latest_guides}/>
     </>

@@ -23,6 +23,8 @@ export type Calculator = {
   link_text: string;
   lastModified: string;
   image: string;
+  tags?: string[];
+  productGroup?: string;
 };
 
 export type Dictionary = {

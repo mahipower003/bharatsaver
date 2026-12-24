@@ -17,8 +17,9 @@ import {
   GitCompareArrows,
 } from 'lucide-react';
 import type { Calculator as CalculatorType } from '@/lib/types';
+import { getTagsForSlug, getTaxonomyForSlug } from '@/lib/product-groups';
 
-export const calculators: CalculatorType[] = [
+const rawCalculators: CalculatorType[] = [
   {
     slug: 'lic-premium-calculator',
     title: 'LIC Premium Calculator',
@@ -860,3 +861,12 @@ export const calculators: CalculatorType[] = [
     image: '/images/lic-single-premium-calculator.png'
   },
 ];
+
+export const calculators: CalculatorType[] = rawCalculators.map((calc) => {
+  const taxonomy = getTaxonomyForSlug(calc.slug);
+  return {
+    ...calc,
+    productGroup: taxonomy?.primaryGroup,
+    tags: getTagsForSlug(calc.slug),
+  };
+});

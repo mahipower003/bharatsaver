@@ -108,7 +108,8 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
               if (!q) return true;
               const title = (t.title || '').toLowerCase();
               const summary = (t.summary || t.description || '').toLowerCase();
-              return title.includes(q) || summary.includes(q) || t.slug.toLowerCase().includes(q);
+              const tagMatch = (t.tags || []).some((tag) => tag.toLowerCase().includes(q));
+              return title.includes(q) || summary.includes(q) || t.slug.toLowerCase().includes(q) || tagMatch;
             });
             const CategoryIcon = categoryIcons[cat.id] || ShieldCheck;
 
@@ -155,7 +156,19 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
                             <p className="text-xs text-muted-foreground mt-4 line-clamp-3 flex-grow leading-relaxed">
                               {tool.summary || tool.description}
                             </p>
-                            <div className="flex items-center justify-between text-primary mt-6 text-xs font-bold pt-3 border-t border-muted/60">
+                            {tool.tags && tool.tags.length > 0 && (
+                              <div className="mt-3 flex flex-wrap gap-1.5">
+                                {tool.tags.slice(0, 3).map((tag) => (
+                                  <span
+                                    key={tag}
+                                    className="inline-block rounded-md bg-muted px-2 py-0.5 text-[10px] font-medium text-muted-foreground"
+                                  >
+                                    #{tag}
+                                  </span>
+                                ))}
+                              </div>
+                            )}
+                            <div className="flex items-center justify-between text-primary mt-5 text-xs font-bold pt-3 border-t border-muted/60">
                               <span>{tool.link_text || 'Calculate Now'}</span>
                               {isLoading ? (
                                 <Loader2 className="h-4 w-4 animate-spin" />

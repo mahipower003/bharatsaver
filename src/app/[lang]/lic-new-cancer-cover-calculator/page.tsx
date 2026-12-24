@@ -8,6 +8,14 @@ import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRend
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
+async function loadDict(lang: string) {
+  return (
+    await import(`@/dictionaries/${lang}/lic-new-cancer-cover-calculator.json`).catch(
+      () => import("@/dictionaries/en/lic-new-cancer-cover-calculator.json")
+    )
+  ).default;
+}
+
 export async function generateStaticParams() {
   return i18nConfig.locales.map((locale) => ({ lang: locale }));
 }
@@ -19,11 +27,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-new-cancer-cover-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-new-cancer-cover-calculator.json")
-    )
-  ).default;
+  const dict = await loadDict(lang);
   const ogImageUrl = `${siteUrl}/images/lic-term-insurance-calculator.png`;
 
   return {
@@ -53,11 +57,7 @@ export default async function LicNewCancerCoverCalculatorPage({
 }) {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  const dict = (
-    await import(`@/dictionaries/${lang}/lic-new-cancer-cover-calculator.json`).catch(
-      () => import("@/dictionaries/en/lic-new-cancer-cover-calculator.json")
-    )
-  ).default;
+  const dict = await loadDict(lang);
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/lic-new-cancer-cover-calculator`;
   const ogImageUrl = `${siteUrl}/images/lic-term-insurance-calculator.png`;
@@ -65,7 +65,7 @@ export default async function LicNewCancerCoverCalculatorPage({
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "LIC New Cancer Cover (Plan 908 / 905) Calculator",
+    name: "LIC New Cancer Cover (Plan 908 / 905) Payout Calculator",
     url: pageUrl,
     applicationCategory: "FinanceApplication",
     operatingSystem: "Web",
@@ -79,6 +79,7 @@ export default async function LicNewCancerCoverCalculatorPage({
     headline: dict.meta_title,
     description: dict.meta_description,
     image: ogImageUrl,
+    inLanguage: lang,
     author: {
       "@type": "Person",
       name: "Mahesh Chaube",
@@ -90,8 +91,10 @@ export default async function LicNewCancerCoverCalculatorPage({
       logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` },
     },
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-24",
   };
+
+  const links: { href: string; label: string }[] = dict.related_links || [];
 
   return (
     <CalculatorPageLayout
@@ -103,7 +106,7 @@ export default async function LicNewCancerCoverCalculatorPage({
       lastUpdated="December 2026"
       calculator={<LicNewCancerCoverCalculator />}
       faqs={dict.faqs}
-      faqTitle="LIC New Cancer Cover (Plan 908 / 905) FAQs"
+      faqTitle={dict.faq_title || "LIC New Cancer Cover (Plan 908 / 905) FAQs"}
       pageUrl={pageUrl}
     >
       <script
@@ -119,21 +122,20 @@ export default async function LicNewCancerCoverCalculatorPage({
       <div className="mt-8 print-hide">
         <Card className="bg-muted/30">
           <CardHeader>
-            <CardTitle className="text-lg">Compare Protection &amp; Term Plans</CardTitle>
+            <CardTitle className="text-lg">
+              {dict.related_title || "Compare Protection & Term Plans"}
+            </CardTitle>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-3 text-sm">
-            <Link href={`/${lang}/lic-digi-term-calculator`} className="text-primary underline hover:text-primary/80">
-              LIC Digi Term (Plan 876)
-            </Link>
-            <Link href={`/${lang}/lic-term-insurance`} className="text-primary underline hover:text-primary/80">
-              LIC Tech Term (Plan 954 / 854)
-            </Link>
-            <Link href={`/${lang}/lic-premium-calculator`} className="text-primary underline hover:text-primary/80">
-              Universal LIC Premium Calculator
-            </Link>
-            <Link href={`/${lang}/lic-plan-comparison`} className="text-primary underline hover:text-primary/80">
-              LIC Plan Comparison
-            </Link>
+            {links.map((l) => (
+              <Link
+                key={l.href}
+                href={`/${lang}/${l.href}`}
+                className="text-primary underline hover:text-primary/80"
+              >
+                {l.label}
+              </Link>
+            ))}
           </CardContent>
         </Card>
       </div>

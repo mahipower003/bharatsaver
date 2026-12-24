@@ -1,127 +1,256 @@
 {
-  "meta_title": "LIC Index Plus Calculator (Plan 873) — Nifty ULIP Returns & 0% GST",
-  "meta_description": "Calculate LIC Index Plus (Plan 873, UIN 512L354V01) maturity at 4%, 8% & 10% across Flexi Growth (Nifty 100) & Flexi Smart Growth (Nifty 50) with 0% GST & GA.",
-  "og_title": "LIC Index Plus (Plan 873) Calculator — Nifty 50/100 ULIP",
-  "og_description": "Model exact allocation charges, 1.35% FMC, dual-slab Guaranteed Additions, 100% mortality refund, and Section 10(10D) tax status for LIC Plan 873.",
-  "h1": "LIC Index Plus Calculator (Plan 873): Nifty 50 & Nifty 100 ULIP Returns, Charges & GA",
-  "hero_subtitle": "Estimate your LIC Index Plus (UIN: 512L354V01) maturity corpus with official Online vs Offline allocation charges, 1.35% FMC, dual-slab Guaranteed Additions, and 100% mortality charge refund.",
-  "faqs": [
-    {
-      "question": "What is LIC Index Plus (Plan 873)?",
-      "answer": "LIC's Index Plus (Plan 873, UIN: 512L354V01) is an active, regular-premium, index-linked ULIP launched in February 2024. It invests in two equity index funds—Flexi Growth Fund (Nifty 100) and Flexi Smart Growth Fund (Nifty 50)—with Guaranteed Additions and a 100% Refund of Mortality Charges at maturity."
-    },
-    {
-      "question": "Is Plan 873 the same as Plan 867 (New Pension Plus)?",
-      "answer": "No. Plan 873 (UIN: 512L354V01) is LIC's Index Plus, a Nifty-linked life insurance ULIP. Plan 867 (UIN: 512L347V01) is LIC's New Pension Plus, a unit-linked retirement pension plan."
-    },
-    {
-      "question": "How do Guaranteed Additions work in LIC Index Plus?",
-      "answer": "Guaranteed Additions depend on your Annualized Premium slab. For Annualized Premium below ₹48,000: 3% (Year 6), 6% (Year 10), 12% (Year 15), 15% (Year 20), and 18% (Year 25). For ₹48,000 and above: 5% (Year 6), 10% (Year 10), 20% (Year 15), 25% (Year 20), and 30% (Year 25)—totalling 90% of one Annualized Premium over 25 years."
-    },
-    {
-      "question": "Is LIC Index Plus maturity tax-free under Section 10(10D)?",
-      "answer": "Only if two conditions hold: (1) Entry age is 50 or below (so Basic Sum Assured is 10× Annualized Premium; ages 51–60 get 7× and are taxable), and (2) aggregate annual ULIP premiums across policies bought on or after 1 February 2021 do not exceed ₹2,50,000 in any financial year."
-    },
-    {
-      "question": "How did the 22 September 2025 0% GST reform affect LIC Index Plus?",
-      "answer": "Under Notification No. 16/2025-Central Tax (Rate), individual life and ULIP charges moved from 18% GST to 0% GST effective 22 September 2025. On a 20-year ₹1 lakh/year online policy at 8% gross return, removing 18% GST on charges adds ₹1,38,628 to your projected maturity corpus."
-    },
-    {
-      "question": "Why is Online Index Plus better than Offline?",
-      "answer": "Online purchase on licindia.in charges 3.0% (Year 1), 2.0% (Years 2–5), and 1.5% (Year 6+) — ₹33,500 total over 20 years on ₹1L/yr. Offline charges 8.0% (Year 1), 5.5% (Years 2–5), and 4.0% (Year 6+) — ₹90,000 total. That ₹56,500 fee gap compounds to ₹1,25,426 less at 8% gross return."
-    },
-    {
-      "question": "Can I take a loan or make partial withdrawals?",
-      "answer": "Policy loans are not permitted. Partial withdrawals are allowed only after the 5-year lock-in period."
-    },
-    {
-      "question": "Should I buy LIC Index Plus or a Nifty 50/100 Index Mutual Fund + Term Plan?",
-      "answer": "A direct Nifty 50/100 Index Mutual Fund typically has an expense ratio of 0.15%–0.30% p.a. with no 5-year lock-in, whereas Index Plus carries 1.35% FMC plus allocation charges. Pair a pure Term Plan with an Index Mutual Fund if you want lowest cost; choose Index Plus only if you specifically want LIC's ULIP wrapper with Guaranteed Additions and Mortality Refund."
-    }
+  "meta_title": "LIC Index Plus Calculator (Plan 873) 2026 – Nifty 50/100 ULIP, GA & 0% GST",
+  "meta_description": "Calculate LIC Index Plus (Plan 873, UIN 512L354V01) maturity across Flexi Growth (Nifty 100) & Flexi Smart Growth (Nifty 50), Online vs Offline fees, 90% GA, Mortality Refund & 0% GST.",
+  "og_title": "LIC Index Plus (Plan 873) Calculator — Nifty 50 & Nifty 100 ULIP Returns",
+  "og_description": "Compare Nifty 100 vs Nifty 50 LIC funds, ₹48,000 GA slab jump (54% vs 90%), 100% mortality refund, Online fee savings & ₹2.5L ULIP tax cap.",
+  "h1": "LIC Index Plus Calculator (Plan 873)",
+  "hero_subtitle": "Simulate LIC's Nifty 50 and Nifty 100 linked ULIP (UIN: 512L354V01) with exact Online vs Offline allocation charges, 1.35% FMC, dual-slab Guaranteed Additions, 100% mortality refund, and 0% GST.",
+  "faq_title": "LIC Index Plus (Plan 873): Common Questions",
+  "related_title": "Compare LIC ULIPs, Index Funds & Term Plans",
+  "related_links": [
+    { "href": "lic-siip-calculator", "label": "LIC SIIP (Plan 752 / 852 — 4-Fund ULIP) Calculator" },
+    { "href": "lic-nivesh-plus-calculator", "label": "LIC Nivesh Plus (Plan 749 — Single-Premium ULIP) Calculator" },
+    { "href": "lic-protection-plus-calculator", "label": "LIC Protection Plus (Plan 886 — Limited-Pay ULIP) Calculator" },
+    { "href": "lic-new-pension-plus-calculator", "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator" },
+    { "href": "lic-vs-sip-calculator", "label": "LIC vs Mutual Fund SIP Calculator" },
+    { "href": "lic-5-lakh-tax-free-guide", "label": "LIC Tax-Free Maturity Guide (₹2.5L ULIP & ₹5L Rules)" },
+    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876) Calculator" },
+    { "href": "lic-plan-comparison", "label": "Compare All LIC Plans Side-by-Side" }
   ],
   "sections": [
     {
-      "id": "snapshot",
-      "title": "LIC Index Plus (Plan 873) at a Glance",
+      "id": "what-is-index-plus-873",
+      "title": "What Is LIC's Index Plus (Plan 873)?",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "<strong>LIC's Index Plus (Plan No. 873, UIN: 512L354V01)</strong> is a non-participating, regular-premium, index-linked ULIP. Instead of traditional discretionary bonuses, your premiums buy units in either the <strong>Flexi Growth Fund</strong> (tracking Nifty 100) or <strong>Flexi Smart Growth Fund</strong> (tracking Nifty 50)—meaning returns are market-linked and <strong>not guaranteed</strong>."
+          "text": "For decades, LIC buyers who wanted equity growth had to rely on opaque actively managed portfolios. Launched in February 2024, <strong>LIC's Index Plus (Plan No. 873, UIN: 512L354V01)</strong> is LIC's first dedicated index-linked regular-premium ULIP — investing around <strong>Nifty 100</strong> and <strong>Nifty 50</strong> stocks starting at just <strong>₹2,500 a month</strong>."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two things trip up searchers right away: first, <strong>do not confuse Plan 873 with Plan 867</strong> (<a href=\"/{lang}/lic-new-pension-plus-calculator\" class=\"text-primary underline\">New Pension Plus</a> is a retirement annuity-locked ULIP, whereas Plan 873 is a regular life insurance ULIP where you take 100% of your maturity lump sum home). Second, Plan 873 has a sharp <strong>₹48,000/year premium threshold</strong> that nearly doubles your Guaranteed Additions — something you should check before picking ₹3,500/month over ₹4,000/month."
         },
         {
           "type": "table",
-          "caption": "LIC Index Plus (Plan 873) — Official Eligibility & Key Parameters",
-          "headers": ["Parameter", "Official Rule (licindia.in)"],
+          "caption": "Verified specifications for LIC's Index Plus (Plan 873, UIN 512L354V01), researched December 2026.",
+          "headers": ["Parameter", "Official Plan 873 Rule"],
           "rows": [
-            ["Plan / UIN / Type", "Plan 873 · UIN: 512L354V01 · Regular-Premium Index-Linked ULIP"],
-            ["Entry Age", "90 days to 50 years (10× SA) · up to 60 years (7× SA)"],
-            ["Policy Term & Maturity Age", "10 to 25 years · Max Maturity Age: 85 years"],
-            ["Minimum Premium", "Yearly: ₹30,000 · Half-Yearly: ₹15,000 · Quarterly: ₹7,500 · Monthly (NACH): ₹2,500"],
-            ["Basic Sum Assured", "10× Annualized Premium (Age ≤ 50) · 7× Annualized Premium (Age 51–60)"],
-            ["Lock-In & Loan", "5-year mandatory lock-in · Policy loans are NOT permitted"],
-            ["GST on Charges", "0% effective 22 Sep 2025 (previously 18% on ULIP charges)"]
+            ["Plan Number / UIN", "<strong>873 / 512L354V01</strong> (Active; launched February 2024)"],
+            ["Plan Category", "Unit-Linked, Non-Participating, Regular-Premium Index-Linked Life Insurance"],
+            ["Entry Age", "90 days to <strong>50 years</strong> (for 10× SA) · up to <strong>60 years</strong> (for 7× SA)"],
+            ["Policy Term &amp; PPT", "<strong>10 to 25 years</strong> (Regular Pay — PPT equals Policy Term)"],
+            ["Maturity Age", "18 years (min) to <strong>75 years</strong> (10× option) / <strong>85 years</strong> (7× option)"],
+            ["Minimum Premium", "<strong>₹30,000/yr</strong> · ₹15,000/half-yr · ₹7,500/qtr · <strong>₹2,500/month (NACH)</strong>"],
+            ["Basic Sum Assured", "<strong>10 × Annualized Premium</strong> (Age ≤ 50) · <strong>7 × Annualized Premium</strong> (Age 51–60; optional for 90d–50)"],
+            ["Lock-In &amp; Policy Loan", "<strong>5-year mandatory ULIP lock-in</strong> · No policy loan facility"],
+            ["GST on ULIP Charges", "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP fees removed)"]
           ]
         }
       ]
     },
     {
-      "id": "charges-and-ga",
-      "title": "Official Charges, Dual-Slab Guaranteed Additions & Mortality Refund",
+      "id": "two-nifty-funds",
+      "title": "Nifty 100 vs Nifty 50: How Plan 873's Two Funds Invest",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Unlike <a href=\"/{lang}/lic-siip-calculator\" class=\"text-primary underline\">LIC SIIP (Plan 752)</a>, Plan 873 has <strong>no dedicated pure Bond Fund</strong> — both active choices are high-equity funds benchmarked to NSE flagship indices, with <strong>4 free switches per policy year</strong> (₹100 thereafter):"
+        },
+        {
+          "type": "table",
+          "caption": "Official fund mandates in LIC Index Plus (Plan 873).",
+          "headers": ["Fund Name", "Benchmark Index Universe", "Equity Band", "Debt / Govt. Sec.", "Money Market &amp; Cash"],
+          "rows": [
+            ["<strong>Flexi Growth Fund</strong>", "<strong>NSE Nifty 100</strong> stocks (top 100 large-cap companies)", "40% – 100%", "0% – 40%", "0% – 40%"],
+            ["<strong>Flexi Smart Growth Fund</strong>", "<strong>NSE Nifty 50</strong> stocks (top 50 blue-chip companies)", "40% – 100%", "0% – 40%", "0% – 40%"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Practical implication: because neither active fund is a low-risk debt fund, you cannot shift 100% of your accumulated corpus into pure bonds inside Plan 873 right before maturity. Keep a 10+ year equity horizon and use the 5-year post-maturity Settlement Option if markets dip in your final year."
+        }
+      ]
+    },
+    {
+      "id": "charges-and-zero-gst",
+      "title": "Exact Charges: Online vs Offline Allocation, FMC & 0% GST",
       "blocks": [
         {
           "type": "table",
-          "caption": "LIC Index Plus (Plan 873) — Premium Allocation Charge (% of Premium)",
-          "headers": ["Policy Year", "Offline (Agents/Brokers)", "Online (licindia.in)"],
+          "caption": "Premium Allocation Charge (% deducted from each premium before buying units).",
+          "headers": ["Policy Year", "Offline (Agent / Branch)", "Online Direct (licindia.in)", "Annual Saving on ₹1,00,000/yr"],
           "rows": [
-            ["Year 1", "8.00%", "3.00%"],
-            ["Years 2 to 5", "5.50%", "2.00%"],
-            ["Year 6 onwards", "4.00%", "1.50%"]
+            ["1st Year", "8.00%", "<strong>3.00%</strong>", "₹5,000"],
+            ["2nd to 5th Year", "5.50%", "<strong>2.00%</strong>", "₹3,500/yr (₹14,000 over 4 yrs)"],
+            ["6th Year onwards", "4.00%", "<strong>1.50%</strong>", "₹2,500/yr"]
           ]
         },
         {
           "type": "list",
           "items": [
-            "<strong>Fund Management Charge (FMC):</strong> 1.35% p.a. for both Flexi Growth Fund (Nifty 100) and Flexi Smart Growth Fund (Nifty 50); 0.50% p.a. on Discontinued Policy Fund.",
-            "<strong>Guaranteed Additions (AP &lt; ₹48,000):</strong> Year 6: 3% · Year 10: 6% · Year 15: 12% · Year 20: 15% · Year 25: 18%.",
-            "<strong>Guaranteed Additions (AP ≥ ₹48,000):</strong> Year 6: 5% · Year 10: 10% · Year 15: 20% · Year 20: 25% · Year 25: 30% (total 90% over 25 years).",
-            "<strong>Refund of Mortality Charges:</strong> On survival to maturity with all due premiums paid, LIC refunds 100% of standard mortality charges deducted during the term."
+            "<strong>Fund Management Charge (FMC):</strong> <strong>1.35% p.a.</strong> across both Nifty-linked funds (0.50% p.a. on the Discontinued Policy Fund during lock-in).",
+            "<strong>Policy Administration Charge:</strong> Governed by LIC's Plan 873 CIS schedule (Nil in Years 1–5).",
+            "<strong>Mortality Charge &amp; 100% Refund:</strong> Monthly mortality units are cancelled on Sum at Risk while your fund is below Death Sum Assured — and <strong>100% of standard mortality charges are refunded at maturity</strong> if all due premiums are paid.",
+            "<strong>0% GST Reform (eff. 22 September 2025):</strong> Zero GST on allocation, FMC, mortality, and switching charges (down from 18%)."
           ]
         }
       ]
     },
     {
-      "id": "worked-example",
-      "title": "Worked Example: Age 30, ₹1,00,000/yr, 20-Year Term (8% Gross)",
+      "id": "dual-slab-guaranteed-additions",
+      "title": "Dual-Slab Guaranteed Additions: Why ₹4,000/Month Beats ₹3,500/Month",
       "blocks": [
         {
-          "type": "example",
-          "title": "Online vs Offline Index Plus (Illustrative, NOT Guaranteed)",
-          "text": "Total premiums paid: ₹20,00,000. Basic Sum Assured (10×): ₹10,00,000. Guaranteed Additions (Years 6, 10, 15, 20): ₹60,000. Online Allocation Charge: ₹33,500 vs Offline: ₹90,000. FMC (1.35%): ₹4,55,413. Mortality Refund at Maturity: ₹5,176. At 8% gross return, Online builds ₹41,59,006 (6.55% net IRR) while Offline builds ₹40,33,580 (6.29% net IRR) — ₹1,25,426 less. Removing 18% GST on charges (eff. 22 Sep 2025) adds ₹1,38,628 to the Online maturity corpus."
+          "type": "paragraph",
+          "text": "Plan 873 rewards Annualized Premiums of <strong>₹48,000 and above</strong> (just ₹4,000/month) with a much higher Guaranteed Addition table:"
+        },
+        {
+          "type": "table",
+          "caption": "Official Plan 873 Guaranteed Additions (% of one Annualized Premium credited as units).",
+          "headers": ["Completed Policy Year", "Annualized Premium &lt; ₹48,000", "Annualized Premium ≥ ₹48,000"],
+          "rows": [
+            ["End of 6th Year", "3.00%", "<strong>5.00%</strong>"],
+            ["End of 10th Year", "6.00%", "<strong>10.00%</strong>"],
+            ["End of 15th Year", "12.00%", "<strong>20.00%</strong>"],
+            ["End of 20th Year", "15.00%", "<strong>25.00%</strong>"],
+            ["End of 25th Year", "18.00%", "<strong>30.00%</strong>"],
+            ["<strong>25-Year Cumulative Total</strong>", "<strong>54.00% of 1 AP</strong>", "<strong>90.00% of 1 AP</strong>"]
+          ]
+        },
+        {
+          "type": "alert",
+          "title": "The ₹48,000/year cliff in plain rupees",
+          "text": "At ₹3,500/month (₹42,000/yr) for 25 years, total Guaranteed Additions are 54% × ₹42,000 = <strong>₹22,680</strong>. Bump your monthly NACH by ₹500 to <strong>₹4,000/month (₹48,000/yr)</strong> and you jump to the 90% slab = <strong>₹43,200</strong> — nearly double the free units!"
         }
       ]
     },
     {
-      "id": "tax-and-comparison",
-      "title": "Section 10(10D) Tax Rules & Index Plus vs SIIP",
+      "id": "worked-examples",
+      "title": "Worked Calculation Example (Month-by-Month Verified Math)",
       "blocks": [
         {
+          "type": "example",
+          "title": "Age 30 · ₹1,00,000/yr · 20-Year Term · 10× Cover · Online vs Offline @ 8% Gross (Illustrative)",
+          "points": [
+            "<strong>Total Premiums Paid:</strong> ₹20,00,000 · <strong>Basic Sum Assured (10×):</strong> ₹10,00,000.",
+            "<strong>Guaranteed Additions (Years 6, 10, 15 &amp; 20 = 60% in ≥₹48k slab):</strong> <strong>₹60,000</strong> added as units.",
+            "<strong>20-Year Charges (Online):</strong> Allocation = <strong>₹33,500</strong> (vs ₹90,000 Offline — saving ₹56,500 upfront) · 1.35% FMC = <strong>₹4,55,413</strong> · GST = <strong>₹0</strong>.",
+            "<strong>Mortality Refund at Maturity:</strong> +<strong>₹5,176</strong> returned at Year 20.",
+            "<strong>Projected Maturity (Age 50):</strong> <strong>₹41,59,006 Online</strong> (<strong>6.55% net IRR</strong>) vs <strong>₹40,33,580 Offline</strong> (6.29% net IRR) — <strong>₹1,25,426 higher online</strong>, including <strong>₹1,38,628</strong> gained from the 0% GST reform.",
+            "<strong>Tax Status:</strong> 100% tax-free under Section 10(10D) (10× cover + annual ULIP ≤ ₹2.5L)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liquidity-death-and-minor-rules",
+      "title": "Partial Withdrawals, Death Benefit & Minor Child Rules",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Partial Withdrawals (After 5-Year Lock-In):</strong> Permitted up to 20%–35% of Unit Fund Value depending on policy year bracket (after age 18 for minor lives, ₹100 fee), subject to minimum remaining balance rules. Partial withdrawals reduce Basic Sum Assured for 2 years and scale future Guaranteed Additions pro-rata.",
+            "<strong>Death Benefit:</strong> Higher of Basic Sum Assured (less partial withdrawals in the prior 2 years), Unit Fund Value, or 105% of total premiums paid. For children entering below age 8, risk starts after 2 years or at age 8, whichever is earlier.",
+            "<strong>Linked Accidental Death Benefit Rider &amp; 5-Yr Settlement:</strong> Optional accident cover during the term and staggered maturity payout option up to 5 years."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tax-rules",
+      "title": "Section 10(10D) Tax Rules: 10× vs 7× Cover & the ₹2.5 Lakh Cap",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>10× vs 7× Cover Choice:</strong> Buyers aged 90 days to 50 years can choose 7× or 10× Basic Sum Assured (ages 51–60 get only 7×). <strong>Always pick 10× if you want tax-free maturity</strong> — 7× fails the Section 10(10D) 10% premium-to-sum-assured test, making maturity gains taxable.",
+            "<strong>₹2,50,000 Annual ULIP Cap:</strong> Aggregate annual premiums across all ULIPs bought on or after 1 Feb 2021 must stay ≤ ₹2,50,000 for tax-free maturity. Read our <a href=\"/{lang}/lic-5-lakh-tax-free-guide\" class=\"text-primary underline\">LIC tax-free maturity guide</a>.",
+            "<strong>Section 80C &amp; 0% GST:</strong> Premiums qualify under Section 80C (Old Tax Regime) and ULIP charges carry 0% GST."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparison-and-verdict",
+      "title": "LIC Index Plus (873) vs Nifty 50 Index Mutual Fund + Term Plan",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Honest cost & tax comparison for an index investor.",
+          "headers": ["Dimension", "LIC Index Plus (873 Online)", "Direct Nifty 50 Index Fund + Term Plan"],
+          "rows": [
+            ["Portfolio", "Nifty 100 or Nifty 50 stocks (40%–100%)", "100% Nifty 50 / Nifty 100 replication"],
+            ["Annual Fund Fee", "1.35% FMC + 3%–1.5% Allocation", "<strong>0.15% – 0.30% TER</strong> (0% allocation)"],
+            ["Guaranteed Additions", "Up to 90% of 1 AP over 25 yrs", "None (1.1%/yr fee saving compounds every year)"],
+            ["Lock-In", "5 years", "Zero lock-in"],
+            ["Tax at Exit (20+ Yrs)", "<strong>0% tax</strong> (if 10× cover &amp; ≤ ₹2.5L/yr)", "<strong>12.5% LTCG</strong> on equity gains above ₹1.25L"],
+            ["Life Cover per ₹1L Outlay", "₹10 Lakh (bundled)", "₹1 Crore+ via separate <a href=\"/{lang}/lic-digi-term-calculator\" class=\"text-primary underline\">Digi Term 876</a>"]
+          ]
+        },
+        {
           "type": "paragraph",
-          "text": "Under Section 10(10D), Index Plus maturity is tax-free only if your entry age is 50 or below (10× Sum Assured) and your aggregate annual ULIP premiums across policies bought on or after 1 February 2021 do not exceed ₹2,50,000. Compare Index Plus against <a href='/{lang}/lic-siip-calculator' class='text-primary underline hover:text-primary/80'>LIC SIIP (Plan 752 / 852)</a> or a pure <a href='/{lang}/lic-vs-sip-calculator' class='text-primary underline hover:text-primary/80'>Term Plan + Mutual Fund SIP</a> before committing."
+          "text": "<strong>Bottom line:</strong> Even with 12.5% LTCG tax at exit, a 0.20%-TER Direct Nifty 50 Index Fund paired with a separate pure term policy typically compounds ahead over 15–20 years while giving 10× higher family cover (test both in our <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">LIC vs SIP calculator</a>). Choose <strong>LIC Index Plus Online</strong> (at ≥ ₹4,000/month under 10× cover, capped at ₹2.5L/year) when you specifically want an LIC-backed, Section 10(10D) tax-exempt index wrapper."
         }
       ]
     }
   ],
+  "faqs": [
+    {
+      "question": "What is LIC's Index Plus (Plan 873)?",
+      "answer": "LIC's Index Plus (Plan No. 873, UIN: 512L354V01) is a regular-premium, index-linked ULIP launched in February 2024. It invests in NSE Nifty 100 (Flexi Growth Fund) or NSE Nifty 50 (Flexi Smart Growth Fund) stocks with milestone Guaranteed Additions and a 100% Refund of Mortality Charges at maturity."
+    },
+    {
+      "question": "What is the difference between LIC Plan 873 and Plan 867?",
+      "answer": "Plan 873 (UIN: 512L354V01) is LIC's Index Plus — a life insurance ULIP where you receive 100% of your maturity corpus freely. Plan 867 (UIN: 512L347V01) is LIC's New Pension Plus — a retirement pension ULIP where at least 40% of the vesting corpus must buy a taxable annuity."
+    },
+    {
+      "question": "What is the minimum monthly investment in LIC Index Plus?",
+      "answer": "Minimum premium is ₹2,500 per month (NACH), ₹7,500 quarterly, ₹15,000 half-yearly, or ₹30,000 yearly — lower than LIC SIIP's ₹3,500/month minimum. However, investing at least ₹4,000/month (₹48,000/year) unlocks the higher 90% Guaranteed Addition slab."
+    },
+    {
+      "question": "Which fund is better in LIC Index Plus: Flexi Growth or Flexi Smart Growth?",
+      "answer": "Flexi Smart Growth tracks Nifty 50 (India's top 50 blue-chip leaders), while Flexi Growth tracks Nifty 100 (Nifty 50 plus Nifty Next 50 large-caps, offering slightly broader growth exposure and marginally higher volatility). Both carry the same 1.35% p.a. FMC, and you can switch between them free 4 times a year."
+    },
+    {
+      "question": "How do Guaranteed Additions work in Plan 873?",
+      "answer": "If all due premiums are paid, LIC credits Guaranteed Additions at the end of Years 6, 10, 15, 20, and 25. For Annualized Premiums below ₹48,000, rates are 3%, 6%, 12%, 15%, and 18% (54% total). For ₹48,000 and above, rates jump to 5%, 10%, 20%, 25%, and 30% (90% of one Annualized Premium over 25 years)."
+    },
+    {
+      "question": "Is LIC Index Plus maturity tax-free under Section 10(10D)?",
+      "answer": "Yes, provided you select 10× Basic Sum Assured (available up to entry age 50; the 7× option fails the 10% rule and is taxable) AND your total annual premium across all ULIPs bought on or after 1 February 2021 does not exceed ₹2,50,000."
+    },
+    {
+      "question": "How much do I save buying LIC Index Plus Online vs Offline?",
+      "answer": "Buying direct on licindia.in cuts allocation charges from 8% / 5.5% / 4% down to 3% / 2% / 1.5%. On ₹1,00,000/year over 20 years, that saves ₹56,500 in fees and boosts projected maturity at 8% gross return by ₹1,25,426."
+    },
+    {
+      "question": "Is GST charged on LIC Index Plus ULIP fees?",
+      "answer": "No. Effective 22 September 2025, GST on individual ULIP charges dropped from 18% to 0%. On a 20-year ₹1 lakh/year online policy at 8% gross return, 0% GST adds roughly ₹1,38,628 to projected maturity."
+    },
+    {
+      "question": "Can I switch into a safe debt or bond fund inside LIC Index Plus?",
+      "answer": "No. Unlike LIC SIIP (Plan 752), Index Plus only offers Flexi Growth (Nifty 100) and Flexi Smart Growth (Nifty 50), both carrying 40%–100% equity mandates. If you want an internal pure Bond Fund option to lock gains near maturity, consider LIC SIIP or LIC Protection Plus (Plan 886)."
+    },
+    {
+      "question": "Are mortality charges refunded in LIC Index Plus?",
+      "answer": "Yes. On surviving to maturity with an in-force policy (all due premiums paid), 100% of standard mortality charges deducted during the term are refunded along with your final Unit Fund Value."
+    }
+  ],
   "sources": [
     {
-      "label": "LIC of India Official — Index Plus (Plan 873, UIN: 512L354V01) Sales Brochure",
+      "label": "LIC of India Official — LIC's Index Plus (Plan No. 873, UIN: 512L354V01) Product Page & Sales Brochure",
       "url": "https://licindia.in/"
     },
     {
-      "label": "Department of Financial Services / GST Council — 0% GST on Individual Life & ULIP Policies (eff. 22 Sep 2025)",
+      "label": "IRDAI — Insurance Products Regulations 2024 & Unit-Linked Disclosures",
+      "url": "https://irdai.gov.in/"
+    },
+    {
+      "label": "Department of Financial Services, Govt. of India — 0% GST on Individual Life & ULIP Policies (effective 22 September 2025)",
       "url": "https://financialservices.gov.in/"
     },
     {
-      "label": "Income Tax Department — Section 10(10D) & ULIP ₹2.5 Lakh Cap",
+      "label": "Income Tax Department — Sections 80C, 10(10D), Finance Act 2021 ₹2.5L ULIP Cap & Section 112A",
       "url": "https://www.incometax.gov.in/"
     }
   ]
