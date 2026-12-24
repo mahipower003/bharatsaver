@@ -101,6 +101,12 @@ export default async function LicNewJeevanShantiCalculatorPage({
             <CardTitle className="text-lg">Related Pension & Retirement Tools</CardTitle>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-3 text-sm">
+            <Link href={`/${lang}/lic-smart-pension-calculator`} className="text-primary underline hover:text-primary/80">
+              LIC Smart Pension (Plan 879 — Active Immediate Annuity)
+            </Link>
+            <Link href={`/${lang}/lic-new-jeevan-dhara-ii-calculator`} className="text-primary underline hover:text-primary/80">
+              LIC New Jeevan Dhara-II (Plan 892 — Deferred)
+            </Link>
             <Link href={`/${lang}/scss-calculator`} className="text-primary underline hover:text-primary/80">
               SCSS Calculator (8.2%)
             </Link>

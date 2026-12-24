@@ -86,6 +86,7 @@ export const CATEGORIES: CategoryInfo[] = [
     iconName: 'TrendingUp',
     slugs: [
       'scss-calculator',
+      'lic-smart-pension-calculator',
       'post-office-mis-calculator',
       'epf-calculator',
       'swp-calculator',
