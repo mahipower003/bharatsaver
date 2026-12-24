@@ -122,6 +122,9 @@ export default async function LicSiipCalculatorPage({
             <CardTitle className="text-lg">Compare ULIP, SIP &amp; LIC Tools</CardTitle>
           </CardHeader>
           <CardContent className="flex flex-wrap gap-3 text-sm">
+            <Link href={`/${lang}/lic-nivesh-plus-calculator`} className="text-primary underline hover:text-primary/80">
+              LIC Nivesh Plus (Plan 749 — Single-Premium ULIP)
+            </Link>
             <Link href={`/${lang}/lic-vs-sip-calculator`} className="text-primary underline hover:text-primary/80">
               LIC vs Mutual Fund SIP Calculator
             </Link>

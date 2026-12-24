@@ -1,76 +1,260 @@
 {
-  "meta_title": "LIC Nivesh Plus Calculator (Plan 749) — Single-Premium ULIP & 0% GST",
-  "meta_description": "Calculate LIC Nivesh Plus (Plan 749, UIN 512L317V02) maturity at 4%, 8% & 10% with Option 1 (1.25×) vs Option 2 (10×), Guaranteed Additions & 0% GST.",
-  "og_title": "LIC Nivesh Plus (Plan 749) Calculator — Single-Premium ULIP",
-  "og_description": "Model Online (1.5%) vs Offline (3.3%) allocation fees, 1.35% FMC, Guaranteed Additions (3%–7%), and Section 10(10D) tax status for LIC Plan 749.",
-  "h1": "LIC Nivesh Plus Calculator (Plan 749): Single-Premium ULIP Returns & Tax",
-  "hero_subtitle": "Estimate your LIC Nivesh Plus (UIN: 512L317V02) maturity corpus with Option 1 (1.25×) vs Option 2 (10×), Online vs Offline allocation charges, Guaranteed Additions, and 0% GST savings.",
-  "faqs": [
-    {
-      "question": "What is LIC Nivesh Plus (Plan 749)?",
-      "answer": "LIC's Nivesh Plus (Plan 749, UIN: 512L317V02) is a non-participating, single-premium, unit-linked individual life insurance plan. You pay a one-time lump sum (minimum ₹1,25,000) for a 10–25 year term across four investment funds with Nil Policy Administration Charges."
-    },
-    {
-      "question": "What is the difference between Option 1 (1.25×) and Option 2 (10×)?",
-      "answer": "Option 1 gives Basic Sum Assured equal to 1.25× Single Premium (entry age 90 days to 70 years, max maturity 85) and its maturity gains are taxable because it fails the 10% Sum Assured rule. Option 2 gives 10× Single Premium (entry age 90 days to 35 years, max maturity 50) and qualifies for Section 10(10D) tax-free maturity if your aggregate annual ULIP premiums do not exceed ₹2,50,000."
-    },
-    {
-      "question": "How do Guaranteed Additions work in LIC Nivesh Plus?",
-      "answer": "For in-force policies, LIC adds 3% of Single Premium at Year 6, 4% at Year 10, 5% at Year 15, 6% at Year 20, and 7% at Year 25 (25% total over 25 years)."
-    },
-    {
-      "question": "How did the 22 September 2025 0% GST reform affect Plan 749?",
-      "answer": "Individual ULIP charges moved from 18% GST to 0% GST effective 22 September 2025. On a ₹5 lakh online policy over 15 years at 8% gross return (Option 1), removing 18% GST on charges adds ₹50,230 to your projected maturity corpus."
-    }
+  "meta_title": "LIC Nivesh Plus Calculator (Plan 749) 2026 – Single-Premium ULIP, Tax & GA",
+  "meta_description": "Calculate LIC Nivesh Plus (Plan 749, UIN 512L317V02) maturity at 4%, 8% & 10% with Option 1 (1.25×) vs Option 2 (10×), Online 1.5% vs Offline 3.3% fee, Guaranteed Additions & 0% GST.",
+  "og_title": "LIC Nivesh Plus (Plan 749) Calculator — Single-Premium ULIP Returns & Tax",
+  "og_description": "Compare Option 1 (1.25×) vs Option 2 (10×), Nil Policy Admin fee, 1.35% FMC, Guaranteed Additions (3%–7%), and the Section 10(10D) ₹2.5L ULIP tax cap.",
+  "h1": "LIC Nivesh Plus Calculator (Plan 749)",
+  "hero_subtitle": "See what your one-time investment in LIC's Nivesh Plus (UIN: 512L317V02) can grow to after real Online vs Offline allocation fees, 1.35% FMC, mortality drag, Guaranteed Additions, and 0% GST — plus whether your payout will actually be tax-free.",
+  "faq_title": "LIC Nivesh Plus (Plan 749 / Legacy 849): Common Questions",
+  "related_title": "Compare LIC ULIPs & Single-Premium Calculators",
+  "related_links": [
+    { "href": "lic-siip-calculator", "label": "LIC SIIP (Plan 752 / 852 — Regular ULIP) Calculator" },
+    { "href": "lic-index-plus-calculator", "label": "LIC Index Plus (Plan 873 — Nifty ULIP) Calculator" },
+    { "href": "lic-protection-plus-calculator", "label": "LIC Protection Plus (Plan 886) Calculator" },
+    { "href": "lic-new-pension-plus-calculator", "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator" },
+    { "href": "lic-single-premium-endowment-calculator", "label": "LIC Single Premium Endowment (Plan 717) Calculator" },
+    { "href": "lic-5-lakh-tax-free-guide", "label": "LIC Tax-Free Maturity Rules (₹2.5L ULIP & ₹5L Cap)" },
+    { "href": "lic-vs-sip-calculator", "label": "LIC vs Mutual Fund SIP Calculator" },
+    { "href": "lic-plan-comparison", "label": "Compare All LIC Plans Side-by-Side" }
   ],
   "sections": [
     {
-      "id": "snapshot",
-      "title": "LIC Nivesh Plus (Plan 749) at a Glance",
+      "id": "what-is-nivesh-plus-749",
+      "title": "What Is LIC's Nivesh Plus (Plan 749 — Legacy Plan 849)?",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "<strong>LIC's Nivesh Plus (Plan No. 749, UIN: 512L317V02)</strong> is a single-premium ULIP with <strong>Nil Policy Administration Charges</strong>, one-time allocation charges (1.50% Online vs 3.30% Offline), and milestone Guaranteed Additions."
+          "text": "If you have a lump sum sitting in a savings account or maturing FD — say ₹2 lakh, ₹5 lakh, or ₹15 lakh — and an agent pitches <strong>LIC Nivesh Plus</strong> as a \"one-time investment with market returns and Guaranteed Additions\", two details decide whether you come out ahead: <strong>which death-cover option you pick (1.25× vs 10×)</strong> and <strong>whether your maturity crosses the ₹2.5 lakh ULIP tax limit.</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>LIC's Nivesh Plus (Plan No. 749, UIN: 512L317V02)</strong> is a non-participating, unit-linked, single-premium individual life insurance plan. Originally launched in March 2020 as <strong>Plan 849 (UIN: 512L317V01)</strong>, LIC updated it in October 2024 to <strong>Plan 749</strong> under IRDAI's revised product framework (raising the minimum single premium from ₹1,00,000 to <strong>₹1,25,000</strong>). You pay once, choose one of four equity/debt funds for 10 to 25 years, pay <strong>zero monthly policy administration charges</strong>, and receive milestone Guaranteed Additions along the way."
         },
         {
           "type": "table",
-          "caption": "LIC Nivesh Plus (Plan 749) — Official Parameters",
-          "headers": ["Parameter", "Official Rule (licindia.in)"],
+          "caption": "Verified specifications for LIC's Nivesh Plus (Plan 749, UIN 512L317V02), researched December 2026.",
+          "headers": ["Parameter", "Official Plan 749 Rule"],
           "rows": [
-            ["Plan / UIN / Type", "Plan 749 · UIN: 512L317V02 · Single-Premium ULIP"],
-            ["Minimum Single Premium", "₹1,25,000 (No upper limit)"],
-            ["Policy Term", "10 to 25 years"],
-            ["Option 1 (1.25× SA)", "Entry 90 days–70 yrs · Max Maturity 85 yrs · Maturity taxable"],
-            ["Option 2 (10× SA)", "Entry 90 days–35 yrs · Max Maturity 50 yrs · Tax-free if ≤ ₹2.5L"],
-            ["Guaranteed Additions", "Y6: 3% · Y10: 4% · Y15: 5% · Y20: 6% · Y25: 7% of Single Premium"],
-            ["GST on Charges", "0% effective 22 Sep 2025 (previously 18% on ULIP charges)"]
+            ["Plan Number / UIN", "<strong>749 / 512L317V02</strong> (Active; succeeded Plan 849 / 512L317V01 in Oct 2024)"],
+            ["Plan Type", "Unit-Linked, Non-Participating, Single-Premium Individual Life Insurance (ULIP)"],
+            ["Minimum Single Premium", "<strong>₹1,25,000</strong> (multiples of ₹5,000 thereafter; legacy Plan 849 was ₹1,00,000)"],
+            ["Maximum Single Premium", "No upper limit (subject to underwriting)"],
+            ["Option 1 (1.25× Cover)", "Basic Sum Assured = <strong>1.25 × Single Premium</strong> · Entry: 90 days to 70 yrs · Max Maturity: 85 yrs"],
+            ["Option 2 (10× Cover)", "Basic Sum Assured = <strong>10 × Single Premium</strong> · Entry: 90 days to 35 yrs · Max Maturity: 50 yrs"],
+            ["Policy Term", "10 to 25 years (for Option 2 at entry ages 26–35, max term is 50 minus entry age)"],
+            ["Lock-In &amp; Policy Loan", "<strong>5-year mandatory ULIP lock-in</strong> · No policy loan facility"],
+            ["GST on ULIP Charges", "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP charges removed)"]
           ]
         }
       ]
     },
     {
-      "id": "worked-example",
-      "title": "Worked Example: ₹5,00,000 Single Premium Online, 15-Year Term (8% Gross)",
+      "id": "option-1-vs-option-2-trap",
+      "title": "Option 1 (1.25×) vs Option 2 (10×): The Mortality & Tax Trade-Off",
       "blocks": [
         {
+          "type": "paragraph",
+          "text": "You must lock in Option 1 or Option 2 at purchase — you cannot switch between them later. They behave like two completely different financial products:"
+        },
+        {
+          "type": "table",
+          "caption": "Side-by-side impact of Option 1 vs Option 2 in Plan 749.",
+          "headers": ["Dimension", "Option 1 (1.25× Single Premium)", "Option 2 (10× Single Premium)"],
+          "rows": [
+            ["Life Cover on ₹2,00,000", "₹2,50,000", "<strong>₹20,00,000</strong>"],
+            ["Eligible Entry Ages", "90 days to <strong>70 years</strong>", "90 days to <strong>35 years</strong> only"],
+            ["Mortality Charge Drag", "<strong>Tiny</strong> — stops completely once Fund Value crosses 1.25× Single Premium", "<strong>High</strong> — LIC deducts mortality on (10× SP − Fund Value) for most of the term"],
+            ["Pre-Tax Net CAGR (Age 30, 15Y @ 8%)", "~<strong>6.87%</strong>", "~<strong>5.78%</strong> (over 1% annual drag from 10× life cover)"],
+            ["Section 10(10D) Tax-Free Eligibility", "<strong>No — always taxable</strong> (premium exceeds 10% of Sum Assured)", "<strong>Yes, ONLY if Single Premium ≤ ₹2,50,000</strong> (and total annual ULIP premiums ≤ ₹2.5L)"]
+          ]
+        },
+        {
+          "type": "alert",
+          "title": "Why putting ₹5 Lakh into Option 2 (10×) backfires",
+          "text": "Under the Finance Act 2021 ULIP rule, if your aggregate ULIP premium in any year exceeds <strong>₹2,50,000</strong>, maturity gains lose Section 10(10D) exemption and are taxed as capital gains — even if you picked 10× cover! So on a single premium above ₹2.5 lakh, Option 2 charges you heavy 10× mortality fees without giving you tax-free maturity. Above ₹2.5 lakh, buyers who only want investment growth pick Option 1 (and buy a separate <a href=\"/{lang}/lic-digi-term-calculator\" class=\"text-primary underline\">pure term plan</a> if they actually need life cover)."
+        }
+      ]
+    },
+    {
+      "id": "four-funds-and-switching",
+      "title": "The 4 Segregated Investment Funds & Free Switching",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your single premium (after the one-time allocation charge) buys units at NAV in whichever of the four funds below you choose. Market risk sits 100% with you — NAVs move daily. You get <strong>4 free fund switches every policy year</strong> (₹100 per extra switch), which lets you shift from Growth Fund into Bond Fund a couple of years before maturity to protect gains."
+        },
+        {
+          "type": "table",
+          "caption": "Official Plan 749 segregated fund options and asset-allocation bands.",
+          "headers": ["Fund Name", "Risk Level", "Equity Shares", "Govt. / Corporate Debt", "Money Market &amp; Cash"],
+          "rows": [
+            ["<strong>Bond Fund</strong>", "Low", "0%", "60% – 100%", "0% – 40%"],
+            ["<strong>Secured Fund</strong>", "Lower–Medium", "15% – 45%", "45% – 85%", "0% – 40%"],
+            ["<strong>Balanced Fund</strong>", "Medium", "30% – 70%", "30% – 70%", "0% – 40%"],
+            ["<strong>Growth Fund</strong>", "High", "40% – 100%", "0% – 60%", "0% – 40%"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you surrender during the first 5 years, your fund moves to the <strong>Discontinued Policy Fund</strong> (100% debt/money-market, <strong>0.50% p.a. FMC</strong>, minimum guaranteed floor per IRDAI ULIP norms) and pays out once the 5-year lock-in finishes."
+        }
+      ]
+    },
+    {
+      "id": "charges-ga-and-zero-gst",
+      "title": "Exact Charges, Guaranteed Additions (3%–7%) & 0% GST Boost",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>One-Time Premium Allocation Charge:</strong> <strong>1.50% Online</strong> (direct on <code>licindia.in</code>) vs <strong>3.30% Offline</strong> (agent/branch). Buying ₹10 lakh online saves ₹18,000 on day one.",
+            "<strong>Policy Administration Charge:</strong> <strong>Nil (₹0)</strong> throughout the entire policy term.",
+            "<strong>Fund Management Charge (FMC):</strong> <strong>1.35% p.a.</strong> across all four active funds, adjusted daily before NAV declaration.",
+            "<strong>Mortality Charge:</strong> Deducted monthly by cancelling units based on your attained age and <em>Sum at Risk</em> = <code>max(0, Basic Sum Assured − Fund Value)</code>. Once your Unit Fund grows larger than your Basic Sum Assured, Sum at Risk becomes zero and mortality charges stop completely.",
+            "<strong>Discontinuance Charge (Years 1–4 only):</strong> Maximum ₹2,000 (Year 1), ₹1,500 (Year 2), ₹1,000 (Year 3), ₹500 (Year 4), and <strong>Nil from Year 5 onwards</strong>.",
+            "<strong>0% GST Reform (effective 22 September 2025):</strong> Earlier, LIC levied 18% GST on allocation, FMC, mortality, and switching charges. Removing that 18% tax effectively cuts ongoing FMC drag from 1.593% down to 1.35% p.a."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Official Plan 749 Guaranteed Additions (% of Single Premium credited as extra units).",
+          "headers": ["Completed Policy Year", "Guaranteed Addition (% of Single Premium)", "Cumulative GA Added So Far"],
+          "rows": [
+            ["End of 6th Year", "<strong>3.00%</strong>", "3.00%"],
+            ["End of 10th Year", "<strong>4.00%</strong>", "7.00%"],
+            ["End of 15th Year", "<strong>5.00%</strong>", "12.00%"],
+            ["End of 20th Year", "<strong>6.00%</strong>", "18.00%"],
+            ["End of 25th Year", "<strong>7.00%</strong>", "<strong>25.00%</strong>"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Guaranteed Additions are converted into units at that anniversary's NAV with zero allocation charge. Note: if you make a partial withdrawal after Year 5, future Guaranteed Additions reduce in proportion to the withdrawals made."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Two Worked Calculation Examples (Month-by-Month Simulation)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "All growth numbers below are <strong>illustrative and not guaranteed</strong>, using an 8% gross return assumption (IRDAI's upper standard illustration rate)."
+        },
+        {
           "type": "example",
-          "title": "Option 1 (1.25×) vs Option 2 (10×) Tax & Return Math",
-          "text": "On ₹5,00,000 Online (1.50% allocation = ₹7,500) over 15 years at 8% gross return: Guaranteed Additions total ₹60,000 (12%), FMC drag is ₹1,71,200, mortality is ₹453, and projected maturity reaches ₹13,53,702 (6.87% net CAGR) — ₹50,230 higher than under the old 18% GST regime."
+          "title": "Example 1: Age 35 · ₹5,00,000 Single Premium · Option 1 (1.25×) · Online · 15 Years @ 8% Gross",
+          "points": [
+            "<strong>Day-1 Invested Amount:</strong> ₹5,00,000 − ₹7,500 (1.50% Online allocation fee) = <strong>₹4,92,500</strong> (Basic Sum Assured = ₹6,25,000).",
+            "<strong>Guaranteed Additions (Years 6, 10 &amp; 15 = 12%):</strong> ₹15,000 + ₹20,000 + ₹25,000 = <strong>₹60,000</strong> injected into units.",
+            "<strong>Total 15-Year Charges:</strong> FMC drag = ₹1,71,200 · Illustrative mortality = only <strong>₹453</strong> (because Fund Value crosses ₹6.25L within a few years) · GST = <strong>₹0</strong>.",
+            "<strong>Projected Maturity Corpus (Age 50):</strong> <strong>₹13,53,702</strong> (6.87% net CAGR) — <strong>₹50,230 more</strong> than under the pre-Sep 2025 18% GST rules (₹13,03,472).",
+            "<strong>Tax Check:</strong> Because Option 1 cover is 1.25× (and premium exceeds ₹2.5L), gains at maturity are taxable under ULIP capital-gains rules; death claim remains 100% tax-free."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Example 2: Age 30 · ₹2,00,000 Single Premium · Option 2 (10×) · Online · 15 Years @ 8% Gross",
+          "points": [
+            "<strong>Day-1 Invested Amount:</strong> ₹2,00,000 − ₹3,000 (1.50% Online fee) = <strong>₹1,97,000</strong>, with <strong>₹20,00,000 life cover</strong> from day one.",
+            "<strong>Charges vs Additions:</strong> Guaranteed Additions add <strong>₹24,000</strong> (12%), FMC deducts ₹62,594, and maintaining ₹20L cover deducts ~<strong>₹49,267</strong> in illustrative mortality units.",
+            "<strong>Projected Maturity Corpus (Age 45):</strong> <strong>₹4,64,836</strong> (5.78% net CAGR, including ₹32,886 saved by 0% GST).",
+            "<strong>Tax Check:</strong> Meets the 10× cover rule AND stays within the ₹2,50,000 annual ULIP cap — eligible for <strong>100% tax-free maturity under Section 10(10D)</strong> (provided you pay no other ULIP premiums that year)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liquidity-minor-and-policy-conditions",
+      "title": "Partial Withdrawals, Minor Child Rules & Death Benefit",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Partial Withdrawals (After 5 Completed Years):</strong> Allowed up to <strong>15%</strong> of Unit Fund Value in Years 6–10, <strong>20%</strong> in Years 11–15, <strong>25%</strong> in Years 16–20, and <strong>30%</strong> in Years 21–25 (₹100 fee per withdrawal). The remaining fund balance after withdrawal cannot fall below <strong>1× Single Premium</strong>. For minor lives, partial withdrawals are allowed only after the child turns 18.",
+            "<strong>Risk Commencement for Children Under Age 8:</strong> If the child enters below 8 years (minimum 90 days completed), life risk starts 2 years after commencement or on the policy anniversary coinciding with/immediately following age 8, whichever is earlier. On unfortunate death <em>before</em> risk starts, LIC pays the Unit Fund Value; <em>after</em> risk starts, LIC pays the higher of Basic Sum Assured (less partial withdrawals in the prior 2 years) or Unit Fund Value.",
+            "<strong>Optional Rider:</strong> LIC's Linked Accidental Death Benefit Rider can be attached (for adults after age 18, within cover limits), deducting a small monthly rider charge from units.",
+            "<strong>Settlement Option:</strong> Instead of taking maturity in one shot during a market dip, you can take payouts in installments over up to <strong>5 years</strong> after maturity (fund risk &amp; 1.35% FMC continue during settlement)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparison-and-verdict",
+      "title": "Nivesh Plus (749) vs SIIP (752) vs Single Premium Endowment (717) vs Mutual Fund",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing single-premium and market-linked alternatives for a lump-sum investor.",
+          "headers": ["Feature", "LIC Nivesh Plus (749)", "LIC SIIP (752)", "Single Prem. Endowment (717)", "Direct Mutual Fund Lump Sum"],
+          "rows": [
+            ["Payment style", "<strong>One-time single premium</strong>", "Regular yearly/monthly", "One-time single premium", "One-time or STP"],
+            ["Return type", "Market-linked NAV + 3%–7% GA", "Market-linked NAV + 5%–25% GA", "Guaranteed SA + declared bonuses", "100% market-linked NAV"],
+            ["Upfront / ongoing fee", "1.5% Online + 1.35% FMC (0 admin)", "2.5%–1% Online + 1.35% FMC", "Bundled traditional actuarial pricing", "0% entry + ~0.2%–0.8% TER"],
+            ["Lock-in period", "5 years", "5 years", "Surrender value after 1 yr (penal)", "None (except 3-yr ELSS)"],
+            ["Tax on maturity / sale", "Tax-free ONLY on Opt 2 ≤ ₹2.5L; else taxable", "Tax-free if annual ULIP ≤ ₹2.5L", "Taxable (1.25× SA fails 10% rule)", "12.5% LTCG above ₹1.25L equity gain/yr"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>Bottom line:</strong> If you are under 35 with up to ₹2.5 lakh to park for 15–20 years and want free internal debt-to-equity switching plus Section 10(10D) tax-free maturity under Option 2, buying <strong>Plan 749 directly online on <code>licindia.in</code></strong> (to pay 1.5% instead of 3.3%) is clean and transparent. For larger ₹10L+ lump sums where ULIP tax exemption no longer applies anyway, compare net wealth against a low-cost index fund in our <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">LIC vs Mutual Fund calculator</a> or check guaranteed traditional returns in <a href=\"/{lang}/lic-single-premium-endowment-calculator\" class=\"text-primary underline\">Single Premium Endowment (Plan 717)</a>."
         }
       ]
     }
   ],
+  "faqs": [
+    {
+      "question": "What is LIC's Nivesh Plus (Plan 749), and how is it different from Plan 849?",
+      "answer": "LIC's Nivesh Plus (Plan No. 749, UIN: 512L317V02) is LIC's active single-premium ULIP. It replaced the earlier Plan 849 (UIN: 512L317V01) in October 2024 under IRDAI's updated product rules, increasing the minimum single premium from ₹1,00,000 to ₹1,25,000 while keeping the two cover options (1.25× and 10×), Nil Policy Admin Charge, four funds, and milestone Guaranteed Additions."
+    },
+    {
+      "question": "Should I choose Option 1 (1.25×) or Option 2 (10×) in LIC Nivesh Plus?",
+      "answer": "If you are aged 35 or below and investing ₹2,50,000 or less (with no other ULIP premiums that year), Option 2 (10× cover) gives high life cover and qualifies for tax-free maturity under Section 10(10D), though higher mortality charges trim pre-tax CAGR by ~1%. If you are over 35, or investing more than ₹2,50,000 (where maturity gains are taxable anyway), Option 1 (1.25×) avoids heavy mortality drag and leaves a much larger fund corpus."
+    },
+    {
+      "question": "Is LIC Nivesh Plus maturity 100% tax-free?",
+      "answer": "Not automatically. Option 1 (1.25× cover) fails the Section 10(10D) 10%-of-Sum-Assured rule, so its maturity gains are always taxable. Option 2 (10× cover) meets the 10% rule, so maturity is tax-free ONLY if your aggregate annual premium across all ULIPs issued on or after 1 February 2021 does not exceed ₹2,50,000. Death claims under both options remain 100% tax-free."
+    },
+    {
+      "question": "How much are Guaranteed Additions in Plan 749?",
+      "answer": "As long as the policy is in-force, LIC credits Guaranteed Additions as a percentage of your Single Premium into your unit fund: 3% at the end of Year 6, 4% at Year 10, 5% at Year 15, 6% at Year 20, and 7% at Year 25 — totaling 25% of your Single Premium over a 25-year term."
+    },
+    {
+      "question": "What are all the charges deducted in LIC Nivesh Plus?",
+      "answer": "There are four main charges: (1) a one-time Premium Allocation Charge of 1.50% Online or 3.30% Offline; (2) Nil (₹0) Policy Administration Charge; (3) 1.35% p.a. Fund Management Charge across active funds; and (4) monthly Mortality Charge on Sum at Risk (Basic Sum Assured minus Fund Value — which drops to ₹0 once your Fund Value exceeds Basic Sum Assured). Up to 4 fund switches a year are free."
+    },
+    {
+      "question": "Is GST still charged on LIC Nivesh Plus ULIP fees?",
+      "answer": "No. Effective 22 September 2025, GST on individual life and ULIP policy charges dropped from 18% to 0%. On a ₹5 lakh online policy held for 15 years at 8% gross return (Option 1), 0% GST adds roughly ₹50,230 to your projected maturity value."
+    },
+    {
+      "question": "When can I withdraw money from LIC Nivesh Plus?",
+      "answer": "After completing the mandatory 5-year ULIP lock-in (and after age 18 if the life assured is a minor), you can make partial withdrawals up to 15% of Fund Value in Years 6–10, 20% in Years 11–15, 25% in Years 16–20, and 30% in Years 21–25, provided the remaining balance stays at least equal to 1× Single Premium. Full surrender after 5 years carries zero discontinuance charge."
+    },
+    {
+      "question": "Can I take a loan against LIC Nivesh Plus Plan 749?",
+      "answer": "No. Policy loans are not available under LIC Nivesh Plus. If loan access on a single-premium policy is essential, check LIC's traditional Single Premium Endowment Plan (Plan 717) instead."
+    },
+    {
+      "question": "How many free fund switches do I get in a year?",
+      "answer": "You get 4 free switches every policy year among Bond, Secured, Balanced, and Growth funds. Any additional switch in the same policy year costs ₹100."
+    }
+  ],
   "sources": [
     {
-      "label": "LIC of India Official — Nivesh Plus (Plan 749, UIN: 512L317V02) Sales Brochure",
+      "label": "LIC of India Official — LIC's Nivesh Plus (Plan No. 749, UIN: 512L317V02) Product Page & Sales Brochure",
       "url": "https://licindia.in/"
     },
     {
-      "label": "Department of Financial Services — 0% GST on Individual Life & ULIP Policies (eff. 22 Sep 2025)",
+      "label": "IRDAI — Insurance Products Regulations 2024 & Unit-Linked Lock-In / Discontinuance Rules",
+      "url": "https://irdai.gov.in/"
+    },
+    {
+      "label": "Department of Financial Services, Govt. of India — 0% GST on Individual Life & ULIP Policies (effective 22 September 2025)",
       "url": "https://financialservices.gov.in/"
     },
     {
-      "label": "Income Tax Department — Section 10(10D) & ULIP ₹2.5 Lakh Cap",
+      "label": "Income Tax Department — Section 10(10D), Finance Act 2021 ₹2.5 Lakh ULIP Rule & Section 112A",
       "url": "https://www.incometax.gov.in/"
     }
   ]
