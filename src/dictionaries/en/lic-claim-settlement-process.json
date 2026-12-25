@@ -8,11 +8,26 @@
   "faq_title": "LIC Claim Settlement & Nomination: Frequently Asked Questions",
   "related_title": "Related LIC Policyholder Servicing Tools",
   "related_links": [
-    { "href": "lic-unclaimed-amount-check", "label": "Check Unclaimed LIC Maturity / Death Amounts Online" },
-    { "href": "lic-grievance-ombudsman-fraud-guide", "label": "LIC Claim Rejection Escalation & Insurance Ombudsman Guide" },
-    { "href": "lic-policy-status", "label": "LIC Policy Status Check Online" },
-    { "href": "lic-maturity-calculator", "label": "LIC Maturity & Bonus Calculator" },
-    { "href": "nri-lic-policy-guide", "label": "NRI LIC Claim & FATCA/CRS Repatriation Guide" }
+    {
+      "href": "lic-unclaimed-amount-check",
+      "label": "Check Unclaimed LIC Maturity / Death Amounts Online"
+    },
+    {
+      "href": "lic-grievance-ombudsman-fraud-guide",
+      "label": "LIC Claim Rejection Escalation & Insurance Ombudsman Guide"
+    },
+    {
+      "href": "lic-policy-status",
+      "label": "LIC Policy Status Check Online"
+    },
+    {
+      "href": "lic-maturity-calculator",
+      "label": "LIC Maturity & Bonus Calculator"
+    },
+    {
+      "href": "nri-lic-policy-guide",
+      "label": "NRI LIC Claim & FATCA/CRS Repatriation Guide"
+    }
   ],
   "sections": [
     {
@@ -41,11 +56,31 @@
         {
           "type": "table",
           "caption": "Official LIC death claim document & investigation rules.",
-          "headers": ["Claim Category", "Forms Required", "IRDAI Settlement SLA", "Section 45 Protection"],
+          "headers": [
+            "Claim Category",
+            "Forms Required",
+            "IRDAI Settlement SLA",
+            "Section 45 Protection"
+          ],
           "rows": [
-            ["<strong>Non-Early Death Claim</strong> (&gt;3 continuous years from issue/revival)", "<strong>Form 3783</strong> + Original Bond + Death Cert + Claimant KYC/NEFT", "<strong>15 days</strong> from document receipt", "<strong>Protected u/s 45</strong> — cannot be questioned on any ground after 3 full years!"],
-            ["<strong>Early Death Claim</strong> (&lt;3 years from issue or last revival)", "Form 3783 + <strong>3784 (Doctor) + 3816 (Hospital) + 3785 (Employer) + 3801 (Cremation)</strong>", "<strong>45 days</strong> max (30d inquiry + 15d payout)", "LIC verifies medical non-disclosure / pre-existing illnesses"],
-            ["<strong>Accidental Death / AD&amp;DB Rider</strong>", "Above + <strong>FIR, Panchnama &amp; Post-Mortem Report</strong>", "15–45 days", "Accident must cause death within 180 days"]
+            [
+              "<strong>Non-Early Death Claim</strong> (&gt;3 continuous years from issue/revival)",
+              "<strong>Form 3783</strong> + Original Bond + Death Cert + Claimant KYC/NEFT",
+              "<strong>15 days</strong> from document receipt",
+              "<strong>Protected u/s 45</strong> — cannot be questioned on any ground after 3 full years!"
+            ],
+            [
+              "<strong>Early Death Claim</strong> (&lt;3 years from issue or last revival)",
+              "Form 3783 + <strong>3784 (Doctor) + 3816 (Hospital) + 3785 (Employer) + 3801 (Cremation)</strong>",
+              "<strong>45 days</strong> max (30d inquiry + 15d payout)",
+              "LIC verifies medical non-disclosure / pre-existing illnesses"
+            ],
+            [
+              "<strong>Accidental Death / AD&amp;DB Rider</strong>",
+              "Above + <strong>FIR, Panchnama &amp; Post-Mortem Report</strong>",
+              "15–45 days",
+              "Accident must cause death within 180 days"
+            ]
           ]
         }
       ]

@@ -5,7 +5,81 @@
   "meta_description": "किसी भी LIC प्लान — जीवन लाभ, जीवन आनंद, जीवन उमंग आदि का प्रीमियम निकालें। 0% GST के साथ सालाना/मासिक किस्त और मैच्योरिटी राशि देखें।",
   "tool": {
     "title": "यूनिवर्सल LIC प्रीमियम कैलकुलेटर",
-    "form_description": "अपनी LIC पॉलिसी चुनें, उम्र और सम एश्योर्ड दर्ज करें और तुरंत प्रीमियम और मैच्योरिटी विवरण पाएं।"
+    "form_description": "अपनी LIC पॉलिसी चुनें, उम्र और सम एश्योर्ड दर्ज करें और तुरंत प्रीमियम और मैच्योरिटी विवरण पाएं।",
+    "category_label": "Plan Category",
+    "sub_category_label": "Sub-Category",
+    "plan_label": "LIC Plan",
+    "category_placeholder": "Select a category",
+    "sub_category_placeholder": "Select category first",
+    "plan_placeholder": "Select a plan",
+    "view_calculator_button": "Calculate Premium",
+    "categories": {
+      "endowment": "Endowment Plans",
+      "whole_life": "Whole Life Plans",
+      "term_insurance": "Term Insurance",
+      "pension": "Pension & Annuity",
+      "ulip": "ULIPs",
+      "money_back": "Money Back Plans",
+      "micro": "Micro Insurance"
+    },
+    "sub_categories": {
+      "endowment": {},
+      "whole_life": {},
+      "term_insurance": {},
+      "pension": {},
+      "ulip": {},
+      "money_back": {},
+      "micro": {}
+    },
+    "plans": {
+      "endowment": {
+        "jeevan-utsav-calculator": "LIC Jeevan Utsav (771 / 883)",
+        "lic-jeevan-umang-calculator": "LIC Jeevan Umang (945 / 745)",
+        "lic-jeevan-anand-calculator": "LIC New Jeevan Anand (915 / 715)",
+        "lic-jeevan-lakshya-calculator": "LIC Jeevan Lakshya (933 / 733)",
+        "lic-single-premium-endowment-calculator": "LIC Single Premium Endowment (717 / 917)",
+        "lic-jeevan-labh-calculator": "LIC Jeevan Labh (936 / 736)"
+      },
+      "whole_life": {
+        "lic-jeevan-umang-calculator": "LIC Jeevan Umang (945 / 745)",
+        "jeevan-utsav-calculator": "LIC Jeevan Utsav (771 / 883)"
+      },
+      "term_insurance": {
+        "lic-term-insurance": "LIC Tech Term (954 / 854)",
+        "lic-digi-term-calculator": "LIC Digi Term (Plan 876)",
+        "lic-saral-jeevan-bima-calculator": "LIC Saral Jeevan Bima (Plan 859)",
+        "lic-jeevan-raksha-calculator": "LIC Jeevan Raksha (Plan 894)",
+        "lic-jeevan-kiran-calculator": "LIC Jeevan Kiran (Plan 870 — Withdrawn)"
+      },
+      "pension": {
+        "lic-smart-pension-calculator": "LIC Smart Pension (Plan 879 — Immediate Annuity)",
+        "lic-new-jeevan-dhara-ii-calculator": "LIC New Jeevan Dhara-II (Plan 892 — Deferred Annuity)",
+        "lic-new-pension-plus-calculator": "LIC New Pension Plus (Plan 867 — ULIP)",
+        "lic-jeevan-akshay-vii-calculator": "LIC Jeevan Akshay-VII (Plan 857 · Legacy)",
+        "lic-saral-pension-calculator": "LIC Saral Pension (Plan 862)",
+        "nps-calculator": "NPS Calculator",
+        "apy-calculator": "APY Calculator",
+        "ups-pension-calculator": "UPS Pension Calculator"
+      },
+      "ulip": {
+        "lic-nivesh-plus-calculator": "LIC Nivesh Plus (Plan 749)",
+        "lic-protection-plus-calculator": "LIC Protection Plus (Plan 886)",
+        "lic-index-plus-calculator": "LIC Index Plus (Plan 873)",
+        "lic-siip-calculator": "LIC SIIP (Plan 752 / 852)",
+        "lic-new-pension-plus-calculator": "LIC New Pension Plus (Plan 867)",
+        "lic-maturity-calculator": "LIC Maturity Calculator"
+      },
+      "money_back": {
+        "lic-jeevan-labh-calculator": "LIC Jeevan Labh (936 / 736)",
+        "lic-money-back-25-years-calculator": "LIC Money Back 25 Years (Plan 721)",
+        "lic-maturity-calculator": "LIC Maturity Calculator"
+      },
+      "micro": {
+        "lic-jan-suraksha-calculator": "LIC Jan Suraksha (Plan 880)",
+        "lic-micro-bachat-calculator": "LIC Micro Bachat (Plan 751 / 951)",
+        "lic-premium-calculator": "LIC Premium Calculator"
+      }
+    }
   },
   "article": {
     "sections": [
@@ -48,5 +122,67 @@
     "disclaimer": "सभी प्रीमियम और मैच्योरिटी अनुमान केवल संकेत के लिए हैं।"
   },
   "og_title": "LIC Premium Calculator 2026 — All Plans",
-  "og_description": "Free LIC premium calculator for all plans. Get yearly & monthly premium with GST, maturity amount & plan comparison. Instant results."
+  "og_description": "Free LIC premium calculator for all plans. Get yearly & monthly premium with GST, maturity amount & plan comparison. Instant results.",
+  "seo_sources": [
+    {
+      "label": "LIC of India – Official Plan Brochures",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Income Tax India – Section 80C & 10(10D)",
+      "url": "https://www.incometaxindia.gov.in/"
+    }
+  ],
+  "seo_sections": [
+    {
+      "id": "lic-amount-wise-premium-table",
+      "title": "₹5 Lakh, ₹10 Lakh, ₹25 Lakh & ₹50 Lakh LIC Policy Premium Comparison",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Choosing between a ₹5 lakh starter cover and a ₹25 lakh or ₹50 lakh policy changes both your annual outlay and your high-Sum-Assured rebate. Higher Sum Assured slabs (₹10L+ and ₹25L+) qualify for LIC's per-₹1,000 Sum Assured rebate, lowering your effective cost per rupee of cover."
+        },
+        {
+          "type": "table",
+          "caption": "Indicative Annual Premiums by Policy Size (Age 30, 21–25 Yr Term, Excl. GST)",
+          "headers": [
+            "Basic Sum Assured",
+            "Jeevan Labh (936, 16 PPT / 25 Term)",
+            "New Jeevan Anand (915, 21 Term)",
+            "New Tech-Term (954, 30 Term)"
+          ],
+          "rows": [
+            [
+              "₹5,00,000",
+              "~₹23,000 – ₹25,000/yr",
+              "~₹26,000 – ₹28,500/yr",
+              "Min SA ₹50L for Tech-Term"
+            ],
+            [
+              "₹10,00,000",
+              "~₹45,000 – ₹48,500/yr",
+              "~₹51,000 – ₹55,000/yr",
+              "Min SA ₹50L for Tech-Term"
+            ],
+            [
+              "₹25,00,000",
+              "~₹1,11,000 – ₹1,19,000/yr",
+              "~₹1,26,000 – ₹1,36,000/yr",
+              "Min SA ₹50L for Tech-Term"
+            ],
+            [
+              "₹50,00,000",
+              "~₹2,20,000 – ₹2,35,000/yr",
+              "~₹2,50,000 – ₹2,70,000/yr",
+              "~₹7,500 – ₹9,000/yr (Pure Term)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "हिंदी में प्रीमियम और मैच्योरिटी की गणना करने के लिए हमारा <a href=\"/hi/lic-premium-calculator\" class=\"text-primary underline font-semibold\">LIC प्रीमियम कैलकुलेटर (Hindi)</a> देखें। आप किसी भी प्लान की वास्तविक वार्षिक दर (IRR %) हमारे <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR कैलकुलेटर</a> या <a href=\"/{lang}/lic-plan-comparison\" class=\"text-primary underline\">LIC Plan Comparison Tool</a> से भी जाँच सकते हैं।"
+        }
+      ]
+    }
+  ]
 }

@@ -73,20 +73,59 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Parameter", "Official Rule (Plan 870 · UIN: 512N353V01)"],
+          "headers": [
+            "Parameter",
+            "Official Rule (Plan 870 · UIN: 512N353V01)"
+          ],
           "rows": [
-            ["Launch / Withdrawal Dates", "Launched 27 Jul 2023 · Withdrawn 1 Jan 2025"],
-            ["Plan Classification", "Non-linked, non-participating, individual savings-cum-term (TROP)"],
-            ["Entry Age (last birthday)", "18 to 65 years"],
-            ["Maturity Age", "28 to 80 years"],
-            ["Policy Term & PPT", "10 to 40 yrs · Regular Pay (PPT = PT) or Single Premium"],
-            ["Basic Sum Assured", "Min ₹15,00,000 · No upper ceiling (multiples of ₹1,00,000)"],
-            ["Maturity Benefit", "100% of total base premiums paid (excl. riders, extras & GST)"],
-            ["Death Benefit Floor", "Regular: max(7× AP, 105% paid, SA) · Single: max(125% SP, SA)"],
-            ["Settlement Option", "5-year installments available for both Death & Maturity"],
-            ["Surrender / Policy Loan", "Higher of GSV/SSV (Regular: 2 full yrs; Single: anytime) · No Loan"],
-            ["Riders", "Regular: Accident Benefit OR ADDB · Single: ADDB only"],
-            ["Smoker Verification", "Non-smoker rates required a clear Urinary Cotinine test"]
+            [
+              "Launch / Withdrawal Dates",
+              "Launched 27 Jul 2023 · Withdrawn 1 Jan 2025"
+            ],
+            [
+              "Plan Classification",
+              "Non-linked, non-participating, individual savings-cum-term (TROP)"
+            ],
+            [
+              "Entry Age (last birthday)",
+              "18 to 65 years"
+            ],
+            [
+              "Maturity Age",
+              "28 to 80 years"
+            ],
+            [
+              "Policy Term & PPT",
+              "10 to 40 yrs · Regular Pay (PPT = PT) or Single Premium"
+            ],
+            [
+              "Basic Sum Assured",
+              "Min ₹15,00,000 · No upper ceiling (multiples of ₹1,00,000)"
+            ],
+            [
+              "Maturity Benefit",
+              "100% of total base premiums paid (excl. riders, extras & GST)"
+            ],
+            [
+              "Death Benefit Floor",
+              "Regular: max(7× AP, 105% paid, SA) · Single: max(125% SP, SA)"
+            ],
+            [
+              "Settlement Option",
+              "5-year installments available for both Death & Maturity"
+            ],
+            [
+              "Surrender / Policy Loan",
+              "Higher of GSV/SSV (Regular: 2 full yrs; Single: anytime) · No Loan"
+            ],
+            [
+              "Riders",
+              "Regular: Accident Benefit OR ADDB · Single: ADDB only"
+            ],
+            [
+              "Smoker Verification",
+              "Non-smoker rates required a clear Urinary Cotinine test"
+            ]
           ]
         }
       ]
@@ -101,11 +140,31 @@
         },
         {
           "type": "table",
-          "headers": ["Strategy (25-Year Horizon, Illustrative)", "Annual Base Outlay", "Maturity Value (Nominal)", "Real Value @ 6% Inflation"],
+          "headers": [
+            "Strategy (25-Year Horizon, Illustrative)",
+            "Annual Base Outlay",
+            "Maturity Value (Nominal)",
+            "Real Value @ 6% Inflation"
+          ],
           "rows": [
-            ["Plan 870 TROP (Base Refund Only)", "₹28,000 / yr", "₹7,00,000 (0% return)", "₹1,63,099 (-76.7%)"],
-            ["Pure Term + Extra ₹16,500/yr in PPF (7.1%)", "₹28,000 / yr total", "₹11,33,882*", "₹2,64,193"],
-            ["Pure Term + Extra ₹16,500/yr in Equity SIP (12%)", "₹28,000 / yr total", "₹24,64,010*", "₹5,74,111"]
+            [
+              "Plan 870 TROP (Base Refund Only)",
+              "₹28,000 / yr",
+              "₹7,00,000 (0% return)",
+              "₹1,63,099 (-76.7%)"
+            ],
+            [
+              "Pure Term + Extra ₹16,500/yr in PPF (7.1%)",
+              "₹28,000 / yr total",
+              "₹11,33,882*",
+              "₹2,64,193"
+            ],
+            [
+              "Pure Term + Extra ₹16,500/yr in Equity SIP (12%)",
+              "₹28,000 / yr total",
+              "₹24,64,010*",
+              "₹5,74,111"
+            ]
           ],
           "caption": "*Illustrative annuity-due compounding on the ₹16,500/yr difference (before any applicable equity LTCG tax). Verify your own returns in our PPF and LIC vs SIP calculators."
         },

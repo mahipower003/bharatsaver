@@ -2,7 +2,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicTermInsuranceGuideClient from "./LicTermInsuranceGuideClient";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -19,7 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     return {
         title,
         description,
-        alternates: buildAlternates(lang, '/lic-term-insurance'),
+        robots: buildLocaleRobots(lang, '/lic-term-insurance'),
+    alternates: buildAlternates(lang, '/lic-term-insurance'),
         openGraph: buildOpenGraph(lang, '/lic-term-insurance', title, description, ogImage),
         twitter: buildTwitterCard(title, description, ogImage),
     };

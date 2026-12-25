@@ -25,7 +25,7 @@ export async function generateMetadata({
   const ogImage = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: buildAlternates(lang, ''),
     openGraph: buildOpenGraph(lang, '', title, description, ogImage),

@@ -16,7 +16,7 @@
     },
     {
       "question": "What interest rate does LIC charge on lapsed policy revival?",
-      "answer": "LIC generally charges revival interest around 9.5% per annum compounded half-yearly (subject to periodic LIC circulars and the specific policy's terms), plus applicable GST on the late fee and overdue premiums."
+      "answer": "LIC generally charges revival interest around 9.5% per annum compounded half-yearly (subject to periodic LIC circulars and the specific policy's terms). Under the 22 Sep 2025 GST reform and DFS FAQs, premiums paid on or after that date to revive an eligible individual life policy are exempt from GST; verify the exact tax line on LIC's revival quotation for any pre-reform dues or late-fee charges."
     },
     {
       "question": "When is Form 680 (Declaration of Good Health) or a medical test required?",
@@ -90,7 +90,7 @@
             ],
             [
               "Under 6 Months Lapse",
-              "Usually arrears + late fee + GST; DGH normally not required"
+              "Usually arrears + late fee (0% GST on eligible revival premiums); DGH normally not required"
             ],
             [
               "Over 6 Months Lapse",
@@ -158,7 +158,7 @@
         {
           "type": "list",
           "items": [
-            "<strong>Paying Only the Base Premiums Without Interest Quote:</strong> Depositing old premium amounts via UPI or bank transfer will not revive a lapsed policy; LIC requires the exact day-wise late fee plus GST and underwriting clearance.",
+            "<strong>Paying Only the Base Premiums Without Interest Quote:</strong> Depositing old premium amounts via UPI or bank transfer will not revive a lapsed policy; LIC requires the exact day-wise late fee plus any applicable GST and underwriting clearance.",
             "<strong>Missing the 5-Year Cutoff From FUP:</strong> Once 5 consecutive years pass from the First Unpaid Premium date, the policy can no longer be revived—only paid-up or surrender claims (if acquired) remain.",
             "<strong>Assuming Special Revival Campaigns Waive Health Checks:</strong> Campaigns only reduce late-fee interest; Form 680 (DGH) and any triggered medical tests remain mandatory after 6 months of lapse."
           ]

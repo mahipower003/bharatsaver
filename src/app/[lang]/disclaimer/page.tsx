@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, stripBrandSuffix, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
   return i18nConfig.locales.map((locale) => ({ lang: locale }));
@@ -20,8 +20,9 @@ export async function generateMetadata({
   const ogImageUrl = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
 
   return {
-    title,
+    title: stripBrandSuffix(title),
     description,
+    robots: buildLocaleRobots(lang, '/disclaimer'),
     alternates: buildAlternates(lang, "/disclaimer"),
     openGraph: buildOpenGraph(lang, "/disclaimer", title, description, ogImageUrl),
     twitter: buildTwitterCard(title, description, ogImageUrl),

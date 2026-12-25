@@ -1,7 +1,7 @@
 {
   "meta_title": "₹5 लाख से ऊपर कौन-सा LIC प्लान टैक्स-फ्री है? Section 10(10D) गाइड 2026",
   "meta_description": "LIC बीमा श्री (748), बीमा रत्न (764), जीवन उत्सव (771), जीवन लाभ (736), बीमा प्लैटिनम (770) व बीमा लक्ष्मी (881) पर ₹5 लाख Section 10(10D) नियम जांचें।",
-  "og_title": "LIC ₹5 लाख Section 10(10D) टैक्स-फ्री तुलना गाइड 2026 | BharatSaver",
+  "og_title": "LIC ₹5 लाख Section 10(10D) टैक्स-फ्री तुलना गाइड 2026",
   "og_description": "10 प्रमुख LIC प्लान्स के लिए 10% सम एश्योर्ड नियम और ₹5 लाख कुल वार्षिक प्रीमियम टैक्स-प्रभाव तालिका।",
   "h1": "₹5 लाख से ऊपर कौन-सा LIC प्लान टैक्स-फ्री है? (Section 10(10D) गाइड 2026)",
   "hero_subtitle": "₹5 लाख कुल नॉन-ULIP वार्षिक प्रीमियम सीमा, 10% बेसिक सम एश्योर्ड नियम, 1 अप्रैल 2023 से पहले की पॉलिसी छूट और प्रमुख LIC प्लान्स की सीधी टैक्स तुलना।",
@@ -62,18 +62,95 @@
         {
           "type": "table",
           "caption": "दिसंबर 2026 सत्यापित। खरीदने से पहले संबंधित कैलकुलेटर में अपनी उम्र और सम एश्योर्ड जांचें।",
-          "headers": ["LIC प्लान", "न्यूनतम SA", "10% नियम जोखिम", "₹5L सीमा ट्रिगर", "अनुमानित / गारंटीड IRR", "कैलकुलेटर"],
+          "headers": [
+            "LIC प्लान",
+            "न्यूनतम SA",
+            "10% नियम जोखिम",
+            "₹5L सीमा ट्रिगर",
+            "अनुमानित / गारंटीड IRR",
+            "कैलकुलेटर"
+          ],
           "rows": [
-            ["<strong>बीमा श्री (748 / 948)</strong>", "₹10L", "<strong class=\"text-amber-700\">उच्च</strong> (14Y टर्म में 10.9%–11.9%)", "~₹45L–₹55L+ SA", "~3.85%–4.52% गारंटीड", "<a href=\"/{lang}/lic-bima-shree-calculator\" class=\"text-primary underline\">Plan 748</a>"],
-            ["<strong>बीमा रत्न (764 / 864)</strong>", "₹5L", "मध्यम (15Y/11PPT व अधिक उम्र में जांचें)", "~₹50L–₹65L+ SA", "~5.0%–5.5% गारंटीड", "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Plan 764</a>"],
-            ["<strong>जीवन उत्सव (771 / 883)</strong>", "₹5L", "<strong class=\"text-amber-700\">उच्च</strong> (5–8Y PPT व सिंगल-पे 883 में फेल)", "~₹40L–₹60L+ SA", "~5.0%–5.5% गारंटीड", "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Plan 771</a>"],
-            ["<strong>जीवन लाभ (736 / 936)</strong>", "₹2L", "<strong class=\"text-emerald-700\">कम</strong> (21Y/15PPT व 25Y/16PPT 10% से नीचे)", "~₹85L–₹1Cr+ SA", "~5.1%–5.7% (बोनस आधारित)", "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Plan 736</a>"],
-            ["<strong>बीमा प्लैटिनम (770)</strong>", "₹3L", "<strong class=\"text-amber-700\">बहुत उच्च</strong> (केवल PPT 18 सुरक्षित)", "छोटे PPT पर कम SA", "~4.8%–5.2%+ गारंटीड", "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>"],
-            ["<strong>बीमा लक्ष्मी (881)</strong>", "₹2L", "<strong class=\"text-amber-700\">उच्च</strong> (15Y PPT पर 11.2%–16.6%)", "विकल्प अनुसार", "~4.66%–4.69% गारंटीड", "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>"],
-            ["<strong>न्यू जीवन साथी (888)</strong>", "₹3L", "<strong class=\"text-amber-700\">Option I फेल</strong> (1.25× SP) · Option II पास", "सिंगल प्रीमियम &gt; ₹5L फेल", "₹70/₹1k GA", "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>"],
-            ["<strong>न्यू जीवन साथी लि. (889)</strong>", "₹3L", "<strong class=\"text-amber-700\">5Y/10Y PPT पर उच्च</strong> (&gt;10% SA)", "वार्षिक AP &gt; ₹5L फेल", "~3.75%–5.25% गारंटीड", "<a href=\"/{lang}/lic-new-jeevan-sathi-limited-calculator\" class=\"text-primary underline\">Plan 889</a>"],
-            ["<strong>न्यू बीमा ज्योति (890)</strong>", "₹1.25L", "मध्यम (15Y/10PPT में जांचें)", "वार्षिक AP &gt; ₹5L फेल", "~3.49%–5%+ गारंटीड", "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>"],
-            ["<strong>नव जीवन श्री (912)</strong>", "₹5L", "<strong class=\"text-amber-700\">6Y/8Y/10Y PPT पर उच्च</strong> (&gt;10% SA)", "वार्षिक AP &gt; ₹5L फेल", "~5.50%–5.91% गारंटीड", "<a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Plan 912</a>"]
+            [
+              "<strong>बीमा श्री (748 / 948)</strong>",
+              "₹10L",
+              "<strong class=\"text-amber-700\">उच्च</strong> (14Y टर्म में 10.9%–11.9%)",
+              "~₹45L–₹55L+ SA",
+              "~3.85%–4.52% गारंटीड",
+              "<a href=\"/{lang}/lic-bima-shree-calculator\" class=\"text-primary underline\">Plan 748</a>"
+            ],
+            [
+              "<strong>बीमा रत्न (764 / 864)</strong>",
+              "₹5L",
+              "मध्यम (15Y/11PPT व अधिक उम्र में जांचें)",
+              "~₹50L–₹65L+ SA",
+              "~5.0%–5.5% गारंटीड",
+              "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Plan 764</a>"
+            ],
+            [
+              "<strong>जीवन उत्सव (771 / 883)</strong>",
+              "₹5L",
+              "<strong class=\"text-amber-700\">उच्च</strong> (5–8Y PPT व सिंगल-पे 883 में फेल)",
+              "~₹40L–₹60L+ SA",
+              "~5.0%–5.5% गारंटीड",
+              "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Plan 771</a>"
+            ],
+            [
+              "<strong>जीवन लाभ (736 / 936)</strong>",
+              "₹2L",
+              "<strong class=\"text-emerald-700\">कम</strong> (21Y/15PPT व 25Y/16PPT 10% से नीचे)",
+              "~₹85L–₹1Cr+ SA",
+              "~5.1%–5.7% (बोनस आधारित)",
+              "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Plan 736</a>"
+            ],
+            [
+              "<strong>बीमा प्लैटिनम (770)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">बहुत उच्च</strong> (केवल PPT 18 सुरक्षित)",
+              "छोटे PPT पर कम SA",
+              "~4.8%–5.2%+ गारंटीड",
+              "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>"
+            ],
+            [
+              "<strong>बीमा लक्ष्मी (881)</strong>",
+              "₹2L",
+              "<strong class=\"text-amber-700\">उच्च</strong> (15Y PPT पर 11.2%–16.6%)",
+              "विकल्प अनुसार",
+              "~4.66%–4.69% गारंटीड",
+              "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>"
+            ],
+            [
+              "<strong>न्यू जीवन साथी (888)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">Option I फेल</strong> (1.25× SP) · Option II पास",
+              "सिंगल प्रीमियम &gt; ₹5L फेल",
+              "₹70/₹1k GA",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>"
+            ],
+            [
+              "<strong>न्यू जीवन साथी लि. (889)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">5Y/10Y PPT पर उच्च</strong> (&gt;10% SA)",
+              "वार्षिक AP &gt; ₹5L फेल",
+              "~3.75%–5.25% गारंटीड",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-limited-calculator\" class=\"text-primary underline\">Plan 889</a>"
+            ],
+            [
+              "<strong>न्यू बीमा ज्योति (890)</strong>",
+              "₹1.25L",
+              "मध्यम (15Y/10PPT में जांचें)",
+              "वार्षिक AP &gt; ₹5L फेल",
+              "~3.49%–5%+ गारंटीड",
+              "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>"
+            ],
+            [
+              "<strong>नव जीवन श्री (912)</strong>",
+              "₹5L",
+              "<strong class=\"text-amber-700\">6Y/8Y/10Y PPT पर उच्च</strong> (&gt;10% SA)",
+              "वार्षिक AP &gt; ₹5L फेल",
+              "~5.50%–5.91% गारंटीड",
+              "<a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Plan 912</a>"
+            ]
           ]
         }
       ]

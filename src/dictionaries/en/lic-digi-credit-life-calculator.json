@@ -8,11 +8,26 @@
   "faq_title": "LIC Digi Credit Life (Plan 878): Common Questions",
   "related_title": "Compare Offline Twin, Level Term & Home Loan Tools",
   "related_links": [
-    { "href": "lic-yuva-credit-life-calculator", "label": "LIC Yuva Credit Life (Plan 877 — Offline Agent Twin)" },
-    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876 — Online Level Term)" },
-    { "href": "lic-new-tech-term-calculator", "label": "LIC New Tech-Term (Plan 954 — Ages 18–65 Online)" },
-    { "href": "loan-optimizer", "label": "Home Loan Prepayment & EMI Optimizer" },
-    { "href": "lic-term-insurance", "label": "Compare All LIC Term Plans" }
+    {
+      "href": "lic-yuva-credit-life-calculator",
+      "label": "LIC Yuva Credit Life (Plan 877 — Offline Agent Twin)"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC Digi Term (Plan 876 — Online Level Term)"
+    },
+    {
+      "href": "lic-new-tech-term-calculator",
+      "label": "LIC New Tech-Term (Plan 954 — Ages 18–65 Online)"
+    },
+    {
+      "href": "loan-optimizer",
+      "label": "Home Loan Prepayment & EMI Optimizer"
+    },
+    {
+      "href": "lic-term-insurance",
+      "label": "Compare All LIC Term Plans"
+    }
   ],
   "sections": [
     {
@@ -26,17 +41,47 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's Digi Credit Life (Plan 878, UIN: 512N358V01).",
-          "headers": ["Parameter", "Official Plan 878 Rule"],
+          "headers": [
+            "Parameter",
+            "Official Plan 878 Rule"
+          ],
           "rows": [
-            ["Plan Number &amp; UIN", "<strong>878 / 512N358V01</strong> (Active Online Decreasing Term Plan)"],
-            ["Purchase Channel", "<strong>100% Online Direct</strong> at <code>licindia.in</code> (Offline twin: Plan 877)"],
-            ["Entry Age &amp; Maturity Age", "<strong>18 to 45 years</strong> · Maturity Age: <strong>23 to 75 years</strong>"],
-            ["Policy Term", "<strong>5 to 30 years</strong>"],
-            ["Premium Payment Options", "<strong>Single Pay</strong> (5–30Y) · <strong>Limited Pay:</strong> 5Y (10–30Y), 10Y (15–30Y), 15Y (25–30Y)"],
-            ["Basic Sum Assured", "<strong>₹50,00,000 to ₹5,00,00,000</strong> (higher cover subject to underwriting)"],
-            ["Risk Cover Interest Choices", "<strong>6%, 7%, 8%, 9%, 10%, 11%, or 12% p.a.</strong> fixed amortization schedule"],
-            ["Surrender / URPV", "Unexpired Risk Premium Value available on Single Pay &amp; eligible Limited Pay"],
-            ["GST on Premium", "<strong>0%</strong> effective 22 September 2025"]
+            [
+              "Plan Number &amp; UIN",
+              "<strong>878 / 512N358V01</strong> (Active Online Decreasing Term Plan)"
+            ],
+            [
+              "Purchase Channel",
+              "<strong>100% Online Direct</strong> at <code>licindia.in</code> (Offline twin: Plan 877)"
+            ],
+            [
+              "Entry Age &amp; Maturity Age",
+              "<strong>18 to 45 years</strong> · Maturity Age: <strong>23 to 75 years</strong>"
+            ],
+            [
+              "Policy Term",
+              "<strong>5 to 30 years</strong>"
+            ],
+            [
+              "Premium Payment Options",
+              "<strong>Single Pay</strong> (5–30Y) · <strong>Limited Pay:</strong> 5Y (10–30Y), 10Y (15–30Y), 15Y (25–30Y)"
+            ],
+            [
+              "Basic Sum Assured",
+              "<strong>₹50,00,000 to ₹5,00,00,000</strong> (higher cover subject to underwriting)"
+            ],
+            [
+              "Risk Cover Interest Choices",
+              "<strong>6%, 7%, 8%, 9%, 10%, 11%, or 12% p.a.</strong> fixed amortization schedule"
+            ],
+            [
+              "Surrender / URPV",
+              "Unexpired Risk Premium Value available on Single Pay &amp; eligible Limited Pay"
+            ],
+            [
+              "GST on Premium",
+              "<strong>0%</strong> effective 22 September 2025"
+            ]
           ]
         }
       ]

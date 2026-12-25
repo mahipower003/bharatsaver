@@ -1,4 +1,5 @@
 import { getDictionary } from "@/lib/dictionaries";
+import { buildAlternates, buildLocaleRobots } from '@/lib/seo';
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicVsMutualFundClient from "./LicVsMutualFundClient";
@@ -27,13 +28,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     return {
         title,
         description,
-        alternates: {
-            canonical: `${siteUrl}/en/lic-vs-mutual-fund`,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/lic-vs-mutual-fund`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
+        robots: buildLocaleRobots(lang, '/lic-vs-mutual-fund'),
+    alternates: buildAlternates(lang, '/lic-vs-mutual-fund'),
             };
 }
 

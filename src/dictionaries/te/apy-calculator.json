@@ -1,10 +1,9 @@
-
 {
-  "meta_title": "APY Calculator 2025 â€” Atal Pension Yojana Premium & Pension Chart",
-  "meta_description": "Free APY Calculator India (2025). Calculate your monthly contribution for Atal Pension Yojana to get a fixed pension of â‚¹1000-â‚¹5000. Includes age-wise premium chart & rules.",
-  "og_title": "APY Calculator 2025 â€” Atal Pension Yojana Premium & Pension Chart",
-  "og_description": "Use our FREE APY Calculator to find the monthly premium required for â‚¹1,000â€“â‚¹5,000 pensions. Get age-based premium charts, eligibility, FAQs and downloadable CSV. Updated Sep 2025.",
-  "h1": "APY Calculator 2025 â€” Atal Pension Yojana Premium Chart & Pension",
+  "meta_title": "APY Calculator 2025 — Atal Pension Yojana Premium & Pension Chart",
+  "meta_description": "Free APY Calculator India (2025). Calculate your monthly contribution for Atal Pension Yojana to get a fixed pension of ₹1000-₹5000. Includes age-wise premium chart & rules.",
+  "og_title": "APY Calculator 2025 — Atal Pension Yojana Premium & Pension Chart",
+  "og_description": "Use our FREE APY Calculator to find the monthly premium required for ₹1,000–₹5,000 pensions. Get age-based premium charts, eligibility, FAQs and downloadable CSV. Updated Sep 2025.",
+  "h1": "APY Calculator 2025 — Atal Pension Yojana Premium Chart & Pension",
   "description": "Our free <a href=\"https://www.india.gov.in/spotlight/atal-pension-yojana\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:underline\">Atal Pension Yojana (APY)</a> Calculator helps you find your required monthly contribution for a desired pension amount. Secure your future with a government-backed pension.",
   "last_updated": "Rates updated:",
   "title": "Atal Pension Yojana (APY) Calculator",
@@ -20,10 +19,10 @@
   "indicative_corpus": "Indicative Corpus at 60",
   "what_is_apy": {
     "title": "What is Atal Pension Yojana (APY)?",
-    "body": "The Atal Pension Yojana (APY) is a government-backed pension scheme in India, primarily targeted at workers in the unorganized sector. It encourages small savings for retirement and guarantees a fixed monthly pension of â‚¹1,000, â‚¹2,000, â‚¹3,000, â‚¹4,000, or â‚¹5,000 after the age of 60.",
+    "body": "The Atal Pension Yojana (APY) is a government-backed pension scheme in India, primarily targeted at workers in the unorganized sector. It encourages small savings for retirement and guarantees a fixed monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 after the age of 60.",
     "points": [
       "<strong>Guaranteed Pension:</strong> Provides a fixed pension, offering financial security in old age.",
-      "<strong>Government Co-contribution:</strong> For eligible subscribers, the government co-contributes 50% of the total contribution or â‚¹1,000 per annum, whichever is lower, for the first 5 years.",
+      "<strong>Government Co-contribution:</strong> For eligible subscribers, the government co-contributes 50% of the total contribution or ₹1,000 per annum, whichever is lower, for the first 5 years.",
       "<strong>Eligibility:</strong> Open to all Indian citizens between 18 and 40 years of age with a bank account."
     ]
   },
@@ -32,7 +31,7 @@
     "intro": "The APY premium is fixed based on your entry age and desired pension. The earlier you start, the lower your monthly contribution. Our calculator uses the official premium chart provided by the PFRDA to give you the exact amount.",
     "example": {
       "title": "Example Calculation",
-      "body": "If you are <strong>25 years old</strong> and want a pension of <strong>â‚¹5,000 per month</strong>, your required monthly contribution would be just <strong>â‚¹376</strong>. You would contribute this amount for 35 years (until age 60).",
+      "body": "If you are <strong>25 years old</strong> and want a pension of <strong>₹5,000 per month</strong>, your required monthly contribution would be just <strong>₹376</strong>. You would contribute this amount for 35 years (until age 60).",
       "note": "This fixed premium makes it easy to budget and plan for your retirement savings consistently."
     }
   },
@@ -40,7 +39,12 @@
     "title": "APY Premium Chart (Age-wise)",
     "description": "This chart shows the fixed monthly premium required for different pension amounts based on your age at the time of joining.",
     "age_header": "Entry Age",
-    "years_label": "Yrs"
+    "years_label": "Yrs",
+    "duration_header": "Years of Contribution",
+    "monthly_header": "Monthly",
+    "quarterly_header": "Quarterly",
+    "half_yearly_header": "Half-Yearly",
+    "corpus_header": "Nominee Corpus"
   },
   "enrollment": {
     "title": "How to Enroll in APY",
@@ -54,7 +58,8 @@
   },
   "comparison": {
     "title": "APY vs. NPS vs. PPF vs. Other Pension Schemes",
-    "body": "<p>While APY provides a guaranteed pension, it's important to compare it with other popular schemes like the <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>National Pension System (NPS)</a>, <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>Public Provident Fund (PPF)</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>Sukanya Samriddhi Yojana (SSY)</a>, and <a href='/{lang}/ups-pension-calculator' class='text-primary hover:underline'>UPS Pension Scheme</a>. APY is ideal for those seeking a fixed, secure pension with low contributions, whereas NPS offers market-linked returns with higher growth potential, and PPF is a long-term savings tool with tax-free returns. For a direct comparison between FD and PPF, use our <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF calculator</a>.</p><p>Use our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to plan your overall retirement strategy, and compare different <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regimes</a> to maximize your savings.</p>"
+    "body": "<p>While APY provides a guaranteed pension, it's important to compare it with other popular schemes like the <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>National Pension System (NPS)</a>, <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>Public Provident Fund (PPF)</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>Sukanya Samriddhi Yojana (SSY)</a>, and <a href='/{lang}/ups-pension-calculator' class='text-primary hover:underline'>UPS Pension Scheme</a>. APY is ideal for those seeking a fixed, secure pension with low contributions, whereas NPS offers market-linked returns with higher growth potential, and PPF is a long-term savings tool with tax-free returns. For a direct comparison between FD and PPF, use our <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF calculator</a>.</p><p>Use our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to plan your overall retirement strategy, and compare different <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regimes</a> to maximize your savings.</p>",
+    "intro": "Choosing the right retirement product depends on your risk appetite and financial goals. Here is how APY compares with other options:"
   },
   "rules": {
     "title": "Key Rules and Conditions of APY",
@@ -72,7 +77,7 @@
     },
     {
       "question": "What happens if I miss a contribution?",
-      "answer": "A penalty is charged for delayed contributions. The penalty is â‚¹1 per month for a contribution of â‚¹100, and so on."
+      "answer": "A penalty is charged for delayed contributions. The penalty is ₹1 per month for a contribution of ₹100, and so on."
     },
     {
       "question": "Is the pension from APY taxable?",
@@ -88,7 +93,7 @@
     },
     {
       "question": "What is the minimum and maximum pension amount?",
-      "answer": "You can choose monthly pensions of â‚¹1,000, â‚¹2,000, â‚¹3,000, â‚¹4,000, or â‚¹5,000 after retirement."
+      "answer": "You can choose monthly pensions of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 after retirement."
     },
     {
       "question": "How can I calculate LIC insurance premiums for comparison?",
@@ -110,5 +115,118 @@
   "conclusion": {
     "title": "Secure Your Future with a Small Step Today",
     "body": "Atal Pension Yojana is an excellent tool for building a retirement safety net, especially for those with limited means. Use this calculator to take the first step towards securing your financial future, and consider our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement calculator</a> for a more comprehensive plan. Also explore our <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> for debt management, <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> for investment opportunities, <a href='/{lang}/lic-jeevan-anand-calculator' class='text-primary hover:underline'>LIC Jeevan Anand calculator</a> for insurance planning, and <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>LIC maturity calculator</a> to understand policy benefits."
-  }
+  },
+  "frequency_label": "Contribution Frequency",
+  "contribution_period": "Contribution Duration",
+  "how_math_works": {
+    "title": "How APY Premiums Are Actually Calculated (Mathematical Breakdown)",
+    "intro": "A common misconception online—often perpetuated by generic financial blogs—is trying to compute APY contributions using compound interest yield formulas like <code>(1 + r/n)^n - 1</code>. That formula applies to western savings yields, not Indian government pension schemes!",
+    "body": "In reality, APY premiums are strictly determined by actuarial lookup tables mandated by PFRDA. The formula factors in: <ul><li><strong>Entry Age (18 to 40 years):</strong> The younger you start, the longer your money compounds over time (up to 42 years of contributions).</li><li><strong>Target Monthly Pension (₹1,000 to ₹5,000):</strong> Higher pension amounts require proportionally higher premium contributions.</li><li><strong>Payment Frequency:</strong> Choose Monthly, Quarterly, or Half-Yearly auto-debit payments from your savings account.</li></ul>",
+    "example_title": "Real-World Calculation Example",
+    "example_body": "If you join APY at <strong>age 25</strong> and select a monthly pension of <strong>₹5,000</strong>: <ul><li>Monthly Premium: <strong>₹376</strong></li><li>Contribution Duration: <strong>35 years</strong> (until age 60)</li><li>Total Investment: <strong>₹1,57,920</strong> (₹376 × 12 months × 35 years)</li><li>Guaranteed Pension from Age 60: <strong>₹5,000 every month for life</strong></li><li>Lump Sum Returned to Nominee: <strong>₹8,50,000</strong></li></ul>"
+  },
+  "eligibility_and_rules": {
+    "title": "Eligibility Criteria & Key Scheme Rules",
+    "intro": "Before opening an APY account, ensure you meet the official government guidelines:",
+    "rules_list": [
+      "<strong>Age Requirement:</strong> Open to any Indian citizen between 18 and 40 years of age.",
+      "<strong>Bank Account & Aadhaar:</strong> Must possess a valid savings bank account linked with Aadhaar and an active mobile number.",
+      "<strong>Income Tax Payer Exclusion:</strong> As per Ministry of Finance notification effective October 1, 2022, any citizen who is or has been an income tax payer is NOT eligible to join APY.",
+      "<strong>Minimum Contribution Period:</strong> Subscriber must contribute for a minimum of 20 years before reaching age 60.",
+      "<strong>Auto-Debit Facility:</strong> Premium contributions are automatically debited from the linked savings account on fixed due dates."
+    ]
+  },
+  "tax_benefits": {
+    "title": "Tax Benefits Under Income Tax Act",
+    "body": "Subscribers can claim attractive tax savings under existing tax laws: <ul><li><strong>Section 80CCD(1):</strong> Contributions are eligible for tax deduction up to ₹1.5 Lakh under the overall Section 80C umbrella.</li><li><strong>Section 80CCD(1B):</strong> Subscribers can claim an <em>additional exclusive deduction of up to ₹50,000</em> over and above the ₹1.5 Lakh limit, offering maximum tax savings under the Old Tax Regime.</li><li><strong>Pension Taxability:</strong> The monthly pension received after age 60 is treated as income and taxed as per the subscriber's applicable income tax slab.</li></ul>"
+  },
+  "penalty_rules": {
+    "title": "Delayed Payment Penalties & Discontinuation Rules",
+    "body": "To keep your APY account active, ensure sufficient balance in your bank account for auto-debit. If delayed, banks charge nominal monthly penalties: <ul><li>Contribution up to ₹100/mo: <strong>₹1 per month penalty</strong></li><li>Contribution ₹101 to ₹500/mo: <strong>₹2 per month penalty</strong></li><li>Contribution ₹501 to ₹1,000/mo: <strong>₹5 per month penalty</strong></li><li>Contribution above ₹1,000/mo: <strong>₹10 per month penalty</strong></li></ul>If contributions are discontinued for 6 months, account gets frozen; after 12 months, account gets deactivated; after 24 months, account closes automatically."
+  },
+  "seo_sections": [
+    {
+      "id": "apy-oct-2022-and-full-chart",
+      "title": "Oct 2022 Income-Taxpayer Exclusion Rule & Age 18–40 Contribution Chart",
+      "blocks": [
+        {
+          "type": "alert",
+          "title": "Important Eligibility Rule (Effective 1 October 2022)",
+          "text": "Any citizen who is or has been an <strong>income-tax payer</strong> is not eligible to join Atal Pension Yojana (APY) on or after 1 October 2022. Existing subscribers who joined before 1 October 2022 continue normally. If you pay income tax, use <a href=\"/{lang}/nps-calculator\" class=\"text-primary underline\">NPS</a> or <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF</a> instead."
+        },
+        {
+          "type": "table",
+          "caption": "PFRDA APY Monthly Contribution Chart (Ages 18 to 40)",
+          "headers": [
+            "Entry Age",
+            "For ₹1,000/mo Pension",
+            "For ₹2,000/mo Pension",
+            "For ₹3,000/mo Pension",
+            "For ₹5,000/mo Pension",
+            "Nominee Corpus (₹5k Tier)"
+          ],
+          "rows": [
+            [
+              "18 Years",
+              "₹42 / mo",
+              "₹84 / mo",
+              "₹126 / mo",
+              "₹210 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "20 Years",
+              "₹50 / mo",
+              "₹100 / mo",
+              "₹150 / mo",
+              "₹248 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "25 Years",
+              "₹76 / mo",
+              "₹151 / mo",
+              "₹226 / mo",
+              "₹376 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "30 Years",
+              "₹116 / mo",
+              "₹231 / mo",
+              "₹347 / mo",
+              "₹577 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "35 Years",
+              "₹181 / mo",
+              "₹362 / mo",
+              "₹543 / mo",
+              "₹902 / mo",
+              "₹8,50,000"
+            ],
+            [
+              "40 Years",
+              "₹291 / mo",
+              "₹582 / mo",
+              "₹873 / mo",
+              "₹1,454 / mo",
+              "₹8,50,000"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "PFRDA – Atal Pension Yojana (APY) Official Chart",
+      "url": "https://www.pfrda.org.in/"
+    },
+    {
+      "label": "Ministry of Finance – Oct 2022 APY Income-Taxpayer Exclusion",
+      "url": "https://financialservices.gov.in/"
+    }
+  ]
 }

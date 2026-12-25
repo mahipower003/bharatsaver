@@ -8,10 +8,22 @@
   "faq_title": "LIC तक्रार निवारण, ओम्बड्समन आणि फसवणूक इशारे: सामान्य प्रश्न",
   "related_title": "संबंधित क्लेम, अनक्लेम्ड निधी आणि सेवा गाईड्स",
   "related_links": [
-    { "href": "lic-claim-settlement-process", "label": "LIC क्लेम सेटलमेंट फॉर्म्स व 15-दिवस IRDAI मुदत गाईड" },
-    { "href": "lic-unclaimed-amount-check", "label": "अधिकृत LIC अनक्लेम्ड रक्कम शोध गाईड" },
-    { "href": "lic-surrender-value-calculator", "label": "LIC सरेंडर व्हॅल्यू कॅल्क्युलेटर" },
-    { "href": "lic-policy-status", "label": "अधिकृत LIC पॉलिसी स्टेटस ऑनलाइन तपासा" }
+    {
+      "href": "lic-claim-settlement-process",
+      "label": "LIC क्लेम सेटलमेंट फॉर्म्स व 15-दिवस IRDAI मुदत गाईड"
+    },
+    {
+      "href": "lic-unclaimed-amount-check",
+      "label": "अधिकृत LIC अनक्लेम्ड रक्कम शोध गाईड"
+    },
+    {
+      "href": "lic-surrender-value-calculator",
+      "label": "LIC सरेंडर व्हॅल्यू कॅल्क्युलेटर"
+    },
+    {
+      "href": "lic-policy-status",
+      "label": "अधिकृत LIC पॉलिसी स्टेटस ऑनलाइन तपासा"
+    }
   ],
   "sections": [
     {
@@ -21,12 +33,37 @@
         {
           "type": "table",
           "caption": "LIC तक्रारींसाठी अचूक कायदेशीर वेळापत्रक.",
-          "headers": ["तक्रार स्तर", "कुठे तक्रार करावी", "कायदेशीर मुदत", "महत्त्वाची टीप"],
+          "headers": [
+            "तक्रार स्तर",
+            "कुठे तक्रार करावी",
+            "कायदेशीर मुदत",
+            "महत्त्वाची टीप"
+          ],
           "rows": [
-            ["<strong>स्तर 1: शाखा GRO व LIC IGMS पोर्टल</strong>", "सर्व्हिसिंग शाखेचे तक्रार निवारण अधिकारी (GRO) किंवा LIC ऑनलाइन IGMS पोर्टल", "दिवस 1 (15-दिवस निवारण मुदत)", "नेहमी लेखी/पोर्टल <strong>Grievance Token Number</strong> घ्या — तोंडी भेटींमुळे कायदेशीर मुदत सुरू होत नाही!"],
-            ["<strong>स्तर 2: डिव्हिजनल CRM / झोनल GRO</strong>", "LIC विभागीय किंवा प्रादेशिक कार्यालयातील Manager (CRM)", "<strong>15 दिवसांत</strong> तोडगा न निघाल्यास", "पॉलिसी क्रमांक, NEFT पुरावा व स्तर-1 टोकन जोडा"],
-            ["<strong>स्तर 3: IRDAI विमा भरोसा</strong>", "<code>bimabharosa.irdai.gov.in</code> · टोल-फ्री <strong>155255</strong> / <strong>1800-4254-732</strong> · <code>complaints@irdai.gov.in</code>", "थेट LIC केंद्रीय कार्यालय IGMS मध्ये दिसते", "नियामक देखरेखीमुळे लेखी उत्तर बंधनकारक"],
-            ["<strong>स्तर 4: इन्शुरन्स ओम्बड्समन (17 केंद्रे)</strong>", "<code>cioins.co.in</code> (मुंबई, पुणे, दिल्ली, चेन्नई, हैदराबाद, बेंगळुरू, कोलकाता व इतर 10 केंद्रे)", "LIC तक्रारीला <strong>30 दिवस</strong> उत्तर न मिळाल्यास किंवा अंतिम नकारापासून <strong>1 वर्षाच्या</strong> आत", "<strong>100% मोफत</strong> · वकिलाची गरज नाही · <strong>₹50,00,000</strong> पर्यंत LIC वर बंधनकारक निवाडा!"]
+            [
+              "<strong>स्तर 1: शाखा GRO व LIC IGMS पोर्टल</strong>",
+              "सर्व्हिसिंग शाखेचे तक्रार निवारण अधिकारी (GRO) किंवा LIC ऑनलाइन IGMS पोर्टल",
+              "दिवस 1 (15-दिवस निवारण मुदत)",
+              "नेहमी लेखी/पोर्टल <strong>Grievance Token Number</strong> घ्या — तोंडी भेटींमुळे कायदेशीर मुदत सुरू होत नाही!"
+            ],
+            [
+              "<strong>स्तर 2: डिव्हिजनल CRM / झोनल GRO</strong>",
+              "LIC विभागीय किंवा प्रादेशिक कार्यालयातील Manager (CRM)",
+              "<strong>15 दिवसांत</strong> तोडगा न निघाल्यास",
+              "पॉलिसी क्रमांक, NEFT पुरावा व स्तर-1 टोकन जोडा"
+            ],
+            [
+              "<strong>स्तर 3: IRDAI विमा भरोसा</strong>",
+              "<code>bimabharosa.irdai.gov.in</code> · टोल-फ्री <strong>155255</strong> / <strong>1800-4254-732</strong> · <code>complaints@irdai.gov.in</code>",
+              "थेट LIC केंद्रीय कार्यालय IGMS मध्ये दिसते",
+              "नियामक देखरेखीमुळे लेखी उत्तर बंधनकारक"
+            ],
+            [
+              "<strong>स्तर 4: इन्शुरन्स ओम्बड्समन (17 केंद्रे)</strong>",
+              "<code>cioins.co.in</code> (मुंबई, पुणे, दिल्ली, चेन्नई, हैदराबाद, बेंगळुरू, कोलकाता व इतर 10 केंद्रे)",
+              "LIC तक्रारीला <strong>30 दिवस</strong> उत्तर न मिळाल्यास किंवा अंतिम नकारापासून <strong>1 वर्षाच्या</strong> आत",
+              "<strong>100% मोफत</strong> · वकिलाची गरज नाही · <strong>₹50,00,000</strong> पर्यंत LIC वर बंधनकारक निवाडा!"
+            ]
           ]
         }
       ]

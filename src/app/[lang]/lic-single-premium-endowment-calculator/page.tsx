@@ -3,7 +3,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicSinglePremiumEndowmentCalculatorPageClient from "./LicSinglePremiumEndowmentCalculatorPageClient";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -20,7 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     return {
         title,
         description,
-        alternates: buildAlternates(lang, '/lic-single-premium-endowment-calculator'),
+        robots: buildLocaleRobots(lang, '/lic-single-premium-endowment-calculator'),
+    alternates: buildAlternates(lang, '/lic-single-premium-endowment-calculator'),
         openGraph: buildOpenGraph(lang, '/lic-single-premium-endowment-calculator', pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
         twitter: buildTwitterCard(pageDict.og_title || title, pageDict.og_description || description, ogImageUrl),
     };

@@ -8,11 +8,26 @@
   "faq_title": "LIC GIFT City வெல்த் பில்டர் பிளஸ்: பொதுவான கேள்விகள்",
   "related_title": "NRI LIC சேவை & உள்நாட்டு ULIP கருவிகளை ஒப்பிடுங்கள்",
   "related_links": [
-    { "href": "nri-lic-policy-guide", "label": "NRI LIC சேவை, FATCA/CRS & NRE/NRO பணப் பரிமாற்ற வழிகாட்டி" },
-    { "href": "lic-siip-calculator", "label": "LIC SIIP (திட்டம் 752 — உள்நாட்டு INR ரெகுலர் ULIP)" },
-    { "href": "lic-nivesh-plus-calculator", "label": "LIC நிவேஷ் பிளஸ் (திட்டம் 749 — உள்நாட்டு சிங்கிள்-பே ULIP)" },
-    { "href": "lic-protection-plus-calculator", "label": "LIC புரொடெக்ஷன் பிளஸ் (திட்டம் 886 — உள்நாட்டு 6-நிதி ULIP)" },
-    { "href": "lic-5-lakh-tax-free-guide", "label": "பிரிவு 10(10D) வரி விதிகள் வழிகாட்டி" }
+    {
+      "href": "nri-lic-policy-guide",
+      "label": "NRI LIC சேவை, FATCA/CRS & NRE/NRO பணப் பரிமாற்ற வழிகாட்டி"
+    },
+    {
+      "href": "lic-siip-calculator",
+      "label": "LIC SIIP (திட்டம் 752 — உள்நாட்டு INR ரெகுலர் ULIP)"
+    },
+    {
+      "href": "lic-nivesh-plus-calculator",
+      "label": "LIC நிவேஷ் பிளஸ் (திட்டம் 749 — உள்நாட்டு சிங்கிள்-பே ULIP)"
+    },
+    {
+      "href": "lic-protection-plus-calculator",
+      "label": "LIC புரொடெக்ஷன் பிளஸ் (திட்டம் 886 — உள்நாட்டு 6-நிதி ULIP)"
+    },
+    {
+      "href": "lic-5-lakh-tax-free-guide",
+      "label": "பிரிவு 10(10D) வரி விதிகள் வழிகாட்டி"
+    }
   ],
   "sections": [
     {
@@ -26,16 +41,43 @@
         {
           "type": "table",
           "caption": "LIC GIFT City வெல்த் பில்டர் பிளஸ் (UIN: IIOLIC001V01202526) அதிகாரப்பூர்வ விவரங்கள்.",
-          "headers": ["அளவுரு", "அதிகாரப்பூர்வ GIFT City விவரம்"],
+          "headers": [
+            "அளவுரு",
+            "அதிகாரப்பூர்வ GIFT City விவரம்"
+          ],
           "rows": [
-            ["அதிகாரப்பூர்வ திட்டம் &amp; UIN", "<strong>LIC's Wealth Builder Plus · IIOLIC001V01202526</strong>"],
-            ["வழங்கும் அலுவலகம் &amp; ஒழுங்குமுறை", "LIC IFSC Insurance Office (GIFT City SEZ, குஜராத்) · ஒழுங்குமுறை: <strong>IFSCA</strong>"],
-            ["நாணயம்", "பிரீமியம், நிதி NAV மற்றும் அனைத்துப் பலன்களுக்கும் <strong>அமெரிக்க டாலர் (USD $)</strong>"],
-            ["திட்ட அமைப்பு", "ரெகுலர்-பிரீமியம், பங்கெடுக்காத, யூனிட்-இணைக்கப்பட்ட (ULIP) ஆயுள் காப்பீட்டு சேமிப்புத் திட்டம்"],
-            ["தகுதியுடைய முதலீட்டாளர்கள்", "<strong>NRIs, OCIs / FNIOs, வெளிநாட்டினர்</strong> மற்றும் <strong>இந்திய குடியிருப்பாளர்கள்</strong> (RBI LRS கீழ் $250,000/FY வரை)"],
-            ["அடிப்படை காப்பீட்டுத் தொகை", "வழக்கமான <strong>7 × ஆண்டு USD பிரீமியம்</strong>"],
-            ["4 USD முதலீட்டு நிதிகள்", "<strong>Bond Fund</strong>, <strong>Secured Fund</strong>, <strong>Balanced Fund</strong> மற்றும் <strong>Growth Fund</strong>"],
-            ["லாக்-இன் &amp; பணப்புழக்கம்", "<strong>5 ஆண்டு லாக்-இன்</strong>; அதன் பின் KFD விதிகளின்படி பகுதி பணம் எடுத்தல் &amp; நிதி மாற்றம் உண்டு"]
+            [
+              "அதிகாரப்பூர்வ திட்டம் &amp; UIN",
+              "<strong>LIC's Wealth Builder Plus · IIOLIC001V01202526</strong>"
+            ],
+            [
+              "வழங்கும் அலுவலகம் &amp; ஒழுங்குமுறை",
+              "LIC IFSC Insurance Office (GIFT City SEZ, குஜராத்) · ஒழுங்குமுறை: <strong>IFSCA</strong>"
+            ],
+            [
+              "நாணயம்",
+              "பிரீமியம், நிதி NAV மற்றும் அனைத்துப் பலன்களுக்கும் <strong>அமெரிக்க டாலர் (USD $)</strong>"
+            ],
+            [
+              "திட்ட அமைப்பு",
+              "ரெகுலர்-பிரீமியம், பங்கெடுக்காத, யூனிட்-இணைக்கப்பட்ட (ULIP) ஆயுள் காப்பீட்டு சேமிப்புத் திட்டம்"
+            ],
+            [
+              "தகுதியுடைய முதலீட்டாளர்கள்",
+              "<strong>NRIs, OCIs / FNIOs, வெளிநாட்டினர்</strong> மற்றும் <strong>இந்திய குடியிருப்பாளர்கள்</strong> (RBI LRS கீழ் $250,000/FY வரை)"
+            ],
+            [
+              "அடிப்படை காப்பீட்டுத் தொகை",
+              "வழக்கமான <strong>7 × ஆண்டு USD பிரீமியம்</strong>"
+            ],
+            [
+              "4 USD முதலீட்டு நிதிகள்",
+              "<strong>Bond Fund</strong>, <strong>Secured Fund</strong>, <strong>Balanced Fund</strong> மற்றும் <strong>Growth Fund</strong>"
+            ],
+            [
+              "லாக்-இன் &amp; பணப்புழக்கம்",
+              "<strong>5 ஆண்டு லாக்-இன்</strong>; அதன் பின் KFD விதிகளின்படி பகுதி பணம் எடுத்தல் &amp; நிதி மாற்றம் உண்டு"
+            ]
           ]
         }
       ]

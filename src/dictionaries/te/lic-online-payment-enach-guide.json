@@ -8,10 +8,22 @@
   "faq_title": "LIC ఆన్‌లైన్ పేమెంట్ & eNACH మాండేట్: సాధారణ ప్రశ్నలు",
   "related_title": "సంబంధిత LIC రసీదు, రివైవల్ & స్టేటస్ సాధనాలు",
   "related_links": [
-    { "href": "lic-premium-receipt-download", "label": "LIC ప్రీమియం పన్ను రసీదు PDF ఆన్‌లైన్ డౌన్‌లోడ్" },
-    { "href": "lic-revival-late-fee-calculator", "label": "LIC ల్యాప్స్ పాలసీ రివైవల్ & లేట్ ఫీజు కాలిక్యులేటర్" },
-    { "href": "lic-policy-status", "label": "పోర్టల్ & WhatsApp ద్వారా LIC పాలసీ స్టేటస్ చెక్" },
-    { "href": "nri-lic-policy-guide", "label": "NRI QuickPay & NRE/NRO పేమెంట్ నిబంధనలు" }
+    {
+      "href": "lic-premium-receipt-download",
+      "label": "LIC ప్రీమియం పన్ను రసీదు PDF ఆన్‌లైన్ డౌన్‌లోడ్"
+    },
+    {
+      "href": "lic-revival-late-fee-calculator",
+      "label": "LIC ల్యాప్స్ పాలసీ రివైవల్ & లేట్ ఫీజు కాలిక్యులేటర్"
+    },
+    {
+      "href": "lic-policy-status",
+      "label": "పోర్టల్ & WhatsApp ద్వారా LIC పాలసీ స్టేటస్ చెక్"
+    },
+    {
+      "href": "nri-lic-policy-guide",
+      "label": "NRI QuickPay & NRE/NRO పేమెంట్ నిబంధనలు"
+    }
   ],
   "sections": [
     {
@@ -21,13 +33,43 @@
         {
           "type": "table",
           "caption": "ధృవీకరించిన అధికారిక LIC ప్రీమియం చెల్లింపు మార్గాలు (UPI / NetBanking / Direct పై 0% కన్వీనియన్స్ ఫీజు).",
-          "headers": ["మార్గం", "లాగిన్ అవసరమా?", "సపోర్ట్ చేసే విధానాలు", "తక్షణ PDF రసీదు?"],
+          "headers": [
+            "మార్గం",
+            "లాగిన్ అవసరమా?",
+            "సపోర్ట్ చేసే విధానాలు",
+            "తక్షణ PDF రసీదు?"
+          ],
           "rows": [
-            ["<strong>LIC Pay Direct (licindia.in)</strong>", "<strong>వద్దు</strong> (పాలసీ నం. + ప్రీమియం + DOB + ఇమెయిల్/మొబైల్)", "UPI, NetBanking, డెబిట్ కార్డ్, క్రెడిట్ కార్డ్", "<strong>అవును</strong> (ఇమెయిల్ + తక్షణ డౌన్‌లోడ్)"],
-            ["<strong>LIC Digital యాప్ / కస్టమర్ పోర్టల్</strong>", "అవును (MPIN / OTP)", "అన్ని పాలసీలు + లోన్ వడ్డీ + రివైవల్", "<strong>అవును</strong> (+ ఉమ్మడి 80C స్టేట్‌మెంట్)"],
-            ["<strong>eNACH / NACH ఆటో-డెబిట్</strong>", "ఒక్కసారి ఇ-మాండేట్ సెటప్", "<strong>నెలవారీ మోడ్‌కు తప్పనిసరి</strong>; Q/HY/Y కి ఐచ్ఛికం", "బ్యాంక్ డెబిట్ అయిన 2–3 రోజుల్లో ఆటోమేటిక్‌గా"],
-            ["<strong>UPI / BBPS యాప్‌లు</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)", "వద్దు (పాలసీ నం. + ఇమెయిల్/DOB)", "వార్షిక, అర్ధ-వార్షిక, త్రైమాసిక రెన్యువల్స్", "BBPS రసీదు తక్షణం; LIC PDF పోర్టల్‌లో"],
-            ["<strong>అధీకృత బ్యాంకులు / CSC / LIC బ్రాంచ్ / ప్రీమియం పాయింట్</strong>", "వద్దు", "నగదు (పరిమితి లోపు), చెక్, DD", "కౌంటర్ రసీదు వెంటనే ఇస్తారు"]
+            [
+              "<strong>LIC Pay Direct (licindia.in)</strong>",
+              "<strong>వద్దు</strong> (పాలసీ నం. + ప్రీమియం + DOB + ఇమెయిల్/మొబైల్)",
+              "UPI, NetBanking, డెబిట్ కార్డ్, క్రెడిట్ కార్డ్",
+              "<strong>అవును</strong> (ఇమెయిల్ + తక్షణ డౌన్‌లోడ్)"
+            ],
+            [
+              "<strong>LIC Digital యాప్ / కస్టమర్ పోర్టల్</strong>",
+              "అవును (MPIN / OTP)",
+              "అన్ని పాలసీలు + లోన్ వడ్డీ + రివైవల్",
+              "<strong>అవును</strong> (+ ఉమ్మడి 80C స్టేట్‌మెంట్)"
+            ],
+            [
+              "<strong>eNACH / NACH ఆటో-డెబిట్</strong>",
+              "ఒక్కసారి ఇ-మాండేట్ సెటప్",
+              "<strong>నెలవారీ మోడ్‌కు తప్పనిసరి</strong>; Q/HY/Y కి ఐచ్ఛికం",
+              "బ్యాంక్ డెబిట్ అయిన 2–3 రోజుల్లో ఆటోమేటిక్‌గా"
+            ],
+            [
+              "<strong>UPI / BBPS యాప్‌లు</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)",
+              "వద్దు (పాలసీ నం. + ఇమెయిల్/DOB)",
+              "వార్షిక, అర్ధ-వార్షిక, త్రైమాసిక రెన్యువల్స్",
+              "BBPS రసీదు తక్షణం; LIC PDF పోర్టల్‌లో"
+            ],
+            [
+              "<strong>అధీకృత బ్యాంకులు / CSC / LIC బ్రాంచ్ / ప్రీమియం పాయింట్</strong>",
+              "వద్దు",
+              "నగదు (పరిమితి లోపు), చెక్, DD",
+              "కౌంటర్ రసీదు వెంటనే ఇస్తారు"
+            ]
           ]
         }
       ]

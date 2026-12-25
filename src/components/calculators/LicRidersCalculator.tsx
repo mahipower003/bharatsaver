@@ -7,6 +7,10 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 
+// Illustrative pricing assumption only: PWB rider cost ≈ 4.5% of base annual premium.
+// This is NOT a GST rate (individual life rider GST is 0% from 22 Sep 2025).
+const PWB_ILLUSTRATIVE_ANNUAL_RATE = 0.045;
+
 interface RiderSpec {
   id: string;
   name: string;
@@ -129,7 +133,7 @@ export function LicRidersCalculator() {
       const eligibleSa = r.maxSaCap > 0 ? Math.min(baseSa, r.maxSaCap) : 0;
       const estPrem =
         r.id === 'pwb'
-          ? Math.round(baseAnnualPremium * 0.045)
+          ? Math.round(baseAnnualPremium * PWB_ILLUSTRATIVE_ANNUAL_RATE)
           : Math.round((eligibleSa / 1000) * r.approxRatePer1000);
 
       if (r.isHealthCategory) {

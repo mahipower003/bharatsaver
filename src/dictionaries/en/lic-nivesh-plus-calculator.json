@@ -8,14 +8,38 @@
   "faq_title": "LIC Nivesh Plus (Plan 749 / Legacy 849): Common Questions",
   "related_title": "Compare LIC ULIPs & Single-Premium Calculators",
   "related_links": [
-    { "href": "lic-siip-calculator", "label": "LIC SIIP (Plan 752 / 852 — Regular ULIP) Calculator" },
-    { "href": "lic-index-plus-calculator", "label": "LIC Index Plus (Plan 873 — Nifty ULIP) Calculator" },
-    { "href": "lic-protection-plus-calculator", "label": "LIC Protection Plus (Plan 886) Calculator" },
-    { "href": "lic-new-pension-plus-calculator", "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator" },
-    { "href": "lic-single-premium-endowment-calculator", "label": "LIC Single Premium Endowment (Plan 717) Calculator" },
-    { "href": "lic-5-lakh-tax-free-guide", "label": "LIC Tax-Free Maturity Rules (₹2.5L ULIP & ₹5L Cap)" },
-    { "href": "lic-vs-sip-calculator", "label": "LIC vs Mutual Fund SIP Calculator" },
-    { "href": "lic-plan-comparison", "label": "Compare All LIC Plans Side-by-Side" }
+    {
+      "href": "lic-siip-calculator",
+      "label": "LIC SIIP (Plan 752 / 852 — Regular ULIP) Calculator"
+    },
+    {
+      "href": "lic-index-plus-calculator",
+      "label": "LIC Index Plus (Plan 873 — Nifty ULIP) Calculator"
+    },
+    {
+      "href": "lic-protection-plus-calculator",
+      "label": "LIC Protection Plus (Plan 886) Calculator"
+    },
+    {
+      "href": "lic-new-pension-plus-calculator",
+      "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator"
+    },
+    {
+      "href": "lic-single-premium-endowment-calculator",
+      "label": "LIC Single Premium Endowment (Plan 717) Calculator"
+    },
+    {
+      "href": "lic-5-lakh-tax-free-guide",
+      "label": "LIC Tax-Free Maturity Rules (₹2.5L ULIP & ₹5L Cap)"
+    },
+    {
+      "href": "lic-vs-sip-calculator",
+      "label": "LIC vs Mutual Fund SIP Calculator"
+    },
+    {
+      "href": "lic-plan-comparison",
+      "label": "Compare All LIC Plans Side-by-Side"
+    }
   ],
   "sections": [
     {
@@ -33,17 +57,47 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's Nivesh Plus (Plan 749, UIN 512L317V02), researched December 2026.",
-          "headers": ["Parameter", "Official Plan 749 Rule"],
+          "headers": [
+            "Parameter",
+            "Official Plan 749 Rule"
+          ],
           "rows": [
-            ["Plan Number / UIN", "<strong>749 / 512L317V02</strong> (Active; succeeded Plan 849 / 512L317V01 in Oct 2024)"],
-            ["Plan Type", "Unit-Linked, Non-Participating, Single-Premium Individual Life Insurance (ULIP)"],
-            ["Minimum Single Premium", "<strong>₹1,25,000</strong> (multiples of ₹5,000 thereafter; legacy Plan 849 was ₹1,00,000)"],
-            ["Maximum Single Premium", "No upper limit (subject to underwriting)"],
-            ["Option 1 (1.25× Cover)", "Basic Sum Assured = <strong>1.25 × Single Premium</strong> · Entry: 90 days to 70 yrs · Max Maturity: 85 yrs"],
-            ["Option 2 (10× Cover)", "Basic Sum Assured = <strong>10 × Single Premium</strong> · Entry: 90 days to 35 yrs · Max Maturity: 50 yrs"],
-            ["Policy Term", "10 to 25 years (for Option 2 at entry ages 26–35, max term is 50 minus entry age)"],
-            ["Lock-In &amp; Policy Loan", "<strong>5-year mandatory ULIP lock-in</strong> · No policy loan facility"],
-            ["GST on ULIP Charges", "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP charges removed)"]
+            [
+              "Plan Number / UIN",
+              "<strong>749 / 512L317V02</strong> (Active; succeeded Plan 849 / 512L317V01 in Oct 2024)"
+            ],
+            [
+              "Plan Type",
+              "Unit-Linked, Non-Participating, Single-Premium Individual Life Insurance (ULIP)"
+            ],
+            [
+              "Minimum Single Premium",
+              "<strong>₹1,25,000</strong> (multiples of ₹5,000 thereafter; legacy Plan 849 was ₹1,00,000)"
+            ],
+            [
+              "Maximum Single Premium",
+              "No upper limit (subject to underwriting)"
+            ],
+            [
+              "Option 1 (1.25× Cover)",
+              "Basic Sum Assured = <strong>1.25 × Single Premium</strong> · Entry: 90 days to 70 yrs · Max Maturity: 85 yrs"
+            ],
+            [
+              "Option 2 (10× Cover)",
+              "Basic Sum Assured = <strong>10 × Single Premium</strong> · Entry: 90 days to 35 yrs · Max Maturity: 50 yrs"
+            ],
+            [
+              "Policy Term",
+              "10 to 25 years (for Option 2 at entry ages 26–35, max term is 50 minus entry age)"
+            ],
+            [
+              "Lock-In &amp; Policy Loan",
+              "<strong>5-year mandatory ULIP lock-in</strong> · No policy loan facility"
+            ],
+            [
+              "GST on ULIP Charges",
+              "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP charges removed)"
+            ]
           ]
         }
       ]
@@ -59,13 +113,37 @@
         {
           "type": "table",
           "caption": "Side-by-side impact of Option 1 vs Option 2 in Plan 749.",
-          "headers": ["Dimension", "Option 1 (1.25× Single Premium)", "Option 2 (10× Single Premium)"],
+          "headers": [
+            "Dimension",
+            "Option 1 (1.25× Single Premium)",
+            "Option 2 (10× Single Premium)"
+          ],
           "rows": [
-            ["Life Cover on ₹2,00,000", "₹2,50,000", "<strong>₹20,00,000</strong>"],
-            ["Eligible Entry Ages", "90 days to <strong>70 years</strong>", "90 days to <strong>35 years</strong> only"],
-            ["Mortality Charge Drag", "<strong>Tiny</strong> — stops completely once Fund Value crosses 1.25× Single Premium", "<strong>High</strong> — LIC deducts mortality on (10× SP − Fund Value) for most of the term"],
-            ["Pre-Tax Net CAGR (Age 30, 15Y @ 8%)", "~<strong>6.87%</strong>", "~<strong>5.78%</strong> (over 1% annual drag from 10× life cover)"],
-            ["Section 10(10D) Tax-Free Eligibility", "<strong>No — always taxable</strong> (premium exceeds 10% of Sum Assured)", "<strong>Yes, ONLY if Single Premium ≤ ₹2,50,000</strong> (and total annual ULIP premiums ≤ ₹2.5L)"]
+            [
+              "Life Cover on ₹2,00,000",
+              "₹2,50,000",
+              "<strong>₹20,00,000</strong>"
+            ],
+            [
+              "Eligible Entry Ages",
+              "90 days to <strong>70 years</strong>",
+              "90 days to <strong>35 years</strong> only"
+            ],
+            [
+              "Mortality Charge Drag",
+              "<strong>Tiny</strong> — stops completely once Fund Value crosses 1.25× Single Premium",
+              "<strong>High</strong> — LIC deducts mortality on (10× SP − Fund Value) for most of the term"
+            ],
+            [
+              "Pre-Tax Net CAGR (Age 30, 15Y @ 8%)",
+              "~<strong>6.87%</strong>",
+              "~<strong>5.78%</strong> (over 1% annual drag from 10× life cover)"
+            ],
+            [
+              "Section 10(10D) Tax-Free Eligibility",
+              "<strong>No — always taxable</strong> (premium exceeds 10% of Sum Assured)",
+              "<strong>Yes, ONLY if Single Premium ≤ ₹2,50,000</strong> (and total annual ULIP premiums ≤ ₹2.5L)"
+            ]
           ]
         },
         {
@@ -86,12 +164,42 @@
         {
           "type": "table",
           "caption": "Official Plan 749 segregated fund options and asset-allocation bands.",
-          "headers": ["Fund Name", "Risk Level", "Equity Shares", "Govt. / Corporate Debt", "Money Market &amp; Cash"],
+          "headers": [
+            "Fund Name",
+            "Risk Level",
+            "Equity Shares",
+            "Govt. / Corporate Debt",
+            "Money Market &amp; Cash"
+          ],
           "rows": [
-            ["<strong>Bond Fund</strong>", "Low", "0%", "60% – 100%", "0% – 40%"],
-            ["<strong>Secured Fund</strong>", "Lower–Medium", "15% – 45%", "45% – 85%", "0% – 40%"],
-            ["<strong>Balanced Fund</strong>", "Medium", "30% – 70%", "30% – 70%", "0% – 40%"],
-            ["<strong>Growth Fund</strong>", "High", "40% – 100%", "0% – 60%", "0% – 40%"]
+            [
+              "<strong>Bond Fund</strong>",
+              "Low",
+              "0%",
+              "60% – 100%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Secured Fund</strong>",
+              "Lower–Medium",
+              "15% – 45%",
+              "45% – 85%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Balanced Fund</strong>",
+              "Medium",
+              "30% – 70%",
+              "30% – 70%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Growth Fund</strong>",
+              "High",
+              "40% – 100%",
+              "0% – 60%",
+              "0% – 40%"
+            ]
           ]
         },
         {
@@ -118,13 +226,37 @@
         {
           "type": "table",
           "caption": "Official Plan 749 Guaranteed Additions (% of Single Premium credited as extra units).",
-          "headers": ["Completed Policy Year", "Guaranteed Addition (% of Single Premium)", "Cumulative GA Added So Far"],
+          "headers": [
+            "Completed Policy Year",
+            "Guaranteed Addition (% of Single Premium)",
+            "Cumulative GA Added So Far"
+          ],
           "rows": [
-            ["End of 6th Year", "<strong>3.00%</strong>", "3.00%"],
-            ["End of 10th Year", "<strong>4.00%</strong>", "7.00%"],
-            ["End of 15th Year", "<strong>5.00%</strong>", "12.00%"],
-            ["End of 20th Year", "<strong>6.00%</strong>", "18.00%"],
-            ["End of 25th Year", "<strong>7.00%</strong>", "<strong>25.00%</strong>"]
+            [
+              "End of 6th Year",
+              "<strong>3.00%</strong>",
+              "3.00%"
+            ],
+            [
+              "End of 10th Year",
+              "<strong>4.00%</strong>",
+              "7.00%"
+            ],
+            [
+              "End of 15th Year",
+              "<strong>5.00%</strong>",
+              "12.00%"
+            ],
+            [
+              "End of 20th Year",
+              "<strong>6.00%</strong>",
+              "18.00%"
+            ],
+            [
+              "End of 25th Year",
+              "<strong>7.00%</strong>",
+              "<strong>25.00%</strong>"
+            ]
           ]
         },
         {
@@ -186,13 +318,49 @@
         {
           "type": "table",
           "caption": "Comparing single-premium and market-linked alternatives for a lump-sum investor.",
-          "headers": ["Feature", "LIC Nivesh Plus (749)", "LIC SIIP (752)", "Single Prem. Endowment (717)", "Direct Mutual Fund Lump Sum"],
+          "headers": [
+            "Feature",
+            "LIC Nivesh Plus (749)",
+            "LIC SIIP (752)",
+            "Single Prem. Endowment (717)",
+            "Direct Mutual Fund Lump Sum"
+          ],
           "rows": [
-            ["Payment style", "<strong>One-time single premium</strong>", "Regular yearly/monthly", "One-time single premium", "One-time or STP"],
-            ["Return type", "Market-linked NAV + 3%–7% GA", "Market-linked NAV + 5%–25% GA", "Guaranteed SA + declared bonuses", "100% market-linked NAV"],
-            ["Upfront / ongoing fee", "1.5% Online + 1.35% FMC (0 admin)", "2.5%–1% Online + 1.35% FMC", "Bundled traditional actuarial pricing", "0% entry + ~0.2%–0.8% TER"],
-            ["Lock-in period", "5 years", "5 years", "Surrender value after 1 yr (penal)", "None (except 3-yr ELSS)"],
-            ["Tax on maturity / sale", "Tax-free ONLY on Opt 2 ≤ ₹2.5L; else taxable", "Tax-free if annual ULIP ≤ ₹2.5L", "Taxable (1.25× SA fails 10% rule)", "12.5% LTCG above ₹1.25L equity gain/yr"]
+            [
+              "Payment style",
+              "<strong>One-time single premium</strong>",
+              "Regular yearly/monthly",
+              "One-time single premium",
+              "One-time or STP"
+            ],
+            [
+              "Return type",
+              "Market-linked NAV + 3%–7% GA",
+              "Market-linked NAV + 5%–25% GA",
+              "Guaranteed SA + declared bonuses",
+              "100% market-linked NAV"
+            ],
+            [
+              "Upfront / ongoing fee",
+              "1.5% Online + 1.35% FMC (0 admin)",
+              "2.5%–1% Online + 1.35% FMC",
+              "Bundled traditional actuarial pricing",
+              "0% entry + ~0.2%–0.8% TER"
+            ],
+            [
+              "Lock-in period",
+              "5 years",
+              "5 years",
+              "Surrender value after 1 yr (penal)",
+              "None (except 3-yr ELSS)"
+            ],
+            [
+              "Tax on maturity / sale",
+              "Tax-free ONLY on Opt 2 ≤ ₹2.5L; else taxable",
+              "Tax-free if annual ULIP ≤ ₹2.5L",
+              "Taxable (1.25× SA fails 10% rule)",
+              "12.5% LTCG above ₹1.25L equity gain/yr"
+            ]
           ]
         },
         {

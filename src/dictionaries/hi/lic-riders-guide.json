@@ -8,12 +8,30 @@
   "faq_title": "LIC आधिकारिक राइडर्स: अक्सर पूछे जाने वाले प्रश्न",
   "related_title": "इन राइडर्स को सपोर्ट करने वाले प्रमुख LIC बेस प्लान",
   "related_links": [
-    { "href": "lic-jeevan-labh-calculator", "label": "LIC जीवन लाभ (प्लान 736 — AD&DB, Term व CI राइडर उपलब्ध)" },
-    { "href": "lic-amritbaal-calculator", "label": "LIC अमृतबाल (प्लान 774 — माता-पिता के लिए PWB राइडर)" },
-    { "href": "lic-bima-lakshmi-calculator", "label": "LIC बीमा लक्ष्मी (प्लान 881 — Female CI राइडर उपलब्ध)" },
-    { "href": "lic-siip-calculator", "label": "LIC SIIP (प्लान 752 — Linked ADB 512A211V02 उपलब्ध)" },
-    { "href": "lic-new-tech-term-calculator", "label": "LIC न्यू टेक-टर्म (प्लान 954 — Accident राइडर उपलब्ध)" },
-    { "href": "lic-health-shield-calculator", "label": "LIC हेल्थ शील्ड (प्लान 907 — स्टैंडअलोन हेल्थ प्लान)" }
+    {
+      "href": "lic-jeevan-labh-calculator",
+      "label": "LIC जीवन लाभ (प्लान 736 — AD&DB, Term व CI राइडर उपलब्ध)"
+    },
+    {
+      "href": "lic-amritbaal-calculator",
+      "label": "LIC अमृतबाल (प्लान 774 — माता-पिता के लिए PWB राइडर)"
+    },
+    {
+      "href": "lic-bima-lakshmi-calculator",
+      "label": "LIC बीमा लक्ष्मी (प्लान 881 — Female CI राइडर उपलब्ध)"
+    },
+    {
+      "href": "lic-siip-calculator",
+      "label": "LIC SIIP (प्लान 752 — Linked ADB 512A211V02 उपलब्ध)"
+    },
+    {
+      "href": "lic-new-tech-term-calculator",
+      "label": "LIC न्यू टेक-टर्म (प्लान 954 — Accident राइडर उपलब्ध)"
+    },
+    {
+      "href": "lic-health-shield-calculator",
+      "label": "LIC हेल्थ शील्ड (प्लान 907 — स्टैंडअलोन हेल्थ प्लान)"
+    }
   ],
   "sections": [
     {
@@ -27,15 +45,55 @@
         {
           "type": "table",
           "caption": "LIC आधिकारिक राइडर कैटलॉग (दिसंबर 2026) के अनुसार सत्यापित सभी 7 सक्रिय राइडर्स।",
-          "headers": ["आधिकारिक राइडर नाम", "सक्रिय UIN", "अधिकतम राइडर कवर सीमा", "मुख्य लाभ और भुगतान शर्त"],
+          "headers": [
+            "आधिकारिक राइडर नाम",
+            "सक्रिय UIN",
+            "अधिकतम राइडर कवर सीमा",
+            "मुख्य लाभ और भुगतान शर्त"
+          ],
           "rows": [
-            ["<strong>LIC's Accident Benefit Rider</strong>", "<code>512B203V03</code>", "बेस SA तक (कुल <strong>₹1 करोड़</strong> सीमा; पुलिस/सेना हेतु ₹2 करोड़)", "दुर्घटना के 180 दिनों में मृत्यु पर 100% राइडर SA एकमुश्त (70 वर्ष आयु तक कवर)"],
-            ["<strong>LIC's Accidental Death &amp; Disability Benefit (AD&amp;DB) Rider</strong>", "<code>512B209V02</code>", "बेस SA तक (कुल <strong>₹1 करोड़</strong> सीमा; पुलिस/सेना हेतु ₹2 करोड़)", "दुर्घटना मृत्यु पर 100% एकमुश्त; या पूर्ण स्थायी विकलांगता पर <strong>10 वर्षों तक 1/120 मासिक आय + आगे के बेस प्रीमियम माफ</strong>"],
-            ["<strong>LIC's Linked Accidental Death Benefit Rider</strong>", "<code>512A211V02</code>", "बेस SA तक (कुल <strong>₹1 करोड़</strong> सीमा)", "ULIP प्लान (752, 749, 873, 886) हेतु: <strong>₹0.40 प्रति ₹1,000 SA/वर्ष</strong> मासिक यूनिट कटौती से"],
-            ["<strong>LIC's Premium Waiver Benefit (PWB) Rider</strong>", "<code>512B204V04</code>", "बेस पॉलिसी के सभी आगामी प्रीमियम माफ", "चाइल्ड प्लान (774, 732, 734) में अनिवार्य: प्रस्तावक माता/पिता की मृत्यु पर शेष प्रीमियम माफ और बच्चे की मैच्योरिटी सुरक्षित"],
-            ["<strong>LIC's New Term Assurance Rider</strong>", "<code>512B210V02</code>", "₹1 लाख से <strong>₹25,00,000</strong> (≤ बेस SA)", "केवल पॉलिसी खरीदते समय जुड़ता है; <em>किसी भी</em> कारण से मृत्यु पर अतिरिक्त एकमुश्त भुगतान"],
-            ["<strong>LIC's Critical Illness Health Rider</strong>", "<code>512B227V01</code>", "₹1 लाख से <strong>₹25,00,000</strong> (≤ बेस SA)", "<strong>15 सूचीबद्ध गंभीर बीमारियों</strong> के प्रथम निदान पर 100% राइडर SA एकमुश्त (90 दिन प्रतीक्षा, 30 दिन सर्वाइवल)"],
-            ["<strong>LIC's Female Critical Illness Benefit Rider</strong>", "<code>512B226V01</code>", "महिला बेस प्लान सीमा अनुसार (₹25 लाख तक)", "महिलाओं के प्लान (जैसे <a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">बीमा लक्ष्मी 881</a>) हेतु: महिला कैंसर, ऑटोइम्यून व गर्भावस्था जटिलताओं पर कवर"]
+            [
+              "<strong>LIC's Accident Benefit Rider</strong>",
+              "<code>512B203V03</code>",
+              "बेस SA तक (कुल <strong>₹1 करोड़</strong> सीमा; पुलिस/सेना हेतु ₹2 करोड़)",
+              "दुर्घटना के 180 दिनों में मृत्यु पर 100% राइडर SA एकमुश्त (70 वर्ष आयु तक कवर)"
+            ],
+            [
+              "<strong>LIC's Accidental Death &amp; Disability Benefit (AD&amp;DB) Rider</strong>",
+              "<code>512B209V02</code>",
+              "बेस SA तक (कुल <strong>₹1 करोड़</strong> सीमा; पुलिस/सेना हेतु ₹2 करोड़)",
+              "दुर्घटना मृत्यु पर 100% एकमुश्त; या पूर्ण स्थायी विकलांगता पर <strong>10 वर्षों तक 1/120 मासिक आय + आगे के बेस प्रीमियम माफ</strong>"
+            ],
+            [
+              "<strong>LIC's Linked Accidental Death Benefit Rider</strong>",
+              "<code>512A211V02</code>",
+              "बेस SA तक (कुल <strong>₹1 करोड़</strong> सीमा)",
+              "ULIP प्लान (752, 749, 873, 886) हेतु: <strong>₹0.40 प्रति ₹1,000 SA/वर्ष</strong> मासिक यूनिट कटौती से"
+            ],
+            [
+              "<strong>LIC's Premium Waiver Benefit (PWB) Rider</strong>",
+              "<code>512B204V04</code>",
+              "बेस पॉलिसी के सभी आगामी प्रीमियम माफ",
+              "चाइल्ड प्लान (774, 732, 734) में अनिवार्य: प्रस्तावक माता/पिता की मृत्यु पर शेष प्रीमियम माफ और बच्चे की मैच्योरिटी सुरक्षित"
+            ],
+            [
+              "<strong>LIC's New Term Assurance Rider</strong>",
+              "<code>512B210V02</code>",
+              "₹1 लाख से <strong>₹25,00,000</strong> (≤ बेस SA)",
+              "केवल पॉलिसी खरीदते समय जुड़ता है; <em>किसी भी</em> कारण से मृत्यु पर अतिरिक्त एकमुश्त भुगतान"
+            ],
+            [
+              "<strong>LIC's Critical Illness Health Rider</strong>",
+              "<code>512B227V01</code>",
+              "₹1 लाख से <strong>₹25,00,000</strong> (≤ बेस SA)",
+              "<strong>15 सूचीबद्ध गंभीर बीमारियों</strong> के प्रथम निदान पर 100% राइडर SA एकमुश्त (90 दिन प्रतीक्षा, 30 दिन सर्वाइवल)"
+            ],
+            [
+              "<strong>LIC's Female Critical Illness Benefit Rider</strong>",
+              "<code>512B226V01</code>",
+              "महिला बेस प्लान सीमा अनुसार (₹25 लाख तक)",
+              "महिलाओं के प्लान (जैसे <a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">बीमा लक्ष्मी 881</a>) हेतु: महिला कैंसर, ऑटोइम्यून व गर्भावस्था जटिलताओं पर कवर"
+            ]
           ]
         }
       ]

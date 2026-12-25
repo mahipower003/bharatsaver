@@ -8,14 +8,38 @@
   "faq_title": "LIC SIIP (Plan 752 / Legacy 852): Common Questions",
   "related_title": "Compare LIC ULIPs, Mutual Fund SIP & Tax Guides",
   "related_links": [
-    { "href": "lic-index-plus-calculator", "label": "LIC Index Plus (Plan 873 — Nifty 50/100 ULIP) Calculator" },
-    { "href": "lic-nivesh-plus-calculator", "label": "LIC Nivesh Plus (Plan 749 — Single-Premium ULIP) Calculator" },
-    { "href": "lic-protection-plus-calculator", "label": "LIC Protection Plus (Plan 886 — Limited-Pay ULIP) Calculator" },
-    { "href": "lic-new-pension-plus-calculator", "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator" },
-    { "href": "lic-vs-sip-calculator", "label": "LIC vs Mutual Fund SIP Calculator" },
-    { "href": "lic-5-lakh-tax-free-guide", "label": "LIC Tax-Free Maturity Guide (₹2.5L ULIP & ₹5L Rules)" },
-    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876) Pure Term Calculator" },
-    { "href": "lic-plan-comparison", "label": "Compare All LIC Plans Side-by-Side" }
+    {
+      "href": "lic-index-plus-calculator",
+      "label": "LIC Index Plus (Plan 873 — Nifty 50/100 ULIP) Calculator"
+    },
+    {
+      "href": "lic-nivesh-plus-calculator",
+      "label": "LIC Nivesh Plus (Plan 749 — Single-Premium ULIP) Calculator"
+    },
+    {
+      "href": "lic-protection-plus-calculator",
+      "label": "LIC Protection Plus (Plan 886 — Limited-Pay ULIP) Calculator"
+    },
+    {
+      "href": "lic-new-pension-plus-calculator",
+      "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator"
+    },
+    {
+      "href": "lic-vs-sip-calculator",
+      "label": "LIC vs Mutual Fund SIP Calculator"
+    },
+    {
+      "href": "lic-5-lakh-tax-free-guide",
+      "label": "LIC Tax-Free Maturity Guide (₹2.5L ULIP & ₹5L Rules)"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC Digi Term (Plan 876) Pure Term Calculator"
+    },
+    {
+      "href": "lic-plan-comparison",
+      "label": "Compare All LIC Plans Side-by-Side"
+    }
   ],
   "sections": [
     {
@@ -33,18 +57,51 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's SIIP (Plan 752, UIN 512L334V02), researched December 2026.",
-          "headers": ["Parameter", "Official Plan 752 Rule"],
+          "headers": [
+            "Parameter",
+            "Official Plan 752 Rule"
+          ],
           "rows": [
-            ["Plan Number / UIN", "<strong>752 / 512L334V02</strong> (Active; succeeded Plan 852 in October 2024)"],
-            ["Plan Category", "Unit-Linked, Non-Participating, Regular-Premium Individual Life Insurance"],
-            ["Entry Age", "<strong>90 days (completed) to 65 years</strong> (nearer birthday)"],
-            ["Policy Term &amp; PPT", "<strong>10 to 25 years</strong> (Regular Pay — PPT equals Policy Term)"],
-            ["Maturity Age", "18 years (minimum) to <strong>85 years</strong> (maximum)"],
-            ["Minimum Premium", "<strong>₹40,000/yr</strong> · ₹21,000/half-yr · ₹10,500/qtr · <strong>₹3,500/month (NACH)</strong>"],
-            ["Maximum Premium", "No upper limit (subject to underwriting)"],
-            ["Basic Sum Assured", "<strong>10 × Annualized Premium</strong> (entry age &lt; 55) · <strong>7 × Annualized Premium</strong> (entry age ≥ 55)"],
-            ["Lock-In &amp; Policy Loan", "<strong>5-year mandatory ULIP lock-in</strong> · No policy loan facility"],
-            ["GST on ULIP Charges", "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP fees removed)"]
+            [
+              "Plan Number / UIN",
+              "<strong>752 / 512L334V02</strong> (Active; succeeded Plan 852 in October 2024)"
+            ],
+            [
+              "Plan Category",
+              "Unit-Linked, Non-Participating, Regular-Premium Individual Life Insurance"
+            ],
+            [
+              "Entry Age",
+              "<strong>90 days (completed) to 65 years</strong> (nearer birthday)"
+            ],
+            [
+              "Policy Term &amp; PPT",
+              "<strong>10 to 25 years</strong> (Regular Pay — PPT equals Policy Term)"
+            ],
+            [
+              "Maturity Age",
+              "18 years (minimum) to <strong>85 years</strong> (maximum)"
+            ],
+            [
+              "Minimum Premium",
+              "<strong>₹40,000/yr</strong> · ₹21,000/half-yr · ₹10,500/qtr · <strong>₹3,500/month (NACH)</strong>"
+            ],
+            [
+              "Maximum Premium",
+              "No upper limit (subject to underwriting)"
+            ],
+            [
+              "Basic Sum Assured",
+              "<strong>10 × Annualized Premium</strong> (entry age &lt; 55) · <strong>7 × Annualized Premium</strong> (entry age ≥ 55)"
+            ],
+            [
+              "Lock-In &amp; Policy Loan",
+              "<strong>5-year mandatory ULIP lock-in</strong> · No policy loan facility"
+            ],
+            [
+              "GST on ULIP Charges",
+              "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP fees removed)"
+            ]
           ]
         }
       ]
@@ -60,12 +117,42 @@
         {
           "type": "table",
           "caption": "Official asset-allocation bands across LIC SIIP's four segregated funds.",
-          "headers": ["Fund Name", "Risk Profile", "Equity Shares", "Govt. / Corporate Debt", "Money Market &amp; Cash"],
+          "headers": [
+            "Fund Name",
+            "Risk Profile",
+            "Equity Shares",
+            "Govt. / Corporate Debt",
+            "Money Market &amp; Cash"
+          ],
           "rows": [
-            ["<strong>Bond Fund</strong>", "Low", "0%", "60% – 100%", "0% – 40%"],
-            ["<strong>Secured Fund</strong>", "Lower–Medium", "15% – 45%", "45% – 85%", "0% – 40%"],
-            ["<strong>Balanced Fund</strong>", "Medium", "30% – 70%", "30% – 70%", "0% – 40%"],
-            ["<strong>Growth Fund</strong>", "High", "40% – 100%", "0% – 60%", "0% – 40%"]
+            [
+              "<strong>Bond Fund</strong>",
+              "Low",
+              "0%",
+              "60% – 100%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Secured Fund</strong>",
+              "Lower–Medium",
+              "15% – 45%",
+              "45% – 85%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Balanced Fund</strong>",
+              "Medium",
+              "30% – 70%",
+              "30% – 70%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Growth Fund</strong>",
+              "High",
+              "40% – 100%",
+              "0% – 60%",
+              "0% – 40%"
+            ]
           ]
         },
         {
@@ -85,11 +172,31 @@
         {
           "type": "table",
           "caption": "Premium Allocation Charge (% deducted from each premium before units are purchased).",
-          "headers": ["Policy Year", "Offline (Agent / Branch)", "Online Direct (licindia.in)", "Annual Saving on ₹1,00,000/yr"],
+          "headers": [
+            "Policy Year",
+            "Offline (Agent / Branch)",
+            "Online Direct (licindia.in)",
+            "Annual Saving on ₹1,00,000/yr"
+          ],
           "rows": [
-            ["1st Year", "8.00%", "<strong>3.00%</strong>", "₹5,000"],
-            ["2nd to 5th Year", "5.50%", "<strong>2.00%</strong>", "₹3,500/yr (₹14,000 over 4 yrs)"],
-            ["6th Year onwards", "3.00%", "<strong>1.00%</strong>", "₹2,000/yr"]
+            [
+              "1st Year",
+              "8.00%",
+              "<strong>3.00%</strong>",
+              "₹5,000"
+            ],
+            [
+              "2nd to 5th Year",
+              "5.50%",
+              "<strong>2.00%</strong>",
+              "₹3,500/yr (₹14,000 over 4 yrs)"
+            ],
+            [
+              "6th Year onwards",
+              "3.00%",
+              "<strong>1.00%</strong>",
+              "₹2,000/yr"
+            ]
           ]
         },
         {
@@ -115,13 +222,37 @@
         {
           "type": "table",
           "caption": "Official Plan 752 Guaranteed Additions (% of one Annualized Premium credited as extra units).",
-          "headers": ["End of Policy Year", "Guaranteed Addition (% of 1 Annualized Premium)", "Cumulative GA So Far"],
+          "headers": [
+            "End of Policy Year",
+            "Guaranteed Addition (% of 1 Annualized Premium)",
+            "Cumulative GA So Far"
+          ],
           "rows": [
-            ["6th Year", "<strong>5.00%</strong>", "5.00%"],
-            ["10th Year", "<strong>10.00%</strong>", "15.00%"],
-            ["15th Year", "<strong>15.00%</strong>", "30.00%"],
-            ["20th Year", "<strong>20.00%</strong>", "50.00%"],
-            ["25th Year", "<strong>25.00%</strong>", "<strong>75.00%</strong>"]
+            [
+              "6th Year",
+              "<strong>5.00%</strong>",
+              "5.00%"
+            ],
+            [
+              "10th Year",
+              "<strong>10.00%</strong>",
+              "15.00%"
+            ],
+            [
+              "15th Year",
+              "<strong>15.00%</strong>",
+              "30.00%"
+            ],
+            [
+              "20th Year",
+              "<strong>20.00%</strong>",
+              "50.00%"
+            ],
+            [
+              "25th Year",
+              "<strong>25.00%</strong>",
+              "<strong>75.00%</strong>"
+            ]
           ]
         },
         {
@@ -198,14 +329,49 @@
         {
           "type": "table",
           "caption": "20-year comparison for a 30-year-old investing ₹1,00,000/year.",
-          "headers": ["Feature", "LIC SIIP (Plan 752 Online)", "LIC Index Plus (Plan 873 Online)", "Term Plan + Direct Equity SIP"],
+          "headers": [
+            "Feature",
+            "LIC SIIP (Plan 752 Online)",
+            "LIC Index Plus (Plan 873 Online)",
+            "Term Plan + Direct Equity SIP"
+          ],
           "rows": [
-            ["Underlying Portfolio", "4 Active Debt/Equity Funds", "Nifty 100 or Nifty 50 Index Funds", "Any Direct Mutual Fund / Nifty Index"],
-            ["Minimum Monthly Outlay", "₹3,500/month", "<strong>₹2,500/month</strong>", "₹500/month"],
-            ["Ongoing Fee Structure", "3%–1% PAC + Y6+ Admin + 1.35% FMC", "3%–1.5% PAC + 1.35% FMC", "~0.2%–0.8% TER (0% allocation fee)"],
-            ["Guaranteed Additions (20Y)", "50% of 1 AP (₹50,000)", "<strong>60% of 1 AP (₹60,000)</strong>", "None (lower fees compound directly)"],
-            ["20Y Net Corpus @ 8% Gross", "~₹40.99 Lakh (6.43% IRR)", "~₹41.59 Lakh (6.55% IRR)", "~₹43.5L–₹45L pre-LTCG (plus ₹1 Cr term cover)"],
-            ["Exit Liquidity &amp; Tax", "5-yr lock-in; tax-free if ≤ ₹2.5L/yr", "5-yr lock-in; tax-free if ≤ ₹2.5L/yr", "No lock-in; 12.5% LTCG above ₹1.25L/yr"]
+            [
+              "Underlying Portfolio",
+              "4 Active Debt/Equity Funds",
+              "Nifty 100 or Nifty 50 Index Funds",
+              "Any Direct Mutual Fund / Nifty Index"
+            ],
+            [
+              "Minimum Monthly Outlay",
+              "₹3,500/month",
+              "<strong>₹2,500/month</strong>",
+              "₹500/month"
+            ],
+            [
+              "Ongoing Fee Structure",
+              "3%–1% PAC + Y6+ Admin + 1.35% FMC",
+              "3%–1.5% PAC + 1.35% FMC",
+              "~0.2%–0.8% TER (0% allocation fee)"
+            ],
+            [
+              "Guaranteed Additions (20Y)",
+              "50% of 1 AP (₹50,000)",
+              "<strong>60% of 1 AP (₹60,000)</strong>",
+              "None (lower fees compound directly)"
+            ],
+            [
+              "20Y Net Corpus @ 8% Gross",
+              "~₹40.99 Lakh (6.43% IRR)",
+              "~₹41.59 Lakh (6.55% IRR)",
+              "~₹43.5L–₹45L pre-LTCG (plus ₹1 Cr term cover)"
+            ],
+            [
+              "Exit Liquidity &amp; Tax",
+              "5-yr lock-in; tax-free if ≤ ₹2.5L/yr",
+              "5-yr lock-in; tax-free if ≤ ₹2.5L/yr",
+              "No lock-in; 12.5% LTCG above ₹1.25L/yr"
+            ]
           ]
         },
         {

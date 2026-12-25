@@ -8,7 +8,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { BookOpen, ListOrdered, Wand2, GitCompareArrows, HeartPulse, Ban, ShieldCheck, Star, Newspaper, Users, Scaling, HelpCircle } from 'lucide-react';
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 
 export async function generateStaticParams() {
@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: dict.meta_title,
     description: dict.meta_description,
+    robots: buildLocaleRobots(lang, '/mutual-fund-screener'),
     alternates: buildAlternates(lang, '/mutual-fund-screener'),
     openGraph: buildOpenGraph(lang, '/mutual-fund-screener', dict.meta_title, dict.meta_description, ogImage),
     twitter: buildTwitterCard(dict.meta_title, dict.meta_description, ogImage),

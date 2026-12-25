@@ -5,7 +5,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { LicSmartPensionCalculator } from "@/components/calculators/LicSmartPensionCalculator";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const SLUG = "lic-smart-pension-calculator";

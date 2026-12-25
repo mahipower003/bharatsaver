@@ -1,22 +1,22 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from 'next';
 import { calculators } from '@/data/calculators';
 import { PRODUCT_GROUPS } from '@/lib/product-groups';
-import { i18nConfig } from '@/lib/i18n-config';
+import { i18nConfig, type Locale } from '@/lib/i18n-config';
+import { getIndexableLocalesForPath } from '@/lib/locale-readiness';
+import { LOCALE_LANGUAGE_MAP } from '@/lib/seo';
 
 const SITE_URL = process.env.SITE_URL || 'https://bharatsaver.com';
-const LOCALES = i18nConfig.locales; // ['en', 'hi', 'mr', 'ta', 'te']
 const DEFAULT_LOCALE = i18nConfig.defaultLocale; // 'en'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes: MetadataRoute.Sitemap = [];
   const processedUrls = new Set<string>();
 
-  const buildHreflangs = (pathSuffix: string) => {
+  const buildReciprocalHreflangs = (pathSuffix: string, indexableLocales: Locale[]) => {
     const languages: Record<string, string> = {};
-    LOCALES.forEach(l => {
-      languages[l] = `${SITE_URL}/${l}${pathSuffix}`;
+    indexableLocales.forEach((loc) => {
+      languages[LOCALE_LANGUAGE_MAP[loc]] = `${SITE_URL}/${loc}${pathSuffix}`;
     });
-    // Add x-default pointing to default locale (English)
     languages['x-default'] = `${SITE_URL}/${DEFAULT_LOCALE}${pathSuffix}`;
     return languages;
   };
@@ -27,43 +27,55 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly',
     priority: number
   ) => {
-    LOCALES.forEach(locale => {
-      const url = `${SITE_URL}/${locale}${pathSuffix}`;
+    const cleanSuffix = pathSuffix ? (pathSuffix.startsWith('/') ? pathSuffix : `/${pathSuffix}`) : '';
+    const indexableLocales = getIndexableLocalesForPath(cleanSuffix);
+    if (indexableLocales.length === 0) return;
+
+    const reciprocalLanguages = buildReciprocalHreflangs(cleanSuffix, indexableLocales);
+    const resolvedLastMod =
+      typeof lastModified === 'string' ? new Date(lastModified) : lastModified;
+
+    indexableLocales.forEach((locale) => {
+      const url = `${SITE_URL}/${locale}${cleanSuffix}`;
       if (!processedUrls.has(url)) {
         processedUrls.add(url);
         routes.push({
           url,
-          lastModified: typeof lastModified === 'string' ? new Date(lastModified) : lastModified,
+          lastModified: resolvedLastMod,
           changeFrequency,
           priority,
           alternates: {
-            languages: buildHreflangs(pathSuffix),
+            languages: reciprocalLanguages,
           },
         });
       }
     });
   };
 
-  const CURRENT_LASTMOD = '2026-12-24T05:00:00.000Z';
+  const CURRENT_LASTMOD = '2026-12-25T05:00:00.000Z';
 
   // 1. Home Pages (Priority 1.0)
   addRoute('', CURRENT_LASTMOD, 'weekly', 1.0);
 
   // 2. Hub Listing & Product-Type Category Hub Pages (Priority 0.9)
   addRoute('/calculators', CURRENT_LASTMOD, 'weekly', 0.9);
-  addRoute('/blog', CURRENT_LASTMOD, 'daily', 0.9);
   addRoute('/guides', CURRENT_LASTMOD, 'weekly', 0.9);
-  PRODUCT_GROUPS.forEach(group => {
-    addRoute(`/category/${group.id}`, CURRENT_LASTMOD, 'weekly', 0.9);
+  addRoute('/blog', CURRENT_LASTMOD, 'daily', 0.9);
+  PRODUCT_GROUPS.forEach((group) => {
+    addRoute(`/category/${group.id}`, CURRENT_LASTMOD, 'weekly', 0.85);
   });
 
-  // 3. Calculators & Article Pages from Data Source across all 5 locales (Priority 0.85)
-  calculators.forEach(calc => {
-    const modDate = calc.lastModified ? `${calc.lastModified}T05:00:00.000Z` : CURRENT_LASTMOD;
-    addRoute(`/${calc.slug}`, modDate, 'weekly', 0.85);
-  });
+  // 3. Indexable Calculators, Comparisons, Servicing Tools & Guides (Priority 0.85)
+  calculators
+    .filter((calc) => !calc.noindex)
+    .forEach((calc) => {
+      const dateStr = calc.contentUpdatedAt || calc.lastModified;
+      const modDate = dateStr ? `${dateStr}T05:00:00.000Z` : CURRENT_LASTMOD;
+      addRoute(`/${calc.slug}`, modDate, 'weekly', 0.85);
+    });
 
-  // 4. Info / Static Pages (Priority 0.4 - 0.7)
+  // 4. Editorial, Author & Trust/Legal Pages (Priority 0.4 - 0.75)
+  addRoute('/editorial-policy', CURRENT_LASTMOD, 'monthly', 0.75);
   addRoute('/about', CURRENT_LASTMOD, 'monthly', 0.7);
   addRoute('/author/mahesh-chaube', CURRENT_LASTMOD, 'monthly', 0.7);
   addRoute('/contact', CURRENT_LASTMOD, 'monthly', 0.6);

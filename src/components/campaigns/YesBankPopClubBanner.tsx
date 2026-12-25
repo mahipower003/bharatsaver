@@ -18,7 +18,7 @@ export interface YesBankPopClubBannerProps {
 
 function MiniCardVisual() {
   return (
-    <div className="hidden sm:flex shrink-0 items-center justify-center rounded-xl bg-slate-100/80 p-2 border border-slate-200/70">
+    <div className="hidden sm:flex h-28 w-28 aspect-square shrink-0 items-center justify-center rounded-xl bg-slate-100/80 p-2 border border-slate-200/70">
       <img
         src="/images/yes-bank-pop-club-card.png"
         alt="YES BANK POP-CLUB RuPay Credit Card"
@@ -105,7 +105,7 @@ export function YesBankPopClubBanner({
       <aside
         ref={containerRef}
         aria-label="YES BANK POP-CLUB Credit Card Promotion"
-        className="my-6 rounded-2xl border border-blue-200/80 bg-gradient-to-r from-white to-blue-50/50 p-4 shadow-sm transition-shadow hover:shadow-md"
+        className="my-6 min-h-[104px] rounded-2xl border border-blue-200/80 bg-gradient-to-r from-white to-blue-50/50 p-4 shadow-sm transition-shadow hover:shadow-md"
       >
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="space-y-1">
@@ -137,7 +137,7 @@ export function YesBankPopClubBanner({
     <aside
       ref={containerRef}
       aria-label="YES BANK POP-CLUB Credit Card Promotion"
-      className="my-8 overflow-hidden rounded-2xl border border-blue-200/90 bg-gradient-to-br from-white via-slate-50/70 to-blue-50/70 p-5 sm:p-6 shadow-sm transition-shadow hover:shadow-md"
+      className="my-8 min-h-[168px] overflow-hidden rounded-2xl border border-blue-200/90 bg-gradient-to-br from-white via-slate-50/70 to-blue-50/70 p-5 sm:p-6 shadow-sm transition-shadow hover:shadow-md"
     >
       <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
         <div className="flex items-start gap-4">

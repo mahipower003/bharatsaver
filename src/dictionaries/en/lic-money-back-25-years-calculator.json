@@ -8,15 +8,42 @@
   "faq_title": "LIC Money Back Plan 25 Years (Plan 721): Common Questions",
   "related_title": "Related LIC Calculators & Guides",
   "related_links": [
-    { "href": "lic-money-back-20-years-calculator", "label": "LIC Money Back 20 Years (Plan 720) Calculator" },
-    { "href": "lic-new-childrens-money-back-calculator", "label": "LIC New Children's Money Back (Plan 732) Calculator" },
-    { "href": "lic-bima-shree-calculator", "label": "LIC Bima Shree (Plan 748) Calculator" },
-    { "href": "lic-jeevan-labh-calculator", "label": "LIC Jeevan Labh Calculator" },
-    { "href": "lic-premium-calculator", "label": "LIC Premium Calculator" },
-    { "href": "lic-bonus-rates", "label": "Latest LIC Bonus Rates" },
-    { "href": "lic-surrender-value-calculator", "label": "LIC Surrender Value Calculator" },
-    { "href": "lic-irr-calculator", "label": "LIC IRR / Real Return Calculator" },
-    { "href": "lic-5-lakh-tax-free-guide", "label": "LIC ₹5 Lakh Tax-Free Rule Guide" }
+    {
+      "href": "lic-money-back-20-years-calculator",
+      "label": "LIC Money Back 20 Years (Plan 720) Calculator"
+    },
+    {
+      "href": "lic-new-childrens-money-back-calculator",
+      "label": "LIC New Children's Money Back (Plan 732) Calculator"
+    },
+    {
+      "href": "lic-bima-shree-calculator",
+      "label": "LIC Bima Shree (Plan 748) Calculator"
+    },
+    {
+      "href": "lic-jeevan-labh-calculator",
+      "label": "LIC Jeevan Labh Calculator"
+    },
+    {
+      "href": "lic-premium-calculator",
+      "label": "LIC Premium Calculator"
+    },
+    {
+      "href": "lic-bonus-rates",
+      "label": "Latest LIC Bonus Rates"
+    },
+    {
+      "href": "lic-surrender-value-calculator",
+      "label": "LIC Surrender Value Calculator"
+    },
+    {
+      "href": "lic-irr-calculator",
+      "label": "LIC IRR / Real Return Calculator"
+    },
+    {
+      "href": "lic-5-lakh-tax-free-guide",
+      "label": "LIC ₹5 Lakh Tax-Free Rule Guide"
+    }
   ],
   "sections": [
     {
@@ -52,18 +79,51 @@
         {
           "type": "table",
           "caption": "Plan 721 eligibility conditions as per LIC's product page and brochure (researched December 2026).",
-          "headers": ["Feature", "Plan 721 rule"],
+          "headers": [
+            "Feature",
+            "Plan 721 rule"
+          ],
           "rows": [
-            ["Plan number / UIN", "<strong>721 / 512N278V03</strong>"],
-            ["Plan type", "Non-linked, participating, individual savings with life cover"],
-            ["Entry age", "13 years (completed) to 45 years (nearer birthday)"],
-            ["Maximum maturity age", "70 years (nearer birthday)"],
-            ["Policy term", "Fixed 25 years"],
-            ["Premium paying term", "20 years — the last 5 years are premium-free"],
-            ["Minimum Basic Sum Assured", "<strong>₹2,00,000</strong>"],
-            ["Maximum Basic Sum Assured", "No limit (in multiples of ₹25,000), subject to underwriting"],
-            ["Payment modes", "Yearly, half-yearly, quarterly, monthly (NACH)"],
-            ["GST on premium", "<strong>0%</strong> for individual life insurance from 22 September 2025"]
+            [
+              "Plan number / UIN",
+              "<strong>721 / 512N278V03</strong>"
+            ],
+            [
+              "Plan type",
+              "Non-linked, participating, individual savings with life cover"
+            ],
+            [
+              "Entry age",
+              "13 years (completed) to 45 years (nearer birthday)"
+            ],
+            [
+              "Maximum maturity age",
+              "70 years (nearer birthday)"
+            ],
+            [
+              "Policy term",
+              "Fixed 25 years"
+            ],
+            [
+              "Premium paying term",
+              "20 years — the last 5 years are premium-free"
+            ],
+            [
+              "Minimum Basic Sum Assured",
+              "<strong>₹2,00,000</strong>"
+            ],
+            [
+              "Maximum Basic Sum Assured",
+              "No limit (in multiples of ₹25,000), subject to underwriting"
+            ],
+            [
+              "Payment modes",
+              "Yearly, half-yearly, quarterly, monthly (NACH)"
+            ],
+            [
+              "GST on premium",
+              "<strong>0%</strong> for individual life insurance from 22 September 2025"
+            ]
           ]
         },
         {
@@ -84,14 +144,42 @@
         {
           "type": "table",
           "caption": "What is guaranteed and what is not in Plan 721 (assuming every premium is paid on time).",
-          "headers": ["Component", "How it's calculated", "Guaranteed?"],
+          "headers": [
+            "Component",
+            "How it's calculated",
+            "Guaranteed?"
+          ],
           "rows": [
-            ["Survival benefit", "15% × Basic Sum Assured, paid at the end of years 5, 10, 15, 20", "<strong>Yes</strong>"],
-            ["Sum Assured on Maturity", "40% × Basic Sum Assured at year 25", "<strong>Yes</strong>"],
-            ["Sum Assured on Death", "Higher of 125% of Basic SA or 7 × annual premium, never below 105% of premiums paid", "<strong>Yes</strong>"],
-            ["Simple Reversionary Bonus", "Bonus rate per ₹1,000 × (Basic SA ÷ 1,000) × years in force", "No — declared yearly"],
-            ["Final Additional Bonus", "One-time bonus at maturity or death, if declared", "No"],
-            ["Premium", "Your LIC quote, or our indicative estimate if you leave the box blank", "Fixed once the policy is issued"]
+            [
+              "Survival benefit",
+              "15% × Basic Sum Assured, paid at the end of years 5, 10, 15, 20",
+              "<strong>Yes</strong>"
+            ],
+            [
+              "Sum Assured on Maturity",
+              "40% × Basic Sum Assured at year 25",
+              "<strong>Yes</strong>"
+            ],
+            [
+              "Sum Assured on Death",
+              "Higher of 125% of Basic SA or 7 × annual premium, never below 105% of premiums paid",
+              "<strong>Yes</strong>"
+            ],
+            [
+              "Simple Reversionary Bonus",
+              "Bonus rate per ₹1,000 × (Basic SA ÷ 1,000) × years in force",
+              "No — declared yearly"
+            ],
+            [
+              "Final Additional Bonus",
+              "One-time bonus at maturity or death, if declared",
+              "No"
+            ],
+            [
+              "Premium",
+              "Your LIC quote, or our indicative estimate if you leave the box blank",
+              "Fixed once the policy is issued"
+            ]
           ]
         },
         {
@@ -211,14 +299,42 @@
         {
           "type": "table",
           "caption": "Key differences between LIC's two adult money back plans.",
-          "headers": ["Feature", "Plan 721 (25 years)", "Plan 720 (20 years)"],
+          "headers": [
+            "Feature",
+            "Plan 721 (25 years)",
+            "Plan 720 (20 years)"
+          ],
           "rows": [
-            ["Policy term / PPT", "25 / 20 years", "20 / 15 years"],
-            ["Money back", "15% at years 5, 10, 15, 20", "20% at years 5, 10, 15"],
-            ["Maturity (guaranteed part)", "40% of Basic SA + bonuses", "40% of Basic SA + bonuses"],
-            ["Maximum entry age", "45", "50"],
-            ["Premium per ₹1,000 SA", "Lower (spread over 20 years)", "Higher (spread over 15 years)"],
-            ["Bonus build-up", "25 years of bonus", "20 years of bonus"]
+            [
+              "Policy term / PPT",
+              "25 / 20 years",
+              "20 / 15 years"
+            ],
+            [
+              "Money back",
+              "15% at years 5, 10, 15, 20",
+              "20% at years 5, 10, 15"
+            ],
+            [
+              "Maturity (guaranteed part)",
+              "40% of Basic SA + bonuses",
+              "40% of Basic SA + bonuses"
+            ],
+            [
+              "Maximum entry age",
+              "45",
+              "50"
+            ],
+            [
+              "Premium per ₹1,000 SA",
+              "Lower (spread over 20 years)",
+              "Higher (spread over 15 years)"
+            ],
+            [
+              "Bonus build-up",
+              "25 years of bonus",
+              "20 years of bonus"
+            ]
           ]
         },
         {

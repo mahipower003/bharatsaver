@@ -1,7 +1,7 @@
 {
   "meta_title": "LIC Saral Pension Plan 862 Calculator 2026 | Rates & 0% GST",
   "meta_description": "Check LIC Saral Pension (Plan 862, UIN 512N342V05) official Age 60 rates (₹62,300/₹61,600), 95% critical illness surrender, 6-mo loan & 0% GST.",
-  "og_title": "LIC Saral Pension (Plan 862, UIN 512N342V05) Calculator | BharatSaver",
+  "og_title": "LIC Saral Pension (Plan 862, UIN 512N342V05) Calculator",
   "og_description": "IRDAI-standardized immediate annuity: Option I vs Option II (both 100% ROP), 1.8%→0% GST savings, post-tax slab check & Plan 862 vs 857.",
   "h1": "LIC Saral Pension Calculator 2026 (Plan 862) — Official Rates & 0% GST",
   "hero_subtitle": "Compare Option I (Single Life + 100% ROP) vs Option II (Joint Life + 100% ROP), load official Age 60 / ₹10L rates, check 95% critical illness surrender, and verify 1.8%→0% GST savings for UIN 512N342V05.",
@@ -69,24 +69,63 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Option", "Who Gets Pension?", "Death Benefit (ROP)", "Age 60 / ₹10L Sample*"],
+          "headers": [
+            "Option",
+            "Who Gets Pension?",
+            "Death Benefit (ROP)",
+            "Age 60 / ₹10L Sample*"
+          ],
           "rows": [
-            ["Option I", "Single life (annuitant only)", "100% Purchase Price", "₹62,300 / yr (6.23%)"],
-            ["Option II", "Joint life (100% to spouse age 55)", "100% PP after last survivor", "₹61,600 / yr (6.16%)"]
+            [
+              "Option I",
+              "Single life (annuitant only)",
+              "100% Purchase Price",
+              "₹62,300 / yr (6.23%)"
+            ],
+            [
+              "Option II",
+              "Joint life (100% to spouse age 55)",
+              "100% PP after last survivor",
+              "₹61,600 / yr (6.16%)"
+            ]
           ],
           "caption": "*Official LIC Saral Pension (Plan 862, UIN: 512N342V05) sales brochure yearly payout, excl. taxes."
         },
         {
           "type": "table",
-          "headers": ["Parameter", "Official Rule (Plan 862 · UIN: 512N342V05)"],
+          "headers": [
+            "Parameter",
+            "Official Rule (Plan 862 · UIN: 512N342V05)"
+          ],
           "rows": [
-            ["Entry Age", "40 to 80 years (completed)"],
-            ["Minimum Annuity", "₹12,000/yr · ₹6,000/half-yr · ₹3,000/qtr · ₹1,000/mo"],
-            ["Maximum Purchase Price", "No upper ceiling"],
-            ["Critical Illness Surrender", "After 6 mos — flat 95% of Purchase Price (less loan dues)"],
-            ["Policy Loan", "After 6 mos — annual interest ≤ 50% of annual annuity"],
-            ["GST Rate", "0% GST (down from 1.8% eff. 22 Sep 2025)"],
-            ["Channels", "Offline (agents) & Online (licindia.in)"]
+            [
+              "Entry Age",
+              "40 to 80 years (completed)"
+            ],
+            [
+              "Minimum Annuity",
+              "₹12,000/yr · ₹6,000/half-yr · ₹3,000/qtr · ₹1,000/mo"
+            ],
+            [
+              "Maximum Purchase Price",
+              "No upper ceiling"
+            ],
+            [
+              "Critical Illness Surrender",
+              "After 6 mos — flat 95% of Purchase Price (less loan dues)"
+            ],
+            [
+              "Policy Loan",
+              "After 6 mos — annual interest ≤ 50% of annual annuity"
+            ],
+            [
+              "GST Rate",
+              "0% GST (down from 1.8% eff. 22 Sep 2025)"
+            ],
+            [
+              "Channels",
+              "Offline (agents) & Online (licindia.in)"
+            ]
           ]
         }
       ]
@@ -97,14 +136,49 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Feature", "Saral Pension (862)", "Jeevan Akshay-VII (857 · Legacy)", "New Jeevan Shanti (758)"],
+          "headers": [
+            "Feature",
+            "Saral Pension (862)",
+            "Jeevan Akshay-VII (857 · Legacy)",
+            "New Jeevan Shanti (758)"
+          ],
           "rows": [
-            ["Pension Type", "Immediate", "Immediate", "Deferred (1–5 yrs)"],
-            ["Entry Age", "40–80 yrs", "25–85 (100 for Opt F)", "30–80 yrs"],
-            ["Options Count", "2 (both 100% ROP)", "10 (A–J; only F/J ROP)", "2 (both 100% ROP)"],
-            ["Surrender Rule", "Flat 95% PP (CI only, 6 mos)", "min(95%, F1/F2) on F/J (3 mos)", "After 3 mos"],
-            ["Loan Window", "After 6 mos", "After 3 mos (F/J only)", "After 3 mos"],
-            ["Best Fit For", "Simple standardized ROP + CI exit", "Non-ROP max yield or age 25–39", "Waiting 1–5 yrs for higher rate"]
+            [
+              "Pension Type",
+              "Immediate",
+              "Immediate",
+              "Deferred (1–5 yrs)"
+            ],
+            [
+              "Entry Age",
+              "40–80 yrs",
+              "25–85 (100 for Opt F)",
+              "30–80 yrs"
+            ],
+            [
+              "Options Count",
+              "2 (both 100% ROP)",
+              "10 (A–J; only F/J ROP)",
+              "2 (both 100% ROP)"
+            ],
+            [
+              "Surrender Rule",
+              "Flat 95% PP (CI only, 6 mos)",
+              "min(95%, F1/F2) on F/J (3 mos)",
+              "After 3 mos"
+            ],
+            [
+              "Loan Window",
+              "After 6 mos",
+              "After 3 mos (F/J only)",
+              "After 3 mos"
+            ],
+            [
+              "Best Fit For",
+              "Simple standardized ROP + CI exit",
+              "Non-ROP max yield or age 25–39",
+              "Waiting 1–5 yrs for higher rate"
+            ]
           ]
         },
         {

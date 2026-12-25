@@ -10,7 +10,7 @@ import Link from "next/link";
 import { calculateRetirementCorpus, calculateSip } from "@/lib/calculations";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 
 export async function generateStaticParams() {
@@ -37,6 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: retirementDict.meta_title,
     description: retirementDict.meta_description,
+    robots: buildLocaleRobots(lang, '/retirement-corpus-calculator'),
     alternates: buildAlternates(lang, '/retirement-corpus-calculator'),
     openGraph: buildOpenGraph(lang, '/retirement-corpus-calculator', retirementDict.og_title || retirementDict.meta_title, retirementDict.og_description || retirementDict.meta_description, ogImageUrl),
     twitter: buildTwitterCard(retirementDict.og_title || retirementDict.meta_title, retirementDict.og_description || retirementDict.meta_description, ogImageUrl),

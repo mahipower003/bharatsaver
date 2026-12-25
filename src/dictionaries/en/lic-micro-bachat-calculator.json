@@ -8,14 +8,38 @@
   "faq_title": "LIC Micro Bachat (Plan 751 / Legacy 951): Common Questions",
   "related_title": "Compare Small-Ticket LIC & Safe Savings Calculators",
   "related_links": [
-    { "href": "lic-jan-suraksha-calculator", "label": "LIC Jan Suraksha (Plan 880 — 4% Guaranteed Additions) Calculator" },
-    { "href": "lic-jeevan-azad-calculator", "label": "LIC Jeevan Azad (Plan 868 / 768) Calculator" },
-    { "href": "lic-saral-jeevan-bima-calculator", "label": "LIC Saral Jeevan Bima (Plan 859 — Small Term Cover) Calculator" },
-    { "href": "lic-new-endowment-calculator", "label": "LIC New Endowment (Plan 714 / 914) Calculator" },
-    { "href": "post-office-rd-calculator", "label": "Post Office RD Calculator" },
-    { "href": "ppf-calculator", "label": "PPF Calculator (7.1% Tax-Free)" },
-    { "href": "lic-premium-calculator", "label": "Universal LIC Premium Calculator" },
-    { "href": "lic-plan-comparison", "label": "Compare All LIC Plans Side-by-Side" }
+    {
+      "href": "lic-jan-suraksha-calculator",
+      "label": "LIC Jan Suraksha (Plan 880 — 4% Guaranteed Additions) Calculator"
+    },
+    {
+      "href": "lic-jeevan-azad-calculator",
+      "label": "LIC Jeevan Azad (Plan 868 / 768) Calculator"
+    },
+    {
+      "href": "lic-saral-jeevan-bima-calculator",
+      "label": "LIC Saral Jeevan Bima (Plan 859 — Small Term Cover) Calculator"
+    },
+    {
+      "href": "lic-new-endowment-calculator",
+      "label": "LIC New Endowment (Plan 714 / 914) Calculator"
+    },
+    {
+      "href": "post-office-rd-calculator",
+      "label": "Post Office RD Calculator"
+    },
+    {
+      "href": "ppf-calculator",
+      "label": "PPF Calculator (7.1% Tax-Free)"
+    },
+    {
+      "href": "lic-premium-calculator",
+      "label": "Universal LIC Premium Calculator"
+    },
+    {
+      "href": "lic-plan-comparison",
+      "label": "Compare All LIC Plans Side-by-Side"
+    }
   ],
   "sections": [
     {
@@ -29,16 +53,52 @@
         {
           "type": "table",
           "caption": "Verified comparison & specifications: Active Plan 751 vs withdrawn Plan 951 (researched December 2026).",
-          "headers": ["Parameter", "Active Plan 751", "Legacy Plan 951"],
+          "headers": [
+            "Parameter",
+            "Active Plan 751",
+            "Legacy Plan 951"
+          ],
           "rows": [
-            ["UIN &amp; Status", "<strong>512N329V03</strong> (Active from Oct 2024)", "512N329V02 (Withdrawn Oct 2024)"],
-            ["Plan Type", "Non-linked, participating micro-insurance endowment", "Same"],
-            ["Entry Age &amp; Max Maturity", "<strong>18 to 55 years</strong> · Max Maturity: <strong>70 years</strong>", "18 to 55 yrs · Max 70 yrs"],
-            ["Policy Term &amp; PPT", "<strong>10 to 15 years</strong> (Regular Pay)", "10 to 15 years"],
-            ["Basic Sum Assured", "<strong>₹1,00,000 to ₹2,00,000</strong> (multiples of ₹5,000)", "₹50,000 / ₹1L to ₹2L (older version)"],
-            ["Medical Examination", "<strong>Not required</strong> (standard healthy lives)", "Not required"],
-            ["Early Surrender &amp; Loan", "<strong>After 1 full policy year</strong> (2024 IRDAI norms)", "After 2–3 full policy years"],
-            ["GST on Premium", "<strong>0%</strong> (effective 22 September 2025)", "0% on renewals from 22 Sep 2025"]
+            [
+              "UIN &amp; Status",
+              "<strong>512N329V03</strong> (Active from Oct 2024)",
+              "512N329V02 (Withdrawn Oct 2024)"
+            ],
+            [
+              "Plan Type",
+              "Non-linked, participating micro-insurance endowment",
+              "Same"
+            ],
+            [
+              "Entry Age &amp; Max Maturity",
+              "<strong>18 to 55 years</strong> · Max Maturity: <strong>70 years</strong>",
+              "18 to 55 yrs · Max 70 yrs"
+            ],
+            [
+              "Policy Term &amp; PPT",
+              "<strong>10 to 15 years</strong> (Regular Pay)",
+              "10 to 15 years"
+            ],
+            [
+              "Basic Sum Assured",
+              "<strong>₹1,00,000 to ₹2,00,000</strong> (multiples of ₹5,000)",
+              "₹50,000 / ₹1L to ₹2L (older version)"
+            ],
+            [
+              "Medical Examination",
+              "<strong>Not required</strong> (standard healthy lives)",
+              "Not required"
+            ],
+            [
+              "Early Surrender &amp; Loan",
+              "<strong>After 1 full policy year</strong> (2024 IRDAI norms)",
+              "After 2–3 full policy years"
+            ],
+            [
+              "GST on Premium",
+              "<strong>0%</strong> (effective 22 September 2025)",
+              "0% on renewals from 22 Sep 2025"
+            ]
           ]
         }
       ]
@@ -71,11 +131,27 @@
         {
           "type": "table",
           "caption": "Guaranteed vs non-guaranteed payouts in LIC Micro Bachat (Plan 751).",
-          "headers": ["Benefit", "What Is Paid", "Guaranteed?"],
+          "headers": [
+            "Benefit",
+            "What Is Paid",
+            "Guaranteed?"
+          ],
           "rows": [
-            ["<strong>Sum Assured on Maturity</strong>", "100% of Basic Sum Assured (₹1,00,000 to ₹2,00,000)", "<strong>Yes</strong> (if all premiums paid)"],
-            ["<strong>Sum Assured on Death</strong>", "Higher of <strong>Basic Sum Assured</strong> or <strong>7 × Annualized Premium</strong> (min 105% of premiums paid)", "<strong>Yes</strong>"],
-            ["<strong>Loyalty Addition (LA)</strong>", "One-time exit bonus payable on maturity or death <strong>after 5 completed policy years</strong>", "<strong>No</strong> — depends on LIC valuation"]
+            [
+              "<strong>Sum Assured on Maturity</strong>",
+              "100% of Basic Sum Assured (₹1,00,000 to ₹2,00,000)",
+              "<strong>Yes</strong> (if all premiums paid)"
+            ],
+            [
+              "<strong>Sum Assured on Death</strong>",
+              "Higher of <strong>Basic Sum Assured</strong> or <strong>7 × Annualized Premium</strong> (min 105% of premiums paid)",
+              "<strong>Yes</strong>"
+            ],
+            [
+              "<strong>Loyalty Addition (LA)</strong>",
+              "One-time exit bonus payable on maturity or death <strong>after 5 completed policy years</strong>",
+              "<strong>No</strong> — depends on LIC valuation"
+            ]
           ]
         },
         {
@@ -138,13 +214,49 @@
         {
           "type": "table",
           "caption": "Best small-ticket savings and micro-insurance choices compared.",
-          "headers": ["Feature", "Micro Bachat (751)", "Jan Suraksha (880)", "Jeevan Azad (868/768)", "Post Office RD + PMSBY/PMJJBY"],
+          "headers": [
+            "Feature",
+            "Micro Bachat (751)",
+            "Jan Suraksha (880)",
+            "Jeevan Azad (868/768)",
+            "Post Office RD + PMSBY/PMJJBY"
+          ],
           "rows": [
-            ["Sum Assured Band", "₹1L – ₹2L", "₹1L – ₹2L", "₹2L – ₹5L", "Any RD + ₹2L PMJJBY life cover"],
-            ["Premium Term", "Full term (10–15 yrs)", "<strong>Limited (Term − 5 yrs)</strong>", "Limited (Term − 8 yrs)", "5-year RD"],
-            ["Return Certainty", "BSA + non-guaranteed LA", "<strong>100% guaranteed (BSA + 4%/yr GA)</strong>", "100% guaranteed BSA", "6.7% p.a. Govt. RD rate"],
-            ["Auto Cover Cushion", "<strong>Yes (6 mos / 2 yrs)</strong>", "<strong>Yes (6 mos / 2 yrs)</strong>", "Standard paid-up rules", "No"],
-            ["Loan Eligibility", "After 1 full year", "After 1 full year", "After 1–2 years", "50% RD loan after 1 yr"]
+            [
+              "Sum Assured Band",
+              "₹1L – ₹2L",
+              "₹1L – ₹2L",
+              "₹2L – ₹5L",
+              "Any RD + ₹2L PMJJBY life cover"
+            ],
+            [
+              "Premium Term",
+              "Full term (10–15 yrs)",
+              "<strong>Limited (Term − 5 yrs)</strong>",
+              "Limited (Term − 8 yrs)",
+              "5-year RD"
+            ],
+            [
+              "Return Certainty",
+              "BSA + non-guaranteed LA",
+              "<strong>100% guaranteed (BSA + 4%/yr GA)</strong>",
+              "100% guaranteed BSA",
+              "6.7% p.a. Govt. RD rate"
+            ],
+            [
+              "Auto Cover Cushion",
+              "<strong>Yes (6 mos / 2 yrs)</strong>",
+              "<strong>Yes (6 mos / 2 yrs)</strong>",
+              "Standard paid-up rules",
+              "No"
+            ],
+            [
+              "Loan Eligibility",
+              "After 1 full year",
+              "After 1 full year",
+              "After 1–2 years",
+              "50% RD loan after 1 yr"
+            ]
           ]
         },
         {

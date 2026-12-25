@@ -47,7 +47,7 @@ const spokeLinks = [
   { slug: 'lic-jeevan-lakshya-calculator', name: 'Jeevan Lakshya (733 / 933)', tag: 'Child Plan', desc: '10% annual income + waived premiums on death' },
   { slug: 'lic-maturity-calculator', name: 'LIC Maturity Calculator', tag: 'Bonus Engine', desc: 'Project total SRB + FAB maturity values' },
   { slug: 'lic-surrender-value-calculator', name: 'Surrender Value Tool', tag: '2026 IRDAI', desc: 'Calculate GSV & SSV after 1 full year' },
-  { slug: 'lic-vs-sip', name: 'LIC vs SIP Calculator', tag: 'Yield Analysis', desc: 'Compare 5.5% LIC IRR vs Mutual Fund SIPs' },
+  { slug: 'lic-vs-sip-calculator', name: 'LIC vs SIP Calculator', tag: 'Yield Analysis', desc: 'Compare 5.5% LIC IRR vs Mutual Fund SIPs' },
 ];
 
 const formSchema = z.object({

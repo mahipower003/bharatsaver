@@ -5,7 +5,7 @@ import { getDictionary } from '@/lib/dictionaries';
 import { CalculatorPageLayout } from '@/components/layout/CalculatorPageLayout';
 import { ArticleSectionsRenderer } from '@/components/layout/ArticleSectionsRenderer';
 import { LicGroupSchemesPmjjbyTool } from '@/components/calculators/LicGroupSchemesPmjjbyTool';
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const SLUG = 'lic-group-insurance-pmjjby-guide';

@@ -1,4 +1,5 @@
 import { getDictionary } from "@/lib/dictionaries";
+import { buildAlternates, buildLocaleRobots } from '@/lib/seo';
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicJeevanUmangCalculatorPageClient from "./LicJeevanUmangCalculatorPageClient";
@@ -19,13 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: pageDict.meta_title,
     description: pageDict.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/lic-jeevan-umang-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    robots: buildLocaleRobots(lang, '/lic-jeevan-umang-calculator'),
+    alternates: buildAlternates(lang, '/lic-jeevan-umang-calculator'),
       };
 }
 

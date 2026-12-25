@@ -1,7 +1,7 @@
 {
   "meta_title": "LIC New Jeevan Sathi 889 Calculator 2026 | Limited Premium",
   "meta_description": "Calculate LIC New Jeevan Sathi Limited Premium (Plan 889, UIN 512N394V01): 7% cumulative GA, first-death waiver, Option I/II, 0% GST & 10(10D) IRR.",
-  "og_title": "LIC New Jeevan Sathi Plan 889 Calculator — Limited Premium Joint Life | BharatSaver",
+  "og_title": "LIC New Jeevan Sathi Plan 889 Calculator — Limited Premium Joint Life",
   "og_description": "Estimate 7% cumulative Guaranteed Additions, first-death premium waiver savings, Option I (7×) vs Option II (10.5×) death cover & IRR for LIC Plan 889.",
   "h1": "LIC New Jeevan Sathi Calculator 2026 (Plan 889) — Limited Premium Joint Life",
   "hero_subtitle": "Compare PPT 5, 10 & 15 yrs, cumulative 7% Guaranteed Additions, built-in first-death premium waiver, Option I vs II death cover, 0% GST & Section 10(10D) tax rules for UIN 512N394V01.",
@@ -69,17 +69,57 @@
         {
           "type": "table",
           "caption": "Verified December 2026 against LIC Plan 889 (UIN: 512N394V01) disclosures. Option choice is permanent at inception.",
-          "headers": ["Parameter", "Option I", "Option II"],
+          "headers": [
+            "Parameter",
+            "Option I",
+            "Option II"
+          ],
           "rows": [
-            ["Entry Age (Both Lives)", "18 to 50 yrs (varies by PT/PPT grid)", "18 to 50 yrs (tighter for long terms)"],
-            ["Minimum Maturity Age", "28 yrs (completed)", "28 yrs (completed)"],
-            ["Maximum Maturity Age", "<strong>75 years</strong> (nearer b'day)", "<strong>60 years</strong> (nearer b'day)"],
-            ["Policy Term / PPT", "PT 10–25 yrs | PPT 5, 10, or 15 yrs", "PT 10–25 yrs | PPT 5, 10, or 15 yrs"],
-            ["Basic Sum Assured", "Min ₹3,00,000 (steps of ₹10,000; no max)", "Min ₹3,00,000 (steps of ₹10,000; no max)"],
-            ["Death Sum Assured", "Higher of <strong>7× Tabular AP</strong> or Basic SA", "Higher of <strong>10.5× Tabular AP</strong> or Basic SA"],
-            ["Guaranteed Additions", "7% cumulative Tabular AP paid/yr", "7% cumulative Tabular AP paid/yr"],
-            ["First-Death Waiver", "All future <strong>base</strong> premiums waived", "All future <strong>base</strong> premiums waived"],
-            ["GST (Individual Policy)", "<strong>0%</strong> (eff. 22 Sep 2025)", "<strong>0%</strong> (eff. 22 Sep 2025)"]
+            [
+              "Entry Age (Both Lives)",
+              "18 to 50 yrs (varies by PT/PPT grid)",
+              "18 to 50 yrs (tighter for long terms)"
+            ],
+            [
+              "Minimum Maturity Age",
+              "28 yrs (completed)",
+              "28 yrs (completed)"
+            ],
+            [
+              "Maximum Maturity Age",
+              "<strong>75 years</strong> (nearer b'day)",
+              "<strong>60 years</strong> (nearer b'day)"
+            ],
+            [
+              "Policy Term / PPT",
+              "PT 10–25 yrs | PPT 5, 10, or 15 yrs",
+              "PT 10–25 yrs | PPT 5, 10, or 15 yrs"
+            ],
+            [
+              "Basic Sum Assured",
+              "Min ₹3,00,000 (steps of ₹10,000; no max)",
+              "Min ₹3,00,000 (steps of ₹10,000; no max)"
+            ],
+            [
+              "Death Sum Assured",
+              "Higher of <strong>7× Tabular AP</strong> or Basic SA",
+              "Higher of <strong>10.5× Tabular AP</strong> or Basic SA"
+            ],
+            [
+              "Guaranteed Additions",
+              "7% cumulative Tabular AP paid/yr",
+              "7% cumulative Tabular AP paid/yr"
+            ],
+            [
+              "First-Death Waiver",
+              "All future <strong>base</strong> premiums waived",
+              "All future <strong>base</strong> premiums waived"
+            ],
+            [
+              "GST (Individual Policy)",
+              "<strong>0%</strong> (eff. 22 Sep 2025)",
+              "<strong>0%</strong> (eff. 22 Sep 2025)"
+            ]
           ]
         }
       ]
@@ -95,12 +135,57 @@
         {
           "type": "table",
           "caption": "Illustrative examples — NOT official LIC Green Book quotes. Paste your exact LIC quote into the calculator above for personalized IRR.",
-          "headers": ["PPT / Term", "Illustrative AP", "Total Paid (2% off)", "GA Mult.", "Total 7% GA", "Maturity", "IRR", "10% Rule"],
+          "headers": [
+            "PPT / Term",
+            "Illustrative AP",
+            "Total Paid (2% off)",
+            "GA Mult.",
+            "Total 7% GA",
+            "Maturity",
+            "IRR",
+            "10% Rule"
+          ],
           "rows": [
-            ["5Y / 15Y", "₹2,00,000", "₹9,80,000", "4.55×", "₹9,10,000", "₹19,10,000", "<strong>5.25%</strong>", "<strong class=\"text-amber-700\">FAIL (20%)</strong>"],
-            ["10Y / 20Y", "₹1,10,000", "₹10,78,000", "10.85×", "₹11,93,500", "₹21,93,500", "<strong>4.63%</strong>", "<strong class=\"text-amber-700\">FAIL (11%)</strong>"],
-            ["15Y / 25Y", "₹75,000", "₹11,02,500", "18.90×", "₹14,17,500", "₹24,17,500", "<strong>4.36%</strong>", "<strong class=\"text-emerald-700\">PASS (7.5%)</strong>"],
-            ["15Y / 25Y", "₹1,00,000", "₹14,70,000", "18.90×", "₹18,90,000", "₹28,90,000", "<strong>3.75%</strong>", "<strong class=\"text-emerald-700\">PASS (10%)</strong>"]
+            [
+              "5Y / 15Y",
+              "₹2,00,000",
+              "₹9,80,000",
+              "4.55×",
+              "₹9,10,000",
+              "₹19,10,000",
+              "<strong>5.25%</strong>",
+              "<strong class=\"text-amber-700\">FAIL (20%)</strong>"
+            ],
+            [
+              "10Y / 20Y",
+              "₹1,10,000",
+              "₹10,78,000",
+              "10.85×",
+              "₹11,93,500",
+              "₹21,93,500",
+              "<strong>4.63%</strong>",
+              "<strong class=\"text-amber-700\">FAIL (11%)</strong>"
+            ],
+            [
+              "15Y / 25Y",
+              "₹75,000",
+              "₹11,02,500",
+              "18.90×",
+              "₹14,17,500",
+              "₹24,17,500",
+              "<strong>4.36%</strong>",
+              "<strong class=\"text-emerald-700\">PASS (7.5%)</strong>"
+            ],
+            [
+              "15Y / 25Y",
+              "₹1,00,000",
+              "₹14,70,000",
+              "18.90×",
+              "₹18,90,000",
+              "₹28,90,000",
+              "<strong>3.75%</strong>",
+              "<strong class=\"text-emerald-700\">PASS (10%)</strong>"
+            ]
           ]
         },
         {
@@ -133,16 +218,43 @@
         {
           "type": "table",
           "caption": "Servicing, liquidity, and tax provisions for LIC New Jeevan Sathi Limited Premium (Plan 889).",
-          "headers": ["Feature", "Official Rule"],
+          "headers": [
+            "Feature",
+            "Official Rule"
+          ],
           "rows": [
-            ["Modes &amp; Rebates", "Yearly (~2% off) · Half-Yearly (~1% off) · Quarterly (0%) · Monthly NACH (0%)"],
-            ["High SA Rebate", "Available on higher Basic Sum Assured brackets (exact slabs in official quote)"],
-            ["Grace Period", "<strong>30 days</strong> (Yearly / Half-Yearly / Quarterly) · <strong>15 days</strong> (Monthly NACH)"],
-            ["Free-Look Period", "<strong>30 days</strong> from receipt of electronic or physical policy bond"],
-            ["Surrender (SSV / GSV)", "<strong>SSV</strong> after 1 full policy year paid · <strong>GSV</strong> after 2 full years (pays higher of GSV or SSV)"],
-            ["Paid-Up &amp; Loan", "Reduced paid-up after 2 full years · Loan available once surrender value accrues"],
-            ["Optional Riders", "Accident Benefit / Term Assurance riders (check eligibility; rider premiums not waived)"],
-            ["GST (Individual Policy)", "<strong>0%</strong> effective 22 Sep 2025 (saves vs old 4.5% Yr 1 / 2.25% renewals)"]
+            [
+              "Modes &amp; Rebates",
+              "Yearly (~2% off) · Half-Yearly (~1% off) · Quarterly (0%) · Monthly NACH (0%)"
+            ],
+            [
+              "High SA Rebate",
+              "Available on higher Basic Sum Assured brackets (exact slabs in official quote)"
+            ],
+            [
+              "Grace Period",
+              "<strong>30 days</strong> (Yearly / Half-Yearly / Quarterly) · <strong>15 days</strong> (Monthly NACH)"
+            ],
+            [
+              "Free-Look Period",
+              "<strong>30 days</strong> from receipt of electronic or physical policy bond"
+            ],
+            [
+              "Surrender (SSV / GSV)",
+              "<strong>SSV</strong> after 1 full policy year paid · <strong>GSV</strong> after 2 full years (pays higher of GSV or SSV)"
+            ],
+            [
+              "Paid-Up &amp; Loan",
+              "Reduced paid-up after 2 full years · Loan available once surrender value accrues"
+            ],
+            [
+              "Optional Riders",
+              "Accident Benefit / Term Assurance riders (check eligibility; rider premiums not waived)"
+            ],
+            [
+              "GST (Individual Policy)",
+              "<strong>0%</strong> effective 22 Sep 2025 (saves vs old 4.5% Yr 1 / 2.25% renewals)"
+            ]
           ]
         },
         {
@@ -157,14 +269,56 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Feature", "New Jeevan Sathi (889)", "New Jeevan Sathi (888)", "Bima Lakshmi (881)", "2× Term + PPF"],
+          "headers": [
+            "Feature",
+            "New Jeevan Sathi (889)",
+            "New Jeevan Sathi (888)",
+            "Bima Lakshmi (881)",
+            "2× Term + PPF"
+          ],
           "rows": [
-            ["Who It Covers", "Married couple (joint)", "Married couple (joint)", "Women only (18–50)", "Each spouse separately"],
-            ["Payment Style", "Limited (5, 10, 15 yrs)", "Single premium (1×)", "Limited (7–15 yrs)", "Annual / monthly"],
-            ["GA Engine", "7% cum. Tabular AP/yr", "₹70 / ₹1,000 SA/yr", "7% cum. AP/yr (25Y)", "7.1% EEE compounding"],
-            ["1st-Death Waiver", "<strong>Yes (base premium)</strong>", "N/A (already paid)", "N/A (single life)", "Claim payout covers both"],
-            ["Pre-Tax / EEE Return", "~3.75%–5.25% (check tax)", "Varies by quoted SP", "~4.66%–4.69%", "<strong>7.1% tax-free (PPF)</strong>"],
-            ["Calculator", "Calculator above", "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>", "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>", "<a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF</a> · <a href=\"/{lang}/lic-term-insurance\" class=\"text-primary underline\">Term</a>"]
+            [
+              "Who It Covers",
+              "Married couple (joint)",
+              "Married couple (joint)",
+              "Women only (18–50)",
+              "Each spouse separately"
+            ],
+            [
+              "Payment Style",
+              "Limited (5, 10, 15 yrs)",
+              "Single premium (1×)",
+              "Limited (7–15 yrs)",
+              "Annual / monthly"
+            ],
+            [
+              "GA Engine",
+              "7% cum. Tabular AP/yr",
+              "₹70 / ₹1,000 SA/yr",
+              "7% cum. AP/yr (25Y)",
+              "7.1% EEE compounding"
+            ],
+            [
+              "1st-Death Waiver",
+              "<strong>Yes (base premium)</strong>",
+              "N/A (already paid)",
+              "N/A (single life)",
+              "Claim payout covers both"
+            ],
+            [
+              "Pre-Tax / EEE Return",
+              "~3.75%–5.25% (check tax)",
+              "Varies by quoted SP",
+              "~4.66%–4.69%",
+              "<strong>7.1% tax-free (PPF)</strong>"
+            ],
+            [
+              "Calculator",
+              "Calculator above",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>",
+              "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>",
+              "<a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF</a> · <a href=\"/{lang}/lic-term-insurance\" class=\"text-primary underline\">Term</a>"
+            ]
           ]
         },
         {

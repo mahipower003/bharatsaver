@@ -1,8 +1,36 @@
-
 import type { LucideIcon } from 'lucide-react';
 import type { i18nConfig } from '@/lib/i18n-config';
 
 export type Locale = (typeof i18nConfig)['locales'][number];
+
+export type PillarId =
+  | 'lic-insurance'
+  | 'pension-retirement'
+  | 'tax-savings'
+  | 'mutual-funds'
+  | 'loans-credit'
+  | 'financial-guides';
+
+export type EntityType = 'calculator' | 'guide' | 'comparison' | 'servicing-tool';
+
+export type CalculatorIconName =
+  | 'Landmark'
+  | 'Baby'
+  | 'TrendingUp'
+  | 'Shield'
+  | 'ArrowRightLeft'
+  | 'FileText'
+  | 'Target'
+  | 'BadgePercent'
+  | 'Layers'
+  | 'Building'
+  | 'Filter'
+  | 'ShieldCheck'
+  | 'Calculator'
+  | 'PiggyBank'
+  | 'Gift'
+  | 'GitCompareArrows'
+  | 'BookOpen';
 
 export type Page = {
   slug: string;
@@ -20,11 +48,30 @@ export type Calculator = {
   description: string;
   summary: string;
   icon: LucideIcon;
+  iconName: CalculatorIconName;
+  entityType: EntityType;
+  primaryPillar: PillarId;
   link_text: string;
   lastModified: string;
+  contentUpdatedAt: string;
   image: string;
   tags?: string[];
   productGroup?: string;
+  noindex?: boolean;
+};
+
+export type SerializedCalculatorCard = {
+  slug: string;
+  title: string;
+  description: string;
+  summary: string;
+  iconName: CalculatorIconName;
+  entityType: EntityType;
+  primaryPillar: PillarId;
+  link_text: string;
+  contentUpdatedAt: string;
+  formattedUpdatedLabel: string;
+  tags: string[];
 };
 
 export type Dictionary = {
@@ -41,15 +88,15 @@ export type Dictionary = {
   footer: {
     about: {
       title: string;
-      links: { title: string, href: string }[];
+      links: { title: string; href: string }[];
     };
     calculators: {
       title: string;
-      links: { title: string, href: string }[];
+      links: { title: string; href: string }[];
     };
     resources: {
       title: string;
-      links: { title: string, href: string }[];
+      links: { title: string; href: string }[];
     };
     contact: {
       title: string;
@@ -64,11 +111,11 @@ export type Dictionary = {
       cta_primary: string;
       cta_secondary: string;
       stats: {
-        high_roi: { title: string; description: string; };
-        tax_saved: { title: string; description: string; };
-        retirement_ready: { title: string; description: string; };
-        loan_emi: { title: string; description: string; };
-      }
+        high_roi: { title: string; description: string };
+        tax_saved: { title: string; description: string };
+        retirement_ready: { title: string; description: string };
+        loan_emi: { title: string; description: string };
+      };
     };
     popular_tools: {
       title: string;

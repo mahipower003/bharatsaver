@@ -1,11 +1,11 @@
 {
-  "meta_title": "LIC Surrender Value Calculator (2026) – Check Guaranteed & Special Value",
-  "meta_description": "Calculate your LIC surrender value instantly. See your Guaranteed Surrender Value (GSV) vs Special Surrender Value (SSV), formulas, and early exit penalties.",
-  "h1": "LIC Surrender Value Calculator (2026) – Check Guaranteed & Special Value",
-  "description": "Thinking of exiting your LIC policy early? Calculate your exact Guaranteed Surrender Value (GSV) and estimated Special Surrender Value (SSV) instantly. Enter your policy details below to see how much you will receive.",
+  "meta_title": "LIC सरेंडर व्हॅल्यू कॅल्क्युलेटर 2026 – GSV आणि IRDAI 1-वर्ष SSV तपासा",
+  "meta_description": "तुमच्या LIC पॉलिसीची गॅरंटीड सरेंडर व्हॅल्यू (GSV) आणि IRDAI 2024 नियमांनुसार 1 वर्षानंतर मिळणारी स्पेशल सरेंडर व्हॅल्यू (SSV) तसेच पेड-अप पर्याय लगेच मोजा.",
+  "h1": "LIC सरेंडर व्हॅल्यू कॅल्क्युलेटर (2026) — GSV आणि स्पेशल सरेंडर व्हॅल्यू (SSV)",
+  "description": "LIC पॉलिसी मुदतीपूर्वी बंद करण्याचा विचार करत आहात? तुमचा वार्षिक मूळ प्रीमियम, भरलेली वर्षे आणि जमा बोनस टाकून गॅरंटीड सरेंडर व्हॅल्यू (GSV — 2 वर्षांनंतर) व IRDAI जून 2024 नियमानुसार स्पेशल सरेंडर व्हॅल्यू (SSV — नवीन 7xx/8xx प्लॅन्ससाठी 1 वर्षानंतर) अचूक तपासा.",
   "tool": {
-    "title": "Instant Surrender Value Calculator",
-    "plan_label": "LIC Plan",
+    "title": "LIC सरेंडर व्हॅल्यू कॅल्क्युलेटर (GSV विरुद्ध SSV)",
+    "plan_label": "LIC पॉलिसी प्लॅन निवडा",
     "plans": {
       "new-jeevan-anand": "New Jeevan Anand (915)",
       "jeevan-labh": "Jeevan Labh (936)",
@@ -13,19 +13,19 @@
       "jeevan-utsav": "Jeevan Utsav (871)",
       "jeevan-umang": "Jeevan Umang (945)"
     },
-    "basic_sa_label": "Basic Sum Assured (₹)",
-    "policy_term_label": "Policy Term (Years)",
-    "premiums_paid_label": "No. of Premiums Paid",
-    "total_premiums_payable_label": "Total Premiums Payable in Term",
-    "vested_bonus_label": "Total Vested Bonus (₹) (Optional)",
-    "loan_principal_label": "Outstanding Loan (₹) (Optional)",
-    "calculate_button": "Calculate Surrender Value",
+    "basic_sa_label": "मूळ विमा रक्कम / सम एश्योर्ड (₹)",
+    "policy_term_label": "पॉलिसी मुदत (वर्षे)",
+    "premiums_paid_label": "पूर्ण भरलेली पॉलिसी वर्षे",
+    "total_premiums_payable_label": "प्रीमियम भरण्याची मुदत (PPT वर्षे)",
+    "vested_bonus_label": "जमा झालेला बोनस / GA (₹)",
+    "loan_principal_label": "थकीत पॉलिसी कर्ज रक्कम (₹)",
+    "calculate_button": "सरेंडर व्हॅल्यू मोजा",
     "calculating": "Calculating...",
-    "results_title": "Estimated Surrender Value Breakdown",
+    "results_title": "सरेंडर व्हॅल्यू तपशील (GSV व SSV पैकी जास्त रक्कम मिळते)",
     "gsv_label": "Guaranteed Surrender Value (GSV)",
     "ssv_label": "Special Surrender Value (SSV - Estimated)",
-    "net_payout_label": "Your Estimated Net Payout",
-    "paid_up_sa_label": "Paid-up Sum Assured",
+    "net_payout_label": "अंदाजित निव्वळ सरेंडर परतावा",
+    "paid_up_sa_label": "पेड-अप विमा रक्कम (Paid-Up SA)",
     "policy_year_label": "Policy Years Completed",
     "copy_link_cta": "Copy Link",
     "print_cta": "Print / PDF",
@@ -300,12 +300,88 @@
       ]
     }
   ],
-  "og_title": "LIC Surrender Value Calculator 2026 — All Plans",
-  "og_description": "Instant LIC surrender value calculator. Get guaranteed surrender value, special surrender value & net payout for any LIC plan. Free & no login.",
+  "og_title": "LIC सरेंडर व्हॅल्यू कॅल्क्युलेटर 2026 – GSV आणि IRDAI 1-वर्ष SSV तपासा",
+  "og_description": "तुमच्या LIC पॉलिसीची गॅरंटीड सरेंडर व्हॅल्यू (GSV) आणि IRDAI 2024 नियमांनुसार 1 वर्षानंतर मिळणारी स्पेशल सरेंडर व्हॅल्यू (SSV) तसेच पेड-अप पर्याय लगेच मोजा.",
   "seo_sources": [
     {
       "label": "Income Tax Department – Section 10(10D), 80C(5) & 194DA",
       "url": "https://www.incometaxindia.gov.in/"
+    }
+  ],
+  "seo_sections": [
+    {
+      "id": "irdai-2024-ssv-table",
+      "title": "Year 1–5 Surrender Value & IRDAI 2024 1-Year Special Surrender Value (SSV) Rules",
+      "blocks": [
+        {
+          "type": "alert",
+          "title": "Need Cash? Check 90% LIC Policy Loan Eligibility Before Surrendering",
+          "text": "Before cancelling your policy at a heavy early-exit loss, <a href=\"/{lang}/lic-loan-calculator\" class=\"text-primary underline font-semibold\">check 90% LIC policy loan eligibility instead of surrendering</a> — you can borrow up to 90% of Surrender Value (85% if Paid-Up) at roughly 9%–9.5% p.a. while keeping your life cover intact."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under IRDAI's revised 2024 surrender norms, policies issued under newer UINs acquire a <strong>Special Surrender Value (SSV) after completing just 1 full year of premium payment</strong>, whereas Guaranteed Surrender Value (GSV) still typically requires 2 full years of premiums. When you surrender, LIC pays whichever is higher between GSV and SSV."
+        },
+        {
+          "type": "table",
+          "caption": "Indicative Year 1–5 Surrender Value Comparison (Illustrative ₹10L Endowment, ₹50,000/yr Premium)",
+          "headers": [
+            "Completed Policy Years",
+            "Total Premiums Paid (Excl. GST)",
+            "Guaranteed Surrender Value (GSV)",
+            "Special Surrender Value (SSV) Rule"
+          ],
+          "rows": [
+            [
+              "Year 1 (IRDAI 2024 UINs)",
+              "₹50,000",
+              "₹0 (GSV starts Year 2)",
+              "Discounted Paid-Up Value payable under revised SSV norms"
+            ],
+            [
+              "Year 2",
+              "₹1,00,000",
+              "~30% of premiums = ₹30,000",
+              "Higher of GSV or discounted Paid-Up SA + Vested Bonus"
+            ],
+            [
+              "Year 3",
+              "₹1,50,000",
+              "~35% of premiums = ₹52,500",
+              "Discounted Paid-Up Value + Vested Bonus factor"
+            ],
+            [
+              "Year 4–5",
+              "₹2,00,000 – ₹2,50,000",
+              "~50% of premiums + bonus factor",
+              "Usually exceeds GSV as vested bonus builds up"
+            ]
+          ]
+        },
+        {
+          "type": "alert",
+          "title": "Money Back Plans (720/920 & 721/921): Survival Benefit Deduction",
+          "text": "If you hold an LIC Money Back policy and have already received a 15% or 20% survival payout (for example at Year 5 or Year 10), LIC deducts those survival benefits already paid from your Paid-Up / Surrender Value calculation. Always subtract prior payouts before comparing against your agent's illustration."
+        }
+      ]
+    },
+    {
+      "id": "plan-165-jeevan-saral",
+      "title": "LIC Plan 165 (Jeevan Saral) Surrender Value & Loyalty Addition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LIC Jeevan Saral (Table 165) works very differently from standard endowment plans because the <strong>Maturity Sum Assured (MSA)</strong> depends on your entry age and policy term — for older entrants (age 40+), MSA can actually be lower than the Death Sum Assured (`250 × monthly premium`)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Paid-Up / Surrender Base:</strong> In Plan 165, surrender value is linked to the Paid-Up <em>Maturity Sum Assured</em> (not the higher Death Sum Assured) plus Loyalty Addition if eligible.",
+            "<strong>Loyalty Addition Eligibility:</strong> Jeevan Saral pays a one-time Loyalty Addition only after completing at least <strong>10 policy years</strong> (or on maturity/death after 10 years, depending on valuation rates). Surrendering before 10 years forfeits Loyalty Addition completely.",
+            "<strong>Before You Exit:</strong> Check our <a href=\"/{lang}/lic-paid-up-value\" class=\"text-primary underline\">LIC Paid-Up Value Calculator</a> and <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR Calculator</a> — converting to Paid-Up or taking a <a href=\"/{lang}/lic-loan-calculator\" class=\"text-primary underline\">Policy Loan</a> often preserves more value than an early surrender."
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta_title": "Which LIC Plan Is Tax Free Above ₹5 Lakh? 10(10D) Guide",
   "meta_description": "Check the ₹5 lakh Section 10(10D) rule across LIC Bima Shree (748), Bima Ratna (764), Jeevan Utsav (771), Jeevan Labh (736), Bima Platinum (770) & Bima Lakshmi (881).",
-  "og_title": "LIC ₹5 Lakh Section 10(10D) Tax-Free Comparison Guide 2026 | BharatSaver",
+  "og_title": "LIC ₹5 Lakh Section 10(10D) Tax-Free Comparison Guide 2026",
   "og_description": "Exact 10% Sum Assured & ₹5L aggregate premium tax-impact table for HNIs comparing 6 major LIC plans.",
   "h1": "Which LIC Plan Is Tax Free Above ₹5 Lakh? (Section 10(10D) Guide 2026)",
   "hero_subtitle": "Honest breakdown of the ₹5 lakh aggregate non-ULIP premium cap, the 10% Sum Assured rule, pre-Apr 2023 grandfathering, and how Bima Shree, Bima Ratna, Jeevan Utsav, Jeevan Labh, Bima Platinum & Bima Lakshmi compare.",
@@ -61,18 +61,95 @@
         {
           "type": "table",
           "caption": "Verified December 2026. Check your exact age, term, and Basic Sum Assured in each linked calculator before purchasing.",
-          "headers": ["LIC Plan", "Min SA", "10% Rule Risk", "₹5L Cap Trigger", "Guaranteed / Typical IRR", "Calculator"],
+          "headers": [
+            "LIC Plan",
+            "Min SA",
+            "10% Rule Risk",
+            "₹5L Cap Trigger",
+            "Guaranteed / Typical IRR",
+            "Calculator"
+          ],
           "rows": [
-            ["<strong>Bima Shree (748 / 948)</strong>", "₹10L", "<strong class=\"text-amber-700\">HIGH</strong> (14Y term fails 10.9%–11.9%; Age 50 on 16Y fails)", "~₹45L–₹55L+ SA", "~3.85%–4.52% gtd (excl. LA)", "<a href=\"/{lang}/lic-bima-shree-calculator\" class=\"text-primary underline\">Plan 748</a>"],
-            ["<strong>Bima Ratna (764 / 864)</strong>", "₹5L", "Moderate (watch shorter 15Y/11PPT &amp; older entry ages)", "~₹50L–₹65L+ SA", "~5.0%–5.5% gtd", "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Plan 764</a>"],
-            ["<strong>Jeevan Utsav (771 / 883)</strong>", "₹5L", "<strong class=\"text-amber-700\">HIGH</strong> on short 5–8Y PPT (single-pay 883 fails)", "~₹40L–₹60L+ SA (varies by PPT)", "~5.0%–5.5% gtd", "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Plan 771</a>"],
-            ["<strong>Jeevan Labh (736 / 936)</strong>", "₹2L", "<strong class=\"text-emerald-700\">LOW</strong> (21Y/15PPT &amp; 25Y/16PPT stay well under 10%)", "~₹85L–₹1Cr+ SA", "~5.1%–5.7% (bonus-linked)", "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Plan 736</a>"],
-            ["<strong>Bima Platinum (770)</strong>", "₹3L", "<strong class=\"text-amber-700\">VERY HIGH</strong> (PPT 7/10/12/15 fail on 30Y; only PPT 18 passes)", "Lower SA if short PPT", "~4.8%–5.2%+ gtd (closes 31 Mar 2027)", "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>"],
-            ["<strong>Bima Lakshmi (881)</strong>", "₹2L", "<strong class=\"text-amber-700\">HIGH</strong> (Options A/B/C at 15Y PPT = 11.2%–16.6%)", "Varies by option", "~4.66%–4.69% gtd", "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>"],
-            ["<strong>New Jeevan Sathi (888)</strong>", "₹3L", "<strong class=\"text-amber-700\">Option I FAILS</strong> (1.25× SP) · Option II passes 10×", "Single Prem. &gt; ₹5L fails", "₹70/₹1k GA (varies by SP)", "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>"],
-            ["<strong>New Jeevan Sathi Ltd. (889)</strong>", "₹3L", "<strong class=\"text-amber-700\">HIGH on 5Y/10Y PPT</strong> (&gt;10% SA)", "Annual AP &gt; ₹5L fails", "~3.75%–5.25% gtd", "<a href=\"/{lang}/lic-new-jeevan-sathi-limited-calculator\" class=\"text-primary underline\">Plan 889</a>"],
-            ["<strong>New Bima Jyoti (890 / 760)</strong>", "₹1.25L", "Moderate (watch shorter 15Y/10PPT terms)", "Annual AP &gt; ₹5L fails", "~3.49% (890 sample) / ~5%+ (760)", "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>"],
-            ["<strong>Nav Jeevan Shree (912)</strong>", "₹5L", "<strong class=\"text-amber-700\">HIGH on 6Y/8Y/10Y PPT</strong> (&gt;10% SA)", "Annual AP &gt; ₹5L fails", "~5.50%–5.91% gtd (illust.)", "<a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Plan 912</a>"]
+            [
+              "<strong>Bima Shree (748 / 948)</strong>",
+              "₹10L",
+              "<strong class=\"text-amber-700\">HIGH</strong> (14Y term fails 10.9%–11.9%; Age 50 on 16Y fails)",
+              "~₹45L–₹55L+ SA",
+              "~3.85%–4.52% gtd (excl. LA)",
+              "<a href=\"/{lang}/lic-bima-shree-calculator\" class=\"text-primary underline\">Plan 748</a>"
+            ],
+            [
+              "<strong>Bima Ratna (764 / 864)</strong>",
+              "₹5L",
+              "Moderate (watch shorter 15Y/11PPT &amp; older entry ages)",
+              "~₹50L–₹65L+ SA",
+              "~5.0%–5.5% gtd",
+              "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Plan 764</a>"
+            ],
+            [
+              "<strong>Jeevan Utsav (771 / 883)</strong>",
+              "₹5L",
+              "<strong class=\"text-amber-700\">HIGH</strong> on short 5–8Y PPT (single-pay 883 fails)",
+              "~₹40L–₹60L+ SA (varies by PPT)",
+              "~5.0%–5.5% gtd",
+              "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Plan 771</a>"
+            ],
+            [
+              "<strong>Jeevan Labh (736 / 936)</strong>",
+              "₹2L",
+              "<strong class=\"text-emerald-700\">LOW</strong> (21Y/15PPT &amp; 25Y/16PPT stay well under 10%)",
+              "~₹85L–₹1Cr+ SA",
+              "~5.1%–5.7% (bonus-linked)",
+              "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Plan 736</a>"
+            ],
+            [
+              "<strong>Bima Platinum (770)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">VERY HIGH</strong> (PPT 7/10/12/15 fail on 30Y; only PPT 18 passes)",
+              "Lower SA if short PPT",
+              "~4.8%–5.2%+ gtd (closes 31 Mar 2027)",
+              "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>"
+            ],
+            [
+              "<strong>Bima Lakshmi (881)</strong>",
+              "₹2L",
+              "<strong class=\"text-amber-700\">HIGH</strong> (Options A/B/C at 15Y PPT = 11.2%–16.6%)",
+              "Varies by option",
+              "~4.66%–4.69% gtd",
+              "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>"
+            ],
+            [
+              "<strong>New Jeevan Sathi (888)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">Option I FAILS</strong> (1.25× SP) · Option II passes 10×",
+              "Single Prem. &gt; ₹5L fails",
+              "₹70/₹1k GA (varies by SP)",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>"
+            ],
+            [
+              "<strong>New Jeevan Sathi Ltd. (889)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">HIGH on 5Y/10Y PPT</strong> (&gt;10% SA)",
+              "Annual AP &gt; ₹5L fails",
+              "~3.75%–5.25% gtd",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-limited-calculator\" class=\"text-primary underline\">Plan 889</a>"
+            ],
+            [
+              "<strong>New Bima Jyoti (890 / 760)</strong>",
+              "₹1.25L",
+              "Moderate (watch shorter 15Y/10PPT terms)",
+              "Annual AP &gt; ₹5L fails",
+              "~3.49% (890 sample) / ~5%+ (760)",
+              "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>"
+            ],
+            [
+              "<strong>Nav Jeevan Shree (912)</strong>",
+              "₹5L",
+              "<strong class=\"text-amber-700\">HIGH on 6Y/8Y/10Y PPT</strong> (&gt;10% SA)",
+              "Annual AP &gt; ₹5L fails",
+              "~5.50%–5.91% gtd (illust.)",
+              "<a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Plan 912</a>"
+            ]
           ]
         }
       ]

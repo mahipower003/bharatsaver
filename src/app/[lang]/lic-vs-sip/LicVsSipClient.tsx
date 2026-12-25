@@ -128,8 +128,26 @@ export default function LicVsSipClient({
             pageDict={pageDict}
             h1={pageDict.h1}
             description={pageDict.byline || ""}
-            lastUpdated="November 2026"
-            calculator={null}
+            lastUpdated="December 2026"
+            calculator={
+                <Card className="border-primary/30 bg-primary/5 shadow-sm">
+                    <CardContent className="p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                        <div>
+                            <p className="text-sm font-bold text-foreground">
+                                Run Your Own Custom LIC Policy vs Equity SIP Numbers (FY 2026–27 Tax Rules)
+                            </p>
+                            <p className="text-xs text-muted-foreground mt-1">
+                                Compare 0% GST LIC endowment cashflows against Term + Direct Equity Mutual Fund SIP after 12.5% LTCG tax above ₹1.25 lakh.
+                            </p>
+                        </div>
+                        <Button asChild className="shrink-0 font-bold">
+                            <Link href={`/${params.lang}/lic-vs-sip-calculator`}>
+                                Open LIC vs SIP Calculator →
+                            </Link>
+                        </Button>
+                    </CardContent>
+                </Card>
+            }
             faqs={faqs}
             faqTitle="Frequently Asked Questions"
             pageUrl={pageUrl}

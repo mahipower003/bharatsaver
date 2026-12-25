@@ -5,7 +5,8 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Checkbox } from '@/components/ui/checkbox';
-import { Calculator } from 'lucide-react';
+import { Calculator, AlertTriangle } from 'lucide-react';
+import { evaluateSection10_10D } from '@/data/statutory-rates';
 
 // Approximate annual tabular base rate per ₹1,000 SA for LIC New Endowment (Plan 714 / 914)
 const ENDOWMENT_RATES: Record<number, Record<number, number>> = {
@@ -48,8 +49,9 @@ export function LicNewEndowmentCalculator() {
     const netRate = Math.max(15, baseRate - saRebate + (addbRider ? 1.0 : 0));
 
     const annualBase = (safeSA / 1000) * netRate * 0.98;
-    const firstYearTotal = annualBase * 1.045;
-    const renewalYearTotal = annualBase * 1.0225;
+    // 0% GST on individual life & rider premiums w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025)
+    const firstYearTotal = annualBase;
+    const renewalYearTotal = annualBase;
     const totalPremiumPaid = firstYearTotal + renewalYearTotal * (safeTerm - 1);
 
     // SRB (~₹38-45/1000) + FAB
@@ -59,6 +61,12 @@ export function LicNewEndowmentCalculator() {
     const totalFab = (safeSA / 1000) * fabRate;
     const maturityAmount = safeSA + totalSrb + totalFab;
     const minDeathCover = Math.max(safeSA * 1.25, annualBase * 7);
+    const taxEval = evaluateSection10_10D({
+      annualizedPremium: firstYearTotal,
+      basicSumAssured: safeSA,
+      totalPremiumPaid,
+      projectedMaturityOrPayout: maturityAmount,
+    });
 
     return {
       safeAge,
@@ -72,6 +80,7 @@ export function LicNewEndowmentCalculator() {
       totalFab,
       maturityAmount,
       minDeathCover,
+      taxEval,
     };
   }, [age, term, sumAssured, addbRider]);
 
@@ -163,9 +172,23 @@ export function LicNewEndowmentCalculator() {
 
           <div className="rounded-xl bg-primary/10 border border-primary/30 p-4 text-center">
             <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
-              Estimated Tax-Free Maturity (Year {result.safeTerm})
+              {result.taxEval.isMaturityTaxFree
+                ? `Estimated Maturity (Year ${result.safeTerm} · Sec 10(10D) Eligible)`
+                : `Estimated Maturity (Year ${result.safeTerm} · Taxable Gain)`}
             </p>
             <p className="text-3xl font-extrabold text-primary mt-1">{formatINR(result.maturityAmount)}</p>
+          </div>
+
+          <div className="rounded-lg border p-3 text-xs text-muted-foreground space-y-1">
+            {!result.taxEval.isMaturityTaxFree && (
+              <p className="text-amber-700 dark:text-amber-300 font-medium flex items-start gap-1.5">
+                <AlertTriangle className="h-3.5 w-3.5 shrink-0 mt-0.5" />
+                <span>{result.taxEval.explanation}</span>
+              </p>
+            )}
+            <p>
+              <strong>Tax Note:</strong> 0% GST w.e.f. 22 Sep 2025. Section 80C / Sec 123 deduction (up to ₹1.5L/yr) applies under the <strong>Old Tax Regime only</strong>; Section 10(10D) / Sec 11 tax-free maturity requires aggregate non-ULIP premiums ≤ ₹5,00,000/yr and ≤ 10% of Sum Assured.
+            </p>
           </div>
         </CardContent>
       </Card>

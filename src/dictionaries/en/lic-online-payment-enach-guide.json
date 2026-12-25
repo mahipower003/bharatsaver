@@ -8,10 +8,22 @@
   "faq_title": "LIC Online Payment & eNACH Mandate: Common Questions",
   "related_title": "Related LIC Receipt, Revival & Status Tools",
   "related_links": [
-    { "href": "lic-premium-receipt-download", "label": "Download LIC Premium Tax Receipt PDF Online" },
-    { "href": "lic-revival-late-fee-calculator", "label": "LIC Lapsed Policy Revival & Late Fee Calculator" },
-    { "href": "lic-policy-status", "label": "Check LIC Policy Status via Portal & WhatsApp" },
-    { "href": "nri-lic-policy-guide", "label": "NRI QuickPay & NRE/NRO Payment Rules" }
+    {
+      "href": "lic-premium-receipt-download",
+      "label": "Download LIC Premium Tax Receipt PDF Online"
+    },
+    {
+      "href": "lic-revival-late-fee-calculator",
+      "label": "LIC Lapsed Policy Revival & Late Fee Calculator"
+    },
+    {
+      "href": "lic-policy-status",
+      "label": "Check LIC Policy Status via Portal & WhatsApp"
+    },
+    {
+      "href": "nri-lic-policy-guide",
+      "label": "NRI QuickPay & NRE/NRO Payment Rules"
+    }
   ],
   "sections": [
     {
@@ -21,13 +33,43 @@
         {
           "type": "table",
           "caption": "Verified official LIC premium payment channels (0% convenience fee on UPI / NetBanking / Direct).",
-          "headers": ["Channel", "Login Needed?", "Supported Modes", "Instant PDF Receipt?"],
+          "headers": [
+            "Channel",
+            "Login Needed?",
+            "Supported Modes",
+            "Instant PDF Receipt?"
+          ],
           "rows": [
-            ["<strong>LIC Pay Direct (licindia.in)</strong>", "<strong>No</strong> (Policy No. + Installment Prem + DOB + Email/Mobile)", "UPI, NetBanking, Debit Card, Credit Card", "<strong>Yes</strong> (emailed + instant download)"],
-            ["<strong>LIC Digital App / Customer Portal</strong>", "Yes (MPIN / OTP)", "All policies + Loan Interest + Revival", "<strong>Yes</strong> (+ consolidated 80C statement)"],
-            ["<strong>eNACH / NACH Auto-Debit</strong>", "One-time e-Mandate setup", "<strong>Mandatory for Monthly mode</strong>; optional for Q/HY/Y", "Auto-generated 2–3 days post bank debit"],
-            ["<strong>UPI / BBPS Apps</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)", "No (Policy No. + Email/DOB)", "Yearly, Half-Yearly, Quarterly renewals", "BBPS receipt instant; LIC PDF via portal"],
-            ["<strong>Authorised Banks / CSC / LIC Branch / Premium Point</strong>", "No", "Cash (up to limit), Cheque, DD", "Counter receipt issued immediately"]
+            [
+              "<strong>LIC Pay Direct (licindia.in)</strong>",
+              "<strong>No</strong> (Policy No. + Installment Prem + DOB + Email/Mobile)",
+              "UPI, NetBanking, Debit Card, Credit Card",
+              "<strong>Yes</strong> (emailed + instant download)"
+            ],
+            [
+              "<strong>LIC Digital App / Customer Portal</strong>",
+              "Yes (MPIN / OTP)",
+              "All policies + Loan Interest + Revival",
+              "<strong>Yes</strong> (+ consolidated 80C statement)"
+            ],
+            [
+              "<strong>eNACH / NACH Auto-Debit</strong>",
+              "One-time e-Mandate setup",
+              "<strong>Mandatory for Monthly mode</strong>; optional for Q/HY/Y",
+              "Auto-generated 2–3 days post bank debit"
+            ],
+            [
+              "<strong>UPI / BBPS Apps</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)",
+              "No (Policy No. + Email/DOB)",
+              "Yearly, Half-Yearly, Quarterly renewals",
+              "BBPS receipt instant; LIC PDF via portal"
+            ],
+            [
+              "<strong>Authorised Banks / CSC / LIC Branch / Premium Point</strong>",
+              "No",
+              "Cash (up to limit), Cheque, DD",
+              "Counter receipt issued immediately"
+            ]
           ]
         }
       ]

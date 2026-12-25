@@ -9,7 +9,7 @@ import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -24,13 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: dict.meta_title,
     description: dict.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/ups-pension-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    robots: buildLocaleRobots(lang, '/ups-pension-calculator'),
+    alternates: buildAlternates(lang, '/ups-pension-calculator'),
        };
 }
 

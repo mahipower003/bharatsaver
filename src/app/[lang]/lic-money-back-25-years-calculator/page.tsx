@@ -5,7 +5,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { LicMoneyBack25Calculator } from "@/components/calculators/LicMoneyBack25Calculator";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const SLUG = "lic-money-back-25-years-calculator";

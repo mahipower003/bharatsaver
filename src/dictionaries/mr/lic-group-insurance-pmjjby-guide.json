@@ -8,12 +8,30 @@
   "faq_title": "LIC PMJJBY आणि कॉर्पोरेट ग्रुप इन्शुरन्स: नेहमी विचारले जाणारे प्रश्न",
   "related_title": "संबंधित ग्रॅच्युइटी, EPF, पेन्शन आणि टर्म साधने",
   "related_links": [
-    { "href": "gratuity-calculator", "label": "कर्मचारी ग्रॅच्युइटी कॅल्क्युलेटर (15/26 सूत्र व ₹20 लाख करमुक्त मर्यादा)" },
-    { "href": "epf-calculator", "label": "EPF + EPS भविष्य निर्वाह निधी कॅल्क्युलेटर" },
-    { "href": "lic-digi-term-calculator", "label": "LIC डिजी टर्म (प्लॅन 876 — ₹50 लाख ते ₹5 कोटी वैयक्तिक टर्म)" },
-    { "href": "lic-saral-jeevan-bima-calculator", "label": "LIC सरळ जीवन विमा (प्लॅन 859 — ₹5 लाख ते ₹25 लाख टर्म)" },
-    { "href": "lic-plan-selector", "label": "इंटरअॅक्टिव्ह LIC प्लॅन सिलेक्टर (सर्व 42 सक्रिय रिटेल प्लॅन्स)" },
-    { "href": "lic-claim-settlement-process", "label": "LIC डेथ क्लेम आणि नॉमिनेशन चेकलिस्ट गाईड" }
+    {
+      "href": "gratuity-calculator",
+      "label": "कर्मचारी ग्रॅच्युइटी कॅल्क्युलेटर (15/26 सूत्र व ₹20 लाख करमुक्त मर्यादा)"
+    },
+    {
+      "href": "epf-calculator",
+      "label": "EPF + EPS भविष्य निर्वाह निधी कॅल्क्युलेटर"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC डिजी टर्म (प्लॅन 876 — ₹50 लाख ते ₹5 कोटी वैयक्तिक टर्म)"
+    },
+    {
+      "href": "lic-saral-jeevan-bima-calculator",
+      "label": "LIC सरळ जीवन विमा (प्लॅन 859 — ₹5 लाख ते ₹25 लाख टर्म)"
+    },
+    {
+      "href": "lic-plan-selector",
+      "label": "इंटरअॅक्टिव्ह LIC प्लॅन सिलेक्टर (सर्व 42 सक्रिय रिटेल प्लॅन्स)"
+    },
+    {
+      "href": "lic-claim-settlement-process",
+      "label": "LIC डेथ क्लेम आणि नॉमिनेशन चेकलिस्ट गाईड"
+    }
   ],
   "sections": [
     {
@@ -45,23 +63,103 @@
         {
           "type": "table",
           "caption": "पडताळलेल्या IRDAI UIN सह LIC पेन्शन व ग्रुप स्कीम्सची (P&GS) अधिकृत यादी.",
-          "headers": ["अधिकृत LIC ग्रुप उत्पादन", "पडताळलेला UIN", "कोणासाठी उपयुक्त", "मुख्य कार्यपद्धती व कर लाभ"],
+          "headers": [
+            "अधिकृत LIC ग्रुप उत्पादन",
+            "पडताळलेला UIN",
+            "कोणासाठी उपयुक्त",
+            "मुख्य कार्यपद्धती व कर लाभ"
+          ],
           "rows": [
-            ["<strong>प्रधानमंत्री जीवन ज्योती विमा योजना (PMJJBY)</strong>", "<code>512G300V01</code>", "बचत बँक खातेदार (18–50 वर्षे)", "₹436/वर्षामध्ये ₹2,00,000 चे 1-वर्षीय नूतनीकरणयोग्य संरक्षण (1 जून – 31 मे)"],
-            ["<strong>LIC's New Group Gratuity Cash Accumulation Plan</strong>", "<code>512N281V04</code>", "कंपन्या (10+ कर्मचारी ग्रॅच्युइटी ट्रस्ट)", "वैधानिक 15/26 ग्रॅच्युइटी फंड + भावी सेवा विमा; कंपनीचे योगदान कलम <strong>36(1)(v)</strong> खाली पगाराच्या 8.33% पर्यंत करवजावटीस पात्र"],
-            ["<strong>LIC's New Group Superannuation Cash Accumulation Plan</strong>", "<code>512N274V03</code>", "कॉर्पोरेट निवृत्ती ट्रस्ट", "कर्मचारी पेन्शन निधी उभारणी; कंपनी योगदान कलम <strong>36(1)(iv)</strong> खाली वजावटीस पात्र (कलम 17(2)(vii) अन्वये ₹7.5L मर्यादा)"],
-            ["<strong>LIC's New Group Leave Encashment Plan</strong>", "<code>512N282V04</code>", "रजा रोखीकरण दायित्व फंड करणाऱ्या कंपन्या", "अर्जित रजा रोखीकरण फंड + विमा कवच; निवृत्तीवेळी कर्मचाऱ्यास कलम 10(10AA) खाली <strong>₹25 लाखांपर्यंत</strong> करमाफी"],
-            ["<strong>LIC's New One Year Renewable Group Term Assurance Plan-I (OYRGTA-I)</strong>", "<code>512N275V03</code>", "कंपन्या व संघटित समूह", "1-वर्षीय नूतनीकरणयोग्य कर्मचारी विमा कवच; <strong>EPFO कलम 17(2A) EDLI पर्याय</strong> म्हणूनही उपयुक्त"],
-            ["<strong>LIC's New One Year Renewable Group Term Assurance Plan-II (OYRGTA-II)</strong>", "<code>512N276V04</code>", "मोठ्या कंपन्या व संस्था", "क्लेम अनुभवावर आधारित कॉर्पोरेट दरांसह वार्षिक समूह टर्म संरक्षण"],
-            ["<strong>LIC's Group Term Ease Plan</strong>", "<code>512N366V01</code>", "SME व मध्यम उद्योग", "सोप्या प्रक्रियेसह वार्षिक नूतनीकरणयोग्य समूह टर्म विमा"],
-            ["<strong>LIC's Group Benefits Secure Plan</strong>", "<code>512N367V01</code>", "कंपन्या व कर्मचारी कल्याण ट्रस्ट", "सर्वसमावेशक समूह कर्मचारी लाभ व जोखीम संरक्षण मास्टर पॉलिसी"],
-            ["<strong>LIC's Group Post-Retirement Medical Benefit Plan</strong>", "<code>512N352V01</code>", "PSU व निवृत्तीनंतर वैद्यकीय लाभ देणाऱ्या कंपन्या", "निवृत्तीपश्चात वैद्यकीय दायित्व निधी उभारणी (AS-15 / Ind AS 19 सुसंगत)"],
-            ["<strong>LIC's Group Credit Life Insurance Plan</strong>", "<code>512N302V02</code>", "बँका, HFC, NBFC व पतसंस्था", "गृह, वाहन, शिक्षण व MSME कर्जदारांसाठी सिंगल-प्रीमियम घटते कर्ज संरक्षण"],
-            ["<strong>LIC's Single Premium Group Micro Term Insurance Plan</strong>", "<code>512N359V01</code>", "MFI, बचत गट, NGO व सहकारी संस्था", "अल्प उत्पन्न गटांसाठी स्वस्त सिंगल-प्रीमियम मायक्रो-ग्रुप रिस्क कव्हर (₹5,000–₹2,00,000)"],
-            ["<strong>LIC's Group Assurance Plan</strong>", "<code>512G344V01</code>", "प्रकल्पग्रस्तांसाठी (PAPs) सरकारी/PSU संस्था", "पुनर्वसन लाभार्थ्यांसाठी सिंगल-प्रीमियम समूह बचत व संरक्षण योजना"],
-            ["<strong>LIC's Group Accident Benefit Rider</strong>", "<code>512B213V01</code>", "पात्र OYRGTA मास्टर पॉलिसी धारक कंपन्या", "वार्षिक समूह टर्म पॉलिसीवर अपघाती मृत्यूसाठी दुप्पट अतिरिक्त कव्हर"],
-            ["<strong>LIC Group Linked (ULIP) Gratuity / Superannuation / Leave Variants</strong>", "<code>512L Series</code>", "मार्केट-लिंक्ड NAV फंड पसंतीच्या कंपन्या", "AS-15 / Ind AS 19 दायित्व व्यवस्थापनासाठी युनिट-लिंक्ड P&amp;GS फंड पर्याय (Bond, Secured, Balanced, Growth)"],
-            ["<strong>LIC Group Immediate Annuity / Superannuation Vesting Solutions</strong>", "<code>P&amp;GS Annuity</code>", "सुपरअॅन्युएशन ट्रस्टचे निवृत्त होणारे सदस्य", "निवृत्तीवेळी जमा सुपरअॅन्युएशन निधीतून आजीवन हमीची पेन्शन"]
+            [
+              "<strong>प्रधानमंत्री जीवन ज्योती विमा योजना (PMJJBY)</strong>",
+              "<code>512G300V01</code>",
+              "बचत बँक खातेदार (18–50 वर्षे)",
+              "₹436/वर्षामध्ये ₹2,00,000 चे 1-वर्षीय नूतनीकरणयोग्य संरक्षण (1 जून – 31 मे)"
+            ],
+            [
+              "<strong>LIC's New Group Gratuity Cash Accumulation Plan</strong>",
+              "<code>512N281V04</code>",
+              "कंपन्या (10+ कर्मचारी ग्रॅच्युइटी ट्रस्ट)",
+              "वैधानिक 15/26 ग्रॅच्युइटी फंड + भावी सेवा विमा; कंपनीचे योगदान कलम <strong>36(1)(v)</strong> खाली पगाराच्या 8.33% पर्यंत करवजावटीस पात्र"
+            ],
+            [
+              "<strong>LIC's New Group Superannuation Cash Accumulation Plan</strong>",
+              "<code>512N274V03</code>",
+              "कॉर्पोरेट निवृत्ती ट्रस्ट",
+              "कर्मचारी पेन्शन निधी उभारणी; कंपनी योगदान कलम <strong>36(1)(iv)</strong> खाली वजावटीस पात्र (कलम 17(2)(vii) अन्वये ₹7.5L मर्यादा)"
+            ],
+            [
+              "<strong>LIC's New Group Leave Encashment Plan</strong>",
+              "<code>512N282V04</code>",
+              "रजा रोखीकरण दायित्व फंड करणाऱ्या कंपन्या",
+              "अर्जित रजा रोखीकरण फंड + विमा कवच; निवृत्तीवेळी कर्मचाऱ्यास कलम 10(10AA) खाली <strong>₹25 लाखांपर्यंत</strong> करमाफी"
+            ],
+            [
+              "<strong>LIC's New One Year Renewable Group Term Assurance Plan-I (OYRGTA-I)</strong>",
+              "<code>512N275V03</code>",
+              "कंपन्या व संघटित समूह",
+              "1-वर्षीय नूतनीकरणयोग्य कर्मचारी विमा कवच; <strong>EPFO कलम 17(2A) EDLI पर्याय</strong> म्हणूनही उपयुक्त"
+            ],
+            [
+              "<strong>LIC's New One Year Renewable Group Term Assurance Plan-II (OYRGTA-II)</strong>",
+              "<code>512N276V04</code>",
+              "मोठ्या कंपन्या व संस्था",
+              "क्लेम अनुभवावर आधारित कॉर्पोरेट दरांसह वार्षिक समूह टर्म संरक्षण"
+            ],
+            [
+              "<strong>LIC's Group Term Ease Plan</strong>",
+              "<code>512N366V01</code>",
+              "SME व मध्यम उद्योग",
+              "सोप्या प्रक्रियेसह वार्षिक नूतनीकरणयोग्य समूह टर्म विमा"
+            ],
+            [
+              "<strong>LIC's Group Benefits Secure Plan</strong>",
+              "<code>512N367V01</code>",
+              "कंपन्या व कर्मचारी कल्याण ट्रस्ट",
+              "सर्वसमावेशक समूह कर्मचारी लाभ व जोखीम संरक्षण मास्टर पॉलिसी"
+            ],
+            [
+              "<strong>LIC's Group Post-Retirement Medical Benefit Plan</strong>",
+              "<code>512N352V01</code>",
+              "PSU व निवृत्तीनंतर वैद्यकीय लाभ देणाऱ्या कंपन्या",
+              "निवृत्तीपश्चात वैद्यकीय दायित्व निधी उभारणी (AS-15 / Ind AS 19 सुसंगत)"
+            ],
+            [
+              "<strong>LIC's Group Credit Life Insurance Plan</strong>",
+              "<code>512N302V02</code>",
+              "बँका, HFC, NBFC व पतसंस्था",
+              "गृह, वाहन, शिक्षण व MSME कर्जदारांसाठी सिंगल-प्रीमियम घटते कर्ज संरक्षण"
+            ],
+            [
+              "<strong>LIC's Single Premium Group Micro Term Insurance Plan</strong>",
+              "<code>512N359V01</code>",
+              "MFI, बचत गट, NGO व सहकारी संस्था",
+              "अल्प उत्पन्न गटांसाठी स्वस्त सिंगल-प्रीमियम मायक्रो-ग्रुप रिस्क कव्हर (₹5,000–₹2,00,000)"
+            ],
+            [
+              "<strong>LIC's Group Assurance Plan</strong>",
+              "<code>512G344V01</code>",
+              "प्रकल्पग्रस्तांसाठी (PAPs) सरकारी/PSU संस्था",
+              "पुनर्वसन लाभार्थ्यांसाठी सिंगल-प्रीमियम समूह बचत व संरक्षण योजना"
+            ],
+            [
+              "<strong>LIC's Group Accident Benefit Rider</strong>",
+              "<code>512B213V01</code>",
+              "पात्र OYRGTA मास्टर पॉलिसी धारक कंपन्या",
+              "वार्षिक समूह टर्म पॉलिसीवर अपघाती मृत्यूसाठी दुप्पट अतिरिक्त कव्हर"
+            ],
+            [
+              "<strong>LIC Group Linked (ULIP) Gratuity / Superannuation / Leave Variants</strong>",
+              "<code>512L Series</code>",
+              "मार्केट-लिंक्ड NAV फंड पसंतीच्या कंपन्या",
+              "AS-15 / Ind AS 19 दायित्व व्यवस्थापनासाठी युनिट-लिंक्ड P&amp;GS फंड पर्याय (Bond, Secured, Balanced, Growth)"
+            ],
+            [
+              "<strong>LIC Group Immediate Annuity / Superannuation Vesting Solutions</strong>",
+              "<code>P&amp;GS Annuity</code>",
+              "सुपरअॅन्युएशन ट्रस्टचे निवृत्त होणारे सदस्य",
+              "निवृत्तीवेळी जमा सुपरअॅन्युएशन निधीतून आजीवन हमीची पेन्शन"
+            ]
           ]
         }
       ]

@@ -1,7 +1,7 @@
 {
   "meta_title": "LIC New Jeevan Shanti Calculator 2026 – Plan 758/858 Pension",
   "meta_description": "Calculate monthly & yearly pension under LIC New Jeevan Shanti (Plan 758/858). Compare Option 1 Single Life vs Option 2 Joint Life & 1–5 year deferment.",
-  "og_title": "LIC New Jeevan Shanti Calculator (Plan 758 / 858) | BharatSaver",
+  "og_title": "LIC New Jeevan Shanti Calculator (Plan 758 / 858)",
   "og_description": "Estimate your guaranteed lifelong pension after 1–5 years of deferment under LIC New Jeevan Shanti Single & Joint Life options.",
   "h1": "LIC New Jeevan Shanti Calculator (Plan 758 / 858) — Guaranteed Deferred Pension",
   "hero_subtitle": "Estimate your guaranteed lifelong annuity under Option 1 (Single Life) or Option 2 (Joint Life) with 1 to 5 years deferment (UIN: 512N338V08).",
@@ -61,17 +61,47 @@
         {
           "type": "table",
           "caption": "LIC New Jeevan Shanti (Plan 758) Core Parameters",
-          "headers": ["Parameter", "Official Provision"],
+          "headers": [
+            "Parameter",
+            "Official Provision"
+          ],
           "rows": [
-            ["Plan Status", "Active (Single Premium, Non-Linked, Non-Participating Deferred Annuity)"],
-            ["Entry Age", "30 years (completed) to 79 years (last birthday)"],
-            ["Minimum Vesting Age", "31 years (completed)"],
-            ["Maximum Vesting Age", "80 years"],
-            ["Deferment Period (Plan 758)", "1 year to 5 years"],
-            ["Minimum Purchase Price", "₹1,50,000 (ensuring min ₹12,000/yr annuity)"],
-            ["Maximum Purchase Price", "No upper limit"],
-            ["Annuity Options", "Option 1 (Single Life) | Option 2 (Joint Life — irrevocable)"],
-            ["Payout Frequencies", "Yearly, Half-Yearly, Quarterly, Monthly (NACH)"]
+            [
+              "Plan Status",
+              "Active (Single Premium, Non-Linked, Non-Participating Deferred Annuity)"
+            ],
+            [
+              "Entry Age",
+              "30 years (completed) to 79 years (last birthday)"
+            ],
+            [
+              "Minimum Vesting Age",
+              "31 years (completed)"
+            ],
+            [
+              "Maximum Vesting Age",
+              "80 years"
+            ],
+            [
+              "Deferment Period (Plan 758)",
+              "1 year to 5 years"
+            ],
+            [
+              "Minimum Purchase Price",
+              "₹1,50,000 (ensuring min ₹12,000/yr annuity)"
+            ],
+            [
+              "Maximum Purchase Price",
+              "No upper limit"
+            ],
+            [
+              "Annuity Options",
+              "Option 1 (Single Life) | Option 2 (Joint Life — irrevocable)"
+            ],
+            [
+              "Payout Frequencies",
+              "Yearly, Half-Yearly, Quarterly, Monthly (NACH)"
+            ]
           ]
         },
         {
@@ -133,12 +163,37 @@
         {
           "type": "table",
           "caption": "Indian Retirement Income Options Compared",
-          "headers": ["Option", "Lock-In & Rate Guarantee", "Investment Cap", "Best Suited For"],
+          "headers": [
+            "Option",
+            "Lock-In & Rate Guarantee",
+            "Investment Cap",
+            "Best Suited For"
+          ],
           "rows": [
-            ["LIC New Jeevan Shanti (758)", "Rate locked for entire lifetime", "No upper ceiling", "Retirees wanting fixed lifelong pension + spouse cover"],
-            ["SCSS (8.2% Q4 FY26)", "5-year rate lock (extendable)", "₹30 lakh (age 60+)", "Seniors maxing out highest 5-year sovereign yield"],
-            ["NPS Annuity (Tier 1)", "Linked to annuity provider rate at age 60", "No cap; 40% min annuity", "Salaried savers claiming extra Sec 80CCD(1B)"],
-            ["Debt/Hybrid Mutual Fund SWP", "Market-linked (not guaranteed)", "No cap", "Investors in 20%–30% tax slabs seeking tax efficiency"]
+            [
+              "LIC New Jeevan Shanti (758)",
+              "Rate locked for entire lifetime",
+              "No upper ceiling",
+              "Retirees wanting fixed lifelong pension + spouse cover"
+            ],
+            [
+              "SCSS (8.2% Q4 FY26)",
+              "5-year rate lock (extendable)",
+              "₹30 lakh (age 60+)",
+              "Seniors maxing out highest 5-year sovereign yield"
+            ],
+            [
+              "NPS Annuity (Tier 1)",
+              "Linked to annuity provider rate at age 60",
+              "No cap; 40% min annuity",
+              "Salaried savers claiming extra Sec 80CCD(1B)"
+            ],
+            [
+              "Debt/Hybrid Mutual Fund SWP",
+              "Market-linked (not guaranteed)",
+              "No cap",
+              "Investors in 20%–30% tax slabs seeking tax efficiency"
+            ]
           ]
         },
         {

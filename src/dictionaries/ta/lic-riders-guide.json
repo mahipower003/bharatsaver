@@ -8,12 +8,30 @@
   "faq_title": "LIC அதிகாரப்பூர்வ ரைடர்கள்: அடிக்கடி கேட்கப்படும் கேள்விகள்",
   "related_title": "இந்த ரைடர்களை ஆதரிக்கும் பிரபலமான LIC அடிப்படைத் திட்டங்கள்",
   "related_links": [
-    { "href": "lic-jeevan-labh-calculator", "label": "LIC ஜீவன் லாப் (திட்டம் 736 — AD&DB, Term & CI ரைடர்கள் உண்டு)" },
-    { "href": "lic-amritbaal-calculator", "label": "LIC அம்ரித்பால் (திட்டம் 774 — பெற்றோருக்கான PWB ரைடர்)" },
-    { "href": "lic-bima-lakshmi-calculator", "label": "LIC பீமா லக்ஷ்மி (திட்டம் 881 — Female CI ரைடர் உண்டு)" },
-    { "href": "lic-siip-calculator", "label": "LIC SIIP (திட்டம் 752 — Linked ADB 512A211V02 உண்டு)" },
-    { "href": "lic-new-tech-term-calculator", "label": "LIC நியூ டெக்-டெர்ம் (திட்டம் 954 — Accident ரைடர் உண்டு)" },
-    { "href": "lic-health-shield-calculator", "label": "LIC ஹெல்த் ஷீல்டு (திட்டம் 907 — தனி மருத்துவத் திட்டம்)" }
+    {
+      "href": "lic-jeevan-labh-calculator",
+      "label": "LIC ஜீவன் லாப் (திட்டம் 736 — AD&DB, Term & CI ரைடர்கள் உண்டு)"
+    },
+    {
+      "href": "lic-amritbaal-calculator",
+      "label": "LIC அம்ரித்பால் (திட்டம் 774 — பெற்றோருக்கான PWB ரைடர்)"
+    },
+    {
+      "href": "lic-bima-lakshmi-calculator",
+      "label": "LIC பீமா லக்ஷ்மி (திட்டம் 881 — Female CI ரைடர் உண்டு)"
+    },
+    {
+      "href": "lic-siip-calculator",
+      "label": "LIC SIIP (திட்டம் 752 — Linked ADB 512A211V02 உண்டு)"
+    },
+    {
+      "href": "lic-new-tech-term-calculator",
+      "label": "LIC நியூ டெக்-டெர்ம் (திட்டம் 954 — Accident ரைடர் உண்டு)"
+    },
+    {
+      "href": "lic-health-shield-calculator",
+      "label": "LIC ஹெல்த் ஷீல்டு (திட்டம் 907 — தனி மருத்துவத் திட்டம்)"
+    }
   ],
   "sections": [
     {
@@ -27,15 +45,55 @@
         {
           "type": "table",
           "caption": "LIC அதிகாரப்பூர்வ ரைடர் பட்டியலின்படி (டிசம்பர் 2026) சரிபார்க்கப்பட்ட அனைத்து 7 செயலில் உள்ள ரைடர்கள்.",
-          "headers": ["அதிகாரப்பூர்வ ரைடர் பெயர்", "செயலில் உள்ள UIN", "அதிகபட்ச ரைடர் கவர்", "முக்கிய நிபந்தனை &amp; பலன்"],
+          "headers": [
+            "அதிகாரப்பூர்வ ரைடர் பெயர்",
+            "செயலில் உள்ள UIN",
+            "அதிகபட்ச ரைடர் கவர்",
+            "முக்கிய நிபந்தனை &amp; பலன்"
+          ],
           "rows": [
-            ["<strong>LIC's Accident Benefit Rider</strong>", "<code>512B203V03</code>", "அடிப்படை SA வரை (மொத்தம் <strong>₹1 கோடி</strong>; காவல்துறை/ராணுவம் ₹2 கோடி)", "விபத்து நிகழ்ந்து 180 நாட்களுக்குள் மரணம் ஏற்பட்டால் 100% ரைடர் SA மொத்தமாக (70 வயது வரை)"],
-            ["<strong>LIC's Accidental Death &amp; Disability Benefit (AD&amp;DB) Rider</strong>", "<code>512B209V02</code>", "அடிப்படை SA வரை (மொத்தம் <strong>₹1 கோடி</strong>; காவல்துறை/ராணுவம் ₹2 கோடி)", "விபத்து மரணத்தில் 100% மொத்தத் தொகை; அல்லது நிரந்தர முழு ஊனத்தில் <strong>10 ஆண்டுகளுக்கு மாதந்தோறும் 1/120 வருமானம் + எதிர்கால அடிப்படை பிரீமியம் தள்ளுபடி</strong>"],
-            ["<strong>LIC's Linked Accidental Death Benefit Rider</strong>", "<code>512A211V02</code>", "அடிப்படை SA வரை (மொத்தம் <strong>₹1 கோடி</strong>)", "ULIP திட்டங்களுக்கு (752, 749, 873, 886): மாதாந்திர யூனிட் கழிப்பு மூலம் <strong>₹1,000 SA-க்கு ஆண்டுக்கு ₹0.40</strong>"],
-            ["<strong>LIC's Premium Waiver Benefit (PWB) Rider</strong>", "<code>512B204V04</code>", "அடிப்படை பாலிசியின் அனைத்து எதிர்கால பிரீமியங்களும் தள்ளுபடி", "குழந்தைத் திட்டங்களில் (774, 732, 734) மிக அவசியம்: பெற்றோர் மறைந்தால் மீதமுள்ள பிரீமியங்கள் தள்ளுபடியாகி குழந்தையின் முதிர்வுத் தொகை பாதுகாக்கப்படும்"],
-            ["<strong>LIC's New Term Assurance Rider</strong>", "<code>512B210V02</code>", "₹1 லட்சம் முதல் <strong>₹25,00,000</strong> (≤ அடிப்படை SA)", "பாலிசி தொடங்கும்போது மட்டுமே இணைக்க முடியும்; <em>எந்தக் காரணத்தாலும்</em> மரணம் ஏற்பட்டால் கூடுதல் மொத்தத் தொகை"],
-            ["<strong>LIC's Critical Illness Health Rider</strong>", "<code>512B227V01</code>", "₹1 லட்சம் முதல் <strong>₹25,00,000</strong> (≤ அடிப்படை SA)", "<strong>15 தீவிர நோய்களில்</strong> ஒன்று முதன்முறையாக கண்டறியப்பட்டால் 100% ரைடர் SA ரொக்கம் (90 நாள் காத்திருப்பு, 30 நாள் உயிர்வாழ்வு)"],
-            ["<strong>LIC's Female Critical Illness Benefit Rider</strong>", "<code>512B226V01</code>", "பெண்கள் திட்ட வரம்புப்படி (₹25 லட்சம் வரை)", "பெண்கள் திட்டங்களுக்காக (உதாரணம் <a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">பீமா லக்ஷ்மி 881</a>): பெண்கள் புற்றுநோய், ஆட்டோ இம்யூன் &amp; கர்ப்பகால சிக்கல்களுக்கு பாதுகாப்பு"]
+            [
+              "<strong>LIC's Accident Benefit Rider</strong>",
+              "<code>512B203V03</code>",
+              "அடிப்படை SA வரை (மொத்தம் <strong>₹1 கோடி</strong>; காவல்துறை/ராணுவம் ₹2 கோடி)",
+              "விபத்து நிகழ்ந்து 180 நாட்களுக்குள் மரணம் ஏற்பட்டால் 100% ரைடர் SA மொத்தமாக (70 வயது வரை)"
+            ],
+            [
+              "<strong>LIC's Accidental Death &amp; Disability Benefit (AD&amp;DB) Rider</strong>",
+              "<code>512B209V02</code>",
+              "அடிப்படை SA வரை (மொத்தம் <strong>₹1 கோடி</strong>; காவல்துறை/ராணுவம் ₹2 கோடி)",
+              "விபத்து மரணத்தில் 100% மொத்தத் தொகை; அல்லது நிரந்தர முழு ஊனத்தில் <strong>10 ஆண்டுகளுக்கு மாதந்தோறும் 1/120 வருமானம் + எதிர்கால அடிப்படை பிரீமியம் தள்ளுபடி</strong>"
+            ],
+            [
+              "<strong>LIC's Linked Accidental Death Benefit Rider</strong>",
+              "<code>512A211V02</code>",
+              "அடிப்படை SA வரை (மொத்தம் <strong>₹1 கோடி</strong>)",
+              "ULIP திட்டங்களுக்கு (752, 749, 873, 886): மாதாந்திர யூனிட் கழிப்பு மூலம் <strong>₹1,000 SA-க்கு ஆண்டுக்கு ₹0.40</strong>"
+            ],
+            [
+              "<strong>LIC's Premium Waiver Benefit (PWB) Rider</strong>",
+              "<code>512B204V04</code>",
+              "அடிப்படை பாலிசியின் அனைத்து எதிர்கால பிரீமியங்களும் தள்ளுபடி",
+              "குழந்தைத் திட்டங்களில் (774, 732, 734) மிக அவசியம்: பெற்றோர் மறைந்தால் மீதமுள்ள பிரீமியங்கள் தள்ளுபடியாகி குழந்தையின் முதிர்வுத் தொகை பாதுகாக்கப்படும்"
+            ],
+            [
+              "<strong>LIC's New Term Assurance Rider</strong>",
+              "<code>512B210V02</code>",
+              "₹1 லட்சம் முதல் <strong>₹25,00,000</strong> (≤ அடிப்படை SA)",
+              "பாலிசி தொடங்கும்போது மட்டுமே இணைக்க முடியும்; <em>எந்தக் காரணத்தாலும்</em> மரணம் ஏற்பட்டால் கூடுதல் மொத்தத் தொகை"
+            ],
+            [
+              "<strong>LIC's Critical Illness Health Rider</strong>",
+              "<code>512B227V01</code>",
+              "₹1 லட்சம் முதல் <strong>₹25,00,000</strong> (≤ அடிப்படை SA)",
+              "<strong>15 தீவிர நோய்களில்</strong> ஒன்று முதன்முறையாக கண்டறியப்பட்டால் 100% ரைடர் SA ரொக்கம் (90 நாள் காத்திருப்பு, 30 நாள் உயிர்வாழ்வு)"
+            ],
+            [
+              "<strong>LIC's Female Critical Illness Benefit Rider</strong>",
+              "<code>512B226V01</code>",
+              "பெண்கள் திட்ட வரம்புப்படி (₹25 லட்சம் வரை)",
+              "பெண்கள் திட்டங்களுக்காக (உதாரணம் <a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">பீமா லக்ஷ்மி 881</a>): பெண்கள் புற்றுநோய், ஆட்டோ இம்யூன் &amp; கர்ப்பகால சிக்கல்களுக்கு பாதுகாப்பு"
+            ]
           ]
         }
       ]

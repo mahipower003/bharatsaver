@@ -1,7 +1,7 @@
 import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -15,13 +15,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: dictionary.terms_page.meta_title,
     description: dictionary.terms_page.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/terms`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    robots: buildLocaleRobots(lang, '/terms'),
+    alternates: buildAlternates(lang, '/terms'),
   };
 }
 

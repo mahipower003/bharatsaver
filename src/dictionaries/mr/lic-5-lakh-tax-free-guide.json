@@ -1,7 +1,7 @@
 {
   "meta_title": "₹5 लाखांपेक्षा जास्त प्रीमियमवर कोणता LIC प्लॅन करमुक्त आहे? 10(10D) गाईड",
   "meta_description": "LIC विमा श्री (748), विमा रत्न (764), जीवन उत्सव (771), जीवन लाभ (736), विमा प्लॅटिनम (770) व विमा लक्ष्मी (881) साठी ₹5 लाख कलम 10(10D) नियम तपासा.",
-  "og_title": "LIC ₹5 लाख कलम 10(10D) करमुक्ती तुलना मार्गदर्शक 2026 | BharatSaver",
+  "og_title": "LIC ₹5 लाख कलम 10(10D) करमुक्ती तुलना मार्गदर्शक 2026",
   "og_description": "10 प्रमुख LIC योजनांसाठी 10% सम अ‍ॅश्युअर्ड नियम आणि ₹5 लाख एकूण वार्षिक प्रीमियम कर-प्रभाव तक्ता.",
   "h1": "₹5 लाखांपेक्षा जास्त प्रीमियमवर कोणता LIC प्लॅन करमुक्त आहे? (कलम 10(10D) गाईड 2026)",
   "hero_subtitle": "₹5 लाख एकूण नॉन-ULIP वार्षिक प्रीमियम मर्यादा, 10% बेसिक सम अ‍ॅश्युअर्ड नियम, 1 एप्रिल 2023 पूर्वीची सूट आणि प्रमुख LIC योजनांची स्पष्ट कर तुलना.",
@@ -62,18 +62,95 @@
         {
           "type": "table",
           "caption": "डिसेंबर 2026 नुसार पडताळणी केलेली माहिती. खरेदीपूर्वी संबंधित कॅल्क्युलेटरमध्ये तुमचे वय आणि सम अ‍ॅश्युअर्ड तपासा.",
-          "headers": ["LIC योजना", "किमान SA", "10% नियम धोका", "₹5L मर्यादा ट्रिगर", "हमीचा / सरासरी IRR", "कॅल्क्युलेटर"],
+          "headers": [
+            "LIC योजना",
+            "किमान SA",
+            "10% नियम धोका",
+            "₹5L मर्यादा ट्रिगर",
+            "हमीचा / सरासरी IRR",
+            "कॅल्क्युलेटर"
+          ],
           "rows": [
-            ["<strong>विमा श्री (748 / 948)</strong>", "₹10L", "<strong class=\"text-amber-700\">जास्त</strong> (14Y मुदतीत 10.9%–11.9%)", "~₹45L–₹55L+ SA", "~3.85%–4.52% हमीचा", "<a href=\"/{lang}/lic-bima-shree-calculator\" class=\"text-primary underline\">Plan 748</a>"],
-            ["<strong>विमा रत्न (764 / 864)</strong>", "₹5L", "मध्यम (15Y/11PPT व जास्त वयात तपासा)", "~₹50L–₹65L+ SA", "~5.0%–5.5% हमीचा", "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Plan 764</a>"],
-            ["<strong>जीवन उत्सव (771 / 883)</strong>", "₹5L", "<strong class=\"text-amber-700\">जास्त</strong> (5–8Y PPT व सिंगल-पे 883 बाद)", "~₹40L–₹60L+ SA", "~5.0%–5.5% हमीचा", "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Plan 771</a>"],
-            ["<strong>जीवन लाभ (736 / 936)</strong>", "₹2L", "<strong class=\"text-emerald-700\">कमी</strong> (21Y/15PPT व 25Y/16PPT 10% खाली)", "~₹85L–₹1Cr+ SA", "~5.1%–5.7% (बोनसवर आधारित)", "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Plan 736</a>"],
-            ["<strong>विमा प्लॅटिनम (770)</strong>", "₹3L", "<strong class=\"text-amber-700\">खूप जास्त</strong> (फक्त PPT 18 पात्र)", "लहान PPT वर कमी SA", "~4.8%–5.2%+ हमीचा", "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>"],
-            ["<strong>विमा लक्ष्मी (881)</strong>", "₹2L", "<strong class=\"text-amber-700\">जास्त</strong> (15Y PPT वर 11.2%–16.6%)", "पर्यायानुसार", "~4.66%–4.69% हमीचा", "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>"],
-            ["<strong>न्यू जीवन साथी (888)</strong>", "₹3L", "<strong class=\"text-amber-700\">Option I बाद</strong> (1.25× SP) · Option II पात्र", "सिंगल प्रीमियम &gt; ₹5L बाद", "₹70/₹1k GA", "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>"],
-            ["<strong>न्यू जीवन साथी लि. (889)</strong>", "₹3L", "<strong class=\"text-amber-700\">5Y/10Y PPT वर जास्त</strong> (&gt;10% SA)", "वार्षिक AP &gt; ₹5L बाद", "~3.75%–5.25% हमीचा", "<a href=\"/{lang}/lic-new-jeevan-sathi-limited-calculator\" class=\"text-primary underline\">Plan 889</a>"],
-            ["<strong>न्यू विमा ज्योती (890)</strong>", "₹1.25L", "मध्यम (15Y/10PPT तपासा)", "वार्षिक AP &gt; ₹5L बाद", "~3.49%–5%+ हमीचा", "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>"],
-            ["<strong>नव जीवन श्री (912)</strong>", "₹5L", "<strong class=\"text-amber-700\">6Y/8Y/10Y PPT वर जास्त</strong> (&gt;10% SA)", "वार्षिक AP &gt; ₹5L बाद", "~5.50%–5.91% हमीचा", "<a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Plan 912</a>"]
+            [
+              "<strong>विमा श्री (748 / 948)</strong>",
+              "₹10L",
+              "<strong class=\"text-amber-700\">जास्त</strong> (14Y मुदतीत 10.9%–11.9%)",
+              "~₹45L–₹55L+ SA",
+              "~3.85%–4.52% हमीचा",
+              "<a href=\"/{lang}/lic-bima-shree-calculator\" class=\"text-primary underline\">Plan 748</a>"
+            ],
+            [
+              "<strong>विमा रत्न (764 / 864)</strong>",
+              "₹5L",
+              "मध्यम (15Y/11PPT व जास्त वयात तपासा)",
+              "~₹50L–₹65L+ SA",
+              "~5.0%–5.5% हमीचा",
+              "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Plan 764</a>"
+            ],
+            [
+              "<strong>जीवन उत्सव (771 / 883)</strong>",
+              "₹5L",
+              "<strong class=\"text-amber-700\">जास्त</strong> (5–8Y PPT व सिंगल-पे 883 बाद)",
+              "~₹40L–₹60L+ SA",
+              "~5.0%–5.5% हमीचा",
+              "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Plan 771</a>"
+            ],
+            [
+              "<strong>जीवन लाभ (736 / 936)</strong>",
+              "₹2L",
+              "<strong class=\"text-emerald-700\">कमी</strong> (21Y/15PPT व 25Y/16PPT 10% खाली)",
+              "~₹85L–₹1Cr+ SA",
+              "~5.1%–5.7% (बोनसवर आधारित)",
+              "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Plan 736</a>"
+            ],
+            [
+              "<strong>विमा प्लॅटिनम (770)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">खूप जास्त</strong> (फक्त PPT 18 पात्र)",
+              "लहान PPT वर कमी SA",
+              "~4.8%–5.2%+ हमीचा",
+              "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>"
+            ],
+            [
+              "<strong>विमा लक्ष्मी (881)</strong>",
+              "₹2L",
+              "<strong class=\"text-amber-700\">जास्त</strong> (15Y PPT वर 11.2%–16.6%)",
+              "पर्यायानुसार",
+              "~4.66%–4.69% हमीचा",
+              "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>"
+            ],
+            [
+              "<strong>न्यू जीवन साथी (888)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">Option I बाद</strong> (1.25× SP) · Option II पात्र",
+              "सिंगल प्रीमियम &gt; ₹5L बाद",
+              "₹70/₹1k GA",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>"
+            ],
+            [
+              "<strong>न्यू जीवन साथी लि. (889)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">5Y/10Y PPT वर जास्त</strong> (&gt;10% SA)",
+              "वार्षिक AP &gt; ₹5L बाद",
+              "~3.75%–5.25% हमीचा",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-limited-calculator\" class=\"text-primary underline\">Plan 889</a>"
+            ],
+            [
+              "<strong>न्यू विमा ज्योती (890)</strong>",
+              "₹1.25L",
+              "मध्यम (15Y/10PPT तपासा)",
+              "वार्षिक AP &gt; ₹5L बाद",
+              "~3.49%–5%+ हमीचा",
+              "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>"
+            ],
+            [
+              "<strong>नव जीवन श्री (912)</strong>",
+              "₹5L",
+              "<strong class=\"text-amber-700\">6Y/8Y/10Y PPT वर जास्त</strong> (&gt;10% SA)",
+              "वार्षिक AP &gt; ₹5L बाद",
+              "~5.50%–5.91% हमीचा",
+              "<a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Plan 912</a>"
+            ]
           ]
         }
       ]

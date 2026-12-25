@@ -1,7 +1,7 @@
 {
   "meta_title": "LIC Bima Lakshmi Plan 881 Calculator 2026 | Women Plan",
   "meta_description": "Calculate LIC Bima Lakshmi (Plan 881, UIN 512N389V01) Options A/B/C, 7% cumulative GA over 25 yrs, 0% GST savings, Female Critical Illness & IRR.",
-  "og_title": "LIC Bima Lakshmi Plan 881 Calculator — Women-Only Plan | BharatSaver",
+  "og_title": "LIC Bima Lakshmi Plan 881 Calculator — Women-Only Plan",
   "og_description": "Compare Option A, B & C survival payouts, 7% cumulative Guaranteed Additions, 10(10D) tax status & exact guaranteed IRR for LIC Plan 881.",
   "h1": "LIC Bima Lakshmi Calculator 2026 (Plan 881) — Women-Only Plan",
   "hero_subtitle": "Compare Option A (50% lump sum), Option B (7.5% every 2 yrs) & Option C (15% every 4 yrs), 7% cumulative Guaranteed Additions, 0% GST & Section 10(10D) checks for UIN 512N389V01.",
@@ -69,11 +69,43 @@
         {
           "type": "table",
           "caption": "Age 30, ₹10,00,000 Basic SA, 25-Year Term, 15-Year PPT (0% GST, base 7% cumulative GA over 25 yrs).",
-          "headers": ["Option", "Annual Prem.", "Prem / SA %", "Survival Payouts", "Maturity (Yr 25)", "Total Gtd", "Gtd IRR"],
+          "headers": [
+            "Option",
+            "Annual Prem.",
+            "Prem / SA %",
+            "Survival Payouts",
+            "Maturity (Yr 25)",
+            "Total Gtd",
+            "Gtd IRR"
+          ],
           "rows": [
-            ["<strong>Option A</strong> (50% @ PPT)", "₹1,11,850", "<strong class=\"text-amber-700\">11.19% (FAIL)</strong>", "₹5,00,000 once (Yr 15)", "₹31,13,974", "₹36,13,974", "<strong>4.69%</strong>"],
-            ["<strong>Option B</strong> (7.5% / 2 yrs)", "₹1,66,200", "<strong class=\"text-amber-700\">16.62% (FAIL)</strong>", "₹75,000 × 12 = ₹9L", "₹41,41,180", "₹50,41,180", "<strong>4.66%</strong>"],
-            ["<strong>Option C</strong> (15% / 4 yrs)", "₹1,60,050", "<strong class=\"text-amber-700\">16.00% (FAIL)</strong>", "₹1,50,000 × 6 = ₹9L", "₹40,24,954", "₹49,24,954", "<strong>4.69%</strong>"]
+            [
+              "<strong>Option A</strong> (50% @ PPT)",
+              "₹1,11,850",
+              "<strong class=\"text-amber-700\">11.19% (FAIL)</strong>",
+              "₹5,00,000 once (Yr 15)",
+              "₹31,13,974",
+              "₹36,13,974",
+              "<strong>4.69%</strong>"
+            ],
+            [
+              "<strong>Option B</strong> (7.5% / 2 yrs)",
+              "₹1,66,200",
+              "<strong class=\"text-amber-700\">16.62% (FAIL)</strong>",
+              "₹75,000 × 12 = ₹9L",
+              "₹41,41,180",
+              "₹50,41,180",
+              "<strong>4.66%</strong>"
+            ],
+            [
+              "<strong>Option C</strong> (15% / 4 yrs)",
+              "₹1,60,050",
+              "<strong class=\"text-amber-700\">16.00% (FAIL)</strong>",
+              "₹1,50,000 × 6 = ₹9L",
+              "₹40,24,954",
+              "₹49,24,954",
+              "<strong>4.69%</strong>"
+            ]
           ]
         },
         {
@@ -90,17 +122,47 @@
         {
           "type": "table",
           "caption": "Verified December 2026 against LIC Bima Lakshmi (Plan 881, UIN: 512N389V01) disclosures.",
-          "headers": ["Parameter", "Official Rule"],
+          "headers": [
+            "Parameter",
+            "Official Rule"
+          ],
           "rows": [
-            ["Gender Eligibility", "Exclusively for female lives"],
-            ["Entry Age", "18 to 50 years"],
-            ["Policy Term / PPT", "Fixed 25 years / PPT 7 to 15 years"],
-            ["Minimum Basic SA", "₹2,00,000 (multiples of ₹10,000; no upper limit)"],
-            ["Guaranteed Additions", "7% of cumulative Total Tabular Annual Premiums paid (every year, 25 yrs)"],
-            ["Death Benefit", "Higher of 10× AP or Basic SA + accrued GA (min 105% premiums paid)"],
-            ["Surrender &amp; Loan", "1 full policy year (SSV &amp; Loan) · 2 consecutive years (GSV)"],
-            ["Free-Look &amp; Grace", "30 days free-look · 30d grace (Y/HY/Q), 15d (monthly)"],
-            ["GST (Individual Policy)", "<strong>0%</strong> effective 22 September 2025"]
+            [
+              "Gender Eligibility",
+              "Exclusively for female lives"
+            ],
+            [
+              "Entry Age",
+              "18 to 50 years"
+            ],
+            [
+              "Policy Term / PPT",
+              "Fixed 25 years / PPT 7 to 15 years"
+            ],
+            [
+              "Minimum Basic SA",
+              "₹2,00,000 (multiples of ₹10,000; no upper limit)"
+            ],
+            [
+              "Guaranteed Additions",
+              "7% of cumulative Total Tabular Annual Premiums paid (every year, 25 yrs)"
+            ],
+            [
+              "Death Benefit",
+              "Higher of 10× AP or Basic SA + accrued GA (min 105% premiums paid)"
+            ],
+            [
+              "Surrender &amp; Loan",
+              "1 full policy year (SSV &amp; Loan) · 2 consecutive years (GSV)"
+            ],
+            [
+              "Free-Look &amp; Grace",
+              "30 days free-look · 30d grace (Y/HY/Q), 15d (monthly)"
+            ],
+            [
+              "GST (Individual Policy)",
+              "<strong>0%</strong> effective 22 September 2025"
+            ]
           ]
         },
         {
@@ -119,13 +181,49 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Feature", "Bima Lakshmi (881)", "Bima Platinum (770)", "Jeevan Utsav (771)", "PPF"],
+          "headers": [
+            "Feature",
+            "Bima Lakshmi (881)",
+            "Bima Platinum (770)",
+            "Jeevan Utsav (771)",
+            "PPF"
+          ],
           "rows": [
-            ["Eligibility", "Women only (18–50)", "All (30d–55, till 31 Mar 2027)", "All (90d–65)", "All residents"],
-            ["Min SA / Deposit", "₹2,00,000", "₹3,00,000", "₹5,00,000", "₹500 / yr"],
-            ["Payout Engine", "Option A/B/C + 7% cum. GA", "10%/yr + 70% booster", "10%/yr lifelong", "7.1% EEE"],
-            ["Gtd IRR (pre-tax)", "~4.66%–4.69%", "~4.8%–5.2%+", "~5.0%–5.5%", "<strong>7.1% tax-free</strong>"],
-            ["Tool", "Calculator above", "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Bima Platinum</a>", "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Jeevan Utsav</a>", "<a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF Calculator</a>"]
+            [
+              "Eligibility",
+              "Women only (18–50)",
+              "All (30d–55, till 31 Mar 2027)",
+              "All (90d–65)",
+              "All residents"
+            ],
+            [
+              "Min SA / Deposit",
+              "₹2,00,000",
+              "₹3,00,000",
+              "₹5,00,000",
+              "₹500 / yr"
+            ],
+            [
+              "Payout Engine",
+              "Option A/B/C + 7% cum. GA",
+              "10%/yr + 70% booster",
+              "10%/yr lifelong",
+              "7.1% EEE"
+            ],
+            [
+              "Gtd IRR (pre-tax)",
+              "~4.66%–4.69%",
+              "~4.8%–5.2%+",
+              "~5.0%–5.5%",
+              "<strong>7.1% tax-free</strong>"
+            ],
+            [
+              "Tool",
+              "Calculator above",
+              "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Bima Platinum</a>",
+              "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Jeevan Utsav</a>",
+              "<a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF Calculator</a>"
+            ]
           ]
         },
         {

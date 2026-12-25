@@ -8,11 +8,26 @@
   "faq_title": "LIC Yuva Credit Life (Plan 877): Common Questions",
   "related_title": "Compare Online Twin, Level Term & Home Loan Tools",
   "related_links": [
-    { "href": "lic-digi-credit-life-calculator", "label": "LIC Digi Credit Life (Plan 878 — Online Direct Twin)" },
-    { "href": "lic-yuva-term-calculator", "label": "LIC Yuva Term (Plan 875 — Level Cover Offline)" },
-    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876 — Level Cover Online)" },
-    { "href": "loan-optimizer", "label": "Home Loan Prepayment & EMI Optimizer" },
-    { "href": "lic-term-insurance", "label": "Compare All LIC Term Plans" }
+    {
+      "href": "lic-digi-credit-life-calculator",
+      "label": "LIC Digi Credit Life (Plan 878 — Online Direct Twin)"
+    },
+    {
+      "href": "lic-yuva-term-calculator",
+      "label": "LIC Yuva Term (Plan 875 — Level Cover Offline)"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC Digi Term (Plan 876 — Level Cover Online)"
+    },
+    {
+      "href": "loan-optimizer",
+      "label": "Home Loan Prepayment & EMI Optimizer"
+    },
+    {
+      "href": "lic-term-insurance",
+      "label": "Compare All LIC Term Plans"
+    }
   ],
   "sections": [
     {
@@ -26,17 +41,47 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's Yuva Credit Life (Plan 877, UIN: 512N357V01).",
-          "headers": ["Parameter", "Official Plan 877 Rule"],
+          "headers": [
+            "Parameter",
+            "Official Plan 877 Rule"
+          ],
           "rows": [
-            ["Plan Number &amp; UIN", "<strong>877 / 512N357V01</strong> (Active Offline Decreasing Term Plan)"],
-            ["Online Direct Twin", "<strong>LIC Digi Credit Life (Plan 878, UIN: 512N358V01)</strong>"],
-            ["Entry Age &amp; Maturity Age", "<strong>18 to 45 years</strong> (last birthday) · Maturity Age: <strong>23 to 75 years</strong>"],
-            ["Policy Term", "<strong>5 to 30 years</strong>"],
-            ["Premium Paying Term (PPT)", "<strong>Single Pay</strong> (5–30Y term) or <strong>Limited Pay:</strong> 5Y (10–30Y term), 10Y (15–30Y term), 15Y (25–30Y term)"],
-            ["Basic Sum Assured", "Standard minimum <strong>₹50,00,000</strong> to <strong>₹5,00,00,000</strong>"],
-            ["Risk Cover Schedule Rate", "Borrower chooses <strong>6%, 7%, 8%, 9%, 10%, 11%, or 12% p.a.</strong> at inception"],
-            ["Maturity Benefit", "<strong>Nil</strong> — pure decreasing loan-protection cover"],
-            ["GST on Premium", "<strong>0%</strong> effective 22 September 2025"]
+            [
+              "Plan Number &amp; UIN",
+              "<strong>877 / 512N357V01</strong> (Active Offline Decreasing Term Plan)"
+            ],
+            [
+              "Online Direct Twin",
+              "<strong>LIC Digi Credit Life (Plan 878, UIN: 512N358V01)</strong>"
+            ],
+            [
+              "Entry Age &amp; Maturity Age",
+              "<strong>18 to 45 years</strong> (last birthday) · Maturity Age: <strong>23 to 75 years</strong>"
+            ],
+            [
+              "Policy Term",
+              "<strong>5 to 30 years</strong>"
+            ],
+            [
+              "Premium Paying Term (PPT)",
+              "<strong>Single Pay</strong> (5–30Y term) or <strong>Limited Pay:</strong> 5Y (10–30Y term), 10Y (15–30Y term), 15Y (25–30Y term)"
+            ],
+            [
+              "Basic Sum Assured",
+              "Standard minimum <strong>₹50,00,000</strong> to <strong>₹5,00,00,000</strong>"
+            ],
+            [
+              "Risk Cover Schedule Rate",
+              "Borrower chooses <strong>6%, 7%, 8%, 9%, 10%, 11%, or 12% p.a.</strong> at inception"
+            ],
+            [
+              "Maturity Benefit",
+              "<strong>Nil</strong> — pure decreasing loan-protection cover"
+            ],
+            [
+              "GST on Premium",
+              "<strong>0%</strong> effective 22 September 2025"
+            ]
           ]
         }
       ]

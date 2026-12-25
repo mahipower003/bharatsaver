@@ -1,31 +1,90 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { calculators } from '@/data/calculators';
 import type { Locale } from '@/lib/i18n-config';
-import type { Dictionary } from '@/lib/types';
-import { ArrowRight, Loader2, ShieldCheck, TrendingUp, Landmark, Layers, BadgePercent, Search, X } from 'lucide-react';
+import type {
+  CalculatorIconName,
+  Dictionary,
+  EntityType,
+  PillarId,
+  SerializedCalculatorCard,
+} from '@/lib/types';
+import { PILLAR_DEFINITIONS } from '@/lib/pillar-metadata';
+import {
+  ArrowRight,
+  ArrowRightLeft,
+  Baby,
+  BadgePercent,
+  BookOpen,
+  Building,
+  Calculator,
+  FileText,
+  Filter,
+  Gift,
+  GitCompareArrows,
+  Landmark,
+  Layers,
+  Loader2,
+  PiggyBank,
+  Search,
+  Shield,
+  ShieldCheck,
+  Target,
+  TrendingUp,
+  X,
+  type LucideIcon,
+} from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
-import { CATEGORIES, CategoryId, getCalculatorsByCategory } from '@/lib/categories';
 
 type PopularToolsProps = {
   lang: Locale;
   dictionary: Dictionary['home']['popular_tools'];
+  tools: SerializedCalculatorCard[];
 };
 
-const categoryIcons = {
-  'lic-insurance': ShieldCheck,
-  'pension-retirement': TrendingUp,
-  'tax-savings': Landmark,
-  'mutual-funds': Layers,
-  'loans-credit': BadgePercent,
+const ICON_MAP: Record<CalculatorIconName, LucideIcon> = {
+  Landmark,
+  Baby,
+  TrendingUp,
+  Shield,
+  ArrowRightLeft,
+  FileText,
+  Target,
+  BadgePercent,
+  Layers,
+  Building,
+  Filter,
+  ShieldCheck,
+  Calculator,
+  PiggyBank,
+  Gift,
+  GitCompareArrows,
+  BookOpen,
 };
 
-export function PopularTools({ lang, dictionary }: PopularToolsProps) {
-  const [activeCategory, setActiveCategory] = useState<string>('all');
+const ENTITY_BADGE_LABELS: Record<EntityType, string> = {
+  calculator: 'Calculator',
+  comparison: 'Comparison',
+  'servicing-tool': 'Servicing Tool',
+  guide: 'Guide',
+};
+
+export function PopularTools({ lang, dictionary, tools }: PopularToolsProps) {
+  const [activeCategory, setActiveCategory] = useState<'all' | PillarId>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [loadingCalculator, setLoadingCalculator] = useState<string | null>(null);
+
+  const countsByPillar = useMemo(() => {
+    const map: Record<string, number> = {};
+    for (const def of PILLAR_DEFINITIONS) {
+      map[def.id] = 0;
+    }
+    for (const t of tools) {
+      map[t.primaryPillar] = (map[t.primaryPillar] || 0) + 1;
+    }
+    return map;
+  }, [tools]);
 
   const handleClick = (slug: string) => {
     setLoadingCalculator(slug);
@@ -39,7 +98,8 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
             {dictionary?.title || 'Financial Calculators & Decision Tools'}
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            {dictionary?.subtitle || 'Explore our suite of 2026 financial calculators organized by goal and policy category.'}
+            {dictionary?.subtitle ||
+              'Explore our verified FY 2026–27 financial calculators, policy comparisons, and servicing guides across 6 pillars.'}
           </p>
         </div>
 
@@ -51,8 +111,8 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
               type="search"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search calculators (e.g., LIC surrender, PPF, SSY, APY, SIP, tax)..."
-              aria-label="Search financial calculators"
+              placeholder="Search calculators & guides (e.g., LIC surrender, EPF 25k, HRA, PPF, SSY, SIP, 10(10D))..."
+              aria-label="Search financial calculators and guides"
               className="w-full rounded-xl border border-input bg-card pl-10 pr-10 py-3 text-sm text-foreground shadow-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
             />
             {searchQuery && (
@@ -68,9 +128,10 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
           </div>
         </div>
 
-        {/* Category Bucket Filter Buttons */}
+        {/* 6 Canonical Pillar Filter Buttons (Strict 1-to-1 Counts) */}
         <div className="flex flex-wrap justify-center gap-2 mb-12">
           <button
+            type="button"
             onClick={() => setActiveCategory('all')}
             className={`px-4 py-2 rounded-full text-sm font-semibold transition-all ${
               activeCategory === 'all'
@@ -78,14 +139,15 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
                 : 'bg-muted text-muted-foreground hover:bg-accent hover:text-foreground'
             }`}
           >
-            All Calculators ({calculators.length})
+            All Tools &amp; Guides ({tools.length})
           </button>
-          {CATEGORIES.map((cat) => {
-            const Icon = categoryIcons[cat.id] || ShieldCheck;
-            const count = cat.slugs.length;
+          {PILLAR_DEFINITIONS.map((cat) => {
+            const Icon = ICON_MAP[cat.iconName] || ShieldCheck;
+            const count = countsByPillar[cat.id] || 0;
             return (
               <button
                 key={cat.id}
+                type="button"
                 onClick={() => setActiveCategory(cat.id)}
                 className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-all ${
                   activeCategory === cat.id
@@ -94,24 +156,34 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
                 }`}
               >
                 <Icon className="h-4 w-4" />
-                <span>{cat.shortName} ({count})</span>
+                <span>
+                  {cat.shortName} ({count})
+                </span>
               </button>
             );
           })}
         </div>
 
-        {/* Display Category Buckets */}
+        {/* Display 6 Canonical Pillar Buckets */}
         <div className="space-y-16">
-          {CATEGORIES.filter((cat) => activeCategory === 'all' || activeCategory === cat.id).map((cat) => {
+          {PILLAR_DEFINITIONS.filter(
+            (cat) => activeCategory === 'all' || activeCategory === cat.id
+          ).map((cat) => {
             const q = searchQuery.trim().toLowerCase();
-            const catCalculators = getCalculatorsByCategory(cat.id).filter((t) => {
+            const catCalculators = tools.filter((t) => {
+              if (t.primaryPillar !== cat.id) return false;
               if (!q) return true;
               const title = (t.title || '').toLowerCase();
               const summary = (t.summary || t.description || '').toLowerCase();
               const tagMatch = (t.tags || []).some((tag) => tag.toLowerCase().includes(q));
-              return title.includes(q) || summary.includes(q) || t.slug.toLowerCase().includes(q) || tagMatch;
+              return (
+                title.includes(q) ||
+                summary.includes(q) ||
+                t.slug.toLowerCase().includes(q) ||
+                tagMatch
+              );
             });
-            const CategoryIcon = categoryIcons[cat.id] || ShieldCheck;
+            const CategoryIcon = ICON_MAP[cat.iconName] || ShieldCheck;
 
             if (catCalculators.length === 0) return null;
 
@@ -122,14 +194,19 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
                     <CategoryIcon className="h-6 w-6" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-bold text-foreground">{cat.name}</h3>
+                    <h3 className="text-2xl font-bold text-foreground">
+                      {cat.name}{' '}
+                      <span className="text-base font-medium text-muted-foreground">
+                        ({catCalculators.length})
+                      </span>
+                    </h3>
                     <p className="text-sm text-muted-foreground">{cat.description}</p>
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                   {catCalculators.map((tool) => {
-                    const ToolIcon = tool.icon;
+                    const ToolIcon = ICON_MAP[tool.iconName] || Calculator;
                     const isLoading = loadingCalculator === tool.slug;
                     return (
                       <Link
@@ -148,9 +225,14 @@ export function PopularTools({ lang, dictionary }: PopularToolsProps) {
                                 <h4 className="text-base font-bold text-foreground group-hover:text-primary transition-colors leading-snug">
                                   {tool.title}
                                 </h4>
-                                <span className="inline-block mt-1.5 text-[11px] font-semibold text-primary bg-primary/10 px-2.5 py-0.5 rounded-md">
-                                  Updated Aug 2026
-                                </span>
+                                <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                                  <span className="inline-block text-[11px] font-semibold text-primary bg-primary/10 px-2.5 py-0.5 rounded-md">
+                                    {tool.formattedUpdatedLabel}
+                                  </span>
+                                  <span className="inline-block text-[10px] font-medium text-muted-foreground bg-muted px-2 py-0.5 rounded-md">
+                                    {ENTITY_BADGE_LABELS[tool.entityType]}
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <p className="text-xs text-muted-foreground mt-4 line-clamp-3 flex-grow leading-relaxed">

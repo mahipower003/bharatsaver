@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Mail, Phone } from "lucide-react";
 import Link from "next/link";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -19,13 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: dictionary.contact_page?.meta_title,
     description: dictionary.contact_page?.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/contact`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    robots: buildLocaleRobots(lang, '/contact'),
+    alternates: buildAlternates(lang, '/contact'),
   };
 }
 

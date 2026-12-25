@@ -1,11 +1,12 @@
 import { ReactNode, Suspense } from "react";
 import Link from "next/link";
-import { FolderOpen, Tag } from "lucide-react";
+import { FolderOpen, Tag, ShieldCheck } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { YesBankPopClubBanner } from "@/components/campaigns/YesBankPopClubBanner";
 import { AuthorCard } from "@/components/layout/AuthorCard";
 import { FooterCta } from "@/components/layout/FooterCta";
 import { CalculatorActions } from "@/components/layout/CalculatorActions";
+import { CalculatorErrorBoundary } from "@/components/layout/CalculatorErrorBoundary";
 import { RelatedCalculatorsWidget } from "@/components/layout/RelatedCalculatorsWidget";
 import { InlineLeadBanner } from "@/components/layout/InlineLeadBanner";
 import { AdSlot } from "@/components/ads/AdSlot";
@@ -113,10 +114,20 @@ export function CalculatorPageLayout({
         <div className="text-center mb-4 sm:mb-8">
           <h1 className="text-xl sm:text-3xl md:text-4xl font-bold tracking-tight font-headline break-words" dangerouslySetInnerHTML={{__html: h1}}></h1>
           <div className="bs-byline justify-center text-center mt-2 text-xs sm:text-sm text-muted-foreground flex flex-wrap items-center gap-1.5 sm:gap-2">
-            <span className="bs-author">By <strong className="text-foreground">Mahesh Chaube</strong></span>
+            <span className="bs-author">
+              By{' '}
+              <Link href={`/${lang}/author/mahesh-chaube`} className="font-semibold text-foreground hover:text-primary hover:underline">
+                Mahesh Chaube
+              </Link>
+            </span>
             <span className="bs-sep hidden sm:inline">|</span>
             <span className="bs-updated">Last updated: <time dateTime={lastUpdated}>{lastUpdated}</time></span>
-            <div className="bs-reviewed hidden sm:block w-full sm:w-auto mt-1 sm:mt-0 text-xs">Reviewed by <strong className="text-foreground">Laveena Vijayi</strong> — BharatSaver Editorial Team</div>
+            <div className="bs-reviewed hidden sm:block w-full sm:w-auto mt-1 sm:mt-0 text-xs">
+              Reviewed by <strong className="text-foreground">Laveena Vijayi</strong> —{' '}
+              <Link href={`/${lang}/editorial-policy`} className="text-primary hover:underline">
+                Editorial &amp; Calculation Policy
+              </Link>
+            </div>
           </div>
           {memberGroups.length > 0 && (
             <div className="mt-2.5 flex flex-wrap items-center justify-center gap-1.5 text-xs">
@@ -135,15 +146,40 @@ export function CalculatorPageLayout({
           <div className="hidden sm:block mt-3 text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed" dangerouslySetInnerHTML={{__html: description}}></div>
         </div>
         
-        {/* The Interactive Calculator Component (Isolated Suspense prevents CSR bailout of H1/article) */}
+        {/* The Interactive Calculator Component (Isolated Suspense + Client Error Boundary prevents CSR bailout & runtime crashes) */}
         <div className="mb-4 sm:mb-8">
-          <Suspense fallback={<div className="min-h-[360px] rounded-xl border bg-card/50 animate-pulse" />}>
-            {calculator}
-          </Suspense>
+          <CalculatorErrorBoundary>
+            <Suspense fallback={<div className="min-h-[360px] rounded-xl border bg-card/50 animate-pulse" />}>
+              {calculator}
+            </Suspense>
+          </CalculatorErrorBoundary>
         </div>
-        <div className="mb-6 flex justify-center">
+        <div className="mb-4 flex justify-center">
           <CalculatorActions />
         </div>
+
+        {/* Collapsible Formula & Primary-Source Statutory Verification Panel */}
+        <details className="mb-6 rounded-xl border border-primary/20 bg-card/80 px-4 py-3 text-xs text-muted-foreground shadow-sm group">
+          <summary className="cursor-pointer list-none flex items-center justify-between gap-2 font-semibold text-foreground">
+            <span className="inline-flex items-center gap-2">
+              <ShieldCheck className="h-4 w-4 text-emerald-600 shrink-0" />
+              <span>Formula &amp; Primary-Source Verification (FY 2026–27 · 0% Individual GST · Income-tax Act, 2025)</span>
+            </span>
+            <span className="text-primary text-[11px] group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <div className="mt-2.5 pt-2.5 border-t space-y-1.5 leading-relaxed">
+            <p>
+              <strong>Primary Regulatory Sources:</strong> Calculations reflect official LIC UIN product brochures, the <strong>IRDAI Master Circular on Life Insurance Products (12 June 2024)</strong> (1-year Special Surrender Value vs 2-year GSV), <strong>CBIC Notification No. 16/2025-Central Tax (Rate)</strong> (0% GST on individual life, rider, ULIP &amp; health policies w.e.f. 22 Sep 2025), the <strong>Income-tax Act, 2025 &amp; Rule 279</strong> (w.e.f. 1 Apr 2026: ₹5L non-ULIP / ₹2.5L ULIP cap, Old-Regime Section 80C/123, 8-Metro 50% HRA, 12.5% equity LTCG &gt; ₹1.25L), and <strong>EPFO Gazette S.O. 5109(E)</strong> (₹25,000/mo statutory ceiling w.e.f. 17 Sep 2026).
+            </p>
+            <p>
+              <strong>Verification Scope:</strong> Formulas and worked examples are independently cross-checked against manual spreadsheet models under our{' '}
+              <Link href={`/${lang}/editorial-policy`} className="font-semibold text-primary underline">
+                Editorial &amp; Calculation Verification Policy
+              </Link>
+              . Outputs are educational estimates — verify final binding quotes on official LIC / government portals.
+            </p>
+          </div>
+        </details>
 
         {/* Fixed Aspect-Ratio AdSense Wrapper (Prevents CLS) */}
         <AdSlot />

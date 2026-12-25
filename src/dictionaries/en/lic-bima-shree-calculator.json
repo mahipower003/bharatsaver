@@ -1,7 +1,7 @@
 {
   "meta_title": "LIC Bima Shree Plan 748 Calculator 2026 (ex-948) | IRR",
   "meta_description": "Calculate LIC Bima Shree (Plan 748 / legacy 948) premiums across 14–28 yr terms, ₹50/₹55 GA, dual 10(10D) tax checks, 0% GST & exact guaranteed IRR.",
-  "og_title": "LIC Bima Shree Plan 748 Calculator (ex-948) | BharatSaver",
+  "og_title": "LIC Bima Shree Plan 748 Calculator (ex-948)",
   "og_description": "Verified against all 21 official LIC Plan 748 brochure rates. Check Guaranteed Additions, survival payouts, 10(10D) traps, 0% GST savings & IRR.",
   "h1": "LIC Bima Shree Calculator 2026 (Plan 748 / Legacy 948)",
   "hero_subtitle": "Compare all 6 policy terms (14 to 28 years), exact brochure premiums, ₹50/₹55 Guaranteed Additions, 0% GST savings, and Section 10(10D) tax checks for UIN 512N316V03.",
@@ -73,16 +73,52 @@
         {
           "type": "table",
           "caption": "Verified December 2026 against LIC Bima Shree brochures (512N316V03 vs 512N316V02).",
-          "headers": ["Feature", "Plan 748 (Active)", "Plan 948 (Legacy)"],
+          "headers": [
+            "Feature",
+            "Plan 748 (Active)",
+            "Plan 948 (Legacy)"
+          ],
           "rows": [
-            ["UIN", "<strong>512N316V03</strong>", "512N316V02"],
-            ["Sale Status", "Active for new buyers", "Withdrawn 18 Nov 2024"],
-            ["Minimum Basic SA", "₹10,00,000 (₹50k step)", "₹10,00,000 (₹50k step)"],
-            ["Early Surrender (SSV) &amp; Loan", "<strong>After 1 full policy year</strong>", "After 2 full policy years"],
-            ["Guaranteed Surrender (GSV)", "After 2 full policy years", "After 2 full policy years"],
-            ["Free-Look Cancellation", "<strong>30 days</strong> (policy receipt)", "15 days (original issue norms)"],
-            ["HSA Rebate (₹20L–<₹50L / ₹50L+)", "<strong>₹0.40 / ₹0.70</strong> per ₹1k SA", "₹0.40 / ₹0.70 (₹0.30/₹0.50 in early docs)"],
-            ["GST on Individual Policy", "<strong>0%</strong> (eff. 22 Sep 2025)", "0% on renewals from 22 Sep 2025"]
+            [
+              "UIN",
+              "<strong>512N316V03</strong>",
+              "512N316V02"
+            ],
+            [
+              "Sale Status",
+              "Active for new buyers",
+              "Withdrawn 18 Nov 2024"
+            ],
+            [
+              "Minimum Basic SA",
+              "₹10,00,000 (₹50k step)",
+              "₹10,00,000 (₹50k step)"
+            ],
+            [
+              "Early Surrender (SSV) &amp; Loan",
+              "<strong>After 1 full policy year</strong>",
+              "After 2 full policy years"
+            ],
+            [
+              "Guaranteed Surrender (GSV)",
+              "After 2 full policy years",
+              "After 2 full policy years"
+            ],
+            [
+              "Free-Look Cancellation",
+              "<strong>30 days</strong> (policy receipt)",
+              "15 days (original issue norms)"
+            ],
+            [
+              "HSA Rebate (₹20L–<₹50L / ₹50L+)",
+              "<strong>₹0.40 / ₹0.70</strong> per ₹1k SA",
+              "₹0.40 / ₹0.70 (₹0.30/₹0.50 in early docs)"
+            ],
+            [
+              "GST on Individual Policy",
+              "<strong>0%</strong> (eff. 22 Sep 2025)",
+              "0% on renewals from 22 Sep 2025"
+            ]
           ]
         }
       ]
@@ -98,14 +134,70 @@
         {
           "type": "table",
           "caption": "Exact LIC Plan 748 brochure premiums for Age 30, ₹10,00,000 Basic SA (yearly mode, 0% GST, excl. non-guaranteed Loyalty Addition).",
-          "headers": ["Term / PPT", "Max Entry", "Annual Prem.", "Prem/SA %", "Survival (×2)", "Maturity SA + GA", "Gtd IRR"],
+          "headers": [
+            "Term / PPT",
+            "Max Entry",
+            "Annual Prem.",
+            "Prem/SA %",
+            "Survival (×2)",
+            "Maturity SA + GA",
+            "Gtd IRR"
+          ],
           "rows": [
-            ["<strong>14Y / 10PPT</strong>", "55 yrs", "₹1,09,270", "<strong class=\"text-amber-700\">10.93% (FAIL)</strong>", "30% at Y10 &amp; Y12", "₹4L + ₹5.25L GA", "4.03%"],
-            ["<strong>16Y / 12PPT</strong>", "53 yrs", "₹92,071", "9.21% (Pass)", "35% at Y12 &amp; Y14", "₹3L + ₹6.35L GA", "4.25%"],
-            ["<strong>18Y / 14PPT</strong>", "51 yrs", "₹79,576", "7.96% (Pass)", "40% at Y14 &amp; Y16", "₹2L + ₹7.45L GA", "4.40%"],
-            ["<strong>20Y / 16PPT</strong>", "49 yrs", "₹71,050", "7.11% (Pass)", "45% at Y16 &amp; Y18", "₹1L + ₹8.55L GA", "4.37%"],
-            ["<strong>24Y / 20PPT</strong>", "45 yrs", "₹56,301", "5.63% (Pass)", "45% at Y20 &amp; Y22", "₹1L + ₹10.75L GA", "4.51%"],
-            ["<strong>28Y / 24PPT</strong>", "41 yrs", "₹46,501", "4.65% (Pass)", "45% at Y24 &amp; Y26", "₹1L + ₹12.95L GA", "4.52%"]
+            [
+              "<strong>14Y / 10PPT</strong>",
+              "55 yrs",
+              "₹1,09,270",
+              "<strong class=\"text-amber-700\">10.93% (FAIL)</strong>",
+              "30% at Y10 &amp; Y12",
+              "₹4L + ₹5.25L GA",
+              "4.03%"
+            ],
+            [
+              "<strong>16Y / 12PPT</strong>",
+              "53 yrs",
+              "₹92,071",
+              "9.21% (Pass)",
+              "35% at Y12 &amp; Y14",
+              "₹3L + ₹6.35L GA",
+              "4.25%"
+            ],
+            [
+              "<strong>18Y / 14PPT</strong>",
+              "51 yrs",
+              "₹79,576",
+              "7.96% (Pass)",
+              "40% at Y14 &amp; Y16",
+              "₹2L + ₹7.45L GA",
+              "4.40%"
+            ],
+            [
+              "<strong>20Y / 16PPT</strong>",
+              "49 yrs",
+              "₹71,050",
+              "7.11% (Pass)",
+              "45% at Y16 &amp; Y18",
+              "₹1L + ₹8.55L GA",
+              "4.37%"
+            ],
+            [
+              "<strong>24Y / 20PPT</strong>",
+              "45 yrs",
+              "₹56,301",
+              "5.63% (Pass)",
+              "45% at Y20 &amp; Y22",
+              "₹1L + ₹10.75L GA",
+              "4.51%"
+            ],
+            [
+              "<strong>28Y / 24PPT</strong>",
+              "41 yrs",
+              "₹46,501",
+              "4.65% (Pass)",
+              "45% at Y24 &amp; Y26",
+              "₹1L + ₹12.95L GA",
+              "4.52%"
+            ]
           ]
         },
         {
@@ -125,12 +217,52 @@
         {
           "type": "table",
           "caption": "Source: Official LIC Bima Shree sales brochure (UIN: 512N316V03). Dashes indicate age exceeds max entry limit for that term.",
-          "headers": ["Entry Age", "14Y (10PPT)", "16Y (12PPT)", "18Y (14PPT)", "20Y (16PPT)", "24Y (20PPT)", "28Y (24PPT)"],
+          "headers": [
+            "Entry Age",
+            "14Y (10PPT)",
+            "16Y (12PPT)",
+            "18Y (14PPT)",
+            "20Y (16PPT)",
+            "24Y (20PPT)",
+            "28Y (24PPT)"
+          ],
           "rows": [
-            ["20 yrs", "₹1,08,780", "₹91,483", "₹78,890", "₹70,168", "₹55,125", "₹44,982"],
-            ["30 yrs", "₹1,09,270", "₹92,071", "₹79,576", "₹71,050", "₹56,301", "₹46,501"],
-            ["40 yrs", "₹1,11,622", "₹94,717", "₹82,516", "₹74,382", "₹60,172", "₹51,009"],
-            ["50 yrs", "₹1,18,580", "₹1,01,969", "₹90,111", "— (max 49)", "— (max 45)", "— (max 41)"]
+            [
+              "20 yrs",
+              "₹1,08,780",
+              "₹91,483",
+              "₹78,890",
+              "₹70,168",
+              "₹55,125",
+              "₹44,982"
+            ],
+            [
+              "30 yrs",
+              "₹1,09,270",
+              "₹92,071",
+              "₹79,576",
+              "₹71,050",
+              "₹56,301",
+              "₹46,501"
+            ],
+            [
+              "40 yrs",
+              "₹1,11,622",
+              "₹94,717",
+              "₹82,516",
+              "₹74,382",
+              "₹60,172",
+              "₹51,009"
+            ],
+            [
+              "50 yrs",
+              "₹1,18,580",
+              "₹1,01,969",
+              "₹90,111",
+              "— (max 49)",
+              "— (max 45)",
+              "— (max 41)"
+            ]
           ]
         },
         {
@@ -183,12 +315,42 @@
         {
           "type": "table",
           "caption": "Mode comparison illustrated for Age 30, ₹10L Basic SA, 16-year term (12-year PPT, 0% GST).",
-          "headers": ["Payment Mode", "Mode Rebate", "Grace Period", "Est. Installment", "Est. Yearly Outlay"],
+          "headers": [
+            "Payment Mode",
+            "Mode Rebate",
+            "Grace Period",
+            "Est. Installment",
+            "Est. Yearly Outlay"
+          ],
           "rows": [
-            ["Yearly", "<strong>2% of tabular</strong>", "30 days", "₹92,071", "₹92,071"],
-            ["Half-Yearly", "<strong>1% of tabular</strong>", "30 days", "₹46,506", "₹93,011"],
-            ["Quarterly", "Nil (0%)", "30 days", "₹23,488", "₹93,950"],
-            ["Monthly (NACH/SSS)", "Nil (0%)", "15 days", "₹7,829", "₹93,950"]
+            [
+              "Yearly",
+              "<strong>2% of tabular</strong>",
+              "30 days",
+              "₹92,071",
+              "₹92,071"
+            ],
+            [
+              "Half-Yearly",
+              "<strong>1% of tabular</strong>",
+              "30 days",
+              "₹46,506",
+              "₹93,011"
+            ],
+            [
+              "Quarterly",
+              "Nil (0%)",
+              "30 days",
+              "₹23,488",
+              "₹93,950"
+            ],
+            [
+              "Monthly (NACH/SSS)",
+              "Nil (0%)",
+              "15 days",
+              "₹7,829",
+              "₹93,950"
+            ]
           ]
         },
         {
@@ -225,15 +387,63 @@
         {
           "type": "table",
           "caption": "Comparison of LIC's four most common limited-pay guaranteed / participating plans.",
-          "headers": ["Feature", "Bima Shree (748)", "Bima Ratna (764)", "Bima Jyoti (760)", "Jeevan Labh (736)"],
+          "headers": [
+            "Feature",
+            "Bima Shree (748)",
+            "Bima Ratna (764)",
+            "Bima Jyoti (760)",
+            "Jeevan Labh (736)"
+          ],
           "rows": [
-            ["Min Basic SA", "<strong>₹10,00,000</strong>", "₹5,00,000", "₹1,25,000", "₹2,00,000"],
-            ["Return Engine", "₹50/₹55 GA (PPT only) + LA", "₹50/₹55/₹60 GA (full term)", "Flat ₹50 GA (full term)", "Bonus (SRB + FAB)"],
-            ["Payout Style", "2 Survival + Maturity", "2× 25% Survival + 50%", "Lump sum at maturity", "Lump sum at maturity"],
-            ["Policy Terms", "14/16/18/20/24/28 yrs", "15/20/25 yrs", "15–20 yrs", "16/21/25 yrs"],
-            ["PPT", "Term − 4 yrs", "Term − 4 yrs", "Term − 5 yrs", "10 / 15 / 16 yrs"],
-            ["Guaranteed IRR*", "<strong>~3.85%–4.52%</strong> (excl. LA)", "~5.0%–5.5% (approx.)", "~4.8%–5.4%", "Not guaranteed (bonus)"],
-            ["Tool", "Calculator above", "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Bima Ratna</a>", "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Bima Jyoti</a>", "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Jeevan Labh</a>"]
+            [
+              "Min Basic SA",
+              "<strong>₹10,00,000</strong>",
+              "₹5,00,000",
+              "₹1,25,000",
+              "₹2,00,000"
+            ],
+            [
+              "Return Engine",
+              "₹50/₹55 GA (PPT only) + LA",
+              "₹50/₹55/₹60 GA (full term)",
+              "Flat ₹50 GA (full term)",
+              "Bonus (SRB + FAB)"
+            ],
+            [
+              "Payout Style",
+              "2 Survival + Maturity",
+              "2× 25% Survival + 50%",
+              "Lump sum at maturity",
+              "Lump sum at maturity"
+            ],
+            [
+              "Policy Terms",
+              "14/16/18/20/24/28 yrs",
+              "15/20/25 yrs",
+              "15–20 yrs",
+              "16/21/25 yrs"
+            ],
+            [
+              "PPT",
+              "Term − 4 yrs",
+              "Term − 4 yrs",
+              "Term − 5 yrs",
+              "10 / 15 / 16 yrs"
+            ],
+            [
+              "Guaranteed IRR*",
+              "<strong>~3.85%–4.52%</strong> (excl. LA)",
+              "~5.0%–5.5% (approx.)",
+              "~4.8%–5.4%",
+              "Not guaranteed (bonus)"
+            ],
+            [
+              "Tool",
+              "Calculator above",
+              "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Bima Ratna</a>",
+              "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Bima Jyoti</a>",
+              "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Jeevan Labh</a>"
+            ]
           ]
         },
         {

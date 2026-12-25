@@ -163,13 +163,13 @@ export function LeadCaptureModal() {
                 <X className="h-5 w-5" />
               </button>
               <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-bold tracking-wide text-white mb-2">
-                <ShieldCheck className="h-3.5 w-3.5" /> 100% Free • Verified CFP Guidance
+                <ShieldCheck className="h-3.5 w-3.5" /> 100% Free • Primary-Source Research Guidance
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-white leading-tight">
                 Need Help With Your Payout or Policy?
               </h3>
               <p className="mt-1 text-xs text-emerald-50/90 leading-relaxed">
-                Get an instant, unbiased consultation from our Certified Financial Planner team on WhatsApp or Call.
+                Request a free, unbiased walkthrough of policy rules and calculator math from the BharatSaver research desk via WhatsApp or Call.
               </p>
             </div>
 
@@ -184,7 +184,7 @@ export function LeadCaptureModal() {
                     Request Submitted Successfully!
                   </h4>
                   <p className="mt-2 text-xs text-slate-600 dark:text-slate-400 max-w-sm mx-auto">
-                    Our CFP expert team will reach out via <span className="font-bold text-emerald-600">{contactPref.toUpperCase()}</span> within 24 hours. No sales spam guaranteed.
+                    Our BharatSaver research desk will reach out via <span className="font-bold text-emerald-600">{contactPref.toUpperCase()}</span> within 24 hours. No sales spam guaranteed.
                   </p>
                 </div>
               ) : (
@@ -278,7 +278,7 @@ export function LeadCaptureModal() {
                   {/* Trust Footer */}
                   <div className="flex items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400 pt-1">
                     <UserCheck className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
-                    <span>Reviewed by Mahesh Chaube, CFP. Privacy guaranteed. No spam calls.</span>
+                    <span>Reviewed by Mahesh Chaube &amp; BharatSaver Editorial Team. Privacy guaranteed. No spam calls.</span>
                   </div>
 
                   <button

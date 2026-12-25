@@ -1,14 +1,18 @@
 {
-  "meta_title": "EPF Calculator 2026 (8.25%): PF Corpus & EPS Split",
-  "meta_description": "Calculate your EPF corpus at 8.25% p.a. & monthly EPS pension. Check the 12% + 3.67% EPF / 8.33% EPS split, ₹15,000 wage ceiling & ₹2.5L tax rule.",
-  "og_title": "EPF Calculator 2026 (8.25%) — PF, EPS & VPF Corpus",
-  "og_description": "See how your EPF + VPF grows at 8.25% p.a. using EPFO's monthly running-balance compounding and ₹15,000 EPS wage ceiling rules.",
-  "h1": "EPF Calculator 2026 (8.25%): Check PF Corpus, EPS Split & VPF Impact",
-  "hero_subtitle": "Enter your Basic + DA salary, current PF balance, and expected annual increment to see how much tax-free corpus you build by retirement.",
+  "meta_title": "EPF Calculator 2026 (8.25% & ₹25,000 Ceiling): PF Corpus & EPS Split",
+  "meta_description": "Calculate your EPF corpus at 8.25% p.a. & monthly EPS split under the updated ₹25,000 EPFO wage ceiling (w.e.f. 17 Sep 2026, max EPS ₹2,083/mo) & ₹2.5L tax rule.",
+  "og_title": "EPF Calculator 2026 (8.25% & ₹25,000 Wage Ceiling) — PF, EPS & VPF",
+  "og_description": "See how your EPF + VPF grows at 8.25% p.a. using EPFO's monthly running-balance compounding and updated ₹25,000 statutory wage ceiling rules (S.O. 5109(E)).",
+  "h1": "EPF Calculator 2026 (8.25% & ₹25,000 Ceiling): Check PF Corpus, EPS Split & VPF Impact",
+  "hero_subtitle": "Updated for the ₹25,000/month EPFO statutory wage ceiling (effective 17 September 2026): compare current ₹2,083/mo EPS cap, >₹25k EPF-only new-entrant rules, and legacy ₹15,000 ceiling.",
   "faqs": [
     {
-      "question": "How is the 12% employer EPF contribution split between EPF and EPS?",
-      "answer": "Out of the employer's 12% share, 8.33% goes into the Employees' Pension Scheme (EPS) capped at a ₹15,000 wage ceiling (maximum ₹1,250/month). The entire remaining balance (3.67% plus the excess over ₹1,250) goes into your interest-earning EPF account."
+      "question": "What is the new EPFO ₹25,000 wage ceiling effective 17 September 2026?",
+      "answer": "Under Ministry of Labour & Employment Gazette Notification S.O. 5109(E) (effective 17 September 2026) and EPFO Circular dated 28 September 2026, the mandatory EPF/EPS/EDLI statutory wage ceiling increased from ₹15,000 to ₹25,000/month. Maximum statutory capped employee PF (12%) is now ₹3,000/month, maximum employer EPS contribution (8.33%) rose from ₹1,250 to ₹2,083/month, and EDLI (0.5%) rose from ₹75 to ₹125/month (while Central Govt 1.16% EPS subsidy stays capped at ₹15,000 = ₹174/month)."
+    },
+    {
+      "question": "How is the 12% employer contribution split between EPF and EPS under the ₹25,000 ceiling?",
+      "answer": "Out of the employer's 12% share, 8.33% goes into the Employees' Pension Scheme (EPS) capped at the ₹25,000 statutory wage ceiling (maximum ₹2,083/month for eligible EPS members; ₹0 EPS for new first-time EPF members joining on or after 17 Sep 2026 with Basic + DA above ₹25,000). The entire remaining employer contribution goes directly into your interest-earning EPF account."
     },
     {
       "question": "How does EPFO calculate 8.25% interest?",
@@ -16,40 +20,40 @@
     },
     {
       "question": "Is EPF + VPF interest completely tax-free?",
-      "answer": "Yes, provided you complete 5 years of continuous service AND your own annual EPF + VPF contribution stays within ₹2,50,000 per financial year. Interest earned on contributions above ₹2.5 Lakh/year is taxed at your slab rate."
+      "answer": "Yes, provided you complete 5 years of continuous service AND your own annual EPF + VPF contribution stays within ₹2,50,000 per financial year (for private/non-govt employees). Interest earned on employee contributions above ₹2.5 Lakh/year is tracked in a separate taxable sub-account and taxed at your slab rate."
     },
     {
       "question": "Does the employer match Voluntary Provident Fund (VPF) contributions?",
-      "answer": "No. VPF only increases your own deduction (from 12% up to 100% of Basic + DA). Your employer's share remains at 12%."
+      "answer": "No. VPF only increases your own employee deduction (above 12% up to 100% of Basic + DA). Your employer's share remains capped at 12%."
     }
   ],
   "sections": [
     {
       "id": "how-epf-eps-split-works",
-      "title": "How Your 12% + 12% EPF & EPS Split Actually Works",
+      "title": "How Your 12% + 12% EPF & EPS Split Works Under the ₹25,000 Statutory Ceiling",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "I see most salaried employees look at their payslip, see 12% deducted from Basic + DA, and assume their employer puts another 12% into the exact same pot. In reality, your <strong>entire 12% goes into EPF</strong> (earning 8.25% p.a.), while your employer's 12% is split: <strong>8.33% goes into EPS (Employees' Pension Scheme)</strong> — capped at a statutory wage ceiling of ₹15,000/month (maximum ₹1,250/month) — and the remaining <strong>3.67% plus any excess over ₹1,250</strong> goes into your EPF account."
+          "text": "Most salaried employees look at their payslip, see 12% deducted from Basic + DA, and assume their employer puts another 12% into the exact same EPF balance. In reality, your <strong>entire 12% goes into EPF</strong> (earning 8.25% p.a.), while your employer's 12% is split: <strong>8.33% goes into EPS (Employees' Pension Scheme)</strong> — capped at the updated statutory wage ceiling of <strong>₹25,000/month (maximum ₹2,083/month, effective 17 September 2026 per Gazette Notification S.O. 5109(E))</strong> — and the entire remaining balance goes into your compounding EPF account. Note that first-time EPF entrants joining on or after 17 September 2026 with Basic + DA above ₹25,000/month do not join EPS, meaning <strong>100% of the employer's 12% compounds inside EPF</strong>."
         },
         {
           "type": "example",
-          "title": "Worked Example: ₹50,000 Basic + DA Salary",
-          "text": "Employee EPF (12% of ₹50,000) = <strong>₹6,000/month</strong>. Employer total (12%) = ₹6,000/month, split into <strong>EPS = ₹1,250/month</strong> (8.33% of ₹15,000 cap) and <strong>Employer EPF = ₹4,750/month</strong>. Total monthly addition to your interest-earning EPF balance is <strong>₹10,750/month</strong>."
+          "title": "Worked Example: ₹50,000 Basic + DA Salary (Post-17 Sep 2026 Rule vs Pre-Sep 2026)",
+          "text": "Employee EPF (12% of ₹50,000) = <strong>₹6,000/month</strong>. Employer total (12%) = ₹6,000/month, split into <strong>EPS = ₹2,083/month</strong> (8.33% of ₹25,000 statutory cap, up from ₹1,250 earlier) and <strong>Employer EPF = ₹3,917/month</strong>. Total monthly addition to your interest-earning EPF balance is <strong>₹9,917/month</strong> (or <strong>₹12,000/month</strong> if you are a post-Sep-2026 new entrant above ₹25,000 with 0% EPS)."
         }
       ]
     },
     {
       "id": "epf-tax-and-eps-pension",
-      "title": "EPS Pension Formula & the ₹2.5 Lakh EPF Tax Threshold",
+      "title": "EPS Pension Formula, EDLI ₹25k Cap & the ₹2.5 Lakh EPF Tax Threshold",
       "blocks": [
         {
           "type": "list",
           "items": [
-            "<strong>Monthly EPS Pension Formula:</strong> `(Pensionable Salary × Pensionable Service in years) / 70`, available from age 58 if you have completed at least 10 years of eligible service.",
-            "<strong>₹2.5 Lakh Annual Cap:</strong> If your own EPF + VPF contributions exceed <strong>₹2,50,000 in a financial year</strong>, interest earned on the excess portion is taxable at your slab rate.",
-            "<strong>5-Year Continuous Service Rule:</strong> Withdrawing EPF before completing 5 years of continuous service makes the payout taxable (subject to specific involuntary termination/illness exceptions).",
-            "<strong>Interest Credit Timing:</strong> EPF interest is computed monthly on running balances and credited annually after government ratification."
+            "<strong>Monthly EPS Pension Formula:</strong> `(Pensionable Salary × Pensionable Service in years) / 70`, available from age 58 after completing at least 10 years of eligible service (pensionable salary ceiling raised to ₹25,000/mo w.e.f. 17 Sep 2026).",
+            "<strong>EDLI Life Cover Ceiling:</strong> Employer EDLI contribution is 0.50% of Basic + DA up to ₹25,000/month (max ₹125/month), providing automatic service-linked death insurance.",
+            "<strong>₹2.5 Lakh Annual Tax-Free Cap:</strong> If your own employee EPF + VPF contributions exceed <strong>₹2,50,000 in a financial year</strong>, interest earned on the excess portion is taxable at your income-tax slab rate. Section 80C / Section 123 deduction up to ₹1.5L applies under the <strong>Old Tax Regime only</strong>.",
+            "<strong>5-Year Continuous Service Rule:</strong> Withdrawing EPF before completing 5 years of continuous service makes the payout taxable (except involuntary termination or medical incapacity)."
           ]
         },
         {
@@ -61,12 +65,12 @@
   ],
   "sources": [
     {
-      "name": "Employees' Provident Fund Organisation (EPFO)",
+      "name": "Ministry of Labour & Employment Gazette S.O. 5109(E) & EPFO Portal",
       "url": "https://www.epfindia.gov.in/"
     },
     {
-      "name": "Income Tax India – EPF Interest Taxation above ₹2.5 Lakh",
-      "url": "https://www.incometaxindia.gov.in/"
+      "name": "Income Tax Department — EPF Interest Taxation & Section 123 (Old Regime)",
+      "url": "https://www.incometax.gov.in/"
     }
   ]
 }

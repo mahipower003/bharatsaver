@@ -1,10 +1,9 @@
-
 {
-  "meta_title": "FD vs PPF Calculator 2025 â€” Compare Returns, Tax & Maturity (Free Tool)",
+  "meta_title": "FD vs PPF Calculator 2025 — Compare Returns, Tax & Maturity (Free Tool)",
   "meta_description": "Use our free FD vs PPF calculator to compare maturity amounts, tax impact and post-tax returns. Includes premium charts, examples, and downloadable CSV. Updated Sep 2025.",
-  "og_title": "FD vs PPF Calculator 2025 â€” Compare Returns, Tax & Maturity",
+  "og_title": "FD vs PPF Calculator 2025 — Compare Returns, Tax & Maturity",
   "og_description": "Free FD vs PPF calculator to compare returns on lump-sum FD vs recurring PPF contributions. Make an informed investment decision with post-tax analysis.",
-  "h1": "FD vs PPF Calculator 2025 â€” Compare Returns, Tax & Maturity (Free Tool)",
+  "h1": "FD vs PPF Calculator 2025 — Compare Returns, Tax & Maturity (Free Tool)",
   "description": "Our free FD vs PPF calculator helps you compare returns on Fixed Deposit (FD) lump-sum investments vs recurring Public Provident Fund (PPF) contributions. Make an informed investment decision.",
   "last_updated": "Rates updated:",
   "title": "FD vs PPF Calculator",
@@ -42,11 +41,11 @@
     "title": "How the Comparison Works: Worked Examples",
     "example1": {
       "title": "FD Calculation Example",
-      "body": "<p>If you invest <strong>â‚¹1,00,000</strong> in an FD for <strong>15 years</strong> at <strong>7%</strong> interest:</p><ul><li>Maturity Value = 1,00,000 * (1 + 0.07)^15 = <strong>â‚¹2,75,903</strong></li><li>Total Interest = 2,75,903 - 1,00,000 = â‚¹1,75,903</li><li>Tax (at 30%) = 1,75,903 * 0.30 = â‚¹52,771</li><li>Post-Tax Maturity = 2,75,903 - 52,771 = <strong>â‚¹2,23,132</strong></li></ul>"
+      "body": "<p>If you invest <strong>₹1,00,000</strong> in an FD for <strong>15 years</strong> at <strong>7%</strong> interest:</p><ul><li>Maturity Value = 1,00,000 * (1 + 0.07)^15 = <strong>₹2,75,903</strong></li><li>Total Interest = 2,75,903 - 1,00,000 = ₹1,75,903</li><li>Tax (at 30%) = 1,75,903 * 0.30 = ₹52,771</li><li>Post-Tax Maturity = 2,75,903 - 52,771 = <strong>₹2,23,132</strong></li></ul>"
     },
     "example2": {
       "title": "PPF Calculation Example",
-      "body": "<p>If you invest <strong>â‚¹1,00,000 every year</strong> in PPF for <strong>15 years</strong> at <strong>7.1%</strong> interest:</p><ul><li>Your total investment will be â‚¹15,00,000.</li><li>The final maturity value, through the power of annual compounding, will be <strong>â‚¹27,12,139</strong>.</li><li>This entire amount is tax-free.</li></ul>"
+      "body": "<p>If you invest <strong>₹1,00,000 every year</strong> in PPF for <strong>15 years</strong> at <strong>7.1%</strong> interest:</p><ul><li>Your total investment will be ₹15,00,000.</li><li>The final maturity value, through the power of annual compounding, will be <strong>₹27,12,139</strong>.</li><li>This entire amount is tax-free.</li></ul>"
     }
   },
   "ppf_features": {
@@ -70,14 +69,42 @@
   "comparison": {
     "title": "FD vs. PPF: A Detailed Comparison",
     "table": {
-      "headers": ["Feature", "Fixed Deposit (FD)", "Public Provident Fund (PPF)"],
+      "headers": [
+        "Feature",
+        "Fixed Deposit (FD)",
+        "Public Provident Fund (PPF)"
+      ],
       "rows": [
-        ["Risk Level", "Very Low (covered by DICGC up to â‚¹5 Lakh)", "Sovereign (Effectively zero risk)"],
-        ["Returns", "Fixed and Guaranteed by Bank", "Guaranteed by Govt, reviewed quarterly"],
-        ["Lock-in Period", "Flexible (7 days to 10 years)", "15 years (can be extended)"],
-        ["Tax on Interest/Maturity", "Taxable as per your slab", "Completely Tax-Free (EEE)"],
-        ["Investment Flexibility", "One-time lump sum", "Annual recurring deposits"],
-        ["Best For", "Short to medium-term goals, emergency fund", "Long-term goals (retirement, education)"]
+        [
+          "Risk Level",
+          "Very Low (covered by DICGC up to ₹5 Lakh)",
+          "Sovereign (Effectively zero risk)"
+        ],
+        [
+          "Returns",
+          "Fixed and Guaranteed by Bank",
+          "Guaranteed by Govt, reviewed quarterly"
+        ],
+        [
+          "Lock-in Period",
+          "Flexible (7 days to 10 years)",
+          "15 years (can be extended)"
+        ],
+        [
+          "Tax on Interest/Maturity",
+          "Taxable as per your slab",
+          "Completely Tax-Free (EEE)"
+        ],
+        [
+          "Investment Flexibility",
+          "One-time lump sum",
+          "Annual recurring deposits"
+        ],
+        [
+          "Best For",
+          "Short to medium-term goals, emergency fund",
+          "Long-term goals (retirement, education)"
+        ]
       ]
     }
   },
@@ -95,12 +122,12 @@
   "faq_title": "Frequently Asked Questions",
   "faqs": [
     {
-      "question": "Can I invest more than â‚¹1.5 lakh in PPF?",
-      "answer": "You can deposit more, but the contribution eligible for interest and tax benefits under Section 80C is capped at â‚¹1.5 lakh per financial year."
+      "question": "Can I invest more than ₹1.5 lakh in PPF?",
+      "answer": "You can deposit more, but the contribution eligible for interest and tax benefits under Section 80C is capped at ₹1.5 lakh per financial year."
     },
     {
       "question": "Is TDS deducted on FD interest?",
-      "answer": "Yes, banks deduct TDS (Tax Deducted at Source) at 10% if your interest income from all FDs in that bank exceeds â‚¹40,000 in a financial year (â‚¹50,000 for senior citizens). If you don't provide PAN, the rate is 20%. You may still have to pay additional tax if you are in a higher slab."
+      "answer": "Yes, banks deduct TDS (Tax Deducted at Source) at 10% if your interest income from all FDs in that bank exceeds ₹40,000 in a financial year (₹50,000 for senior citizens). If you don't provide PAN, the rate is 20%. You may still have to pay additional tax if you are in a higher slab."
     },
     {
       "question": "Which has a better interest rate, FD or PPF?",
@@ -126,5 +153,67 @@
   "conclusion": {
     "title": "The Right Tool for the Right Goal",
     "body": "Both FD and PPF are excellent tools in their own right. The choice isn't about which is universally 'better,' but which is better for *your* specific financial goal and timeline. Use this calculator to see the numbers for yourself and make an informed decision that aligns with your financial plan. For a complete portfolio view, also consider comparing with our <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS Calculator</a>, <a href='/{lang}/ssy-calculator' class='text-primary hover:underline'>SSY Calculator</a>, and <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>. Explore <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> for market-linked investments and <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> for debt management."
-  }
+  },
+  "seo_sections": [
+    {
+      "id": "fd-30-percent-tax-tds-impact",
+      "title": "How the 30% Tax Slab & Section 194A TDS Destroy Bank FD Real Returns",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A bank FD advertising <strong>7.25% p.a.</strong> looks slightly higher on paper than PPF's <strong>7.1% p.a.</strong> — until you apply income tax. Under Section 194A, banks deduct 10% TDS once annual FD interest crosses ₹40,000 (₹50,000 for senior citizens), and you still pay the balance tax up to your full 30% + 4% cess (31.2%) slab when filing your ITR."
+        },
+        {
+          "type": "table",
+          "caption": "Post-Tax Effective Return: 7.25% Bank FD vs 7.10% PPF (₹1.5L/Yr for 15 Years)",
+          "headers": [
+            "Tax Slab (Incl. 4% Cess)",
+            "7.25% Bank FD Post-Tax IRR",
+            "7.10% PPF Post-Tax IRR (EEE)",
+            "Net Advantage for PPF"
+          ],
+          "rows": [
+            [
+              "0% Slab (Below Exemption)",
+              "7.25%",
+              "7.10%",
+              "-0.15% (FD slightly ahead)"
+            ],
+            [
+              "10.4% Slab (10% + Cess)",
+              "6.50%",
+              "7.10%",
+              "+0.60% p.a. to PPF"
+            ],
+            [
+              "20.8% Slab (20% + Cess)",
+              "5.74%",
+              "7.10%",
+              "+1.36% p.a. to PPF"
+            ],
+            [
+              "31.2% Slab (30% + Cess)",
+              "4.99%",
+              "7.10%",
+              "+2.11% p.a. to PPF"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Also compare PPF against market-linked retirement options in our <a href=\"/{lang}/ppf-vs-nps-calculator\" class=\"text-primary underline\">PPF vs NPS Calculator</a> or <a href=\"/{lang}/nsc-calculator\" class=\"text-primary underline\">NSC Calculator (7.7%)</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "Income Tax India – Section 194A Bank FD TDS Rules",
+      "url": "https://www.incometaxindia.gov.in/"
+    },
+    {
+      "label": "National Savings Institute – Public Provident Fund (PPF)",
+      "url": "https://www.nsiindia.gov.in/"
+    }
+  ]
 }

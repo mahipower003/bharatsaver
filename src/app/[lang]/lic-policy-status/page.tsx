@@ -2,7 +2,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicPolicyStatusPageClient from "./LicPolicyStatusPageClient";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -22,13 +22,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     return {
         title,
         description,
-        alternates: {
-            canonical: `${siteUrl}/en/lic-policy-status`,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/lic-policy-status`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
+        robots: buildLocaleRobots(lang, '/lic-policy-status'),
+    alternates: buildAlternates(lang, '/lic-policy-status'),
             };
 }
 

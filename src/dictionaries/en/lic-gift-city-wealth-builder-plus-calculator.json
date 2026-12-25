@@ -8,11 +8,26 @@
   "faq_title": "LIC GIFT City Wealth Builder Plus: Common Questions",
   "related_title": "Compare NRI LIC Servicing & Domestic ULIP Tools",
   "related_links": [
-    { "href": "nri-lic-policy-guide", "label": "NRI LIC Servicing, FATCA/CRS & NRE/NRO Repatriation Guide" },
-    { "href": "lic-siip-calculator", "label": "LIC SIIP (Plan 752 — Domestic INR Regular ULIP)" },
-    { "href": "lic-nivesh-plus-calculator", "label": "LIC Nivesh Plus (Plan 749 — Domestic Single-Pay ULIP)" },
-    { "href": "lic-protection-plus-calculator", "label": "LIC Protection Plus (Plan 886 — Domestic 6-Fund ULIP)" },
-    { "href": "lic-5-lakh-tax-free-guide", "label": "Section 10(10D) Tax Rules Guide" }
+    {
+      "href": "nri-lic-policy-guide",
+      "label": "NRI LIC Servicing, FATCA/CRS & NRE/NRO Repatriation Guide"
+    },
+    {
+      "href": "lic-siip-calculator",
+      "label": "LIC SIIP (Plan 752 — Domestic INR Regular ULIP)"
+    },
+    {
+      "href": "lic-nivesh-plus-calculator",
+      "label": "LIC Nivesh Plus (Plan 749 — Domestic Single-Pay ULIP)"
+    },
+    {
+      "href": "lic-protection-plus-calculator",
+      "label": "LIC Protection Plus (Plan 886 — Domestic 6-Fund ULIP)"
+    },
+    {
+      "href": "lic-5-lakh-tax-free-guide",
+      "label": "Section 10(10D) Tax Rules Guide"
+    }
   ],
   "sections": [
     {
@@ -26,16 +41,43 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's GIFT City Wealth Builder Plus (UIN: IIOLIC001V01202526).",
-          "headers": ["Parameter", "Official GIFT City Specification"],
+          "headers": [
+            "Parameter",
+            "Official GIFT City Specification"
+          ],
           "rows": [
-            ["Official Product &amp; UIN", "<strong>LIC's Wealth Builder Plus · IIOLIC001V01202526</strong>"],
-            ["Issuing Office &amp; Regulator", "LIC IFSC Insurance Office (GIFT City SEZ, Gujarat) · Regulated by <strong>IFSCA</strong>"],
-            ["Currency", "<strong>US Dollars (USD $)</strong> for premiums, fund NAVs, and all payouts"],
-            ["Product Structure", "Regular-Premium, Non-Participating, Unit-Linked Life Insurance Savings Plan"],
-            ["Eligible Investors", "<strong>NRIs, OCIs / FNIOs, Foreign Nationals</strong>, and <strong>Resident Indians</strong> (via RBI LRS up to $250,000/FY)"],
-            ["Basic Sum Assured", "Standard <strong>7 × Annualized USD Premium</strong>"],
-            ["4 USD Investment Funds", "<strong>Bond Fund</strong>, <strong>Secured Fund</strong>, <strong>Balanced Fund</strong>, and <strong>Growth Fund</strong>"],
-            ["Lock-In &amp; Liquidity", "<strong>5-year lock-in</strong>; partial withdrawals and fund switching permitted per KFD terms"]
+            [
+              "Official Product &amp; UIN",
+              "<strong>LIC's Wealth Builder Plus · IIOLIC001V01202526</strong>"
+            ],
+            [
+              "Issuing Office &amp; Regulator",
+              "LIC IFSC Insurance Office (GIFT City SEZ, Gujarat) · Regulated by <strong>IFSCA</strong>"
+            ],
+            [
+              "Currency",
+              "<strong>US Dollars (USD $)</strong> for premiums, fund NAVs, and all payouts"
+            ],
+            [
+              "Product Structure",
+              "Regular-Premium, Non-Participating, Unit-Linked Life Insurance Savings Plan"
+            ],
+            [
+              "Eligible Investors",
+              "<strong>NRIs, OCIs / FNIOs, Foreign Nationals</strong>, and <strong>Resident Indians</strong> (via RBI LRS up to $250,000/FY)"
+            ],
+            [
+              "Basic Sum Assured",
+              "Standard <strong>7 × Annualized USD Premium</strong>"
+            ],
+            [
+              "4 USD Investment Funds",
+              "<strong>Bond Fund</strong>, <strong>Secured Fund</strong>, <strong>Balanced Fund</strong>, and <strong>Growth Fund</strong>"
+            ],
+            [
+              "Lock-In &amp; Liquidity",
+              "<strong>5-year lock-in</strong>; partial withdrawals and fund switching permitted per KFD terms"
+            ]
           ]
         }
       ]

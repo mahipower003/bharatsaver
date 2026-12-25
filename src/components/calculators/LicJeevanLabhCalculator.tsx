@@ -14,6 +14,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { Checkbox } from '../ui/checkbox';
 import { BarChart, Bar, XAxis, YAxis, Tooltip as RechartsTooltip, Legend, ResponsiveContainer, CartesianGrid } from 'recharts';
 import { useToast } from '@/hooks/use-toast';
+import { evaluateSection10_10D, type Section10_10DEvaluation } from '@/data/statutory-rates';
 
 const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
@@ -49,6 +50,7 @@ type CalculationResult = {
   termRiderSA: number;
   pwbRiderApplied: boolean;
   chartData: any[];
+  taxEval: Section10_10DEvaluation;
 };
 
 const premiumRates: Record<number, Record<number, number>> = {
@@ -153,15 +155,16 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
       { name: 'Monthly', factor: 0.0879, rebate: 0 }
     ];
 
+    // 0% GST on individual life & attached riders w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025-Central Tax (Rate))
     const firstYearPremiums = modes.map(mode => {
       const modalPremium = yearlyPremium * mode.factor * (1 - mode.rebate);
-      const gst = (baseYearlyPremium * mode.factor * (1 - mode.rebate) * 0.045) + (riderPremium * mode.factor * (1 - mode.rebate) * 0.18);
+      const gst = 0;
       return { mode: mode.name, premium: modalPremium, gst, total: modalPremium + gst };
     });
 
     const secondYearPremiums = modes.map(mode => {
       const modalPremium = yearlyPremium * mode.factor * (1 - mode.rebate);
-      const gst = (baseYearlyPremium * mode.factor * (1 - mode.rebate) * 0.0225) + (riderPremium * mode.factor * (1 - mode.rebate) * 0.18);
+      const gst = 0;
       return { mode: mode.name, premium: modalPremium, gst, total: modalPremium + gst };
     });
 
@@ -180,6 +183,12 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
     const estimatedMaturityValue = values.sumAssured + vestedBonus + finalAdditionalBonus;
 
     const deathSumAssured = Math.max(values.sumAssured, 7 * baseYearlyPremium);
+    const taxEval = evaluateSection10_10D({
+      annualizedPremium: firstYearTotal,
+      basicSumAssured: values.sumAssured,
+      totalPremiumPaid,
+      projectedMaturityOrPayout: estimatedMaturityValue,
+    });
 
     const chartData = [
       {
@@ -208,6 +217,7 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
       termRiderSA,
       pwbRiderApplied: pwbApplied,
       chartData,
+      taxEval,
     });
 
     setIsLoading(false);
@@ -255,7 +265,7 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
     csvContent += `Total Premium Paid,${result.totalPremiumPaid.toFixed(2)}\n`;
     csvContent += `Simple Reversionary Bonus (SRB),${result.maturity.bonus}\n`;
     csvContent += `Final Additional Bonus (FAB),${result.maturity.fab}\n`;
-    csvContent += `Total Tax-Free Maturity,${result.maturity.total}\n`;
+    csvContent += `Total Estimated Maturity (${result.taxEval.isMaturityTaxFree ? 'Sec 10(10D) Tax-Free' : result.taxEval.exceedsHighValueCap ? 'Taxable >5L Cap' : 'Taxable >10% SA Rule'}),${result.maturity.total}\n`;
 
     const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
     const link = document.createElement('a');
@@ -436,10 +446,16 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
       {result && (
         <Card className="shadow-xl border-slate-200 dark:border-slate-800">
           <CardHeader className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white rounded-t-xl p-4 sm:p-6">
-            <CardTitle className="text-lg md:text-2xl flex items-center justify-between gap-2">
-              <span>Maturity Benefit & Outflow Breakdown</span>
-              <span className="text-xs bg-emerald-800/60 px-2.5 py-1 rounded-full text-emerald-100 font-normal">
-                Sec 10(10D) Tax-Free
+            <CardTitle className="text-lg md:text-2xl flex flex-wrap items-center justify-between gap-2">
+              <span>Maturity Benefit &amp; Outflow Breakdown</span>
+              <span
+                className={`text-xs px-2.5 py-1 rounded-full font-semibold ${
+                  result.taxEval.isMaturityTaxFree
+                    ? 'bg-emerald-800/60 text-emerald-100'
+                    : 'bg-amber-400 text-amber-950'
+                }`}
+              >
+                {result.taxEval.badgeLabel}
               </span>
             </CardTitle>
           </CardHeader>
@@ -532,10 +548,16 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
             </div>
 
             {/* Actuarial Maturity Breakdown */}
-            <div className="rounded-xl border border-emerald-200 dark:border-emerald-900 bg-emerald-50/50 dark:bg-emerald-950/20 p-4 sm:p-5">
-              <h4 className="font-bold text-sm sm:text-base text-slate-900 dark:text-white mb-3 sm:mb-4">
-                Granular Maturity Breakdown (Sec 10(10D) Tax-Free)
+            <div className="rounded-xl border border-emerald-200 dark:border-emerald-900 bg-emerald-50/50 dark:bg-emerald-950/20 p-4 sm:p-5 space-y-3">
+              <h4 className="font-bold text-sm sm:text-base text-slate-900 dark:text-white mb-1">
+                Granular Maturity Breakdown ({result.taxEval.badgeLabel})
               </h4>
+              {!result.taxEval.isMaturityTaxFree && (
+                <div className="rounded-lg border border-amber-400 bg-amber-50 dark:bg-amber-950/40 p-3 text-xs text-amber-950 dark:text-amber-200 flex items-start gap-2">
+                  <ShieldAlert className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+                  <span>{result.taxEval.explanation}</span>
+                </div>
+              )}
               <div className="overflow-x-auto -mx-1 px-1 sm:mx-0 sm:px-0">
                 <Table>
                   <TableBody>
@@ -553,7 +575,9 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
                     </TableRow>
                     <TableRow className="bg-emerald-100 dark:bg-emerald-900/50 font-bold">
                       <TableCell className="text-emerald-900 dark:text-emerald-100 text-xs sm:text-sm md:text-base">
-                        Total Tax-Free Maturity Payout (A + B + C)
+                        {result.taxEval.isMaturityTaxFree
+                          ? 'Total Estimated Maturity Payout (A + B + C · Tax-Free)'
+                          : 'Total Gross Maturity Payout (A + B + C · Pre-Tax)'}
                       </TableCell>
                       <TableCell className="text-right text-emerald-700 dark:text-emerald-300 text-sm sm:text-base md:text-xl">
                         {formatCurrency(result.maturity.total)}
@@ -607,7 +631,7 @@ export function LicJeevanLabhCalculator({ dictionary }: { dictionary: any }) {
             </div>
 
             <p className="text-[11px] text-center text-slate-500 dark:text-slate-400 italic">
-              {dictionary.results?.note || "Disclaimer: Projections include GST. Bonus rates are illustrative based on recent LIC declarations."}
+              Disclaimer: 0% GST applies on individual life &amp; rider premiums w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025). Section 80C / Sec 123 deduction up to ₹1.5L/yr applies under the Old Tax Regime only. Bonus rates are illustrative based on declared LIC valuations.
             </p>
           </CardContent>
         </Card>

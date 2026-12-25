@@ -2,7 +2,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicPremiumCalculatorPageClient from "./LicPremiumCalculatorPageClient";
-import { buildAlternates } from '@/lib/seo';
+import { buildAlternates, stripBrandSuffix, buildLocaleRobots } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,8 +16,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const pagePath = `lic-premium-calculator`;
   
   return {
-    title: "LIC Premium Calculator 2026 — ₹5L, ₹10L & ₹25L Policy Premiums | BharatSaver",
+    title: stripBrandSuffix("LIC Premium Calculator 2026 — ₹5L, ₹10L & ₹25L Policy Premiums | BharatSaver"),
     description: "Calculate LIC premiums & maturity for ₹5 Lakh, ₹10 Lakh, ₹25 Lakh & ₹50 Lakh policies across Jeevan Labh, Jeevan Anand, Jeevan Umang & Utsav. 0% GST (2026 rules) & Hindi/Tamil support.",
+    robots: buildLocaleRobots(lang, '/lic-premium-calculator'),
     alternates: buildAlternates(lang, `/${pagePath}`),
       };
 }

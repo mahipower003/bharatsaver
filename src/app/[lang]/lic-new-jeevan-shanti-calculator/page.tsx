@@ -5,7 +5,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { LicNewJeevanShantiCalculator } from "@/components/calculators/LicNewJeevanShantiCalculator";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export async function generateStaticParams() {
@@ -33,6 +33,7 @@ export async function generateMetadata({
   return {
     title: dict.meta_title,
     description: dict.meta_description,
+    robots: buildLocaleRobots(lang, '/lic-new-jeevan-shanti-calculator'),
     alternates: buildAlternates(lang, "/lic-new-jeevan-shanti-calculator"),
     openGraph: buildOpenGraph(lang, "/lic-new-jeevan-shanti-calculator", dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),

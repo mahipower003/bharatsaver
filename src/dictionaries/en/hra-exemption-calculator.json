@@ -1,18 +1,18 @@
 {
-  "meta_title": "HRA Exemption Calculator 2026 – Section 10(13A) & Rule 2A",
-  "meta_description": "Calculate tax-exempt HRA under Section 10(13A) & Rule 2A for Metro (50%) & Non-Metro (40%) cities. Compare Old vs New Regime & ₹1L landlord PAN rule.",
-  "og_title": "HRA Exemption Calculator 2026 (Section 10(13A)) | BharatSaver",
-  "og_description": "Compute exempt and taxable House Rent Allowance across Mumbai, Delhi, Bengaluru & non-metro cities under Old vs New Tax Regimes.",
-  "h1": "HRA Exemption Calculator — Section 10(13A), Rule 2A & Tax Regime Guide",
-  "hero_subtitle": "Calculate your exact tax-exempt House Rent Allowance across the three Rule 2A limbs, check landlord PAN rules, and verify Old vs New Tax Regime eligibility.",
+  "meta_title": "HRA Exemption Calculator 2026–27 – 8-Metro 50% Rule (Rule 279)",
+  "meta_description": "Calculate tax-exempt HRA under Rule 279 (Income-tax Rules, 2026) with the new 8-Metro 50% cap (Bengaluru, Hyderabad, Pune, Ahmedabad + 4 metros) vs Non-Metro 40%.",
+  "og_title": "HRA Exemption Calculator 2026–27 (8-Metro 50% Rule 279)",
+  "og_description": "Compute exempt and taxable House Rent Allowance across all 8 50%-cap metros (including Bengaluru, Hyderabad, Pune & Ahmedabad) under Old vs New Tax Regimes.",
+  "h1": "HRA Exemption Calculator 2026–27 — New 8-Metro 50% Rule (Rule 279) & Tax Regime Guide",
+  "hero_subtitle": "Updated for Income-tax Rules, 2026 (Rule 279, effective 1 April 2026): Bengaluru, Hyderabad, Pune, and Ahmedabad now qualify for the 50% Metro HRA limit alongside Mumbai, Delhi, Kolkata, and Chennai (Old Tax Regime only).",
   "faqs": [
     {
-      "question": "Can I claim HRA exemption under the New Tax Regime in FY 2025-26 / FY 2026-27?",
-      "answer": "No. HRA exemption under Section 10(13A) and Rule 2A is available only if you opt for the Old Tax Regime. Under the default New Tax Regime (Section 115BAC), the entire HRA received from your employer is taxable."
+      "question": "Can I claim HRA exemption under the New Tax Regime in Tax Year 2026–27 (FY 2026–27)?",
+      "answer": "No. HRA exemption under Rule 279 of the Income-tax Rules, 2026 (formerly Section 10(13A) & Rule 2A) is available strictly if you opt for the Old Tax Regime. Under the default New Tax Regime (Section 202 of the Income-tax Act, 2025; formerly Section 115BAC), 100% of HRA received is taxable."
     },
     {
-      "question": "Which cities qualify for the 50% metro HRA limit in India?",
-      "answer": "Under Income Tax Rule 2A, only four cities—Mumbai, Delhi, Kolkata, and Chennai—qualify for the 50% salary cap. Cities like Bengaluru, Hyderabad, Pune, Gurugram, Noida, and Ahmedabad fall under the 40% non-metro limit."
+      "question": "Which 8 cities qualify for the 50% metro HRA limit from 1 April 2026?",
+      "answer": "Effective 1 April 2026 (Tax Year 2026–27 onward) under Rule 279 of the Income-tax Rules, 2026, eight cities qualify for the 50% salary cap: Mumbai, Delhi, Kolkata, Chennai, Bengaluru, Hyderabad, Pune, and Ahmedabad. Up to FY 2025–26 (legacy Rule 2A), only Mumbai, Delhi, Kolkata, and Chennai qualified for 50%. NCR satellite cities like Gurugram, Noida, Ghaziabad, and Faridabad remain in the 40% non-metro category."
     },
     {
       "question": "How is 'Salary' defined for HRA exemption calculation?",
@@ -20,91 +20,120 @@
     },
     {
       "question": "When is the landlord's PAN mandatory for claiming HRA?",
-      "answer": "If your total rent paid during the financial year exceeds ₹1,00,000 (more than ₹8,333 per month), submitting your landlord's PAN to your employer via Form 12BB is mandatory. If the landlord lacks a PAN, a signed declaration with name and address is required."
+      "answer": "If your total rent paid during the tax year exceeds ₹1,00,000 (more than ₹8,333 per month), submitting your landlord's PAN to your employer is mandatory. If the landlord lacks a PAN, a signed declaration with name and address is required."
     },
     {
       "question": "Can I claim HRA by paying rent to my parents?",
-      "answer": "Yes, provided the property is owned by your parent(s) (not jointly owned by you), genuine rent transfers occur (ideally via bank/UPI), a formal rent agreement/receipts exist, and your parents declare that rental income in their ITR."
+      "answer": "Yes, provided the property is owned by your parent(s) (not jointly owned by you), genuine rent transfers occur via bank/UPI, a formal rent agreement and rent receipts exist, and your parents declare that rental income in their ITR."
     },
     {
       "question": "Can I pay rent to my spouse and claim HRA exemption?",
-      "answer": "Generally no. Tax authorities and tribunals routinely disallow HRA claims on rent paid to a spouse living in the same marital residence unless commercial bona fides are strictly proved."
+      "answer": "Generally no. Tax authorities and tribunals routinely disallow HRA claims on rent paid to a spouse living in the same marital residence."
     },
     {
       "question": "Can I claim both HRA exemption and home loan deductions together?",
-      "answer": "Yes, under the Old Tax Regime, if you live in a rented house in one city (say for work) while owning a house on a home loan in another city (or even the same city if genuine work/commute necessity exists), you can claim HRA plus Section 24(b)/80C."
+      "answer": "Yes, under the Old Tax Regime, if you live in a rented house for genuine work/commute reasons while owning a house on a home loan elsewhere, you can claim both HRA and self-occupied/let-out home loan interest."
     },
     {
       "question": "What if I forgot to submit rent receipts to my employer?",
-      "answer": "Even if your employer deducted higher TDS because you missed submitting Form 12BB rent proofs, you can still calculate your eligible HRA exemption and claim the refund directly when filing your Income Tax Return under the Old Tax Regime."
+      "answer": "Even if your employer deducted higher TDS because you missed submitting rent proofs, you can still calculate your eligible HRA exemption and claim the refund directly when filing your ITR under the Old Tax Regime."
     }
   ],
   "sections": [
     {
       "id": "hra-overview",
-      "title": "How HRA Exemption Works Under Section 10(13A) & Rule 2A",
+      "title": "How HRA Exemption Works Under Rule 279 (8-Metro Expansion Effective 1 April 2026)",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "If you are paying ₹25,000 or ₹35,000 a month in rent, you probably assume your entire House Rent Allowance is tax-free. I see two traps catch Indian salaried taxpayers every March: first, the <strong>New Tax Regime completely removes HRA exemption</strong>; second, tech hubs like Bengaluru, Pune, and Hyderabad still fall under the <strong>40% non-metro cap</strong> rather than the 50% metro cap."
+          "text": "Under <strong>Rule 279 of the Income-tax Rules, 2026</strong> (effective <strong>1 April 2026</strong> for Tax Year 2026–27 onward, replacing legacy Rule 2A), India's <strong>50% Metro HRA limit</strong> expanded from 4 cities to <strong>8 metro cities: Mumbai, Delhi, Kolkata, Chennai, Bengaluru, Hyderabad, Pune, and Ahmedabad</strong>. However, two critical rules still catch salaried taxpayers: first, the <strong>default New Tax Regime (Section 202 / 115BAC) allows ₹0 HRA exemption</strong>; second, NCR satellite cities such as <strong>Gurugram, Noida, Ghaziabad, and Faridabad remain at the 40% Non-Metro cap</strong>."
         },
         {
           "type": "paragraph",
-          "text": "Before you submit your Form 12BB rent proofs, run your numbers in our HRA Exemption Calculator above. You'll see all three Rule 2A limits side-by-side, check whether your rent triggers the mandatory ₹1 lakh landlord PAN rule, and can compare your savings on our <a href=\"/{lang}/tax-regime-calculator\" class=\"text-primary underline\">Old vs New Tax Regime Calculator</a>."
+          "text": "Use the Tax Year toggle in our HRA Exemption Calculator above to compare Tax Year 2026–27 (8 Metros @ 50%) against FY 2025–26 (4 Metros @ 50%), check the ₹1 lakh landlord PAN rule, and verify total tax savings on our <a href=\"/{lang}/tax-regime-calculator\" class=\"text-primary underline\">Old vs New Tax Regime Calculator</a>."
         }
       ]
     },
     {
       "id": "hra-formula-table",
-      "title": "The Three Rule 2A Limbs & Regime Comparison",
+      "title": "The Three HRA Formula Limbs & Regime Comparison (Tax Year 2026–27)",
       "blocks": [
         {
           "type": "table",
-          "caption": "HRA Exemption Rules: Old Tax Regime vs New Tax Regime",
-          "headers": ["Rule / Requirement", "Old Tax Regime", "New Tax Regime (Sec 115BAC)"],
+          "caption": "HRA Exemption Rules: Old Tax Regime vs New Tax Regime (w.e.f. 1 April 2026)",
+          "headers": [
+            "Rule / Requirement",
+            "Old Tax Regime (Rule 279)",
+            "New Tax Regime (Sec 202 / 115BAC)"
+          ],
           "rows": [
-            ["HRA Exemption Eligibility", "Allowed under Sec 10(13A) & Rule 2A", "Not Allowed (₹0 Exempt)"],
-            ["Limb 1", "Actual HRA received from employer", "N/A — Full HRA taxed"],
-            ["Limb 2", "Actual Rent Paid minus 10% of (Basic + DA)", "N/A"],
-            ["Limb 3", "50% of Salary (Mumbai/Delhi/Kolkata/Chennai) OR 40% (Other cities)", "N/A"],
-            ["Landlord PAN Rule", "Mandatory if annual rent > ₹1,00,000", "Not applicable"]
+            [
+              "HRA Exemption Eligibility",
+              "Allowed (Least of 3 Limbs below)",
+              "Not Allowed (₹0 Exempt)"
+            ],
+            [
+              "Limb 1",
+              "Actual HRA received from employer",
+              "N/A — Full HRA taxed"
+            ],
+            [
+              "Limb 2",
+              "Actual Rent Paid minus 10% of (Basic + DA)",
+              "N/A"
+            ],
+            [
+              "Limb 3 (Tax Year 2026–27+)",
+              "50% of Salary in 8 Metros (Mumbai, Delhi, Kolkata, Chennai, Bengaluru, Hyderabad, Pune, Ahmedabad) · 40% in all other cities (incl. Gurugram/Noida)",
+              "N/A"
+            ],
+            [
+              "Limb 3 (FY 2025–26 & earlier)",
+              "50% in 4 Metros (Mumbai, Delhi, Kolkata, Chennai) · 40% in other cities",
+              "N/A"
+            ],
+            [
+              "Landlord PAN Rule",
+              "Mandatory if annual rent > ₹1,00,000",
+              "Not applicable"
+            ]
           ]
         }
       ]
     },
     {
       "id": "hra-city-examples",
-      "title": "Worked City Examples: Mumbai, Delhi, Bengaluru & Non-Metro",
+      "title": "Worked City Examples: Bengaluru/Pune 2026 Upgrade vs Gurugram/Non-Metro",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Notice how the same salary and rent produce different exemptions depending on whether Rule 2A treats the city as a 50% Metro or a 40% Non-Metro (illustrative assumptions below, Old Tax Regime):"
+          "text": "See how the 1 April 2026 8-Metro expansion directly increases tax-free HRA for high-rent tenants in Bengaluru, Hyderabad, Pune, and Ahmedabad compared to 40% cities:"
         },
         {
           "type": "example",
-          "title": "Scenario A: Mumbai or Delhi (Metro — 50% Cap)",
+          "title": "Scenario A: Bengaluru / Pune / Mumbai / Delhi (8-Metro 50% Cap — Tax Year 2026–27)",
           "points": [
-            "Annual Basic + DA: ₹8,00,000 | Actual HRA Received: ₹3,60,000 | Annual Rent Paid: ₹3,00,000 (₹25,000/mo)",
+            "Annual Basic + DA: ₹8,00,000 | Actual HRA Received: ₹3,60,000 | Annual Rent Paid: ₹4,20,000 (₹35,000/mo)",
             "Limb 1 (Actual HRA): ₹3,60,000",
-            "Limb 2 (Rent − 10% Salary): ₹3,00,000 − ₹80,000 = ₹2,20,000",
-            "Limb 3 (50% Metro Cap): ₹4,00,000",
-            "Exempt HRA = ₹2,20,000 (Taxable HRA = ₹1,40,000)"
+            "Limb 2 (Rent − 10% Salary): ₹4,20,000 − ₹80,000 = ₹3,40,000",
+            "Limb 3 (50% 8-Metro Cap under Rule 279): 50% of ₹8,00,000 = ₹4,00,000",
+            "Exempt HRA = ₹3,40,000 (up by ₹20,000/yr in Bengaluru/Pune compared to FY 2025–26's ₹3,20,000 40% cap!)"
           ]
         },
         {
           "type": "example",
-          "title": "Scenario B: Bengaluru / Pune / Tier-2 Non-Metro (40% Cap)",
+          "title": "Scenario B: Gurugram / Noida / Jaipur / Tier-2 Non-Metro (40% Cap)",
           "points": [
-            "Same Salary ₹8,00,000 | Actual HRA ₹3,60,000 | High Rent ₹4,20,000 (₹35,000/mo)",
+            "Same Salary ₹8,00,000 | Actual HRA ₹3,60,000 | Annual Rent Paid ₹4,20,000 (₹35,000/mo)",
             "Limb 1 (Actual HRA): ₹3,60,000",
             "Limb 2 (Rent − 10% Salary): ₹4,20,000 − ₹80,000 = ₹3,40,000",
-            "Limb 3 (40% Non-Metro Cap — Bengaluru!): 40% of ₹8,00,000 = ₹3,20,000",
-            "Exempt HRA = ₹3,20,000 (capped by 40% non-metro limit even though rent − 10% was ₹3,40,000)"
+            "Limb 3 (40% Non-Metro Cap): 40% of ₹8,00,000 = ₹3,20,000",
+            "Exempt HRA = ₹3,20,000 (Taxable HRA = ₹40,000)"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Not sure whether claiming HRA under the Old Tax Regime actually saves more tax than the lower slab rates under the New Tax Regime? Test your exact CTC and deductions on our <a href=\"/{lang}/tax-regime-calculator\" class=\"text-primary underline hover:text-primary/80\">Old vs New Tax Regime Calculator</a>, and combine 80C planning using <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline hover:text-primary/80\">PPF</a>, <a href=\"/{lang}/epf-calculator\" class=\"text-primary underline hover:text-primary/80\">EPF</a>, <a href=\"/{lang}/nps-calculator\" class=\"text-primary underline hover:text-primary/80\">NPS</a>, <a href=\"/{lang}/gratuity-calculator\" class=\"text-primary underline hover:text-primary/80\">Gratuity</a>, and <a href=\"/{lang}/post-office-td-calculator\" class=\"text-primary underline hover:text-primary/80\">5-Yr Post Office TD</a>."
+          "text": "Even with a ₹3.4 lakh HRA exemption, check whether the Old Tax Regime beats the New Tax Regime's ₹75,000 standard deduction and ₹12.75L zero-tax salaried threshold on our <a href=\"/{lang}/tax-regime-calculator\" class=\"text-primary underline hover:text-primary/80\">Old vs New Tax Regime Calculator</a>, and pair Old-Regime deductions using <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline hover:text-primary/80\">PPF</a>, <a href=\"/{lang}/epf-calculator\" class=\"text-primary underline hover:text-primary/80\">EPF</a>, and <a href=\"/{lang}/nps-calculator\" class=\"text-primary underline hover:text-primary/80\">NPS</a>."
         }
       ]
     },
@@ -115,26 +144,22 @@
         {
           "type": "list",
           "items": [
-            "<strong>Assuming Bengaluru, Hyderabad, or Pune Are 50% Metros:</strong> Only Delhi, Mumbai, Kolkata, and Chennai qualify for 50% under Rule 2A. Claiming 50% elsewhere can trigger an Income Tax mismatch notice.",
-            "<strong>Skipping Landlord PAN Above ₹1,00,000 Annual Rent:</strong> If your rent exceeds ₹8,333/month, HR cannot grant TDS exemption without your landlord's PAN (or a signed no-PAN declaration). Always pay via bank transfer/UPI rather than cash.",
-            "<strong>Paying Rent to Parents Without Reporting It in Their ITR:</strong> Paying rent to parents is legal if they own the house and show that rent as income in their ITR—claiming it without reporting it invites scrutiny.",
-            "<strong>Forgetting to Compare Old vs New Tax Regime:</strong> Even with a ₹2 lakh HRA exemption, the New Tax Regime may still leave you with lower total tax if you don't also have Section 80C/80D/home loan deductions."
+            "<strong>Confusing Gurugram or Noida With Delhi's 50% Metro Cap:</strong> Even after the 8-Metro expansion in Rule 279, Gurugram, Noida, Ghaziabad, and Faridabad remain 40% non-metro cities.",
+            "<strong>Skipping Landlord PAN Above ₹1,00,000 Annual Rent:</strong> If your rent exceeds ₹8,333/month, HR cannot grant TDS exemption without your landlord's PAN. Always pay rent via bank transfer/UPI.",
+            "<strong>Paying Rent to Parents Without Reporting It in Their ITR:</strong> Paying rent to parents is valid if they own the home and report that rent in their ITR — claiming it without matching ITR disclosure triggers AIS/TIS mismatch notices.",
+            "<strong>Not Comparing Against the New Tax Regime's ₹12.75L Zero-Tax Ceiling:</strong> If your gross salary is ≤ ₹12,75,000, the New Tax Regime already gives ₹0 tax without needing any HRA or 80C proofs."
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Scroll up to the <a href=\"#top\" class=\"text-primary underline hover:text-primary/80\">HRA Exemption Calculator</a> to test your exact rent and salary split, then compare both tax regimes before locking your payroll declaration."
         }
       ]
     }
   ],
   "sources": [
     {
-      "label": "Income Tax Department of India — Section 10(13A) & Rule 2A HRA Tutorial",
+      "label": "CBDT — Income-tax Act, 2025 & Income-tax Rules, 2026 (Rule 279 8-Metro HRA)",
       "url": "https://www.incometax.gov.in/"
     },
     {
-      "label": "Income Tax India — Old vs New Tax Regime (Sec 115BAC) Comparison",
+      "label": "Income Tax Department — Old vs New Tax Regime Comparison",
       "url": "https://incometaxindia.gov.in/"
     }
   ]

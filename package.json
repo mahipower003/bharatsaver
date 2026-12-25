@@ -11,6 +11,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/financial-math.test.ts",
+    "verify:seo": "node scripts/verify-seo-and-encoding.mjs",
     "sitemap": "node scripts/generate-sitemap.js",
     "indexnow": "node scripts/ping-indexnow.mjs"
   },

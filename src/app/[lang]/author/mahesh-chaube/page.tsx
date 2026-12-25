@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/author/mahesh-chaube`;
   return {
-    title: dictionary.author_page.meta_title,
+    title: { absolute: dictionary.author_page.meta_title },
     description: dictionary.author_page.meta_description,
     alternates: buildAlternates(lang, '/author/mahesh-chaube'),
   };

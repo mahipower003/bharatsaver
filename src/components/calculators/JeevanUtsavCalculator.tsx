@@ -145,9 +145,9 @@ export function JeevanUtsavCalculator({ dictionary }: { dictionary: any }) {
 
     const rawAnnualPremium = baseYearlyPremium + riderCost;
 
-    // GST
-    const firstYearGST = rawAnnualPremium * 0.045;
-    const renewalGST = rawAnnualPremium * 0.0225;
+    // GST: 0% on individual life insurance & riders w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025-Central Tax (Rate))
+    const firstYearGST = 0;
+    const renewalGST = 0;
 
     const totalFirstYearPremium = rawAnnualPremium + firstYearGST;
     const totalRenewalPremium = rawAnnualPremium + renewalGST;
@@ -606,9 +606,14 @@ export function JeevanUtsavCalculator({ dictionary }: { dictionary: any }) {
 
                 <Alert>
                   <Info className="h-4 w-4" />
-                  <AlertTitle className="text-xs font-bold">Actuarial Note</AlertTitle>
+                  <AlertTitle className="text-xs font-bold">Actuarial &amp; 2026 Tax Note (0% GST · Sec 10(10D) ₹5L Cap &amp; 10% SA Rule)</AlertTitle>
                   <AlertDescription className="text-xs text-muted-foreground">
-                    Survival benefits begin 2 years after your PPT completes. Annual income is paid for life up to age 100.
+                    Survival benefits begin 2 years after your PPT completes (paid up to age 100). Individual policy &amp; rider GST is <strong>0%</strong> w.e.f. 22 Sep 2025.{' '}
+                    {watchPlanType === 'plan883'
+                      ? 'For Single-Pay Plan 883, choose Option II (10x Single Premium Death Cover) to satisfy the 10% Sum Assured threshold, and keep the single premium within the ₹5,00,000/yr non-ULIP cap under Section 10(10D) / Section 11. Option I (1.25x) or a single premium above ₹5 lakh makes survival/maturity gains above premiums paid taxable at slab rates (death cover remains 100% tax-free).'
+                      : result.totalFirstYearPremium > 500000
+                      ? `Warning: Your annual premium (${formatCurrency(result.totalFirstYearPremium)}/yr) exceeds the ₹5,00,000/yr non-ULIP cap under Section 10(10D) / Section 11 (Income-tax Act, 2025) — survival/maturity gains above total premiums paid will be taxable at your slab rate (death benefit stays 100% tax-free).`
+                      : 'Annual premium is within the ₹5,00,000/yr Section 10(10D) / Section 11 non-ULIP limit (verify Option II / 10x Death SA if PPT < 10 yrs). Section 80C / Sec 123 deduction applies under the Old Tax Regime only.'}
                   </AlertDescription>
                 </Alert>
               </div>

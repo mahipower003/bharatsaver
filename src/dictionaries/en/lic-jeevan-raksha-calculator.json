@@ -69,18 +69,51 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Parameter", "Official Rule (Plan 894 · UIN: 512N368V01)"],
+          "headers": [
+            "Parameter",
+            "Official Rule (Plan 894 · UIN: 512N368V01)"
+          ],
           "rows": [
-            ["Launch Date & Status", "7 September 2026 · Active (Online & Offline)"],
-            ["Entry Age (last birthday)", "18 to 45 years"],
-            ["Maturity / Cover Ceasing Age", "33 to 60 years (hard ceiling at age 60)"],
-            ["Policy Term", "15 to 42 years (PPT 15 requires min 20Y term)"],
-            ["Premium Paying Term (PPT)", "Regular · Limited (10 or 15 yrs) · Single Premium"],
-            ["Basic Sum Assured Limit", "₹5,00,000 min to ₹24,00,000 max (aggregate per life)"],
-            ["Sum Assured Multiples", "₹5L–₹7L: ₹50,000 steps · >₹7L–₹24L: ₹1,00,000 steps"],
-            ["Online Sale Rebate", "7.50% (Regular / Limited) · 3.00% (Single)"],
-            ["Payment Modes & Loading", "Yearly (0%) · Half-Yearly (+2% conversion, ÷2)"],
-            ["GST Rate", "0% GST since launch (eff. 22 Sep 2025 exemption)"]
+            [
+              "Launch Date & Status",
+              "7 September 2026 · Active (Online & Offline)"
+            ],
+            [
+              "Entry Age (last birthday)",
+              "18 to 45 years"
+            ],
+            [
+              "Maturity / Cover Ceasing Age",
+              "33 to 60 years (hard ceiling at age 60)"
+            ],
+            [
+              "Policy Term",
+              "15 to 42 years (PPT 15 requires min 20Y term)"
+            ],
+            [
+              "Premium Paying Term (PPT)",
+              "Regular · Limited (10 or 15 yrs) · Single Premium"
+            ],
+            [
+              "Basic Sum Assured Limit",
+              "₹5,00,000 min to ₹24,00,000 max (aggregate per life)"
+            ],
+            [
+              "Sum Assured Multiples",
+              "₹5L–₹7L: ₹50,000 steps · >₹7L–₹24L: ₹1,00,000 steps"
+            ],
+            [
+              "Online Sale Rebate",
+              "7.50% (Regular / Limited) · 3.00% (Single)"
+            ],
+            [
+              "Payment Modes & Loading",
+              "Yearly (0%) · Half-Yearly (+2% conversion, ÷2)"
+            ],
+            [
+              "GST Rate",
+              "0% GST since launch (eff. 22 Sep 2025 exemption)"
+            ]
           ]
         },
         {
@@ -129,15 +162,55 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Feature", "Jeevan Raksha (894)", "Saral Jeevan Bima (859)", "Digi Term (876)"],
+          "headers": [
+            "Feature",
+            "Jeevan Raksha (894)",
+            "Saral Jeevan Bima (859)",
+            "Digi Term (876)"
+          ],
           "rows": [
-            ["Launch Date", "7 Sep 2026 (Active)", "16 Apr 2021 (Active)", "6 Aug 2024 (Active V02)"],
-            ["Sum Assured", "₹5L – ₹24L max", "₹5L – ₹25L max", "₹50L – ₹5 Cr*"],
-            ["Entry / Max Maturity Age", "18–45 / Max 60", "18–65 / Max 70", "18–45 / Max 75"],
-            ["Buy Channel & Rebate", "Online (7.5%/3%) & Offline", "Online & Offline", "Online only"],
-            ["45-Day Waiting Period", "No", "Yes (accident Day 1)", "No"],
-            ["Accident Benefit Rider", "Yes (Reg/Ltd, ≤3× SA)", "None", "Yes (Reg/Ltd)"],
-            ["Death Installments", "5 / 10 / 15 yrs", "None (lump sum only)", "5 / 10 / 15 yrs"]
+            [
+              "Launch Date",
+              "7 Sep 2026 (Active)",
+              "16 Apr 2021 (Active)",
+              "6 Aug 2024 (Active V02)"
+            ],
+            [
+              "Sum Assured",
+              "₹5L – ₹24L max",
+              "₹5L – ₹25L max",
+              "₹50L – ₹5 Cr*"
+            ],
+            [
+              "Entry / Max Maturity Age",
+              "18–45 / Max 60",
+              "18–65 / Max 70",
+              "18–45 / Max 75"
+            ],
+            [
+              "Buy Channel & Rebate",
+              "Online (7.5%/3%) & Offline",
+              "Online & Offline",
+              "Online only"
+            ],
+            [
+              "45-Day Waiting Period",
+              "No",
+              "Yes (accident Day 1)",
+              "No"
+            ],
+            [
+              "Accident Benefit Rider",
+              "Yes (Reg/Ltd, ≤3× SA)",
+              "None",
+              "Yes (Reg/Ltd)"
+            ],
+            [
+              "Death Installments",
+              "5 / 10 / 15 yrs",
+              "None (lump sum only)",
+              "5 / 10 / 15 yrs"
+            ]
           ],
           "caption": "*Digi Term amounts above ₹5 Cr reviewed case-by-case via underwriting. Compare against savings plans in our LIC plan comparison tool."
         },

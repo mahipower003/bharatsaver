@@ -6,7 +6,8 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { Calculator, ShieldCheck } from 'lucide-react';
+import { Calculator, ShieldCheck, AlertTriangle } from 'lucide-react';
+import { evaluateSection10_10D } from '@/data/statutory-rates';
 
 // Approximate tabular premium per ₹1,000 SA for LIC Amritbaal (Plan 774 / 874)
 // Guaranteed Additions = ₹80 per ₹1,000 Basic Sum Assured every policy year
@@ -55,14 +56,24 @@ export function LicAmritbaalCalculator() {
 
     const basePremium = (safeSA / 1000) * netRate;
     const isSingle = pptOption === 'single';
-    const firstYearTotal = basePremium * 1.045;
-    const renewalYearTotal = isSingle ? 0 : basePremium * 1.0225;
+    // 0% GST on individual life insurance policies w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025-Central Tax (Rate))
+    const firstYearTotal = basePremium;
+    const renewalYearTotal = isSingle ? 0 : basePremium;
     const pptYears = isSingle ? 1 : Number(pptOption);
     const totalPremiumPaid = isSingle
       ? firstYearTotal
       : firstYearTotal + renewalYearTotal * Math.max(0, pptYears - 1);
 
     const netGain = guaranteedMaturity - totalPremiumPaid;
+    // Note: Amritbaal Option II (Limited Pay) & Option IV (Single Pay) offer 10x Tabular Annualized/Single Premium Death SA
+    // specifically to satisfy the 10% Death Sum Assured test under Section 10(10D) / Section 11 (Schedule II).
+    const taxEvalOption10x = evaluateSection10_10D({
+      annualizedPremium: firstYearTotal,
+      basicSumAssured: firstYearTotal * 10,
+      totalPremiumPaid,
+      projectedMaturityOrPayout: guaranteedMaturity,
+      isSinglePay: isSingle,
+    });
 
     return {
       safeChildAge,
@@ -78,6 +89,7 @@ export function LicAmritbaalCalculator() {
       renewalYearTotal,
       totalPremiumPaid,
       netGain,
+      taxEvalOption10x,
     };
   }, [childAge, maturityAge, pptOption, sumAssured]);
 
@@ -198,6 +210,19 @@ export function LicAmritbaalCalculator() {
               <p className="text-3xl font-extrabold text-primary mt-1">{formatINR(result.guaranteedMaturity)}</p>
               <p className="text-xs text-muted-foreground mt-1">
                 Guaranteed Net Gain: <strong>{formatINR(result.netGain)}</strong>
+              </p>
+            </div>
+
+            <div className="rounded-lg border border-amber-500/30 bg-amber-50/60 dark:bg-amber-950/30 p-3 text-xs space-y-1">
+              <p className="font-semibold flex items-center gap-1.5 text-amber-900 dark:text-amber-200">
+                <AlertTriangle className="h-3.5 w-3.5 text-amber-600 shrink-0" />
+                <span>Section 10(10D) / Sec 11 &amp; Old-Regime 80C Tax Check</span>
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                {result.taxEvalOption10x.isMaturityTaxFree
+                  ? 'Select Option II (10x Annualized Premium Death Cover) or Option IV (10x Single Premium) at purchase so premium stays ≤10% of Death Sum Assured; aggregate non-ULIP premiums must also remain ≤₹5,00,000/yr for tax-free maturity. Option I / III (7x Death Cover) fails the 10% threshold.'
+                  : result.taxEvalOption10x.explanation}{' '}
+                Section 80C (Sec 123 of Income-tax Act, 2025) deduction up to ₹1.5L applies under the <strong>Old Tax Regime only</strong>.
               </p>
             </div>
           </CardContent>

@@ -9,7 +9,7 @@
   "monthly_investment_label": "Monthly Investment Amount",
   "yearly_investment_placeholder": "e.g., 150000",
   "monthly_investment_placeholder": "e.g., 12500",
-  "max_investment_note": "Max. yearly investment is â‚¹1,50,000",
+  "max_investment_note": "Max. yearly investment is ₹1,50,000",
   "girl_age_label": "Girl's Current Age",
   "years": "years",
   "interest_rate_label": "Interest Rate (% p.a.)",
@@ -108,25 +108,25 @@
     "points": [
       "<strong>Invest Early:</strong> Start as soon as your daughter is born to maximize the compounding period.",
       "<strong>Invest Before 5th of April:</strong> To get interest for the full financial year, make your lump-sum deposit before April 5th.",
-      "<strong>Maximize Contribution:</strong> If possible, contribute the maximum â‚¹1.5 lakh annually to build a substantial corpus."
+      "<strong>Maximize Contribution:</strong> If possible, contribute the maximum ₹1.5 lakh annually to build a substantial corpus."
     ],
     "monthly_example": "If investing monthly, ensure your SIP is debited before the 5th of each month to be eligible for that month's interest calculation."
   },
   "tax_benefits": {
     "title": "Tax Benefits of SSY",
     "intro": "SSY is a powerful tax-saving tool with an EEE (Exempt-Exempt-Exempt) status:",
-    "body": "This means the <strong>contribution</strong> (up to â‚¹1.5 lakh under 80C), the <strong>interest earned</strong>, and the <strong>maturity amount</strong> are all completely tax-free. Check if you can save more with our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a>."
+    "body": "This means the <strong>contribution</strong> (up to ₹1.5 lakh under 80C), the <strong>interest earned</strong>, and the <strong>maturity amount</strong> are all completely tax-free. Check if you can save more with our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a>."
   },
   "rules": {
     "title": "Key Rules of SSY",
     "withdrawal_title": "Withdrawal Rules",
     "withdrawal_body": "Partial withdrawal of up to 50% of the balance is allowed for the girl's higher education once she turns 18. Full withdrawal is allowed upon maturity at 21 years, or at the time of her marriage after she turns 18.",
-    "withdrawal_example": "For example, if the balance is â‚¹40 lakh when your daughter turns 18, you can withdraw up to â‚¹20 lakh for her college fees.",
+    "withdrawal_example": "For example, if the balance is ₹40 lakh when your daughter turns 18, you can withdraw up to ₹20 lakh for her college fees.",
     "revival_title": "Revival of a Discontinued Account",
-    "revival_intro": "If the minimum annual deposit of â‚¹250 is not made, the account becomes discontinued. It can be revived by paying:",
+    "revival_intro": "If the minimum annual deposit of ₹250 is not made, the account becomes discontinued. It can be revived by paying:",
     "revival_steps": [
-      "A penalty of â‚¹50 for each year of default.",
-      "The minimum subscription amount (â‚¹250) for each default year."
+      "A penalty of ₹50 for each year of default.",
+      "The minimum subscription amount (₹250) for each default year."
     ],
     "nomination_title": "Nomination",
     "nomination_body": "Nomination facility is not available in an SSY account, as the account is in the name of the girl child who is the beneficiary."
@@ -182,7 +182,7 @@
       "Filling the SSY account opening form.",
       "Submitting the girl child's birth certificate.",
       "Submitting KYC documents of the parent/guardian (ID and address proof).",
-      "Making the first deposit (from â‚¹250 to â‚¹1.5 lakh)."
+      "Making the first deposit (from ₹250 to ₹1.5 lakh)."
     ]
   },
   "historical_rates": {
@@ -236,7 +236,7 @@
     },
     {
       "question": "What is the minimum and maximum amount I can deposit in an SSY account?",
-      "answer": "The minimum annual deposit is â‚¹250, and the maximum is â‚¹1,50,000 in a financial year."
+      "answer": "The minimum annual deposit is ₹250, and the maximum is ₹1,50,000 in a financial year."
     },
     {
       "question": "When does the Sukanya Samriddhi Yojana account mature?",
@@ -257,6 +257,53 @@
     {
       "label": "National Savings Institute – SSY 8.2% Rate",
       "url": "https://www.nsiindia.gov.in/"
+    }
+  ],
+  "related_calculators": {
+    "title": "Explore Other Financial Planning Tools",
+    "description": "Complement your SSY strategy with these essential financial planning calculators:",
+    "tools": [
+      {
+        "name": "PPF Calculator",
+        "description": "Plan your personal retirement with PPF alongside SSY for your daughter's future.",
+        "link": "/{lang}/ppf-calculator"
+      },
+      {
+        "name": "Retirement Corpus Calculator",
+        "description": "Ensure you're on track for retirement while planning your daughter's education.",
+        "link": "/{lang}/retirement-corpus-calculator"
+      },
+      {
+        "name": "NPS Calculator",
+        "description": "Explore NPS as a complementary tool for long-term retirement and wealth accumulation.",
+        "link": "/{lang}/nps-calculator"
+      },
+      {
+        "name": "Tax Regime Calculator",
+        "description": "Determine the most tax-efficient regime for your SSY contributions under Section 80C.",
+        "link": "/{lang}/tax-regime-calculator"
+      },
+      {
+        "name": "FD vs PPF Calculator",
+        "description": "Compare Fixed Deposits with PPF and SSY to optimize your investment mix.",
+        "link": "/{lang}/fd-vs-ppf-calculator"
+      }
+    ]
+  },
+  "seo_sections": [
+    {
+      "id": "ssy-age-18-partial-withdrawal",
+      "title": "How SSY 50% Partial Withdrawal at Age 18 Works for Higher Education",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Parents do not have to wait all 21 years to use Sukanya Samriddhi Yojana funds. Once your daughter turns <strong>18 years old</strong> (or passes Class 10, whichever is earlier), you can withdraw up to <strong>50% of the closing balance of the preceding financial year</strong> specifically for her higher education fees."
+        },
+        {
+          "type": "paragraph",
+          "text": "सुकन्या समृद्धी योजनेची (8.2% EEE करमुक्त परतावा) तुलना <a href=\"/{lang}/lic-new-childrens-money-back-calculator\" class=\"text-primary underline\">LIC न्यू चिल्ड्रन्स मनी बॅक प्लॅन 732</a>, <a href=\"/{lang}/lic-jeevan-tarun-calculator\" class=\"text-primary underline\">LIC जीवन तरुण (734/834)</a> आणि <a href=\"/{lang}/lic-amritbaal-calculator\" class=\"text-primary underline\">LIC अमृतबाल (774/874)</a> सोबत करा."
+        }
+      ]
     }
   ]
 }

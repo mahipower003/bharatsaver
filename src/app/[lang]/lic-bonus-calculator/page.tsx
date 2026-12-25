@@ -5,7 +5,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { LicBonusCalculator } from "@/components/calculators/LicBonusCalculator";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { AlertTriangle, Calculator, FileText } from "lucide-react";
@@ -31,6 +31,7 @@ export async function generateMetadata({
   return {
     title: dict.meta_title,
     description: dict.meta_description,
+    robots: buildLocaleRobots(lang, '/lic-bonus-calculator'),
     alternates: buildAlternates(lang, "/lic-bonus-calculator"),
     openGraph: buildOpenGraph(lang, "/lic-bonus-calculator", dict.og_title, dict.og_description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title, dict.og_description, ogImageUrl),

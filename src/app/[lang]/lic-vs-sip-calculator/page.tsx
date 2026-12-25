@@ -2,7 +2,7 @@ import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicVsSipCalculatorPageClient from "./LicVsSipCalculatorPageClient";
 import { getDictionary } from "@/lib/dictionaries";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -20,6 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     description: pageDict.meta_description,
     openGraph: buildOpenGraph(lang, '/lic-vs-sip-calculator', pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
     twitter: buildTwitterCard(pageDict.og_title || pageDict.meta_title, pageDict.og_description || pageDict.meta_description, ogImageUrl),
+    robots: buildLocaleRobots(lang, '/lic-vs-sip-calculator'),
     alternates: buildAlternates(lang, '/lic-vs-sip-calculator'),
   };
 }

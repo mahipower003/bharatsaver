@@ -2,7 +2,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicPremiumReceiptDownloadClient from "./LicPremiumReceiptDownloadClient";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -22,13 +22,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     return {
         title,
         description,
-        alternates: {
-            canonical: `${siteUrl}/en/lic-premium-receipt-download`,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/lic-premium-receipt-download`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
+        robots: buildLocaleRobots(lang, '/lic-premium-receipt-download'),
+    alternates: buildAlternates(lang, '/lic-premium-receipt-download'),
             };
 }
 

@@ -8,11 +8,26 @@
   "faq_title": "LIC GIFT City वेल्थ बिल्डर प्लस: सामान्य प्रश्न",
   "related_title": "NRI LIC सर्विसिंग और घरेलू ULIP टूल्स की तुलना करें",
   "related_links": [
-    { "href": "nri-lic-policy-guide", "label": "NRI LIC सर्विसिंग, FATCA/CRS व NRE/NRO रिपैट्रिएशन गाइड" },
-    { "href": "lic-siip-calculator", "label": "LIC SIIP (प्लान 752 — घरेलू INR रेगुलर ULIP)" },
-    { "href": "lic-nivesh-plus-calculator", "label": "LIC निवेश प्लस (प्लान 749 — घरेलू सिंगल-पे ULIP)" },
-    { "href": "lic-protection-plus-calculator", "label": "LIC प्रोटेक्शन प्लस (प्लान 886 — घरेलू 6-फंड ULIP)" },
-    { "href": "lic-5-lakh-tax-free-guide", "label": "Section 10(10D) टैक्स नियम गाइड" }
+    {
+      "href": "nri-lic-policy-guide",
+      "label": "NRI LIC सर्विसिंग, FATCA/CRS व NRE/NRO रिपैट्रिएशन गाइड"
+    },
+    {
+      "href": "lic-siip-calculator",
+      "label": "LIC SIIP (प्लान 752 — घरेलू INR रेगुलर ULIP)"
+    },
+    {
+      "href": "lic-nivesh-plus-calculator",
+      "label": "LIC निवेश प्लस (प्लान 749 — घरेलू सिंगल-पे ULIP)"
+    },
+    {
+      "href": "lic-protection-plus-calculator",
+      "label": "LIC प्रोटेक्शन प्लस (प्लान 886 — घरेलू 6-फंड ULIP)"
+    },
+    {
+      "href": "lic-5-lakh-tax-free-guide",
+      "label": "Section 10(10D) टैक्स नियम गाइड"
+    }
   ],
   "sections": [
     {
@@ -26,16 +41,43 @@
         {
           "type": "table",
           "caption": "LIC GIFT City वेल्थ बिल्डर प्लस (UIN: IIOLIC001V01202526) के आधिकारिक विवरण।",
-          "headers": ["मापदंड", "आधिकारिक GIFT City विवरण"],
+          "headers": [
+            "मापदंड",
+            "आधिकारिक GIFT City विवरण"
+          ],
           "rows": [
-            ["उत्पाद नाम व UIN", "<strong>LIC's Wealth Builder Plus · IIOLIC001V01202526</strong>"],
-            ["जारीकर्ता कार्यालय व नियामक", "LIC IFSC Insurance Office (GIFT City SEZ, गुजरात) · नियामक: <strong>IFSCA</strong>"],
-            ["मुद्रा (Currency)", "प्रीमियम, फंड NAV और सभी पेआउट के लिए <strong>US Dollars (USD $)</strong>"],
-            ["योजना संरचना", "रेगुलर-प्रीमियम, नॉन-पार्टिसिपेटिंग, यूनिट-लिंक्ड लाइफ इंश्योरेंस सेविंग्स प्लान"],
-            ["पात्र निवेशक", "<strong>NRIs, OCIs / FNIOs, विदेशी नागरिक</strong> और <strong>निवासी भारतीय</strong> (RBI LRS $250,000/FY सीमा के अंतर्गत)"],
-            ["बेसिक सम एश्योर्ड", "मानक <strong>7 × वार्षिक USD प्रीमियम</strong>"],
-            ["4 USD निवेश फंड्स", "<strong>Bond Fund</strong>, <strong>Secured Fund</strong>, <strong>Balanced Fund</strong> और <strong>Growth Fund</strong>"],
-            ["लॉक-इन व निकासी", "<strong>5-वर्ष लॉक-इन</strong>; उसके बाद आंशिक निकासी व फंड स्विच उपलब्ध"]
+            [
+              "उत्पाद नाम व UIN",
+              "<strong>LIC's Wealth Builder Plus · IIOLIC001V01202526</strong>"
+            ],
+            [
+              "जारीकर्ता कार्यालय व नियामक",
+              "LIC IFSC Insurance Office (GIFT City SEZ, गुजरात) · नियामक: <strong>IFSCA</strong>"
+            ],
+            [
+              "मुद्रा (Currency)",
+              "प्रीमियम, फंड NAV और सभी पेआउट के लिए <strong>US Dollars (USD $)</strong>"
+            ],
+            [
+              "योजना संरचना",
+              "रेगुलर-प्रीमियम, नॉन-पार्टिसिपेटिंग, यूनिट-लिंक्ड लाइफ इंश्योरेंस सेविंग्स प्लान"
+            ],
+            [
+              "पात्र निवेशक",
+              "<strong>NRIs, OCIs / FNIOs, विदेशी नागरिक</strong> और <strong>निवासी भारतीय</strong> (RBI LRS $250,000/FY सीमा के अंतर्गत)"
+            ],
+            [
+              "बेसिक सम एश्योर्ड",
+              "मानक <strong>7 × वार्षिक USD प्रीमियम</strong>"
+            ],
+            [
+              "4 USD निवेश फंड्स",
+              "<strong>Bond Fund</strong>, <strong>Secured Fund</strong>, <strong>Balanced Fund</strong> और <strong>Growth Fund</strong>"
+            ],
+            [
+              "लॉक-इन व निकासी",
+              "<strong>5-वर्ष लॉक-इन</strong>; उसके बाद आंशिक निकासी व फंड स्विच उपलब्ध"
+            ]
           ]
         }
       ]

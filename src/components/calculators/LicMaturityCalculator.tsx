@@ -446,7 +446,7 @@ export function LicMaturityCalculator({ dictionary }: { dictionary: any }) {
                 {dictionary.share_results || "Share Results"}
               </Button>
               <Button asChild size="default" className="w-full sm:w-auto text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-md">
-                <Link href="/contact">{dictionary.contact_cfp || "Consult a Financial Expert"}</Link>
+                <Link href="/contact">{dictionary.contact_cfp || "Contact Research Desk"}</Link>
               </Button>
             </div>
           </CardContent>

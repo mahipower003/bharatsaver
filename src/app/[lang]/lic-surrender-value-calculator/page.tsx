@@ -4,7 +4,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import LicSurrenderValueCalculatorPageClient from "./LicSurrenderValueCalculatorPageClient";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -24,7 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     return {
         title: pageDict.meta_title,
         description: pageDict.meta_description,
-        alternates: buildAlternates(lang, '/lic-surrender-value-calculator'),
+        robots: buildLocaleRobots(lang, '/lic-surrender-value-calculator'),
+    alternates: buildAlternates(lang, '/lic-surrender-value-calculator'),
         openGraph: buildOpenGraph(lang, '/lic-surrender-value-calculator', pageDict.meta_title, pageDict.meta_description, `${siteUrl}/images/LIC-Surrender-Value-Calculator.png`),
         twitter: buildTwitterCard(pageDict.meta_title, pageDict.meta_description, `${siteUrl}/images/LIC-Surrender-Value-Calculator.png`),
             };

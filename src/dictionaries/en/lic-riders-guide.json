@@ -8,12 +8,30 @@
   "faq_title": "LIC Official Riders: Frequently Asked Questions",
   "related_title": "Popular LIC Base Plans Supporting These Riders",
   "related_links": [
-    { "href": "lic-jeevan-labh-calculator", "label": "LIC Jeevan Labh (Plan 736 — Supports AD&DB, Term & CI Riders)" },
-    { "href": "lic-amritbaal-calculator", "label": "LIC Amritbaal (Plan 774 — Supports PWB Rider for Parents)" },
-    { "href": "lic-bima-lakshmi-calculator", "label": "LIC Bima Lakshmi (Plan 881 — Supports Female CI Rider)" },
-    { "href": "lic-siip-calculator", "label": "LIC SIIP (Plan 752 — Supports Linked ADB 512A211V02)" },
-    { "href": "lic-new-tech-term-calculator", "label": "LIC New Tech-Term (Plan 954 — Supports Accident Rider)" },
-    { "href": "lic-health-shield-calculator", "label": "LIC Health Shield (Plan 907 — Standalone Health Plan)" }
+    {
+      "href": "lic-jeevan-labh-calculator",
+      "label": "LIC Jeevan Labh (Plan 736 — Supports AD&DB, Term & CI Riders)"
+    },
+    {
+      "href": "lic-amritbaal-calculator",
+      "label": "LIC Amritbaal (Plan 774 — Supports PWB Rider for Parents)"
+    },
+    {
+      "href": "lic-bima-lakshmi-calculator",
+      "label": "LIC Bima Lakshmi (Plan 881 — Supports Female CI Rider)"
+    },
+    {
+      "href": "lic-siip-calculator",
+      "label": "LIC SIIP (Plan 752 — Supports Linked ADB 512A211V02)"
+    },
+    {
+      "href": "lic-new-tech-term-calculator",
+      "label": "LIC New Tech-Term (Plan 954 — Supports Accident Rider)"
+    },
+    {
+      "href": "lic-health-shield-calculator",
+      "label": "LIC Health Shield (Plan 907 — Standalone Health Plan)"
+    }
   ],
   "sections": [
     {
@@ -27,15 +45,55 @@
         {
           "type": "table",
           "caption": "All 7 active LIC riders cross-checked against LIC official Rider Plans listing (December 2026).",
-          "headers": ["Official Rider Name", "Active UIN", "Max Rider Cover Cap", "Core Trigger &amp; Payout"],
+          "headers": [
+            "Official Rider Name",
+            "Active UIN",
+            "Max Rider Cover Cap",
+            "Core Trigger &amp; Payout"
+          ],
           "rows": [
-            ["<strong>LIC's Accident Benefit Rider</strong>", "<code>512B203V03</code>", "Up to Base SA (<strong>₹1 Cr</strong> aggregate; ₹2 Cr armed/police)", "100% Rider SA lump sum on accidental death within 180 days (cover till age 70)"],
-            ["<strong>LIC's Accidental Death &amp; Disability Benefit (AD&amp;DB) Rider</strong>", "<code>512B209V02</code>", "Up to Base SA (<strong>₹1 Cr</strong> aggregate; ₹2 Cr armed/police)", "100% lump sum on accidental death; OR <strong>1/120th monthly for 10 yrs + base premium waiver</strong> on total permanent disability"],
-            ["<strong>LIC's Linked Accidental Death Benefit Rider</strong>", "<code>512A211V02</code>", "Up to Base SA (<strong>₹1 Cr</strong> aggregate)", "For ULIPs (752, 749, 873, 886): costs <strong>₹0.40 per ₹1,000 SA/yr</strong> deducted via monthly unit cancellation"],
-            ["<strong>LIC's Premium Waiver Benefit (PWB) Rider</strong>", "<code>512B204V04</code>", "Waives all future base policy premiums", "Essential on child plans (774, 732, 734): if proposer-parent dies, LIC waives remaining premiums so child maturity stays intact"],
-            ["<strong>LIC's New Term Assurance Rider</strong>", "<code>512B210V02</code>", "₹1L to <strong>₹25,00,000</strong> (≤ Base SA)", "Attachable at policy inception only; pays extra lump sum on death from <em>any</em> cause (natural or accidental)"],
-            ["<strong>LIC's Critical Illness Health Rider</strong>", "<code>512B227V01</code>", "₹1L to <strong>₹25,00,000</strong> (≤ Base SA)", "Pays 100% Rider SA fixed cash on first diagnosis of <strong>15 listed major critical illnesses</strong> (90-day wait, 30-day survival)"],
-            ["<strong>LIC's Female Critical Illness Benefit Rider</strong>", "<code>512B226V01</code>", "Per base female plan limits (up to ₹25L)", "Tailored for women's plans (e.g., <a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Bima Lakshmi 881</a>): covers female-specific cancers, autoimmune &amp; pregnancy complications"]
+            [
+              "<strong>LIC's Accident Benefit Rider</strong>",
+              "<code>512B203V03</code>",
+              "Up to Base SA (<strong>₹1 Cr</strong> aggregate; ₹2 Cr armed/police)",
+              "100% Rider SA lump sum on accidental death within 180 days (cover till age 70)"
+            ],
+            [
+              "<strong>LIC's Accidental Death &amp; Disability Benefit (AD&amp;DB) Rider</strong>",
+              "<code>512B209V02</code>",
+              "Up to Base SA (<strong>₹1 Cr</strong> aggregate; ₹2 Cr armed/police)",
+              "100% lump sum on accidental death; OR <strong>1/120th monthly for 10 yrs + base premium waiver</strong> on total permanent disability"
+            ],
+            [
+              "<strong>LIC's Linked Accidental Death Benefit Rider</strong>",
+              "<code>512A211V02</code>",
+              "Up to Base SA (<strong>₹1 Cr</strong> aggregate)",
+              "For ULIPs (752, 749, 873, 886): costs <strong>₹0.40 per ₹1,000 SA/yr</strong> deducted via monthly unit cancellation"
+            ],
+            [
+              "<strong>LIC's Premium Waiver Benefit (PWB) Rider</strong>",
+              "<code>512B204V04</code>",
+              "Waives all future base policy premiums",
+              "Essential on child plans (774, 732, 734): if proposer-parent dies, LIC waives remaining premiums so child maturity stays intact"
+            ],
+            [
+              "<strong>LIC's New Term Assurance Rider</strong>",
+              "<code>512B210V02</code>",
+              "₹1L to <strong>₹25,00,000</strong> (≤ Base SA)",
+              "Attachable at policy inception only; pays extra lump sum on death from <em>any</em> cause (natural or accidental)"
+            ],
+            [
+              "<strong>LIC's Critical Illness Health Rider</strong>",
+              "<code>512B227V01</code>",
+              "₹1L to <strong>₹25,00,000</strong> (≤ Base SA)",
+              "Pays 100% Rider SA fixed cash on first diagnosis of <strong>15 listed major critical illnesses</strong> (90-day wait, 30-day survival)"
+            ],
+            [
+              "<strong>LIC's Female Critical Illness Benefit Rider</strong>",
+              "<code>512B226V01</code>",
+              "Per base female plan limits (up to ₹25L)",
+              "Tailored for women's plans (e.g., <a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Bima Lakshmi 881</a>): covers female-specific cancers, autoimmune &amp; pregnancy complications"
+            ]
           ]
         }
       ]

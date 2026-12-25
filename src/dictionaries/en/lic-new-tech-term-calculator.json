@@ -8,13 +8,34 @@
   "faq_title": "LIC New Tech-Term (Plan 954): Common Questions",
   "related_title": "Compare Active LIC Term & Rider Calculators",
   "related_links": [
-    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876 — Ages 18–45 Online)" },
-    { "href": "lic-yuva-term-calculator", "label": "LIC Yuva Term (Plan 875 — Ages 18–45 Offline)" },
-    { "href": "lic-bima-kavach-calculator", "label": "LIC Bima Kavach (Plan 887 — ₹2 Cr+ Cover till Age 100)" },
-    { "href": "lic-saral-jeevan-bima-calculator", "label": "LIC Saral Jeevan Bima (Plan 859 — ₹5L–₹25L)" },
-    { "href": "lic-jeevan-raksha-calculator", "label": "LIC Jeevan Raksha (Plan 894 — ₹5L–₹24L)" },
-    { "href": "lic-riders-guide", "label": "LIC Official Accident & Term Riders Guide" },
-    { "href": "lic-vs-sip-calculator", "label": "Term Plan + SIP vs Endowment Calculator" }
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC Digi Term (Plan 876 — Ages 18–45 Online)"
+    },
+    {
+      "href": "lic-yuva-term-calculator",
+      "label": "LIC Yuva Term (Plan 875 — Ages 18–45 Offline)"
+    },
+    {
+      "href": "lic-bima-kavach-calculator",
+      "label": "LIC Bima Kavach (Plan 887 — ₹2 Cr+ Cover till Age 100)"
+    },
+    {
+      "href": "lic-saral-jeevan-bima-calculator",
+      "label": "LIC Saral Jeevan Bima (Plan 859 — ₹5L–₹25L)"
+    },
+    {
+      "href": "lic-jeevan-raksha-calculator",
+      "label": "LIC Jeevan Raksha (Plan 894 — ₹5L–₹24L)"
+    },
+    {
+      "href": "lic-riders-guide",
+      "label": "LIC Official Accident & Term Riders Guide"
+    },
+    {
+      "href": "lic-vs-sip-calculator",
+      "label": "Term Plan + SIP vs Endowment Calculator"
+    }
   ],
   "sections": [
     {
@@ -28,17 +49,47 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's New Tech-Term (Plan 954, UIN: 512N351V02).",
-          "headers": ["Parameter", "Official Plan 954 Specification"],
+          "headers": [
+            "Parameter",
+            "Official Plan 954 Specification"
+          ],
           "rows": [
-            ["Plan Number &amp; Active UIN", "<strong>954 / 512N351V02</strong> (Supersedes earlier Plan 854 &amp; 512N351V01)"],
-            ["Purchase Channel", "<strong>100% Online Direct</strong> via <code>licindia.in</code> (no agent commission)"],
-            ["Entry Age &amp; Max Cover Age", "<strong>18 to 65 years</strong> (last birthday) · Max Maturity Age: <strong>80 years</strong>"],
-            ["Policy Term", "<strong>10 to 40 years</strong>"],
-            ["Basic Sum Assured", "Minimum <strong>₹50,00,000 (₹50 Lakh)</strong> · No upper limit (subject to income underwriting)"],
-            ["Death Benefit Options", "<strong>Option I: Level SA</strong> · <strong>Option II: Increasing SA</strong> (+10%/yr Y6–Y15 up to 2× BSA)"],
-            ["Premium Payment Options", "<strong>Regular Pay</strong>, <strong>Limited Pay</strong> (Term − 5 or Term − 10 yrs), or <strong>Single Pay</strong>"],
-            ["Optional Rider", "LIC's Accident Benefit Rider (UIN: <code>512B203V03</code>) under Regular/Limited Pay"],
-            ["GST on Premium", "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST eliminated)"]
+            [
+              "Plan Number &amp; Active UIN",
+              "<strong>954 / 512N351V02</strong> (Supersedes earlier Plan 854 &amp; 512N351V01)"
+            ],
+            [
+              "Purchase Channel",
+              "<strong>100% Online Direct</strong> via <code>licindia.in</code> (no agent commission)"
+            ],
+            [
+              "Entry Age &amp; Max Cover Age",
+              "<strong>18 to 65 years</strong> (last birthday) · Max Maturity Age: <strong>80 years</strong>"
+            ],
+            [
+              "Policy Term",
+              "<strong>10 to 40 years</strong>"
+            ],
+            [
+              "Basic Sum Assured",
+              "Minimum <strong>₹50,00,000 (₹50 Lakh)</strong> · No upper limit (subject to income underwriting)"
+            ],
+            [
+              "Death Benefit Options",
+              "<strong>Option I: Level SA</strong> · <strong>Option II: Increasing SA</strong> (+10%/yr Y6–Y15 up to 2× BSA)"
+            ],
+            [
+              "Premium Payment Options",
+              "<strong>Regular Pay</strong>, <strong>Limited Pay</strong> (Term − 5 or Term − 10 yrs), or <strong>Single Pay</strong>"
+            ],
+            [
+              "Optional Rider",
+              "LIC's Accident Benefit Rider (UIN: <code>512B203V03</code>) under Regular/Limited Pay"
+            ],
+            [
+              "GST on Premium",
+              "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST eliminated)"
+            ]
           ]
         }
       ]

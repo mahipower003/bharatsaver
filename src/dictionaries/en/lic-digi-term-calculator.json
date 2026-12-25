@@ -1,7 +1,7 @@
 {
   "meta_title": "LIC Digi Term Plan 876 Calculator 2026 | Rates & 0% GST",
   "meta_description": "Check LIC Digi Term (Plan 876, UIN 512N356V02) official brochure samples, Level vs Increasing SA (2×), 18%→0% GST savings & installment rules.",
-  "og_title": "LIC Digi Term Plan 876 Calculator (UIN 512N356V02) | BharatSaver",
+  "og_title": "LIC Digi Term Plan 876 Calculator (UIN 512N356V02)",
   "og_description": "Compare all 24 official ₹50L/20Y brochure premiums, Increasing Sum Assured doubling curve, 0% GST savings & Digi Term vs Tech-Term vs Yuva Term.",
   "h1": "LIC Digi Term Calculator 2026 (Plan 876) — Official Samples & 0% GST",
   "hero_subtitle": "Compare Level vs Increasing Sum Assured (doubles by Year 15), load all 24 official brochure premiums (₹50L/20Y), check 18%→0% GST savings, and verify installment payout rules for UIN 512N356V02.",
@@ -86,12 +86,54 @@
             "Single Premium"
           ],
           "rows": [
-            ["Option I — Level SA", "20 yrs", "₹3,600 / yr", "₹4,100 / yr", "₹5,200 / yr", "₹37,750"],
-            ["Option I — Level SA", "30 yrs", "₹4,700 / yr", "₹5,400 / yr", "₹6,950 / yr", "₹50,850"],
-            ["Option I — Level SA", "40 yrs", "₹9,400 / yr", "₹10,850 / yr", "₹14,050 / yr", "₹1,04,900"],
-            ["Option II — Increasing SA", "20 yrs", "₹4,650 / yr", "₹5,350 / yr", "₹6,850 / yr", "₹50,100"],
-            ["Option II — Increasing SA", "30 yrs", "₹6,600 / yr", "₹7,650 / yr", "₹9,850 / yr", "₹72,950"],
-            ["Option II — Increasing SA", "40 yrs", "₹14,400 / yr", "₹16,750 / yr", "₹21,700 / yr", "₹1,63,250"]
+            [
+              "Option I — Level SA",
+              "20 yrs",
+              "₹3,600 / yr",
+              "₹4,100 / yr",
+              "₹5,200 / yr",
+              "₹37,750"
+            ],
+            [
+              "Option I — Level SA",
+              "30 yrs",
+              "₹4,700 / yr",
+              "₹5,400 / yr",
+              "₹6,950 / yr",
+              "₹50,850"
+            ],
+            [
+              "Option I — Level SA",
+              "40 yrs",
+              "₹9,400 / yr",
+              "₹10,850 / yr",
+              "₹14,050 / yr",
+              "₹1,04,900"
+            ],
+            [
+              "Option II — Increasing SA",
+              "20 yrs",
+              "₹4,650 / yr",
+              "₹5,350 / yr",
+              "₹6,850 / yr",
+              "₹50,100"
+            ],
+            [
+              "Option II — Increasing SA",
+              "30 yrs",
+              "₹6,600 / yr",
+              "₹7,650 / yr",
+              "₹9,850 / yr",
+              "₹72,950"
+            ],
+            [
+              "Option II — Increasing SA",
+              "40 yrs",
+              "₹14,400 / yr",
+              "₹16,750 / yr",
+              "₹21,700 / yr",
+              "₹1,63,250"
+            ]
           ],
           "caption": "Source: Official LIC Digi Term (Plan 876, UIN: 512N356V02) Sales Brochure. Excl. taxes/rider premiums; 0% GST applies on individual policies from 22 Sep 2025."
         },
@@ -107,17 +149,47 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Parameter", "Official Rule (Plan 876 · UIN: 512N356V02)"],
+          "headers": [
+            "Parameter",
+            "Official Rule (Plan 876 · UIN: 512N356V02)"
+          ],
           "rows": [
-            ["Distribution Channel", "Online-only via licindia.in (offline twin: Yuva Term 875)"],
-            ["Entry Age (last birthday)", "18 to 45 years"],
-            ["Maturity Age", "33 to 75 years"],
-            ["Policy Term (Regular / Single / PPT 10)", "15 to 40 years (subject to maturity age 33–75)"],
-            ["Policy Term (Limited Pay 15Y)", "20 to 40 years (subject to maturity age 33–75)"],
-            ["Minimum Basic Sum Assured", "₹50,00,000 (₹50 Lakh)"],
-            ["Standard Maximum Basic Sum Assured", "₹5,00,00,000 (₹5 Cr); higher case-by-case via underwriting"],
-            ["Premium Payment Modes", "Yearly (0% loading) or Half-Yearly (+2% conversion rate, divided by 2)"],
-            ["Discounts & Rate Tiers", "High SA rebates, lower female rates, non-smoker rates (Urinary Cotinine test)"]
+            [
+              "Distribution Channel",
+              "Online-only via licindia.in (offline twin: Yuva Term 875)"
+            ],
+            [
+              "Entry Age (last birthday)",
+              "18 to 45 years"
+            ],
+            [
+              "Maturity Age",
+              "33 to 75 years"
+            ],
+            [
+              "Policy Term (Regular / Single / PPT 10)",
+              "15 to 40 years (subject to maturity age 33–75)"
+            ],
+            [
+              "Policy Term (Limited Pay 15Y)",
+              "20 to 40 years (subject to maturity age 33–75)"
+            ],
+            [
+              "Minimum Basic Sum Assured",
+              "₹50,00,000 (₹50 Lakh)"
+            ],
+            [
+              "Standard Maximum Basic Sum Assured",
+              "₹5,00,00,000 (₹5 Cr); higher case-by-case via underwriting"
+            ],
+            [
+              "Premium Payment Modes",
+              "Yearly (0% loading) or Half-Yearly (+2% conversion rate, divided by 2)"
+            ],
+            [
+              "Discounts & Rate Tiers",
+              "High SA rebates, lower female rates, non-smoker rates (Urinary Cotinine test)"
+            ]
           ]
         },
         {
@@ -136,13 +208,43 @@
         },
         {
           "type": "table",
-          "headers": ["Policy Year (Age)", "Option I: Level Cover", "Option II: Increasing Cover", "Rule Applied"],
+          "headers": [
+            "Policy Year (Age)",
+            "Option I: Level Cover",
+            "Option II: Increasing Cover",
+            "Rule Applied"
+          ],
           "rows": [
-            ["Years 1–5 (Age 30–34)", "₹1.00 Cr", "₹1.00 Cr", "100% of Basic SA"],
-            ["Year 6 (Age 35)", "₹1.00 Cr", "₹1.10 Cr", "+10% of Basic SA (first step-up)"],
-            ["Year 10 (Age 39)", "₹1.00 Cr", "₹1.50 Cr", "+50% cumulative step-up"],
-            ["Year 15 (Age 44)", "₹1.00 Cr", "₹2.00 Cr", "Reaches 2× cap (+100%)"],
-            ["Years 16–30 (Age 45–59)", "₹1.00 Cr", "₹2.00 Cr", "Flat at 2× Basic SA until maturity"]
+            [
+              "Years 1–5 (Age 30–34)",
+              "₹1.00 Cr",
+              "₹1.00 Cr",
+              "100% of Basic SA"
+            ],
+            [
+              "Year 6 (Age 35)",
+              "₹1.00 Cr",
+              "₹1.10 Cr",
+              "+10% of Basic SA (first step-up)"
+            ],
+            [
+              "Year 10 (Age 39)",
+              "₹1.00 Cr",
+              "₹1.50 Cr",
+              "+50% cumulative step-up"
+            ],
+            [
+              "Year 15 (Age 44)",
+              "₹1.00 Cr",
+              "₹2.00 Cr",
+              "Reaches 2× cap (+100%)"
+            ],
+            [
+              "Years 16–30 (Age 45–59)",
+              "₹1.00 Cr",
+              "₹2.00 Cr",
+              "Flat at 2× Basic SA until maturity"
+            ]
           ]
         },
         {
@@ -165,14 +267,56 @@
         },
         {
           "type": "table",
-          "headers": ["Feature", "Digi Term (876)", "New Tech-Term (954)", "Yuva Term (875)", "Leading Private Term Plans"],
+          "headers": [
+            "Feature",
+            "Digi Term (876)",
+            "New Tech-Term (954)",
+            "Yuva Term (875)",
+            "Leading Private Term Plans"
+          ],
           "rows": [
-            ["Buy Channel", "Online only (licindia.in)", "Online only (licindia.in)", "Offline (agents/branches)", "Online / aggregator"],
-            ["Entry Age", "18–45 yrs", "18–65 yrs", "18–45 yrs", "18–65 yrs (varies)"],
-            ["Max Maturity Age", "75 yrs", "80 yrs", "75 yrs", "Up to 80–85 yrs"],
-            ["Basic SA Range", "₹50L – ₹5 Cr*", "₹50L – No fixed ceiling*", "₹50L – ₹5 Cr*", "Often ₹50L – ₹25 Cr+"],
-            ["Rider Breadth", "Accident Benefit Rider (512B203V03)", "Accident Benefit Rider", "Accident Benefit Rider", "CI, Waiver of Premium, Terminal Illness"],
-            ["Best Fit For", "Under 45, online, LIC trust", "Age 46+ or >₹5 Cr cover", "Under 45 wanting agent help", "Lowest price or Critical Illness riders"]
+            [
+              "Buy Channel",
+              "Online only (licindia.in)",
+              "Online only (licindia.in)",
+              "Offline (agents/branches)",
+              "Online / aggregator"
+            ],
+            [
+              "Entry Age",
+              "18–45 yrs",
+              "18–65 yrs",
+              "18–45 yrs",
+              "18–65 yrs (varies)"
+            ],
+            [
+              "Max Maturity Age",
+              "75 yrs",
+              "80 yrs",
+              "75 yrs",
+              "Up to 80–85 yrs"
+            ],
+            [
+              "Basic SA Range",
+              "₹50L – ₹5 Cr*",
+              "₹50L – No fixed ceiling*",
+              "₹50L – ₹5 Cr*",
+              "Often ₹50L – ₹25 Cr+"
+            ],
+            [
+              "Rider Breadth",
+              "Accident Benefit Rider (512B203V03)",
+              "Accident Benefit Rider",
+              "Accident Benefit Rider",
+              "CI, Waiver of Premium, Terminal Illness"
+            ],
+            [
+              "Best Fit For",
+              "Under 45, online, LIC trust",
+              "Age 46+ or >₹5 Cr cover",
+              "Under 45 wanting agent help",
+              "Lowest price or Critical Illness riders"
+            ]
           ],
           "caption": "*Amounts above standard ceilings are reviewed case-by-case under underwriting and reinsurer rules."
         }
@@ -188,11 +332,31 @@
         },
         {
           "type": "table",
-          "headers": ["Annual Base Premium", "Pre-22 Sep 2025 (18% GST)", "Current Payable (0% GST)", "Savings Over 20Y"],
+          "headers": [
+            "Annual Base Premium",
+            "Pre-22 Sep 2025 (18% GST)",
+            "Current Payable (0% GST)",
+            "Savings Over 20Y"
+          ],
           "rows": [
-            ["₹4,700 (Age 30, ₹50L ref)", "₹5,546 (+₹846)", "₹4,700", "₹16,920"],
-            ["₹11,500 (illustrative)", "₹13,570 (+₹2,070)", "₹11,500", "₹41,400"],
-            ["₹24,000 (illustrative)", "₹28,320 (+₹4,320)", "₹24,000", "₹86,400"]
+            [
+              "₹4,700 (Age 30, ₹50L ref)",
+              "₹5,546 (+₹846)",
+              "₹4,700",
+              "₹16,920"
+            ],
+            [
+              "₹11,500 (illustrative)",
+              "₹13,570 (+₹2,070)",
+              "₹11,500",
+              "₹41,400"
+            ],
+            [
+              "₹24,000 (illustrative)",
+              "₹28,320 (+₹4,320)",
+              "₹24,000",
+              "₹86,400"
+            ]
           ]
         },
         {

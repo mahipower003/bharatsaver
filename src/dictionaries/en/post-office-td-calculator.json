@@ -1,7 +1,7 @@
 {
   "meta_title": "Post Office TD Calculator 2026 – 1–5 Yr Rates (Up to 7.5%)",
   "meta_description": "Calculate Post Office Time Deposit (TD) annual interest payout for 1-yr (6.9%), 2-yr (7.0%), 3-yr (7.1%) & 5-yr (7.5% Sec 80C). Official India Post rules.",
-  "og_title": "Post Office TD Calculator 2026 (Up to 7.5% p.a.) | BharatSaver",
+  "og_title": "Post Office TD Calculator 2026 (Up to 7.5% p.a.)",
   "og_description": "Estimate annual interest payouts and Section 80C tax benefits on India Post 1, 2, 3, and 5-year Time Deposits.",
   "h1": "Post Office TD Calculator — 1, 2, 3 & 5-Year Rates, Annual Payout & Rules",
   "hero_subtitle": "Calculate exact annual interest payouts (quarterly compounded, paid yearly) and total returns across all four India Post Time Deposit tenures.",
@@ -46,7 +46,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "If you are thinking about opening a <strong>Post Office Time Deposit (TD)</strong>, here is something I always point out first: unlike a cumulative bank FD, India Post calculates TD interest quarterly but <strong>pays it out once every year</strong> into your Post Office Savings Account and returns your original principal at maturity."
+          "text": "If you are thinking about opening a <strong>Post Office Time Deposit (TD)</strong>, note this first: unlike a cumulative bank FD, India Post calculates TD interest quarterly but <strong>pays it out once every year</strong> into your Post Office Savings Account and returns your original principal at maturity."
         },
         {
           "type": "paragraph",
@@ -61,12 +61,42 @@
         {
           "type": "table",
           "caption": "India Post Time Deposit (TD) Interest Rates & Tax Rules (2026)",
-          "headers": ["Tenure", "Nominal Rate", "Effective Annual Yield", "Sec 80C Eligible?", "Premature Lock-In"],
+          "headers": [
+            "Tenure",
+            "Nominal Rate",
+            "Effective Annual Yield",
+            "Sec 80C Eligible?",
+            "Premature Lock-In"
+          ],
           "rows": [
-            ["1-Year TD", "6.90% p.a.", "~7.08%", "No", "6 months min; SB rate if closed 6–12m"],
-            ["2-Year TD", "7.00% p.a.", "~7.19%", "No", "6 months min; reduced rate after 1 yr"],
-            ["3-Year TD", "7.10% p.a.", "~7.29%", "No", "6 months min; reduced rate after 1 yr"],
-            ["5-Year TD", "7.50% p.a.", "~7.71%", "Yes (Old Regime)", "6 months min; 80C clawback risk if exited"]
+            [
+              "1-Year TD",
+              "6.90% p.a.",
+              "~7.08%",
+              "No",
+              "6 months min; SB rate if closed 6–12m"
+            ],
+            [
+              "2-Year TD",
+              "7.00% p.a.",
+              "~7.19%",
+              "No",
+              "6 months min; reduced rate after 1 yr"
+            ],
+            [
+              "3-Year TD",
+              "7.10% p.a.",
+              "~7.29%",
+              "No",
+              "6 months min; reduced rate after 1 yr"
+            ],
+            [
+              "5-Year TD",
+              "7.50% p.a.",
+              "~7.71%",
+              "Yes (Old Regime)",
+              "6 months min; 80C clawback risk if exited"
+            ]
           ]
         }
       ]
@@ -114,11 +144,35 @@
         {
           "type": "table",
           "caption": "Annual Interest Credited Every Year vs Total Interest Over Full Tenure",
-          "headers": ["Deposit Amount", "1-Yr TD (6.9%)", "2-Yr TD (7.0% / yr)", "3-Yr TD (7.1% / yr)", "5-Yr TD (7.5% / yr)"],
+          "headers": [
+            "Deposit Amount",
+            "1-Yr TD (6.9%)",
+            "2-Yr TD (7.0% / yr)",
+            "3-Yr TD (7.1% / yr)",
+            "5-Yr TD (7.5% / yr)"
+          ],
           "rows": [
-            ["₹1,00,000", "₹7,081", "₹7,186 / yr (₹14,372)", "₹7,291 / yr (₹21,874)", "₹7,714 / yr (₹38,568)"],
-            ["₹5,00,000", "₹35,403", "₹35,930 / yr (₹71,859)", "₹36,456 / yr (₹1,09,369)", "₹38,568 / yr (₹1,92,840)"],
-            ["₹10,00,000", "₹70,806", "₹71,859 / yr (₹1,43,718)", "₹72,913 / yr (₹2,18,738)", "₹77,136 / yr (₹3,85,680)"]
+            [
+              "₹1,00,000",
+              "₹7,081",
+              "₹7,186 / yr (₹14,372)",
+              "₹7,291 / yr (₹21,874)",
+              "₹7,714 / yr (₹38,568)"
+            ],
+            [
+              "₹5,00,000",
+              "₹35,403",
+              "₹35,930 / yr (₹71,859)",
+              "₹36,456 / yr (₹1,09,369)",
+              "₹38,568 / yr (₹1,92,840)"
+            ],
+            [
+              "₹10,00,000",
+              "₹70,806",
+              "₹71,859 / yr (₹1,43,718)",
+              "₹72,913 / yr (₹2,18,738)",
+              "₹77,136 / yr (₹3,85,680)"
+            ]
           ]
         }
       ]

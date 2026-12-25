@@ -1,7 +1,7 @@
 {
   "meta_title": "₹5 லட்சத்திற்கு மேல் எந்த LIC திட்டம் வரி இல்லாதது? 10(10D) வழிகாட்டி",
   "meta_description": "LIC பீமா ஸ்ரீ (748), பீமா ரத்னா (764), ஜீவன் உத்சவ் (771), ஜீவன் லாப் (736), பீமா பிளாட்டினம் (770) & பீமா லக்ஷ்மி (881) ₹5 லட்சம் பிரிவு 10(10D) விதியைச் சரிபார்க்கவும்.",
-  "og_title": "LIC ₹5 லட்சம் பிரிவு 10(10D) வரி விலக்கு ஒப்பீட்டு வழிகாட்டி 2026 | BharatSaver",
+  "og_title": "LIC ₹5 லட்சம் பிரிவு 10(10D) வரி விலக்கு ஒப்பீட்டு வழிகாட்டி 2026",
   "og_description": "10 முக்கிய LIC திட்டங்களுக்கான 10% காப்பீட்டுத் தொகை விதி மற்றும் ₹5 லட்சம் மொத்த பிரீமியம் வரி அட்டவணை.",
   "h1": "₹5 லட்சத்திற்கு மேல் எந்த LIC திட்டம் வரி இல்லாதது? (பிரிவு 10(10D) வழிகாட்டி 2026)",
   "hero_subtitle": "₹5 லட்சம் மொத்த நான்-ULIP வருடாந்திர பிரீமியம் உச்சவரம்பு, 10% அடிப்படை காப்பீட்டுத் தொகை விதி, ஏப்ரல் 1, 2023-க்கு முந்தைய விலக்கு மற்றும் முக்கிய LIC திட்டங்களின் நேரடி வரி ஒப்பீடு.",
@@ -62,18 +62,95 @@
         {
           "type": "table",
           "caption": "டிசம்பர் 2026 சரிபார்க்கப்பட்டது. வாங்கும் முன் அந்தந்த கால்குலேட்டரில் உங்கள் வயது மற்றும் காப்பீட்டுத் தொகையைச் சரிபார்க்கவும்.",
-          "headers": ["LIC திட்டம்", "குறைந்தபட்ச SA", "10% விதி ஆபத்து", "₹5L வரம்பு புள்ளி", "உத்தரவாத / சராசரி IRR", "கால்குலேட்டர்"],
+          "headers": [
+            "LIC திட்டம்",
+            "குறைந்தபட்ச SA",
+            "10% விதி ஆபத்து",
+            "₹5L வரம்பு புள்ளி",
+            "உத்தரவாத / சராசரி IRR",
+            "கால்குலேட்டர்"
+          ],
           "rows": [
-            ["<strong>பீமா ஸ்ரீ (748 / 948)</strong>", "₹10L", "<strong class=\"text-amber-700\">அதிகம்</strong> (14Y காலத்தில் 10.9%–11.9%)", "~₹45L–₹55L+ SA", "~3.85%–4.52% உத்தரவாதம்", "<a href=\"/{lang}/lic-bima-shree-calculator\" class=\"text-primary underline\">Plan 748</a>"],
-            ["<strong>பீமா ரத்னா (764 / 864)</strong>", "₹5L", "மிதமானது (15Y/11PPT சரிபார்க்கவும்)", "~₹50L–₹65L+ SA", "~5.0%–5.5% உத்தரவாதம்", "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Plan 764</a>"],
-            ["<strong>ஜீவன் உத்சவ் (771 / 883)</strong>", "₹5L", "<strong class=\"text-amber-700\">அதிகம்</strong> (5–8Y PPT &amp; சிங்கிள் 883 தோல்வி)", "~₹40L–₹60L+ SA", "~5.0%–5.5% உத்தரவாதம்", "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Plan 771</a>"],
-            ["<strong>ஜீவன் லாப் (736 / 936)</strong>", "₹2L", "<strong class=\"text-emerald-700\">குறைவு</strong> (21Y/15PPT &amp; 25Y/16PPT 10%-க்கு கீழ்)", "~₹85L–₹1Cr+ SA", "~5.1%–5.7% (போனஸ் சார்ந்தது)", "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Plan 736</a>"],
-            ["<strong>பீமா பிளாட்டினம் (770)</strong>", "₹3L", "<strong class=\"text-amber-700\">மிக அதிகம்</strong> (PPT 18 மட்டுமே தேர்ச்சி)", "குறுகிய PPT-ல் குறைவு", "~4.8%–5.2%+ உத்தரவாதம்", "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>"],
-            ["<strong>பீமா லக்ஷ்மி (881)</strong>", "₹2L", "<strong class=\"text-amber-700\">அதிகம்</strong> (15Y PPT-ல் 11.2%–16.6%)", "விருப்பத்தைப் பொறுத்தது", "~4.66%–4.69% உத்தரவாதம்", "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>"],
-            ["<strong>நியூ ஜீவன் சாத்தி (888)</strong>", "₹3L", "<strong class=\"text-amber-700\">Option I தோல்வி</strong> (1.25× SP) · Option II தேர்ச்சி", "சிங்கிள் பிரீமியம் &gt; ₹5L தோல்வி", "₹70/₹1k GA", "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>"],
-            ["<strong>நியூ ஜீவன் சாத்தி லி. (889)</strong>", "₹3L", "<strong class=\"text-amber-700\">5Y/10Y PPT-ல் அதிகம்</strong> (&gt;10% SA)", "வருடாந்திர AP &gt; ₹5L தோல்வி", "~3.75%–5.25% உத்தரவாதம்", "<a href=\"/{lang}/lic-new-jeevan-sathi-limited-calculator\" class=\"text-primary underline\">Plan 889</a>"],
-            ["<strong>நியூ பீமா ஜோதி (890)</strong>", "₹1.25L", "மிதமானது (15Y/10PPT சரிபார்க்கவும்)", "வருடாந்திர AP &gt; ₹5L தோல்வி", "~3.49%–5%+ உத்தரவாதம்", "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>"],
-            ["<strong>நவ் ஜீவன் ஸ்ரீ (912)</strong>", "₹5L", "<strong class=\"text-amber-700\">6Y/8Y/10Y PPT-ல் அதிகம்</strong> (&gt;10% SA)", "வருடாந்திர AP &gt; ₹5L தோல்வி", "~5.50%–5.91% உத்தரவாதம்", "<a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Plan 912</a>"]
+            [
+              "<strong>பீமா ஸ்ரீ (748 / 948)</strong>",
+              "₹10L",
+              "<strong class=\"text-amber-700\">அதிகம்</strong> (14Y காலத்தில் 10.9%–11.9%)",
+              "~₹45L–₹55L+ SA",
+              "~3.85%–4.52% உத்தரவாதம்",
+              "<a href=\"/{lang}/lic-bima-shree-calculator\" class=\"text-primary underline\">Plan 748</a>"
+            ],
+            [
+              "<strong>பீமா ரத்னா (764 / 864)</strong>",
+              "₹5L",
+              "மிதமானது (15Y/11PPT சரிபார்க்கவும்)",
+              "~₹50L–₹65L+ SA",
+              "~5.0%–5.5% உத்தரவாதம்",
+              "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Plan 764</a>"
+            ],
+            [
+              "<strong>ஜீவன் உத்சவ் (771 / 883)</strong>",
+              "₹5L",
+              "<strong class=\"text-amber-700\">அதிகம்</strong> (5–8Y PPT &amp; சிங்கிள் 883 தோல்வி)",
+              "~₹40L–₹60L+ SA",
+              "~5.0%–5.5% உத்தரவாதம்",
+              "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Plan 771</a>"
+            ],
+            [
+              "<strong>ஜீவன் லாப் (736 / 936)</strong>",
+              "₹2L",
+              "<strong class=\"text-emerald-700\">குறைவு</strong> (21Y/15PPT &amp; 25Y/16PPT 10%-க்கு கீழ்)",
+              "~₹85L–₹1Cr+ SA",
+              "~5.1%–5.7% (போனஸ் சார்ந்தது)",
+              "<a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Plan 736</a>"
+            ],
+            [
+              "<strong>பீமா பிளாட்டினம் (770)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">மிக அதிகம்</strong> (PPT 18 மட்டுமே தேர்ச்சி)",
+              "குறுகிய PPT-ல் குறைவு",
+              "~4.8%–5.2%+ உத்தரவாதம்",
+              "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>"
+            ],
+            [
+              "<strong>பீமா லக்ஷ்மி (881)</strong>",
+              "₹2L",
+              "<strong class=\"text-amber-700\">அதிகம்</strong> (15Y PPT-ல் 11.2%–16.6%)",
+              "விருப்பத்தைப் பொறுத்தது",
+              "~4.66%–4.69% உத்தரவாதம்",
+              "<a href=\"/{lang}/lic-bima-lakshmi-calculator\" class=\"text-primary underline\">Plan 881</a>"
+            ],
+            [
+              "<strong>நியூ ஜீவன் சாத்தி (888)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">Option I தோல்வி</strong> (1.25× SP) · Option II தேர்ச்சி",
+              "சிங்கிள் பிரீமியம் &gt; ₹5L தோல்வி",
+              "₹70/₹1k GA",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888</a>"
+            ],
+            [
+              "<strong>நியூ ஜீவன் சாத்தி லி. (889)</strong>",
+              "₹3L",
+              "<strong class=\"text-amber-700\">5Y/10Y PPT-ல் அதிகம்</strong> (&gt;10% SA)",
+              "வருடாந்திர AP &gt; ₹5L தோல்வி",
+              "~3.75%–5.25% உத்தரவாதம்",
+              "<a href=\"/{lang}/lic-new-jeevan-sathi-limited-calculator\" class=\"text-primary underline\">Plan 889</a>"
+            ],
+            [
+              "<strong>நியூ பீமா ஜோதி (890)</strong>",
+              "₹1.25L",
+              "மிதமானது (15Y/10PPT சரிபார்க்கவும்)",
+              "வருடாந்திர AP &gt; ₹5L தோல்வி",
+              "~3.49%–5%+ உத்தரவாதம்",
+              "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>"
+            ],
+            [
+              "<strong>நவ் ஜீவன் ஸ்ரீ (912)</strong>",
+              "₹5L",
+              "<strong class=\"text-amber-700\">6Y/8Y/10Y PPT-ல் அதிகம்</strong> (&gt;10% SA)",
+              "வருடாந்திர AP &gt; ₹5L தோல்வி",
+              "~5.50%–5.91% உத்தரவாதம்",
+              "<a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Plan 912</a>"
+            ]
           ]
         }
       ]

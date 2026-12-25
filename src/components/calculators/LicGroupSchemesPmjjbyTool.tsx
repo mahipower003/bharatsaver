@@ -90,8 +90,8 @@ export function LicGroupSchemesPmjjbyTool({ lang = 'en' }: { lang?: string }) {
     // Indicative OYRGTA group pure term rate (~₹1.60 to ₹2.40 per ₹1,000 SA depending on group age/industry)
     const totalGroupLifeCover = groupCoverPerEmp * employees;
     const indicativeOyrgtaAnnualOutlay = (totalGroupLifeCover / 1000) * 1.85;
-    // EPFO EDLI statutory employer contribution comparison (0.50% of wage capped at ₹15,000/mo = ₹75/mo = ₹900/yr/emp)
-    const statutoryEdliCost = Math.min(avgBasicDa, 15000) * 0.005 * 12 * employees;
+    // EPFO EDLI statutory employer contribution comparison (0.50% of wage capped at ₹25,000/mo w.e.f. 17 Sep 2026 per S.O. 5109(E) = ₹125/mo = ₹1,500/yr/emp)
+    const statutoryEdliCost = Math.min(avgBasicDa, 25000) * 0.005 * 12 * employees;
 
     return {
       perEmployeeGratuity,

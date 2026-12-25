@@ -8,12 +8,30 @@
   "faq_title": "LIC PMJJBY & కార్పొరేట్ గ్రూప్ ఇన్సూరెన్స్: తరచుగా అడిగే ప్రశ్నలు",
   "related_title": "సంబంధిత గ్రాట్యుటీ, EPF, పెన్షన్ & టర్మ్ సాధనాలు",
   "related_links": [
-    { "href": "gratuity-calculator", "label": "ఉద్యోగుల గ్రాట్యుటీ కాలిక్యులేటర్ (15/26 సూత్రం & ₹20L పన్ను-రహిత పరిమితి)" },
-    { "href": "epf-calculator", "label": "EPF + EPS ప్రావిడెంట్ ఫండ్ కాలిక్యులేటర్" },
-    { "href": "lic-digi-term-calculator", "label": "LIC డిజి టర్మ్ (ప్లాన్ 876 — ₹50L నుండి ₹5 కోట్ల వ్యక్తిగత టర్మ్)" },
-    { "href": "lic-saral-jeevan-bima-calculator", "label": "LIC సరళ్ జీవన్ బీమా (ప్లాన్ 859 — ₹5L నుండి ₹25L టర్మ్)" },
-    { "href": "lic-plan-selector", "label": "ఇంటరాక్టివ్ LIC ప్లాన్ సెలెక్టర్ (అన్ని 42 యాక్టివ్ రిటైల్ ప్లాన్‌లు)" },
-    { "href": "lic-claim-settlement-process", "label": "LIC డెత్ క్లెయిమ్ & నామినేషన్ చెక్‌లిస్ట్ గైడ్" }
+    {
+      "href": "gratuity-calculator",
+      "label": "ఉద్యోగుల గ్రాట్యుటీ కాలిక్యులేటర్ (15/26 సూత్రం & ₹20L పన్ను-రహిత పరిమితి)"
+    },
+    {
+      "href": "epf-calculator",
+      "label": "EPF + EPS ప్రావిడెంట్ ఫండ్ కాలిక్యులేటర్"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC డిజి టర్మ్ (ప్లాన్ 876 — ₹50L నుండి ₹5 కోట్ల వ్యక్తిగత టర్మ్)"
+    },
+    {
+      "href": "lic-saral-jeevan-bima-calculator",
+      "label": "LIC సరళ్ జీవన్ బీమా (ప్లాన్ 859 — ₹5L నుండి ₹25L టర్మ్)"
+    },
+    {
+      "href": "lic-plan-selector",
+      "label": "ఇంటరాక్టివ్ LIC ప్లాన్ సెలెక్టర్ (అన్ని 42 యాక్టివ్ రిటైల్ ప్లాన్‌లు)"
+    },
+    {
+      "href": "lic-claim-settlement-process",
+      "label": "LIC డెత్ క్లెయిమ్ & నామినేషన్ చెక్‌లిస్ట్ గైడ్"
+    }
   ],
   "sections": [
     {
@@ -45,23 +63,103 @@
         {
           "type": "table",
           "caption": "ధృవీకరించిన IRDAI UINలతో LIC పెన్షన్ & గ్రూప్ స్కీమ్స్ (P&GS) అధికారిక జాబితా.",
-          "headers": ["అధికారిక LIC గ్రూప్ ప్లాన్", "ధృవీకరించిన UIN", "ఎవరి కోసం", "ముఖ్య విధానం &amp; పన్ను ప్రయోజనం"],
+          "headers": [
+            "అధికారిక LIC గ్రూప్ ప్లాన్",
+            "ధృవీకరించిన UIN",
+            "ఎవరి కోసం",
+            "ముఖ్య విధానం &amp; పన్ను ప్రయోజనం"
+          ],
           "rows": [
-            ["<strong>ప్రధానమంత్రి జీవన్ జ్యోతి బీమా యోజన (PMJJBY)</strong>", "<code>512G300V01</code>", "సేవింగ్స్ బ్యాంక్ ఖాతాదారులు (18–50 ఏళ్లు)", "₹436/ఏడాదికి ₹2,00,000 1-ఏడాది రెన్యువబుల్ లైఫ్ కవర్ (జూన్ 1 – మే 31 సైకిల్)"],
-            ["<strong>LIC's New Group Gratuity Cash Accumulation Plan</strong>", "<code>512N281V04</code>", "కంపెనీలు (10+ ఉద్యోగుల గ్రాట్యుటీ ట్రస్టులు)", "చట్టబద్ధ 15/26 గ్రాట్యుటీ ఫండ్ + భవిష్యత్ సర్వీస్ లైఫ్ కవర్; కంపెనీ వాటా సెక్షన్ <strong>36(1)(v)</strong> కింద జీతంలో 8.33% వరకు పన్ను మినహాయింపు"],
-            ["<strong>LIC's New Group Superannuation Cash Accumulation Plan</strong>", "<code>512N274V03</code>", "కార్పొరేట్ రిటైర్మెంట్ ట్రస్టులు", "ఉద్యోగుల పెన్షన్ నిధి నిర్మాణం; కంపెనీ వాటా సెక్షన్ <strong>36(1)(iv)</strong> కింద మినహాయింపు (సెక్షన్ 17(2)(vii) ₹7.5L పరిమితి)"],
-            ["<strong>LIC's New Group Leave Encashment Plan</strong>", "<code>512N282V04</code>", "లీవ్ ఎన్‌క్యాష్‌మెంట్ బాధ్యత ఉన్న కంపెనీలు", "ఆర్జిత సెలవుల నగదీకరణ ఫండ్ + లైఫ్ కవర్; రిటైర్మెంట్ వద్ద ఉద్యోగికి సెక్షన్ 10(10AA) కింద <strong>₹25 లక్షల వరకు</strong> పన్ను మినహాయింపు"],
-            ["<strong>LIC's New One Year Renewable Group Term Assurance Plan-I (OYRGTA-I)</strong>", "<code>512N275V03</code>", "కంపెనీలు &amp; ఉద్యోగ సమూహాలు", "1-ఏడాది రెన్యువబుల్ ఉద్యోగుల లైఫ్ కవర్; <strong>EPFO సెక్షన్ 17(2A) EDLI ప్రత్యామ్నాయంగా</strong> కూడా వాడవచ్చు"],
-            ["<strong>LIC's New One Year Renewable Group Term Assurance Plan-II (OYRGTA-II)</strong>", "<code>512N276V04</code>", "పెద్ద కార్పొరేట్లు &amp; సంస్థలు", "క్లెయిమ్ అనుభవ ఆధారిత కార్పొరేట్ రేట్లతో వార్షిక గ్రూప్ టర్మ్ రక్షణ"],
-            ["<strong>LIC's Group Term Ease Plan</strong>", "<code>512N366V01</code>", "SMEలు &amp; మధ్యతరహా కంపెనీలు", "సులభమైన ఆన్‌బోర్డింగ్‌తో వార్షిక గ్రూప్ టర్మ్ జీవిత బీమా"],
-            ["<strong>LIC's Group Benefits Secure Plan</strong>", "<code>512N367V01</code>", "కంపెనీలు &amp; ఉద్యోగ సంక్షేమ ట్రస్టులు", "సమగ్ర గ్రూప్ ఉద్యోగ ప్రయోజనాల &amp; రిస్క్ రక్షణ మాస్టర్ పాలసీ"],
-            ["<strong>LIC's Group Post-Retirement Medical Benefit Plan</strong>", "<code>512N352V01</code>", "PSUలు &amp; రిటైర్మెంట్ మెడికల్ ఇచ్చే కంపెనీలు", "రిటైర్మెంట్ తదుపరి వైద్య బాధ్యతల నిధి (AS-15 / Ind AS 19 అనుగుణంగా)"],
-            ["<strong>LIC's Group Credit Life Insurance Plan</strong>", "<code>512N302V02</code>", "బ్యాంకులు, HFCలు, NBFCలు &amp; కో-ఆప్ సంస్థలు", "హోమ్, వాహన, ఎడ్యుకేషన్ &amp; MSME రుణగ్రహీతలకు సింగిల్-ప్రీమియం తగ్గే లోన్ కవర్"],
-            ["<strong>LIC's Single Premium Group Micro Term Insurance Plan</strong>", "<code>512N359V01</code>", "MFIలు, SHGలు, NGOలు &amp; సహకార సంఘాలు", "తక్కువ ఆదాయ సమూహాలకు స్వల్ప సింగిల్-ప్రీమియం మైక్రో-గ్రూప్ రిస్క్ కవర్ (₹5,000–₹2,00,000)"],
-            ["<strong>LIC's Group Assurance Plan</strong>", "<code>512G344V01</code>", "ప్రాజెక్ట్ నిర్వాసితుల (PAPs) కోసం ప్రభుత్వ/PSU సంస్థలు", "పునరావాస లబ్ధిదారుల కోసం సింగిల్-ప్రీమియం గ్రూప్ సేవింగ్స్ &amp; బీమా ప్లాన్"],
-            ["<strong>LIC's Group Accident Benefit Rider</strong>", "<code>512B213V01</code>", "అర్హత గల OYRGTA మాస్టర్ పాలసీ కంపెనీలు", "వార్షిక గ్రూప్ టర్మ్ పాలసీపై ప్రమాద మరణానికి రెట్టింపు అదనపు కవర్"],
-            ["<strong>LIC Group Linked (ULIP) Gratuity / Superannuation / Leave Variants</strong>", "<code>512L Series</code>", "మార్కెట్-లింక్డ్ NAV ఫండ్లు కోరే కంపెనీలు", "AS-15 / Ind AS 19 బాధ్యతల నిర్వహణకు యూనిట్-లింక్డ్ P&amp;GS ఫండ్లు (Bond, Secured, Balanced, Growth)"],
-            ["<strong>LIC Group Immediate Annuity / Superannuation Vesting Solutions</strong>", "<code>P&amp;GS Annuity</code>", "సూపర్‌యాన్యుయేషన్ ట్రస్ట్ రిటైర్ అయ్యే సభ్యులు", "రిటైర్మెంట్ సమయంలో సూపర్‌యాన్యుయేషన్ నిధిని జీవితకాల గ్యారంటీడ్ పెన్షన్‌గా మార్చే సదుపాయం"]
+            [
+              "<strong>ప్రధానమంత్రి జీవన్ జ్యోతి బీమా యోజన (PMJJBY)</strong>",
+              "<code>512G300V01</code>",
+              "సేవింగ్స్ బ్యాంక్ ఖాతాదారులు (18–50 ఏళ్లు)",
+              "₹436/ఏడాదికి ₹2,00,000 1-ఏడాది రెన్యువబుల్ లైఫ్ కవర్ (జూన్ 1 – మే 31 సైకిల్)"
+            ],
+            [
+              "<strong>LIC's New Group Gratuity Cash Accumulation Plan</strong>",
+              "<code>512N281V04</code>",
+              "కంపెనీలు (10+ ఉద్యోగుల గ్రాట్యుటీ ట్రస్టులు)",
+              "చట్టబద్ధ 15/26 గ్రాట్యుటీ ఫండ్ + భవిష్యత్ సర్వీస్ లైఫ్ కవర్; కంపెనీ వాటా సెక్షన్ <strong>36(1)(v)</strong> కింద జీతంలో 8.33% వరకు పన్ను మినహాయింపు"
+            ],
+            [
+              "<strong>LIC's New Group Superannuation Cash Accumulation Plan</strong>",
+              "<code>512N274V03</code>",
+              "కార్పొరేట్ రిటైర్మెంట్ ట్రస్టులు",
+              "ఉద్యోగుల పెన్షన్ నిధి నిర్మాణం; కంపెనీ వాటా సెక్షన్ <strong>36(1)(iv)</strong> కింద మినహాయింపు (సెక్షన్ 17(2)(vii) ₹7.5L పరిమితి)"
+            ],
+            [
+              "<strong>LIC's New Group Leave Encashment Plan</strong>",
+              "<code>512N282V04</code>",
+              "లీవ్ ఎన్‌క్యాష్‌మెంట్ బాధ్యత ఉన్న కంపెనీలు",
+              "ఆర్జిత సెలవుల నగదీకరణ ఫండ్ + లైఫ్ కవర్; రిటైర్మెంట్ వద్ద ఉద్యోగికి సెక్షన్ 10(10AA) కింద <strong>₹25 లక్షల వరకు</strong> పన్ను మినహాయింపు"
+            ],
+            [
+              "<strong>LIC's New One Year Renewable Group Term Assurance Plan-I (OYRGTA-I)</strong>",
+              "<code>512N275V03</code>",
+              "కంపెనీలు &amp; ఉద్యోగ సమూహాలు",
+              "1-ఏడాది రెన్యువబుల్ ఉద్యోగుల లైఫ్ కవర్; <strong>EPFO సెక్షన్ 17(2A) EDLI ప్రత్యామ్నాయంగా</strong> కూడా వాడవచ్చు"
+            ],
+            [
+              "<strong>LIC's New One Year Renewable Group Term Assurance Plan-II (OYRGTA-II)</strong>",
+              "<code>512N276V04</code>",
+              "పెద్ద కార్పొరేట్లు &amp; సంస్థలు",
+              "క్లెయిమ్ అనుభవ ఆధారిత కార్పొరేట్ రేట్లతో వార్షిక గ్రూప్ టర్మ్ రక్షణ"
+            ],
+            [
+              "<strong>LIC's Group Term Ease Plan</strong>",
+              "<code>512N366V01</code>",
+              "SMEలు &amp; మధ్యతరహా కంపెనీలు",
+              "సులభమైన ఆన్‌బోర్డింగ్‌తో వార్షిక గ్రూప్ టర్మ్ జీవిత బీమా"
+            ],
+            [
+              "<strong>LIC's Group Benefits Secure Plan</strong>",
+              "<code>512N367V01</code>",
+              "కంపెనీలు &amp; ఉద్యోగ సంక్షేమ ట్రస్టులు",
+              "సమగ్ర గ్రూప్ ఉద్యోగ ప్రయోజనాల &amp; రిస్క్ రక్షణ మాస్టర్ పాలసీ"
+            ],
+            [
+              "<strong>LIC's Group Post-Retirement Medical Benefit Plan</strong>",
+              "<code>512N352V01</code>",
+              "PSUలు &amp; రిటైర్మెంట్ మెడికల్ ఇచ్చే కంపెనీలు",
+              "రిటైర్మెంట్ తదుపరి వైద్య బాధ్యతల నిధి (AS-15 / Ind AS 19 అనుగుణంగా)"
+            ],
+            [
+              "<strong>LIC's Group Credit Life Insurance Plan</strong>",
+              "<code>512N302V02</code>",
+              "బ్యాంకులు, HFCలు, NBFCలు &amp; కో-ఆప్ సంస్థలు",
+              "హోమ్, వాహన, ఎడ్యుకేషన్ &amp; MSME రుణగ్రహీతలకు సింగిల్-ప్రీమియం తగ్గే లోన్ కవర్"
+            ],
+            [
+              "<strong>LIC's Single Premium Group Micro Term Insurance Plan</strong>",
+              "<code>512N359V01</code>",
+              "MFIలు, SHGలు, NGOలు &amp; సహకార సంఘాలు",
+              "తక్కువ ఆదాయ సమూహాలకు స్వల్ప సింగిల్-ప్రీమియం మైక్రో-గ్రూప్ రిస్క్ కవర్ (₹5,000–₹2,00,000)"
+            ],
+            [
+              "<strong>LIC's Group Assurance Plan</strong>",
+              "<code>512G344V01</code>",
+              "ప్రాజెక్ట్ నిర్వాసితుల (PAPs) కోసం ప్రభుత్వ/PSU సంస్థలు",
+              "పునరావాస లబ్ధిదారుల కోసం సింగిల్-ప్రీమియం గ్రూప్ సేవింగ్స్ &amp; బీమా ప్లాన్"
+            ],
+            [
+              "<strong>LIC's Group Accident Benefit Rider</strong>",
+              "<code>512B213V01</code>",
+              "అర్హత గల OYRGTA మాస్టర్ పాలసీ కంపెనీలు",
+              "వార్షిక గ్రూప్ టర్మ్ పాలసీపై ప్రమాద మరణానికి రెట్టింపు అదనపు కవర్"
+            ],
+            [
+              "<strong>LIC Group Linked (ULIP) Gratuity / Superannuation / Leave Variants</strong>",
+              "<code>512L Series</code>",
+              "మార్కెట్-లింక్డ్ NAV ఫండ్లు కోరే కంపెనీలు",
+              "AS-15 / Ind AS 19 బాధ్యతల నిర్వహణకు యూనిట్-లింక్డ్ P&amp;GS ఫండ్లు (Bond, Secured, Balanced, Growth)"
+            ],
+            [
+              "<strong>LIC Group Immediate Annuity / Superannuation Vesting Solutions</strong>",
+              "<code>P&amp;GS Annuity</code>",
+              "సూపర్‌యాన్యుయేషన్ ట్రస్ట్ రిటైర్ అయ్యే సభ్యులు",
+              "రిటైర్మెంట్ సమయంలో సూపర్‌యాన్యుయేషన్ నిధిని జీవితకాల గ్యారంటీడ్ పెన్షన్‌గా మార్చే సదుపాయం"
+            ]
           ]
         }
       ]

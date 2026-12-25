@@ -11,7 +11,7 @@ import Link from "next/link";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -36,13 +36,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       type: 'website',
     },
     twitter: buildTwitterCard(pageDict.meta_title, pageDict.meta_description, ogImageUrl),
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/fd-vs-ppf-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    robots: buildLocaleRobots(lang, '/fd-vs-ppf-calculator'),
+    alternates: buildAlternates(lang, '/fd-vs-ppf-calculator'),
   };
 }
 

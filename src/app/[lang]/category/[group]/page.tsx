@@ -27,7 +27,7 @@ import {
   type ProductGroupDefinition,
   type ProductGroupId,
 } from '@/lib/product-groups';
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, stripBrandSuffix } from '@/lib/seo';
 
 const GROUP_ICONS: Record<ProductGroupDefinition['iconName'], typeof ShieldCheck> = {
   ShieldCheck,
@@ -120,6 +120,8 @@ const UI_LABELS: Record<
   },
 };
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const params: { lang: Locale; group: ProductGroupId }[] = [];
   for (const locale of i18nConfig.locales) {
@@ -147,7 +149,7 @@ export async function generateMetadata({
   const ogImage = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
 
   return {
-    title: copy.metaTitle,
+    title: stripBrandSuffix(copy.metaTitle),
     description: copy.metaDescription,
     robots: { index: true, follow: true },
     alternates: buildAlternates(lang, pathSuffix),

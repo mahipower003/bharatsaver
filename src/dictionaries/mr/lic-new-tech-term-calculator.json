@@ -8,13 +8,34 @@
   "faq_title": "LIC न्यू टेक-टर्म (प्लॅन 954): सामान्य प्रश्न",
   "related_title": "सक्रिय LIC टर्म आणि रायडर कॅल्क्युलेटर्सची तुलना करा",
   "related_links": [
-    { "href": "lic-digi-term-calculator", "label": "LIC डिजी टर्म (प्लॅन 876 — वय 18–45 ऑनलाइन)" },
-    { "href": "lic-yuva-term-calculator", "label": "LIC युवा टर्म (प्लॅन 875 — वय 18–45 ऑफलाइन)" },
-    { "href": "lic-bima-kavach-calculator", "label": "LIC विमा कवच (प्लॅन 887 — वय 100 पर्यंत ₹2 कोटी+ कव्हर)" },
-    { "href": "lic-saral-jeevan-bima-calculator", "label": "LIC सरळ जीवन विमा (प्लॅन 859 — ₹5L–₹25L)" },
-    { "href": "lic-jeevan-raksha-calculator", "label": "LIC जीवन रक्षा (प्लॅन 894 — ₹5L–₹24L)" },
-    { "href": "lic-riders-guide", "label": "LIC अधिकृत अपघात व टर्म रायडर्स गाईड" },
-    { "href": "lic-vs-sip-calculator", "label": "टर्म प्लॅन + SIP विरुद्ध एंडोमेंट कॅल्क्युलेटर" }
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC डिजी टर्म (प्लॅन 876 — वय 18–45 ऑनलाइन)"
+    },
+    {
+      "href": "lic-yuva-term-calculator",
+      "label": "LIC युवा टर्म (प्लॅन 875 — वय 18–45 ऑफलाइन)"
+    },
+    {
+      "href": "lic-bima-kavach-calculator",
+      "label": "LIC विमा कवच (प्लॅन 887 — वय 100 पर्यंत ₹2 कोटी+ कव्हर)"
+    },
+    {
+      "href": "lic-saral-jeevan-bima-calculator",
+      "label": "LIC सरळ जीवन विमा (प्लॅन 859 — ₹5L–₹25L)"
+    },
+    {
+      "href": "lic-jeevan-raksha-calculator",
+      "label": "LIC जीवन रक्षा (प्लॅन 894 — ₹5L–₹24L)"
+    },
+    {
+      "href": "lic-riders-guide",
+      "label": "LIC अधिकृत अपघात व टर्म रायडर्स गाईड"
+    },
+    {
+      "href": "lic-vs-sip-calculator",
+      "label": "टर्म प्लॅन + SIP विरुद्ध एंडोमेंट कॅल्क्युलेटर"
+    }
   ],
   "sections": [
     {
@@ -28,17 +49,47 @@
         {
           "type": "table",
           "caption": "LIC न्यू टेक-टर्म (प्लॅन 954, UIN: 512N351V02) चे अधिकृत तपशील.",
-          "headers": ["घटक", "अधिकृत प्लॅन 954 नियम"],
+          "headers": [
+            "घटक",
+            "अधिकृत प्लॅन 954 नियम"
+          ],
           "rows": [
-            ["प्लॅन क्रमांक व सक्रिय UIN", "<strong>954 / 512N351V02</strong> (जुन्या प्लॅन 854 व 512N351V01 ची सुधारित आवृत्ती)"],
-            ["खरेदी माध्यम", "<code>licindia.in</code> वर <strong>100% ऑनलाइन डायरेक्ट</strong> (शून्य एजंट कमिशन)"],
-            ["प्रवेश वय व कमाल वय", "<strong>18 ते 65 वर्षे</strong> · कमाल मॅच्युरिटी वय: <strong>80 वर्षे</strong>"],
-            ["पॉलिसी मुदत", "<strong>10 ते 40 वर्षे</strong>"],
-            ["बेसिक सम अॅश्युअर्ड", "किमान <strong>₹50,00,000 (₹50 लाख)</strong> · कमाल मर्यादा नाही (उत्पन्न पात्रतेनुसार)"],
-            ["मृत्यू लाभ पर्याय", "<strong>पर्याय I: लेव्हल SA</strong> · <strong>पर्याय II: वाढते SA</strong> (वर्ष 6–15 दरम्यान +10%/वर्ष, 2× पर्यंत)"],
-            ["प्रीमियम भरणा पर्याय", "<strong>रेग्युलर पे</strong>, <strong>लिमिटेड पे</strong> (Term − 5 किंवा Term − 10 वर्षे) किंवा <strong>सिंगल पे</strong>"],
-            ["ऐच्छिक रायडर", "रेग्युलर/लिमिटेड पे मध्ये LIC Accident Benefit Rider (UIN: <code>512B203V03</code>)"],
-            ["प्रीमियमवरील GST", "22 सप्टेंबर 2025 पासून <strong>0%</strong> (पूर्वीचा 18% GST रद्द)"]
+            [
+              "प्लॅन क्रमांक व सक्रिय UIN",
+              "<strong>954 / 512N351V02</strong> (जुन्या प्लॅन 854 व 512N351V01 ची सुधारित आवृत्ती)"
+            ],
+            [
+              "खरेदी माध्यम",
+              "<code>licindia.in</code> वर <strong>100% ऑनलाइन डायरेक्ट</strong> (शून्य एजंट कमिशन)"
+            ],
+            [
+              "प्रवेश वय व कमाल वय",
+              "<strong>18 ते 65 वर्षे</strong> · कमाल मॅच्युरिटी वय: <strong>80 वर्षे</strong>"
+            ],
+            [
+              "पॉलिसी मुदत",
+              "<strong>10 ते 40 वर्षे</strong>"
+            ],
+            [
+              "बेसिक सम अॅश्युअर्ड",
+              "किमान <strong>₹50,00,000 (₹50 लाख)</strong> · कमाल मर्यादा नाही (उत्पन्न पात्रतेनुसार)"
+            ],
+            [
+              "मृत्यू लाभ पर्याय",
+              "<strong>पर्याय I: लेव्हल SA</strong> · <strong>पर्याय II: वाढते SA</strong> (वर्ष 6–15 दरम्यान +10%/वर्ष, 2× पर्यंत)"
+            ],
+            [
+              "प्रीमियम भरणा पर्याय",
+              "<strong>रेग्युलर पे</strong>, <strong>लिमिटेड पे</strong> (Term − 5 किंवा Term − 10 वर्षे) किंवा <strong>सिंगल पे</strong>"
+            ],
+            [
+              "ऐच्छिक रायडर",
+              "रेग्युलर/लिमिटेड पे मध्ये LIC Accident Benefit Rider (UIN: <code>512B203V03</code>)"
+            ],
+            [
+              "प्रीमियमवरील GST",
+              "22 सप्टेंबर 2025 पासून <strong>0%</strong> (पूर्वीचा 18% GST रद्द)"
+            ]
           ]
         }
       ]

@@ -1,7 +1,7 @@
 {
   "meta_title": "Post Office RD Calculator 2026 (6.7%) – Maturity & Interest",
   "meta_description": "Calculate Post Office RD maturity & quarterly interest at 6.7% p.a. Check ₹100 min deposit, ₹1 default fee, 3-yr premature exit & 5-yr extension rules.",
-  "og_title": "Post Office RD Calculator 2026 (6.7% p.a.) | BharatSaver",
+  "og_title": "Post Office RD Calculator 2026 (6.7% p.a.)",
   "og_description": "Estimate India Post Recurring Deposit maturity value, interest earned, and 3-year premature closure value at 6.7% p.a.",
   "h1": "Post Office RD Calculator (6.7% p.a.) — Maturity, Interest & Rules",
   "hero_subtitle": "Calculate your 5-year (60 months) or 10-year extended India Post National Savings Recurring Deposit maturity with quarterly compounding.",
@@ -61,18 +61,51 @@
         {
           "type": "table",
           "caption": "India Post Recurring Deposit (RD) Official Rules (2026)",
-          "headers": ["Parameter", "Official India Post Rule"],
+          "headers": [
+            "Parameter",
+            "Official India Post Rule"
+          ],
           "rows": [
-            ["Current Interest Rate", "6.7% p.a. (compounded quarterly; govt-reviewed quarterly)"],
-            ["Minimum Monthly Deposit", "₹100/month (multiples of ₹10 thereafter)"],
-            ["Maximum Monthly Deposit", "No upper limit"],
-            ["Standard Tenure", "5 years (60 monthly installments)"],
-            ["Extension Option", "Extendable by another 5 years via Form-3 (with or without deposits)"],
-            ["Monthly Due Dates", "15th of month (if opened 1st–15th) | Last working day (if opened 16th–end)"],
-            ["Default Penalty", "₹1 per ₹100 denomination per defaulted month; discontinued after >4 defaults"],
-            ["Premature Closure", "Allowed after 3 years; earns 4.0% p.a. Post Office SB rate"],
-            ["Loan Facility", "Up to 50% of balance after 12 regular installments"],
-            ["Tax Treatment", "No Section 80C deduction; interest is taxable at slab rate"]
+            [
+              "Current Interest Rate",
+              "6.7% p.a. (compounded quarterly; govt-reviewed quarterly)"
+            ],
+            [
+              "Minimum Monthly Deposit",
+              "₹100/month (multiples of ₹10 thereafter)"
+            ],
+            [
+              "Maximum Monthly Deposit",
+              "No upper limit"
+            ],
+            [
+              "Standard Tenure",
+              "5 years (60 monthly installments)"
+            ],
+            [
+              "Extension Option",
+              "Extendable by another 5 years via Form-3 (with or without deposits)"
+            ],
+            [
+              "Monthly Due Dates",
+              "15th of month (if opened 1st–15th) | Last working day (if opened 16th–end)"
+            ],
+            [
+              "Default Penalty",
+              "₹1 per ₹100 denomination per defaulted month; discontinued after >4 defaults"
+            ],
+            [
+              "Premature Closure",
+              "Allowed after 3 years; earns 4.0% p.a. Post Office SB rate"
+            ],
+            [
+              "Loan Facility",
+              "Up to 50% of balance after 12 regular installments"
+            ],
+            [
+              "Tax Treatment",
+              "No Section 80C deduction; interest is taxable at slab rate"
+            ]
           ]
         },
         {
@@ -112,12 +145,37 @@
         {
           "type": "table",
           "caption": "Post Office RD vs Bank RD vs PPF",
-          "headers": ["Feature", "Post Office RD (6.7%)", "Major Bank RD (~6.25%–7.0%)", "PPF (7.1% Q4 FY26)"],
+          "headers": [
+            "Feature",
+            "Post Office RD (6.7%)",
+            "Major Bank RD (~6.25%–7.0%)",
+            "PPF (7.1% Q4 FY26)"
+          ],
           "rows": [
-            ["Safety / Backing", "100% Sovereign Guarantee (Govt of India)", "DICGC insured up to ₹5 lakh", "100% Sovereign Guarantee"],
-            ["Lock-In / Tenure", "5 years (premature exit after 3 yrs at 4%)", "6 months to 10 years (1% penalty)", "15 years (partial withdrawal Yr 7+)"],
-            ["Tax Deduction (80C)", "No", "No", "Yes (up to ₹1.5L, Old Regime)"],
-            ["Interest Taxability", "Taxable at slab rate", "Taxable + 10% TDS above threshold", "100% Tax-Free (EEE)"]
+            [
+              "Safety / Backing",
+              "100% Sovereign Guarantee (Govt of India)",
+              "DICGC insured up to ₹5 lakh",
+              "100% Sovereign Guarantee"
+            ],
+            [
+              "Lock-In / Tenure",
+              "5 years (premature exit after 3 yrs at 4%)",
+              "6 months to 10 years (1% penalty)",
+              "15 years (partial withdrawal Yr 7+)"
+            ],
+            [
+              "Tax Deduction (80C)",
+              "No",
+              "No",
+              "Yes (up to ₹1.5L, Old Regime)"
+            ],
+            [
+              "Interest Taxability",
+              "Taxable at slab rate",
+              "Taxable + 10% TDS above threshold",
+              "100% Tax-Free (EEE)"
+            ]
           ]
         },
         {
@@ -133,13 +191,43 @@
         {
           "type": "table",
           "caption": "Estimated India Post RD Maturity by Monthly Deposit",
-          "headers": ["Monthly Deposit", "5-Yr Principal", "5-Yr Maturity (~6.7%)", "10-Yr Extended Maturity (~6.7%)"],
+          "headers": [
+            "Monthly Deposit",
+            "5-Yr Principal",
+            "5-Yr Maturity (~6.7%)",
+            "10-Yr Extended Maturity (~6.7%)"
+          ],
           "rows": [
-            ["₹1,000 / month", "₹60,000", "~₹71,366", "~₹1,70,855"],
-            ["₹2,500 / month", "₹1,50,000", "~₹1,78,415", "~₹4,27,137"],
-            ["₹5,000 / month", "₹3,00,000", "~₹3,56,829", "~₹8,54,273"],
-            ["₹10,000 / month", "₹6,00,000", "~₹7,13,659", "~₹17,08,546"],
-            ["₹20,000 / month", "₹12,00,000", "~₹14,27,318", "~₹34,17,092"]
+            [
+              "₹1,000 / month",
+              "₹60,000",
+              "~₹71,366",
+              "~₹1,70,855"
+            ],
+            [
+              "₹2,500 / month",
+              "₹1,50,000",
+              "~₹1,78,415",
+              "~₹4,27,137"
+            ],
+            [
+              "₹5,000 / month",
+              "₹3,00,000",
+              "~₹3,56,829",
+              "~₹8,54,273"
+            ],
+            [
+              "₹10,000 / month",
+              "₹6,00,000",
+              "~₹7,13,659",
+              "~₹17,08,546"
+            ],
+            [
+              "₹20,000 / month",
+              "₹12,00,000",
+              "~₹14,27,318",
+              "~₹34,17,092"
+            ]
           ]
         }
       ]

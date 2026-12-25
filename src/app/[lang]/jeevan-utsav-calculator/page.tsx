@@ -1,4 +1,5 @@
 import { getDictionary } from "@/lib/dictionaries";
+import { buildAlternates, buildLocaleRobots } from '@/lib/seo';
 import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import JeevanUtsavCalculatorPageClient from "./JeevanUtsavCalculatorPageClient";
@@ -17,13 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     return {
         title: pageDict.meta_title,
         description: pageDict.meta_description,
-        alternates: {
-            canonical: pageUrl,
-            languages: i18nConfig.locales.reduce((acc, locale) => {
-                acc[locale] = `${siteUrl}/${locale}/jeevan-utsav-calculator`;
-                return acc;
-            }, {} as Record<string, string>),
-        },
+        robots: buildLocaleRobots(lang, '/jeevan-utsav-calculator'),
+    alternates: buildAlternates(lang, '/jeevan-utsav-calculator'),
         openGraph: {
           title: pageDict.og_title || pageDict.meta_title,
           description: pageDict.og_description || pageDict.meta_description,

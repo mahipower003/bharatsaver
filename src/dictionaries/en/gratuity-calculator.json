@@ -1,7 +1,7 @@
 {
   "meta_title": "Gratuity Calculator India 2026 – 15/26 Formula & ₹20L Limit",
   "meta_description": "Calculate employee gratuity with the 15/26 formula, 6-month rounding rule, Fixed-Term Employee 1-yr eligibility & ₹20 lakh Section 10(10) tax exemption.",
-  "og_title": "Gratuity Calculator India 2026 (15/26 & Tax Exemption) | BharatSaver",
+  "og_title": "Gratuity Calculator India 2026 (15/26 & Tax Exemption)",
   "og_description": "Compute exact gratuity payout, 6-month rounding, FTE pro-rata gratuity, and ₹20 lakh lifetime tax exemption under Indian rules.",
   "h1": "Gratuity Calculator India — Formula, 5-Year Rule & Tax Exemption",
   "hero_subtitle": "Estimate your eligible gratuity under the 15/26 formula, 15/30 uncovered rule, or Fixed-Term Employee pro-rata provisions along with Section 10(10) tax exemption.",
@@ -61,12 +61,37 @@
         {
           "type": "table",
           "caption": "Gratuity Categories & Rules Compared",
-          "headers": ["Employee Category", "Minimum Service", "Formula & Rounding", "Tax-Free Limit"],
+          "headers": [
+            "Employee Category",
+            "Minimum Service",
+            "Formula & Rounding",
+            "Tax-Free Limit"
+          ],
           "rows": [
-            ["Act-Covered Permanent Staff (10+ employees)", "5 years continuous (waived on death/disability)", "(Basic + DA) × 15 × Years ÷ 26; >6 mos rounds up", "₹20,00,000 lifetime cap"],
-            ["Fixed-Term Employees (FTE — Social Security Code)", "1 year of contract service (pro-rata)", "(Basic + DA) × 15 × Exact Years ÷ 26", "₹20,00,000 lifetime cap"],
-            ["Uncovered Small Establishments (<10 staff)", "Discretionary / policy-based", "(Basic + DA) × 15 × Completed Years ÷ 30", "₹20,00,000 lifetime cap"],
-            ["Central / State Govt Employees", "As per CCS / State Pension Rules", "Service-grade emoluments formula", "100% Tax-Exempt"]
+            [
+              "Act-Covered Permanent Staff (10+ employees)",
+              "5 years continuous (waived on death/disability)",
+              "(Basic + DA) × 15 × Years ÷ 26; >6 mos rounds up",
+              "₹20,00,000 lifetime cap"
+            ],
+            [
+              "Fixed-Term Employees (FTE — Social Security Code)",
+              "1 year of contract service (pro-rata)",
+              "(Basic + DA) × 15 × Exact Years ÷ 26",
+              "₹20,00,000 lifetime cap"
+            ],
+            [
+              "Uncovered Small Establishments (<10 staff)",
+              "Discretionary / policy-based",
+              "(Basic + DA) × 15 × Completed Years ÷ 30",
+              "₹20,00,000 lifetime cap"
+            ],
+            [
+              "Central / State Govt Employees",
+              "As per CCS / State Pension Rules",
+              "Service-grade emoluments formula",
+              "100% Tax-Exempt"
+            ]
           ]
         },
         {
@@ -113,12 +138,42 @@
         {
           "type": "table",
           "caption": "Estimated Gratuity by Last Drawn Basic + DA & Eligible Years",
-          "headers": ["Monthly Basic + DA", "5 Years", "10 Years", "15 Years", "20 Years"],
+          "headers": [
+            "Monthly Basic + DA",
+            "5 Years",
+            "10 Years",
+            "15 Years",
+            "20 Years"
+          ],
           "rows": [
-            ["₹30,000", "₹86,538", "₹1,73,077", "₹2,59,615", "₹3,46,154"],
-            ["₹50,000", "₹1,44,231", "₹2,88,462", "₹4,32,692", "₹5,76,923"],
-            ["₹80,000", "₹2,30,769", "₹4,61,538", "₹6,92,308", "₹9,23,077"],
-            ["₹1,20,000", "₹3,46,154", "₹6,92,308", "₹10,38,462", "₹13,84,615"]
+            [
+              "₹30,000",
+              "₹86,538",
+              "₹1,73,077",
+              "₹2,59,615",
+              "₹3,46,154"
+            ],
+            [
+              "₹50,000",
+              "₹1,44,231",
+              "₹2,88,462",
+              "₹4,32,692",
+              "₹5,76,923"
+            ],
+            [
+              "₹80,000",
+              "₹2,30,769",
+              "₹4,61,538",
+              "₹6,92,308",
+              "₹9,23,077"
+            ],
+            [
+              "₹1,20,000",
+              "₹3,46,154",
+              "₹6,92,308",
+              "₹10,38,462",
+              "₹13,84,615"
+            ]
           ]
         }
       ]

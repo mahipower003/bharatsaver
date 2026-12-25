@@ -5,7 +5,8 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { Calculator } from 'lucide-react';
+import { Calculator, AlertTriangle } from 'lucide-react';
+import { evaluateSection10_10D } from '@/data/statutory-rates';
 
 // Approximate annual tabular premium per ₹1,000 SA for LIC New Money Back 20 Years (Plan 720 / 920)
 // Fixed Term: 20 Years, Fixed PPT: 15 Years
@@ -40,8 +41,9 @@ export function LicMoneyBack20Calculator() {
     const netRate = Math.max(20, baseRate - saRebate);
 
     const annualBase = (safeSA / 1000) * netRate * 0.98;
-    const firstYearTotal = annualBase * 1.045;
-    const renewalYearTotal = annualBase * 1.0225;
+    // 0% GST on individual life policies w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025)
+    const firstYearTotal = annualBase;
+    const renewalYearTotal = annualBase;
     const totalPremiumPaid = firstYearTotal + renewalYearTotal * (ppt - 1);
 
     // Survival Benefits: 20% at Yr 5, 20% at Yr 10, 20% at Yr 15
@@ -55,6 +57,12 @@ export function LicMoneyBack20Calculator() {
     const totalFab = (safeSA / 1000) * 150;
     const maturityAt20 = maturityBase + totalSrb + totalFab;
     const totalAllPayouts = totalSurvival + maturityAt20;
+    const taxEval = evaluateSection10_10D({
+      annualizedPremium: firstYearTotal,
+      basicSumAssured: safeSA * 1.25, // Death Sum Assured on Plan 720 is 125% of Basic SA
+      totalPremiumPaid,
+      projectedMaturityOrPayout: totalAllPayouts,
+    });
 
     return {
       safeAge,
@@ -69,6 +77,7 @@ export function LicMoneyBack20Calculator() {
       totalFab,
       maturityAt20,
       totalAllPayouts,
+      taxEval,
     };
   }, [age, sumAssured]);
 
@@ -149,10 +158,19 @@ export function LicMoneyBack20Calculator() {
 
             <div className="rounded-xl bg-primary/10 border border-primary/30 p-4 text-center">
               <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
-                Total Tax-Free Cashflow (Survival + Maturity)
+                {result.taxEval.isMaturityTaxFree
+                  ? 'Total Cashflow (Survival + Maturity · Sec 10(10D) Eligible)'
+                  : 'Total Cashflow (Survival + Maturity · Taxable · Fails Sec 10(10D))'}
               </p>
               <p className="text-3xl font-extrabold text-primary mt-1">{formatINR(result.totalAllPayouts)}</p>
             </div>
+
+            {!result.taxEval.isMaturityTaxFree && (
+              <div className="rounded-lg border border-amber-500/40 bg-amber-50/60 dark:bg-amber-950/30 p-3 text-xs flex items-start gap-2">
+                <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+                <span>{result.taxEval.explanation}</span>
+              </div>
+            )}
           </CardContent>
         </Card>
       </div>

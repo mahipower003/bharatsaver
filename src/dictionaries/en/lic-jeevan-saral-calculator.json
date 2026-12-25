@@ -1,7 +1,7 @@
 {
   "meta_title": "LIC Jeevan Saral Calculator (165) – Maturity & Surrender",
   "meta_description": "Check LIC Jeevan Saral (Plan 165, withdrawn 2014) Death Sum Assured (250× monthly premium), Maturity Sum Assured, Loyalty Additions & GSV surrender rules.",
-  "og_title": "LIC Jeevan Saral (Plan 165) Existing Policy Calculator | BharatSaver",
+  "og_title": "LIC Jeevan Saral (Plan 165) Existing Policy Calculator",
   "og_description": "Estimate Maturity Sum Assured, Loyalty Additions, Death SA (250× monthly premium), and surrender options for existing LIC Jeevan Saral Plan 165 holders.",
   "h1": "LIC Jeevan Saral Calculator (Plan 165) — Maturity, Loyalty & Surrender Guide",
   "hero_subtitle": "For existing Plan 165 policyholders (withdrawn Dec 31, 2014): check your 250× Death Sum Assured, Maturity Sum Assured formula, Loyalty Additions, and GSV vs SSV exit options.",
@@ -71,12 +71,32 @@
         {
           "type": "table",
           "caption": "Age Impact Illustration: ₹2,000/Month Premium Across 20-Year Term",
-          "headers": ["Metric (₹2,000/mo, 20-Yr Term)", "Entry Age 30 (Illustrative)", "Entry Age 48 (Illustrative)"],
+          "headers": [
+            "Metric (₹2,000/mo, 20-Yr Term)",
+            "Entry Age 30 (Illustrative)",
+            "Entry Age 48 (Illustrative)"
+          ],
           "rows": [
-            ["Total Premium Paid (20 yrs)", "₹4,80,000", "₹4,80,000"],
-            ["Death Sum Assured (250 × ₹2,000)", "₹5,00,000 (+ ROP + LA)", "₹5,00,000 (+ ROP + LA)"],
-            ["Maturity Sum Assured (MSA Trend)", "Higher than total premium", "Significantly lower than total premium"],
-            ["Loyalty Addition Eligibility", "From Year 10 onwards", "From Year 10 onwards"]
+            [
+              "Total Premium Paid (20 yrs)",
+              "₹4,80,000",
+              "₹4,80,000"
+            ],
+            [
+              "Death Sum Assured (250 × ₹2,000)",
+              "₹5,00,000 (+ ROP + LA)",
+              "₹5,00,000 (+ ROP + LA)"
+            ],
+            [
+              "Maturity Sum Assured (MSA Trend)",
+              "Higher than total premium",
+              "Significantly lower than total premium"
+            ],
+            [
+              "Loyalty Addition Eligibility",
+              "From Year 10 onwards",
+              "From Year 10 onwards"
+            ]
           ]
         }
       ]

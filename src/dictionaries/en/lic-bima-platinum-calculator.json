@@ -1,7 +1,7 @@
 {
   "meta_title": "LIC Bima Platinum Plan 770 Calculator 2026 | IRR & Tax",
   "meta_description": "Calculate LIC Bima Platinum (Plan 770, UIN 512N397V01) Regular & 70% Booster Income, cumulative ₹70 GA, 10(10D) tax trap & IRR. Closes 31 Mar 2027.",
-  "og_title": "LIC Bima Platinum Plan 770 Calculator (UIN 512N397V01) | BharatSaver",
+  "og_title": "LIC Bima Platinum Plan 770 Calculator (UIN 512N397V01)",
   "og_description": "Check Plan 770 Regular Income (10% SA), Booster (70% SA), cumulative ₹70/₹1k GA, 10(10D) 10% tax warnings & exact guaranteed IRR before 31 March 2027.",
   "h1": "LIC Bima Platinum Calculator 2026 (Plan 770) — Income, Booster & IRR",
   "hero_subtitle": "Estimate guaranteed 10% Regular Income, one-time 70% Booster payout, cumulative ₹70/₹1,000 Guaranteed Additions, 0% GST savings & Section 10(10D) tax status for LIC Plan 770 (open 7 Sep 2026 – 31 Mar 2027).",
@@ -76,13 +76,55 @@
         {
           "type": "table",
           "caption": "Verified December 2026 against LIC's Bima Platinum (UIN: 512N397V01) terms. Standard channels cap maturity at age 75 (POSP-LI/CPSC-SPV cap term at 20Y & maturity age at 65).",
-          "headers": ["PPT Option", "Policy Term Range", "Min Entry Age", "Max Entry Age", "Booster Year", "Existing Policyholder GA+"],
+          "headers": [
+            "PPT Option",
+            "Policy Term Range",
+            "Min Entry Age",
+            "Max Entry Age",
+            "Booster Year",
+            "Existing Policyholder GA+"
+          ],
           "rows": [
-            ["<strong>7 Years</strong>", "17 to 40 yrs", "11 yrs (LBD)", "55 yrs (NBD)", "Year 12", "+₹1.00 / ₹1k"],
-            ["<strong>10 Years</strong>", "20 to 40 yrs", "8 yrs (LBD)", "55 yrs (NBD)", "Year 15", "+₹1.25 / ₹1k"],
-            ["<strong>12 Years</strong>", "22 to 40 yrs", "6 yrs (LBD)", "53 yrs (NBD)", "Year 17", "+₹1.50 / ₹1k"],
-            ["<strong>15 Years</strong>", "25 to 40 yrs", "3 yrs (LBD)", "50 yrs (NBD)", "Year 20", "+₹1.75 / ₹1k"],
-            ["<strong>18 Years</strong>", "28 to 40 yrs", "30 days", "47 yrs (NBD)", "Year 23", "+₹2.00 / ₹1k"]
+            [
+              "<strong>7 Years</strong>",
+              "17 to 40 yrs",
+              "11 yrs (LBD)",
+              "55 yrs (NBD)",
+              "Year 12",
+              "+₹1.00 / ₹1k"
+            ],
+            [
+              "<strong>10 Years</strong>",
+              "20 to 40 yrs",
+              "8 yrs (LBD)",
+              "55 yrs (NBD)",
+              "Year 15",
+              "+₹1.25 / ₹1k"
+            ],
+            [
+              "<strong>12 Years</strong>",
+              "22 to 40 yrs",
+              "6 yrs (LBD)",
+              "53 yrs (NBD)",
+              "Year 17",
+              "+₹1.50 / ₹1k"
+            ],
+            [
+              "<strong>15 Years</strong>",
+              "25 to 40 yrs",
+              "3 yrs (LBD)",
+              "50 yrs (NBD)",
+              "Year 20",
+              "+₹1.75 / ₹1k"
+            ],
+            [
+              "<strong>18 Years</strong>",
+              "28 to 40 yrs",
+              "30 days",
+              "47 yrs (NBD)",
+              "Year 23",
+              "+₹2.00 / ₹1k"
+            ]
           ]
         },
         {
@@ -102,13 +144,61 @@
         {
           "type": "table",
           "caption": "Exact official offline 30-Year Term premiums for ₹3,00,000 Basic SA at Age 25 (0% GST, base ₹70/₹1k cumulative GA, no existing-holder boost).",
-          "headers": ["PPT", "Annual Prem.", "Prem / SA %", "10(10D) 10% Check", "Cum. GA", "Total Gtd Payout", "Gtd IRR"],
+          "headers": [
+            "PPT",
+            "Annual Prem.",
+            "Prem / SA %",
+            "10(10D) 10% Check",
+            "Cum. GA",
+            "Total Gtd Payout",
+            "Gtd IRR"
+          ],
           "rows": [
-            ["<strong>7Y</strong>", "₹83,145", "<strong class=\"text-amber-700\">27.71%</strong>", "FAIL (>10%)", "₹1,62,964", "₹13,62,964", "5.09%"],
-            ["<strong>10Y</strong>", "₹55,275", "<strong class=\"text-amber-700\">18.43%</strong>", "FAIL (>10%)", "₹2,12,810", "₹13,22,810", "5.01%"],
-            ["<strong>12Y</strong>", "₹43,290", "<strong class=\"text-amber-700\">14.43%</strong>", "FAIL (>10%)", "₹2,36,364", "₹12,86,364", "5.12%"],
-            ["<strong>15Y</strong>", "₹32,220", "<strong class=\"text-amber-700\">10.74%</strong>", "FAIL (>10%)", "₹2,70,648", "₹12,30,648", "5.16%"],
-            ["<strong>18Y</strong>", "₹25,005", "<strong>8.33%</strong>", "<strong class=\"text-emerald-700\">PASS (≤10%)</strong>", "₹2,99,310", "₹11,69,310", "<strong>5.19%</strong>"]
+            [
+              "<strong>7Y</strong>",
+              "₹83,145",
+              "<strong class=\"text-amber-700\">27.71%</strong>",
+              "FAIL (>10%)",
+              "₹1,62,964",
+              "₹13,62,964",
+              "5.09%"
+            ],
+            [
+              "<strong>10Y</strong>",
+              "₹55,275",
+              "<strong class=\"text-amber-700\">18.43%</strong>",
+              "FAIL (>10%)",
+              "₹2,12,810",
+              "₹13,22,810",
+              "5.01%"
+            ],
+            [
+              "<strong>12Y</strong>",
+              "₹43,290",
+              "<strong class=\"text-amber-700\">14.43%</strong>",
+              "FAIL (>10%)",
+              "₹2,36,364",
+              "₹12,86,364",
+              "5.12%"
+            ],
+            [
+              "<strong>15Y</strong>",
+              "₹32,220",
+              "<strong class=\"text-amber-700\">10.74%</strong>",
+              "FAIL (>10%)",
+              "₹2,70,648",
+              "₹12,30,648",
+              "5.16%"
+            ],
+            [
+              "<strong>18Y</strong>",
+              "₹25,005",
+              "<strong>8.33%</strong>",
+              "<strong class=\"text-emerald-700\">PASS (≤10%)</strong>",
+              "₹2,99,310",
+              "₹11,69,310",
+              "<strong>5.19%</strong>"
+            ]
           ]
         },
         {
@@ -129,11 +219,39 @@
         {
           "type": "table",
           "caption": "Source: Published LIC Bima Platinum (Plan 770) offline sample table for ₹3,00,000 Basic SA, 30-Year Policy Term.",
-          "headers": ["Entry Age", "7Y PPT", "10Y PPT", "12Y PPT", "15Y PPT", "18Y PPT"],
+          "headers": [
+            "Entry Age",
+            "7Y PPT",
+            "10Y PPT",
+            "12Y PPT",
+            "15Y PPT",
+            "18Y PPT"
+          ],
           "rows": [
-            ["15 yrs", "₹81,810", "₹54,735", "₹43,020", "₹32,145", "₹24,990"],
-            ["25 yrs", "₹83,145", "₹55,275", "₹43,290", "₹32,220", "₹25,005"],
-            ["35 yrs", "₹87,495", "₹57,015", "₹44,160", "₹32,445", "₹25,005"]
+            [
+              "15 yrs",
+              "₹81,810",
+              "₹54,735",
+              "₹43,020",
+              "₹32,145",
+              "₹24,990"
+            ],
+            [
+              "25 yrs",
+              "₹83,145",
+              "₹55,275",
+              "₹43,290",
+              "₹32,220",
+              "₹25,005"
+            ],
+            [
+              "35 yrs",
+              "₹87,495",
+              "₹57,015",
+              "₹44,160",
+              "₹32,445",
+              "₹25,005"
+            ]
           ]
         }
       ]
@@ -192,14 +310,56 @@
         {
           "type": "table",
           "caption": "Rates/terms verified as of December 2026 (Q3 FY 2026–27). PPF rate is reviewed quarterly by the Ministry of Finance.",
-          "headers": ["Feature", "Bima Platinum (770)", "Jeevan Utsav (771)", "Bima Ratna (764)", "PPF"],
+          "headers": [
+            "Feature",
+            "Bima Platinum (770)",
+            "Jeevan Utsav (771)",
+            "Bima Ratna (764)",
+            "PPF"
+          ],
           "rows": [
-            ["Sale Status", "<strong>Closes 31 Mar 2027</strong>", "Open (ongoing)", "Open (ongoing)", "Open (ongoing)"],
-            ["Min SA / Deposit", "₹3,00,000", "₹5,00,000", "₹5,00,000", "₹500 / yr"],
-            ["Income Structure", "10%/yr + 70% Booster", "10%/yr for <strong>life</strong>", "2× 25% + 50% mat.", "Lump sum / ext."],
-            ["Maturity Date", "Fixed (17–40 yrs)", "Whole life (age 100)", "15 / 20 / 25 yrs", "15 yrs (+5 blocks)"],
-            ["Indicative IRR", "~4.8%–5.2%+ (base GA)", "~5.0%–5.5% (approx.)", "~5.0%–5.5% (approx.)", "<strong>7.1% EEE</strong>"],
-            ["Tool", "Calculator above", "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Jeevan Utsav</a>", "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Bima Ratna</a>", "<a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF Calculator</a>"]
+            [
+              "Sale Status",
+              "<strong>Closes 31 Mar 2027</strong>",
+              "Open (ongoing)",
+              "Open (ongoing)",
+              "Open (ongoing)"
+            ],
+            [
+              "Min SA / Deposit",
+              "₹3,00,000",
+              "₹5,00,000",
+              "₹5,00,000",
+              "₹500 / yr"
+            ],
+            [
+              "Income Structure",
+              "10%/yr + 70% Booster",
+              "10%/yr for <strong>life</strong>",
+              "2× 25% + 50% mat.",
+              "Lump sum / ext."
+            ],
+            [
+              "Maturity Date",
+              "Fixed (17–40 yrs)",
+              "Whole life (age 100)",
+              "15 / 20 / 25 yrs",
+              "15 yrs (+5 blocks)"
+            ],
+            [
+              "Indicative IRR",
+              "~4.8%–5.2%+ (base GA)",
+              "~5.0%–5.5% (approx.)",
+              "~5.0%–5.5% (approx.)",
+              "<strong>7.1% EEE</strong>"
+            ],
+            [
+              "Tool",
+              "Calculator above",
+              "<a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Jeevan Utsav</a>",
+              "<a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Bima Ratna</a>",
+              "<a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF Calculator</a>"
+            ]
           ]
         },
         {

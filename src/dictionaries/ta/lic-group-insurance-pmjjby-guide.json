@@ -8,12 +8,30 @@
   "faq_title": "LIC PMJJBY & நிறுவன குழு காப்பீடு: அடிக்கடி கேட்கப்படும் கேள்விகள்",
   "related_title": "தொடர்புடைய கிராஜுவிட்டி, EPF, பென்ஷன் & டெர்ம் கருவிகள்",
   "related_links": [
-    { "href": "gratuity-calculator", "label": "ஊழியர் கிராஜுவிட்டி கால்குலேட்டர் (15/26 சூத்திரம் & ₹20L வரியில்லா வரம்பு)" },
-    { "href": "epf-calculator", "label": "EPF + EPS வருங்கால வைப்பு நிதி கால்குலேட்டர்" },
-    { "href": "lic-digi-term-calculator", "label": "LIC டிஜி டெர்ம் (திட்டம் 876 — ₹50L முதல் ₹5 கோடி தனிநபர் டெர்ம்)" },
-    { "href": "lic-saral-jeevan-bima-calculator", "label": "LIC சரள் ஜீவன் பீமா (திட்டம் 859 — ₹5L முதல் ₹25L டெர்ம்)" },
-    { "href": "lic-plan-selector", "label": "LIC திட்டத் தேர்வுக் கருவி (அனைத்து 42 செயலில் உள்ள தனிநபர் திட்டங்கள்)" },
-    { "href": "lic-claim-settlement-process", "label": "LIC இறப்பு கிளைம் & நாமினேஷன் ஆவணப் பட்டியல் வழிகாட்டி" }
+    {
+      "href": "gratuity-calculator",
+      "label": "ஊழியர் கிராஜுவிட்டி கால்குலேட்டர் (15/26 சூத்திரம் & ₹20L வரியில்லா வரம்பு)"
+    },
+    {
+      "href": "epf-calculator",
+      "label": "EPF + EPS வருங்கால வைப்பு நிதி கால்குலேட்டர்"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC டிஜி டெர்ம் (திட்டம் 876 — ₹50L முதல் ₹5 கோடி தனிநபர் டெர்ம்)"
+    },
+    {
+      "href": "lic-saral-jeevan-bima-calculator",
+      "label": "LIC சரள் ஜீவன் பீமா (திட்டம் 859 — ₹5L முதல் ₹25L டெர்ம்)"
+    },
+    {
+      "href": "lic-plan-selector",
+      "label": "LIC திட்டத் தேர்வுக் கருவி (அனைத்து 42 செயலில் உள்ள தனிநபர் திட்டங்கள்)"
+    },
+    {
+      "href": "lic-claim-settlement-process",
+      "label": "LIC இறப்பு கிளைம் & நாமினேஷன் ஆவணப் பட்டியல் வழிகாட்டி"
+    }
   ],
   "sections": [
     {
@@ -45,23 +63,103 @@
         {
           "type": "table",
           "caption": "சரிபார்க்கப்பட்ட IRDAI UIN உடன் LIC பென்ஷன் & குரூப் ஸ்கீம்ஸ் (P&GS) அதிகாரப்பூர்வ பட்டியல்.",
-          "headers": ["அதிகாரப்பூர்வ LIC குழு திட்டம்", "சரிபார்க்கப்பட்ட UIN", "யாருக்கானது", "முக்கிய செயல்பாடு &amp; வரிச் சலுகை"],
+          "headers": [
+            "அதிகாரப்பூர்வ LIC குழு திட்டம்",
+            "சரிபார்க்கப்பட்ட UIN",
+            "யாருக்கானது",
+            "முக்கிய செயல்பாடு &amp; வரிச் சலுகை"
+          ],
           "rows": [
-            ["<strong>பிரதான் மந்திரி ஜீவன் ஜோதி பீமா யோஜனா (PMJJBY)</strong>", "<code>512G300V01</code>", "சேமிப்பு வங்கி கணக்குதாரர்கள் (18–50 வயது)", "₹436/ஆண்டு கட்டணத்தில் ₹2,00,000 1-ஆண்டு புதுப்பிக்கும் ஆயுள் கவர் (ஜூன் 1 – மே 31)"],
-            ["<strong>LIC's New Group Gratuity Cash Accumulation Plan</strong>", "<code>512N281V04</code>", "நிறுவனங்கள் (10+ ஊழியர் கிராஜுவிட்டி டிரஸ்ட்)", "15/26 கிராஜுவிட்டி நிதி + எதிர்கால பணி ஆயுள் கவர்; நிறுவன பங்களிப்பு பிரிவு <strong>36(1)(v)</strong> கீழ் சம்பளத்தில் 8.33% வரை வரி விலக்கு"],
-            ["<strong>LIC's New Group Superannuation Cash Accumulation Plan</strong>", "<code>512N274V03</code>", "நிறுவன ஓய்வூதிய டிரஸ்ட்கள்", "ஊழியர் பென்ஷன் நிதி உருவாக்கம்; நிறுவன பங்களிப்பு பிரிவு <strong>36(1)(iv)</strong> கீழ் கழிவு (பிரிவு 17(2)(vii) ₹7.5L வரம்பு)"],
-            ["<strong>LIC's New Group Leave Encashment Plan</strong>", "<code>512N282V04</code>", "விடுப்பு பணமாக்கல் பொறுப்புள்ள நிறுவனங்கள்", "ஈட்டிய விடுப்பு நிதி + ஆயுள் கவர்; ஓய்வின்போது ஊழியருக்கு பிரிவு 10(10AA) கீழ் <strong>₹25 லட்சம்</strong> வரை வரி விலக்கு"],
-            ["<strong>LIC's New One Year Renewable Group Term Assurance Plan-I (OYRGTA-I)</strong>", "<code>512N275V03</code>", "நிறுவனங்கள் &amp; ஊழியர் குழுக்கள்", "1-ஆண்டு புதுப்பிக்கும் ஊழியர் ஆயுள் கவர்; <strong>EPFO பிரிவு 17(2A) EDLI மாற்றாகவும்</strong> பயன்படும்"],
-            ["<strong>LIC's New One Year Renewable Group Term Assurance Plan-II (OYRGTA-II)</strong>", "<code>512N276V04</code>", "பெரிய கார்ப்பரேட் நிறுவனங்கள்", "கிளைம் அனுபவ அடிப்படையிலான கட்டணத்துடன் வருடாந்திர குழு டெர்ம் பாதுகாப்பு"],
-            ["<strong>LIC's Group Term Ease Plan</strong>", "<code>512N366V01</code>", "SME &amp; நடுத்தர நிறுவனங்கள்", "எளிமையான இணைப்பு முறையுடன் வருடாந்திர குழு டெர்ம் ஆயுள் காப்பீடு"],
-            ["<strong>LIC's Group Benefits Secure Plan</strong>", "<code>512N367V01</code>", "நிறுவனங்கள் &amp; ஊழியர் நல டிரஸ்ட்கள்", "விரிவான குழு ஊழியர் நலன் &amp; இடர் பாதுகாப்பு மாஸ்டர் பாலிசி"],
-            ["<strong>LIC's Group Post-Retirement Medical Benefit Plan</strong>", "<code>512N352V01</code>", "PSU &amp; ஓய்வுக்கால மருத்துவ சலுகை நிறுவனங்கள்", "ஓய்வுக்குப் பிந்தைய மருத்துவப் பொறுப்புகளுக்கான நிதி (AS-15 / Ind AS 19 இணக்கம்)"],
-            ["<strong>LIC's Group Credit Life Insurance Plan</strong>", "<code>512N302V02</code>", "வங்கிகள், HFC, NBFC &amp; கூட்டுறவு கடன் அமைப்புகள்", "வீட்டு, வாகன, கல்வி &amp; MSME கடனாளிகளுக்கான சிங்கிள்-பிரீமியம் குறையும் கடன் கவர்"],
-            ["<strong>LIC's Single Premium Group Micro Term Insurance Plan</strong>", "<code>512N359V01</code>", "MFI, சுயஉதவிக் குழுக்கள், NGO &amp; கூட்டுறவுச் சங்கங்கள்", "குறைந்த வருமான உறுப்பினர்களுக்கான சிங்கிள்-பிரீமியம் மைக்ரோ குழு கவர் (₹5,000–₹2,00,000)"],
-            ["<strong>LIC's Group Assurance Plan</strong>", "<code>512G344V01</code>", "திட்டத்தால் பாதிக்கப்பட்டோருக்கான (PAPs) அரசு/PSU அமைப்புகள்", "மறுவாழ்வு பயனாளிகளுக்கான சிங்கிள்-பிரீமியம் குழு சேமிப்பு &amp; காப்பீட்டுத் திட்டம்"],
-            ["<strong>LIC's Group Accident Benefit Rider</strong>", "<code>512B213V01</code>", "தகுதியுள்ள OYRGTA மாஸ்டர் பாலிசி நிறுவனங்கள்", "வருடாந்திர குழு டெர்ம் பாலிசியுடன் விபத்து மரணத்திற்கு இரட்டிப்பு கூடுதல் கவர்"],
-            ["<strong>LIC Group Linked (ULIP) Gratuity / Superannuation / Leave Variants</strong>", "<code>512L Series</code>", "சந்தை NAV நிதிகளை விரும்பும் நிறுவனங்கள்", "AS-15 / Ind AS 19 நிதி மேலாண்மைக்கான யூனிட்-லிங்க்ட் P&amp;GS நிதிகள் (Bond, Secured, Balanced, Growth)"],
-            ["<strong>LIC Group Immediate Annuity / Superannuation Vesting Solutions</strong>", "<code>P&amp;GS Annuity</code>", "சூப்பர்ஆனுவேஷன் டிரஸ்டின் ஓய்வுபெறும் உறுப்பினர்கள்", "ஓய்வின்போது சேர்ந்த சூப்பர்ஆனுவேஷன் நிதியிலிருந்து வாழ்நாள் உத்தரவாத பென்ஷன்"]
+            [
+              "<strong>பிரதான் மந்திரி ஜீவன் ஜோதி பீமா யோஜனா (PMJJBY)</strong>",
+              "<code>512G300V01</code>",
+              "சேமிப்பு வங்கி கணக்குதாரர்கள் (18–50 வயது)",
+              "₹436/ஆண்டு கட்டணத்தில் ₹2,00,000 1-ஆண்டு புதுப்பிக்கும் ஆயுள் கவர் (ஜூன் 1 – மே 31)"
+            ],
+            [
+              "<strong>LIC's New Group Gratuity Cash Accumulation Plan</strong>",
+              "<code>512N281V04</code>",
+              "நிறுவனங்கள் (10+ ஊழியர் கிராஜுவிட்டி டிரஸ்ட்)",
+              "15/26 கிராஜுவிட்டி நிதி + எதிர்கால பணி ஆயுள் கவர்; நிறுவன பங்களிப்பு பிரிவு <strong>36(1)(v)</strong> கீழ் சம்பளத்தில் 8.33% வரை வரி விலக்கு"
+            ],
+            [
+              "<strong>LIC's New Group Superannuation Cash Accumulation Plan</strong>",
+              "<code>512N274V03</code>",
+              "நிறுவன ஓய்வூதிய டிரஸ்ட்கள்",
+              "ஊழியர் பென்ஷன் நிதி உருவாக்கம்; நிறுவன பங்களிப்பு பிரிவு <strong>36(1)(iv)</strong> கீழ் கழிவு (பிரிவு 17(2)(vii) ₹7.5L வரம்பு)"
+            ],
+            [
+              "<strong>LIC's New Group Leave Encashment Plan</strong>",
+              "<code>512N282V04</code>",
+              "விடுப்பு பணமாக்கல் பொறுப்புள்ள நிறுவனங்கள்",
+              "ஈட்டிய விடுப்பு நிதி + ஆயுள் கவர்; ஓய்வின்போது ஊழியருக்கு பிரிவு 10(10AA) கீழ் <strong>₹25 லட்சம்</strong> வரை வரி விலக்கு"
+            ],
+            [
+              "<strong>LIC's New One Year Renewable Group Term Assurance Plan-I (OYRGTA-I)</strong>",
+              "<code>512N275V03</code>",
+              "நிறுவனங்கள் &amp; ஊழியர் குழுக்கள்",
+              "1-ஆண்டு புதுப்பிக்கும் ஊழியர் ஆயுள் கவர்; <strong>EPFO பிரிவு 17(2A) EDLI மாற்றாகவும்</strong> பயன்படும்"
+            ],
+            [
+              "<strong>LIC's New One Year Renewable Group Term Assurance Plan-II (OYRGTA-II)</strong>",
+              "<code>512N276V04</code>",
+              "பெரிய கார்ப்பரேட் நிறுவனங்கள்",
+              "கிளைம் அனுபவ அடிப்படையிலான கட்டணத்துடன் வருடாந்திர குழு டெர்ம் பாதுகாப்பு"
+            ],
+            [
+              "<strong>LIC's Group Term Ease Plan</strong>",
+              "<code>512N366V01</code>",
+              "SME &amp; நடுத்தர நிறுவனங்கள்",
+              "எளிமையான இணைப்பு முறையுடன் வருடாந்திர குழு டெர்ம் ஆயுள் காப்பீடு"
+            ],
+            [
+              "<strong>LIC's Group Benefits Secure Plan</strong>",
+              "<code>512N367V01</code>",
+              "நிறுவனங்கள் &amp; ஊழியர் நல டிரஸ்ட்கள்",
+              "விரிவான குழு ஊழியர் நலன் &amp; இடர் பாதுகாப்பு மாஸ்டர் பாலிசி"
+            ],
+            [
+              "<strong>LIC's Group Post-Retirement Medical Benefit Plan</strong>",
+              "<code>512N352V01</code>",
+              "PSU &amp; ஓய்வுக்கால மருத்துவ சலுகை நிறுவனங்கள்",
+              "ஓய்வுக்குப் பிந்தைய மருத்துவப் பொறுப்புகளுக்கான நிதி (AS-15 / Ind AS 19 இணக்கம்)"
+            ],
+            [
+              "<strong>LIC's Group Credit Life Insurance Plan</strong>",
+              "<code>512N302V02</code>",
+              "வங்கிகள், HFC, NBFC &amp; கூட்டுறவு கடன் அமைப்புகள்",
+              "வீட்டு, வாகன, கல்வி &amp; MSME கடனாளிகளுக்கான சிங்கிள்-பிரீமியம் குறையும் கடன் கவர்"
+            ],
+            [
+              "<strong>LIC's Single Premium Group Micro Term Insurance Plan</strong>",
+              "<code>512N359V01</code>",
+              "MFI, சுயஉதவிக் குழுக்கள், NGO &amp; கூட்டுறவுச் சங்கங்கள்",
+              "குறைந்த வருமான உறுப்பினர்களுக்கான சிங்கிள்-பிரீமியம் மைக்ரோ குழு கவர் (₹5,000–₹2,00,000)"
+            ],
+            [
+              "<strong>LIC's Group Assurance Plan</strong>",
+              "<code>512G344V01</code>",
+              "திட்டத்தால் பாதிக்கப்பட்டோருக்கான (PAPs) அரசு/PSU அமைப்புகள்",
+              "மறுவாழ்வு பயனாளிகளுக்கான சிங்கிள்-பிரீமியம் குழு சேமிப்பு &amp; காப்பீட்டுத் திட்டம்"
+            ],
+            [
+              "<strong>LIC's Group Accident Benefit Rider</strong>",
+              "<code>512B213V01</code>",
+              "தகுதியுள்ள OYRGTA மாஸ்டர் பாலிசி நிறுவனங்கள்",
+              "வருடாந்திர குழு டெர்ம் பாலிசியுடன் விபத்து மரணத்திற்கு இரட்டிப்பு கூடுதல் கவர்"
+            ],
+            [
+              "<strong>LIC Group Linked (ULIP) Gratuity / Superannuation / Leave Variants</strong>",
+              "<code>512L Series</code>",
+              "சந்தை NAV நிதிகளை விரும்பும் நிறுவனங்கள்",
+              "AS-15 / Ind AS 19 நிதி மேலாண்மைக்கான யூனிட்-லிங்க்ட் P&amp;GS நிதிகள் (Bond, Secured, Balanced, Growth)"
+            ],
+            [
+              "<strong>LIC Group Immediate Annuity / Superannuation Vesting Solutions</strong>",
+              "<code>P&amp;GS Annuity</code>",
+              "சூப்பர்ஆனுவேஷன் டிரஸ்டின் ஓய்வுபெறும் உறுப்பினர்கள்",
+              "ஓய்வின்போது சேர்ந்த சூப்பர்ஆனுவேஷன் நிதியிலிருந்து வாழ்நாள் உத்தரவாத பென்ஷன்"
+            ]
           ]
         }
       ]

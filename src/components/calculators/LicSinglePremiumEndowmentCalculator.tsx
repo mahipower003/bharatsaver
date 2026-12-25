@@ -18,6 +18,7 @@ import { Slider } from '@/components/ui/slider';
 import { Switch } from '@/components/ui/switch';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
+import { INSURANCE_GST_RATES } from '@/data/statutory-rates';
 
 const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
@@ -163,7 +164,10 @@ export function LicSinglePremiumEndowmentCalculator({ dictionary }: { dictionary
     // 0% GST on individual life insurance policies & attached riders (effective 22 Sep 2025)
     const gst = 0;
     const totalPayable = basePremium + riderPremium + gst;
-    const oldGstSavings = basePremium * 0.045 + riderPremium * 0.18;
+    // Historical comparison only (pre-22 Sep 2025): 4.5% on single-premium endowment + 18% on riders
+    const oldGstSavings =
+      basePremium * INSURANCE_GST_RATES.historicalPreSep2025.singlePremiumEndowment +
+      riderPremium * INSURANCE_GST_RATES.historicalPreSep2025.termAndRidersAndUlipCharges;
 
     const bonusRate = getIllustrativeBonusRate(effectiveTerm, effectiveSa);
     const fabRate = getIllustrativeFabRate(effectiveTerm);

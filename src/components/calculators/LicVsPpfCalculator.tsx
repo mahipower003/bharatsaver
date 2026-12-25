@@ -146,7 +146,7 @@ export function LicVsPpfCalculator({ dictionary }: { dictionary: any }) {
             <div className="flex flex-wrap items-center justify-center gap-3 pt-4">
                 <Button variant="outline"><Download className="mr-2 h-4 w-4" />{dictionary.download_pdf || "Download"}</Button>
                 <Button variant="outline"><Twitter className="mr-2 h-4 w-4" />{dictionary.share_results || "Share"}</Button>
-                <Button asChild size="lg" className="w-full sm:w-auto text-base font-semibold shadow-md"><Link href="/contact">{dictionary.contact_cfp || "Consult a CFP"}</Link></Button>
+                <Button asChild size="lg" className="w-full sm:w-auto text-base font-semibold shadow-md"><Link href="/contact">{dictionary.contact_cfp || "Contact Research Desk"}</Link></Button>
             </div>
           </div>
         )}

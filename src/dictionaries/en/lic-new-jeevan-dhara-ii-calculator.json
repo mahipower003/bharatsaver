@@ -69,21 +69,63 @@
         {
           "type": "table",
           "caption": "Official Plan 892 Parameters (LIC Sales Brochure LIC/R1/2026-27/16/Eng/SB, updated 21 Dec 2026)",
-          "headers": ["Parameter", "Official Rule"],
+          "headers": [
+            "Parameter",
+            "Official Rule"
+          ],
           "rows": [
-            ["Plan / UIN / Type", "Plan 892 · UIN: 512N398V01 · Non-par, non-linked, individual savings deferred annuity"],
-            ["Launch & sale start", "Launched 13 October 2026 · Sale commenced 19 October 2026"],
-            ["Premium types", "Regular premium: Options 1–9 · Single premium: Options 10–11"],
-            ["Entry age (primary & secondary)", "Minimum 18 years (last birthday)"],
-            ["Primary vesting age", "Minimum 30 years · Maximum 65 years (Options 1, 3, 4, 8) or 70 years (Options 2, 5, 6, 7, 9, 10, 11)"],
-            ["Deferment period", "Regular: 2 to 15 years · Single: 1 to 15 years"],
-            ["Premium-paying term", "Regular: equals deferment period · Single: one payment"],
-            ["Annuity payment modes", "Yearly, half-yearly, quarterly or monthly; annuities paid in arrears"],
-            ["Minimum annuity", "Monthly ₹1,000 · Quarterly ₹3,000 · Half-yearly ₹6,000 · Yearly ₹12,000 (Option 10 Divyangjan case exempt)"],
-            ["Maturity benefit / riders", "No maturity benefit · No riders"],
-            ["QROPS", "Options 10 and 11 only · minimum vesting age 55 · UK HMRC conditions apply"],
-            ["Top-up annuity", "Available during deferment only; minimum additional premium ₹50,000"],
-            ["GST on premiums", "Currently 0% for individual life/pension policies (w.e.f. 22 Sep 2025, Notification 16/2025-CTR)"]
+            [
+              "Plan / UIN / Type",
+              "Plan 892 · UIN: 512N398V01 · Non-par, non-linked, individual savings deferred annuity"
+            ],
+            [
+              "Launch & sale start",
+              "Launched 13 October 2026 · Sale commenced 19 October 2026"
+            ],
+            [
+              "Premium types",
+              "Regular premium: Options 1–9 · Single premium: Options 10–11"
+            ],
+            [
+              "Entry age (primary & secondary)",
+              "Minimum 18 years (last birthday)"
+            ],
+            [
+              "Primary vesting age",
+              "Minimum 30 years · Maximum 65 years (Options 1, 3, 4, 8) or 70 years (Options 2, 5, 6, 7, 9, 10, 11)"
+            ],
+            [
+              "Deferment period",
+              "Regular: 2 to 15 years · Single: 1 to 15 years"
+            ],
+            [
+              "Premium-paying term",
+              "Regular: equals deferment period · Single: one payment"
+            ],
+            [
+              "Annuity payment modes",
+              "Yearly, half-yearly, quarterly or monthly; annuities paid in arrears"
+            ],
+            [
+              "Minimum annuity",
+              "Monthly ₹1,000 · Quarterly ₹3,000 · Half-yearly ₹6,000 · Yearly ₹12,000 (Option 10 Divyangjan case exempt)"
+            ],
+            [
+              "Maturity benefit / riders",
+              "No maturity benefit · No riders"
+            ],
+            [
+              "QROPS",
+              "Options 10 and 11 only · minimum vesting age 55 · UK HMRC conditions apply"
+            ],
+            [
+              "Top-up annuity",
+              "Available during deferment only; minimum additional premium ₹50,000"
+            ],
+            [
+              "GST on premiums",
+              "Currently 0% for individual life/pension policies (w.e.f. 22 Sep 2025, Notification 16/2025-CTR)"
+            ]
           ]
         }
       ]
@@ -104,17 +146,117 @@
         {
           "type": "table",
           "caption": "Minimum Yearly Premium for Regular Premium Options 1–9 (₹ per year, before taxes)",
-          "headers": ["Option", "Age < 55: DP 10–15", "Age < 55: DP 7–9", "Age < 55: DP 5–6", "Age < 55: DP 2–4", "Age 55+: DP 10–15", "Age 55+: DP 7–9", "Age 55+: DP 5–6", "Age 55+: DP 2–4"],
+          "headers": [
+            "Option",
+            "Age < 55: DP 10–15",
+            "Age < 55: DP 7–9",
+            "Age < 55: DP 5–6",
+            "Age < 55: DP 2–4",
+            "Age 55+: DP 10–15",
+            "Age 55+: DP 7–9",
+            "Age 55+: DP 5–6",
+            "Age 55+: DP 2–4"
+          ],
           "rows": [
-            ["Option 1", "11,000", "18,000", "29,000", "85,000", "16,000", "25,000", "38,000", "1,07,000"],
-            ["Option 2", "15,000", "25,000", "39,000", "1,22,000", "17,000", "27,000", "41,000", "1,15,000"],
-            ["Option 3", "17,000", "29,000", "46,000", "1,44,000", "17,000", "28,000", "43,000", "1,26,000"],
-            ["Option 4", "20,000", "35,000", "57,000", "1,92,000", "19,000", "32,000", "49,000", "1,40,000"],
-            ["Option 5", "16,000", "27,000", "44,000", "1,40,000", "17,000", "27,000", "41,000", "1,20,000"],
-            ["Option 6", "17,000", "31,000", "52,000", "1,76,000", "17,000", "28,000", "43,000", "1,26,000"],
-            ["Option 7", "16,000", "28,000", "45,000", "1,44,000", "17,000", "27,000", "42,000", "1,21,000"],
-            ["Option 8", "16,000", "26,000", "39,000", "1,11,000", "17,000", "27,000", "40,000", "1,12,000"],
-            ["Option 9", "17,000", "27,000", "41,000", "1,16,000", "17,000", "27,000", "41,000", "1,15,000"]
+            [
+              "Option 1",
+              "11,000",
+              "18,000",
+              "29,000",
+              "85,000",
+              "16,000",
+              "25,000",
+              "38,000",
+              "1,07,000"
+            ],
+            [
+              "Option 2",
+              "15,000",
+              "25,000",
+              "39,000",
+              "1,22,000",
+              "17,000",
+              "27,000",
+              "41,000",
+              "1,15,000"
+            ],
+            [
+              "Option 3",
+              "17,000",
+              "29,000",
+              "46,000",
+              "1,44,000",
+              "17,000",
+              "28,000",
+              "43,000",
+              "1,26,000"
+            ],
+            [
+              "Option 4",
+              "20,000",
+              "35,000",
+              "57,000",
+              "1,92,000",
+              "19,000",
+              "32,000",
+              "49,000",
+              "1,40,000"
+            ],
+            [
+              "Option 5",
+              "16,000",
+              "27,000",
+              "44,000",
+              "1,40,000",
+              "17,000",
+              "27,000",
+              "41,000",
+              "1,20,000"
+            ],
+            [
+              "Option 6",
+              "17,000",
+              "31,000",
+              "52,000",
+              "1,76,000",
+              "17,000",
+              "28,000",
+              "43,000",
+              "1,26,000"
+            ],
+            [
+              "Option 7",
+              "16,000",
+              "28,000",
+              "45,000",
+              "1,44,000",
+              "17,000",
+              "27,000",
+              "42,000",
+              "1,21,000"
+            ],
+            [
+              "Option 8",
+              "16,000",
+              "26,000",
+              "39,000",
+              "1,11,000",
+              "17,000",
+              "27,000",
+              "40,000",
+              "1,12,000"
+            ],
+            [
+              "Option 9",
+              "17,000",
+              "27,000",
+              "41,000",
+              "1,16,000",
+              "17,000",
+              "27,000",
+              "41,000",
+              "1,15,000"
+            ]
           ]
         },
         {
@@ -124,10 +266,34 @@
         {
           "type": "table",
           "caption": "Minimum Single Premium Purchase Price for Options 10–11 (₹, before taxes)",
-          "headers": ["Option", "Age < 55: DP 10–15", "Age < 55: DP 5–9", "Age < 55: DP 1–4", "Age 55+: DP 10–15", "Age 55+: DP 5–9", "Age 55+: DP 1–4"],
+          "headers": [
+            "Option",
+            "Age < 55: DP 10–15",
+            "Age < 55: DP 5–9",
+            "Age < 55: DP 1–4",
+            "Age 55+: DP 10–15",
+            "Age 55+: DP 5–9",
+            "Age 55+: DP 1–4"
+          ],
           "rows": [
-            ["Option 10 (Single Life + ROP)", "1,27,000", "1,70,000", "2,16,000", "1,01,000", "1,56,000", "2,12,000"],
-            ["Option 11 (Joint Life + ROP)", "1,29,000", "1,72,000", "2,17,000", "1,27,000", "1,71,000", "2,16,000"]
+            [
+              "Option 10 (Single Life + ROP)",
+              "1,27,000",
+              "1,70,000",
+              "2,16,000",
+              "1,01,000",
+              "1,56,000",
+              "2,12,000"
+            ],
+            [
+              "Option 11 (Joint Life + ROP)",
+              "1,29,000",
+              "1,72,000",
+              "2,17,000",
+              "1,27,000",
+              "1,71,000",
+              "2,16,000"
+            ]
           ]
         },
         {
@@ -151,19 +317,127 @@
         {
           "type": "table",
           "caption": "LIC New Jeevan Dhara-II — Option Structure & Feature Matrix",
-          "headers": ["Option", "Annuity & Return of Premium Structure", "Life", "Premium", "Loan", "Liquidity", "Advance Annuity", "Surrender after deferment"],
+          "headers": [
+            "Option",
+            "Annuity & Return of Premium Structure",
+            "Life",
+            "Premium",
+            "Loan",
+            "Liquidity",
+            "Advance Annuity",
+            "Surrender after deferment"
+          ],
           "rows": [
-            ["1", "Life Annuity — no return of premiums", "Single", "Regular", "No", "No", "No", "Nil"],
-            ["2", "Life Annuity with 100% Return of Premium on death", "Single", "Regular", "Yes", "Yes", "No", "Yes (ROP option)"],
-            ["3", "Life Annuity + 50% of total premiums paid as early ROP at age 75", "Single", "Regular", "Yes", "No", "No", "Yes (ROP option)"],
-            ["4", "Life Annuity + 100% of total premiums paid as early ROP at age 75", "Single", "Regular", "Yes", "No", "No", "Yes (ROP option)"],
-            ["5", "Life Annuity + 50% of total premiums paid as early ROP at age 80", "Single", "Regular", "Yes", "No", "No", "Yes (ROP option)"],
-            ["6", "Life Annuity + 100% of total premiums paid as early ROP at age 80", "Single", "Regular", "Yes", "No", "No", "Yes (ROP option)"],
-            ["7", "Life Annuity + 5% of total premiums paid each year at ages 76–95 (20 payments)", "Single", "Regular", "Yes", "No", "No", "Yes (ROP option)"],
-            ["8", "Joint Life Annuity — no return of premiums", "Joint", "Regular", "No", "No", "No", "Nil"],
-            ["9", "Joint Life Annuity with 100% Return of Premium on last survivor's death", "Joint", "Regular", "Yes", "Yes", "Yes", "Yes (ROP option)"],
-            ["10", "Single Life Annuity with 100% Return of Purchase Price on death", "Single", "Single", "Yes", "Yes", "No", "Yes (ROP option)"],
-            ["11", "Joint Life Annuity with 100% Return of Purchase Price on last survivor's death", "Joint", "Single", "Yes", "Yes", "Yes", "Yes (ROP option)"]
+            [
+              "1",
+              "Life Annuity — no return of premiums",
+              "Single",
+              "Regular",
+              "No",
+              "No",
+              "No",
+              "Nil"
+            ],
+            [
+              "2",
+              "Life Annuity with 100% Return of Premium on death",
+              "Single",
+              "Regular",
+              "Yes",
+              "Yes",
+              "No",
+              "Yes (ROP option)"
+            ],
+            [
+              "3",
+              "Life Annuity + 50% of total premiums paid as early ROP at age 75",
+              "Single",
+              "Regular",
+              "Yes",
+              "No",
+              "No",
+              "Yes (ROP option)"
+            ],
+            [
+              "4",
+              "Life Annuity + 100% of total premiums paid as early ROP at age 75",
+              "Single",
+              "Regular",
+              "Yes",
+              "No",
+              "No",
+              "Yes (ROP option)"
+            ],
+            [
+              "5",
+              "Life Annuity + 50% of total premiums paid as early ROP at age 80",
+              "Single",
+              "Regular",
+              "Yes",
+              "No",
+              "No",
+              "Yes (ROP option)"
+            ],
+            [
+              "6",
+              "Life Annuity + 100% of total premiums paid as early ROP at age 80",
+              "Single",
+              "Regular",
+              "Yes",
+              "No",
+              "No",
+              "Yes (ROP option)"
+            ],
+            [
+              "7",
+              "Life Annuity + 5% of total premiums paid each year at ages 76–95 (20 payments)",
+              "Single",
+              "Regular",
+              "Yes",
+              "No",
+              "No",
+              "Yes (ROP option)"
+            ],
+            [
+              "8",
+              "Joint Life Annuity — no return of premiums",
+              "Joint",
+              "Regular",
+              "No",
+              "No",
+              "No",
+              "Nil"
+            ],
+            [
+              "9",
+              "Joint Life Annuity with 100% Return of Premium on last survivor's death",
+              "Joint",
+              "Regular",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes (ROP option)"
+            ],
+            [
+              "10",
+              "Single Life Annuity with 100% Return of Purchase Price on death",
+              "Single",
+              "Single",
+              "Yes",
+              "Yes",
+              "No",
+              "Yes (ROP option)"
+            ],
+            [
+              "11",
+              "Joint Life Annuity with 100% Return of Purchase Price on last survivor's death",
+              "Joint",
+              "Single",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes (ROP option)"
+            ]
           ]
         },
         {
@@ -188,15 +462,47 @@
         {
           "type": "table",
           "caption": "Death Benefit and Survival Benefit Summary",
-          "headers": ["Event / Phase", "Single-life options", "Joint-life options (8, 9, 11)"],
+          "headers": [
+            "Event / Phase",
+            "Single-life options",
+            "Joint-life options (8, 9, 11)"
+          ],
           "rows": [
-            ["Survival during deferment", "No annuity or maturity benefit payable", "No annuity or maturity benefit payable"],
-            ["Death during deferment (before vesting)", "Higher of 105% of total premiums/purchase price paid to date or surrender value, payable to nominee", "On first death: no benefit; policy continues for the surviving annuitant. On last survivor's death: higher of 105% of total premiums/purchase price paid or surrender value"],
-            ["Survival after deferment", "Lifelong annuity in arrears as selected (yearly, half-yearly, quarterly or monthly)", "Full 100% annuity continues for life of both annuitants and then 100% to the surviving annuitant"],
-            ["Death after deferment — Options 1 & 8", "Nil; annuity ceases on death", "On first death: no benefit, annuity continues. On last survivor's death: Nil"],
-            ["Death after deferment — Options 2 & 9", "100% of total premiums paid", "On first death: no benefit, annuity continues. On last survivor's death: 100% of total premiums paid"],
-            ["Death after deferment — Options 3–7", "100% of total premiums paid less early ROP already paid; ongoing early ROP continues reducing it", "Not applicable (single life only)"],
-            ["Death after deferment — Options 10 & 11", "100% of purchase price (single premium paid)", "On first death: no benefit, annuity continues. On last survivor's death: 100% of purchase price"]
+            [
+              "Survival during deferment",
+              "No annuity or maturity benefit payable",
+              "No annuity or maturity benefit payable"
+            ],
+            [
+              "Death during deferment (before vesting)",
+              "Higher of 105% of total premiums/purchase price paid to date or surrender value, payable to nominee",
+              "On first death: no benefit; policy continues for the surviving annuitant. On last survivor's death: higher of 105% of total premiums/purchase price paid or surrender value"
+            ],
+            [
+              "Survival after deferment",
+              "Lifelong annuity in arrears as selected (yearly, half-yearly, quarterly or monthly)",
+              "Full 100% annuity continues for life of both annuitants and then 100% to the surviving annuitant"
+            ],
+            [
+              "Death after deferment — Options 1 & 8",
+              "Nil; annuity ceases on death",
+              "On first death: no benefit, annuity continues. On last survivor's death: Nil"
+            ],
+            [
+              "Death after deferment — Options 2 & 9",
+              "100% of total premiums paid",
+              "On first death: no benefit, annuity continues. On last survivor's death: 100% of total premiums paid"
+            ],
+            [
+              "Death after deferment — Options 3–7",
+              "100% of total premiums paid less early ROP already paid; ongoing early ROP continues reducing it",
+              "Not applicable (single life only)"
+            ],
+            [
+              "Death after deferment — Options 10 & 11",
+              "100% of purchase price (single premium paid)",
+              "On first death: no benefit, annuity continues. On last survivor's death: 100% of purchase price"
+            ]
           ]
         },
         {
@@ -223,19 +529,91 @@
         {
           "type": "table",
           "caption": "Official Age-45 Sample Annual Annuity (₹ per year) — reproduced by the calculator engine",
-          "headers": ["Option", "Sample Premium", "DP 5", "DP 10", "DP 15"],
+          "headers": [
+            "Option",
+            "Sample Premium",
+            "DP 5",
+            "DP 10",
+            "DP 15"
+          ],
           "rows": [
-            ["Option 1", "₹50,000/yr", "₹19,950", "₹51,975", "₹1,01,215"],
-            ["Option 2", "₹50,000/yr", "₹16,805", "₹43,160", "₹83,100"],
-            ["Option 3", "₹50,000/yr", "₹16,020", "₹40,790", "₹77,880"],
-            ["Option 4", "₹50,000/yr", "₹15,240", "₹38,415", "₹72,630"],
-            ["Option 5", "₹50,000/yr", "₹16,400", "₹41,940", "₹80,410"],
-            ["Option 6", "₹50,000/yr", "₹16,000", "₹40,715", "₹77,715"],
-            ["Option 7", "₹50,000/yr", "₹16,345", "₹41,770", "₹80,030"],
-            ["Option 8 (Joint)", "₹50,000/yr", "₹18,125", "₹45,990", "₹86,840"],
-            ["Option 9 (Joint)", "₹50,000/yr", "₹16,590", "₹41,470", "₹77,130"],
-            ["Option 10 (Single)", "₹5,00,000", "₹41,600", "₹60,300", "₹89,450"],
-            ["Option 11 (Single, Joint)", "₹5,00,000", "₹40,400", "₹56,400", "₹80,100"]
+            [
+              "Option 1",
+              "₹50,000/yr",
+              "₹19,950",
+              "₹51,975",
+              "₹1,01,215"
+            ],
+            [
+              "Option 2",
+              "₹50,000/yr",
+              "₹16,805",
+              "₹43,160",
+              "₹83,100"
+            ],
+            [
+              "Option 3",
+              "₹50,000/yr",
+              "₹16,020",
+              "₹40,790",
+              "₹77,880"
+            ],
+            [
+              "Option 4",
+              "₹50,000/yr",
+              "₹15,240",
+              "₹38,415",
+              "₹72,630"
+            ],
+            [
+              "Option 5",
+              "₹50,000/yr",
+              "₹16,400",
+              "₹41,940",
+              "₹80,410"
+            ],
+            [
+              "Option 6",
+              "₹50,000/yr",
+              "₹16,000",
+              "₹40,715",
+              "₹77,715"
+            ],
+            [
+              "Option 7",
+              "₹50,000/yr",
+              "₹16,345",
+              "₹41,770",
+              "₹80,030"
+            ],
+            [
+              "Option 8 (Joint)",
+              "₹50,000/yr",
+              "₹18,125",
+              "₹45,990",
+              "₹86,840"
+            ],
+            [
+              "Option 9 (Joint)",
+              "₹50,000/yr",
+              "₹16,590",
+              "₹41,470",
+              "₹77,130"
+            ],
+            [
+              "Option 10 (Single)",
+              "₹5,00,000",
+              "₹41,600",
+              "₹60,300",
+              "₹89,450"
+            ],
+            [
+              "Option 11 (Single, Joint)",
+              "₹5,00,000",
+              "₹40,400",
+              "₹56,400",
+              "₹80,100"
+            ]
           ]
         },
         {
@@ -260,29 +638,125 @@
         {
           "type": "table",
           "caption": "Official Illustration 1 — Option 2, Age 60, DP 5, Regular Premium ₹1,00,000/year",
-          "headers": ["Policy Year / Age", "Total Premiums Paid", "Annual Annuity (after deferment)", "Death Benefit", "GSV Floor"],
+          "headers": [
+            "Policy Year / Age",
+            "Total Premiums Paid",
+            "Annual Annuity (after deferment)",
+            "Death Benefit",
+            "GSV Floor"
+          ],
           "rows": [
-            ["Year 1 / Age 61", "₹1,00,000", "Nil", "₹1,05,000", "₹0"],
-            ["Year 2 / Age 62", "₹2,00,000", "Nil", "₹2,10,000", "₹60,000"],
-            ["Year 3 / Age 63", "₹3,00,000", "Nil", "₹3,15,000", "₹1,05,000"],
-            ["Year 4 / Age 64", "₹4,00,000", "Nil", "₹4,20,000", "₹3,60,000"],
-            ["Year 5 / Age 65", "₹5,00,000", "Nil", "₹5,25,000", "₹4,50,000"],
-            ["Year 6 / Age 66", "₹5,00,000", "₹36,130", "₹5,00,000", "₹4,50,000"],
-            ["Year 7 / Age 67", "₹5,00,000", "₹36,130", "₹5,00,000", "₹4,13,870"]
+            [
+              "Year 1 / Age 61",
+              "₹1,00,000",
+              "Nil",
+              "₹1,05,000",
+              "₹0"
+            ],
+            [
+              "Year 2 / Age 62",
+              "₹2,00,000",
+              "Nil",
+              "₹2,10,000",
+              "₹60,000"
+            ],
+            [
+              "Year 3 / Age 63",
+              "₹3,00,000",
+              "Nil",
+              "₹3,15,000",
+              "₹1,05,000"
+            ],
+            [
+              "Year 4 / Age 64",
+              "₹4,00,000",
+              "Nil",
+              "₹4,20,000",
+              "₹3,60,000"
+            ],
+            [
+              "Year 5 / Age 65",
+              "₹5,00,000",
+              "Nil",
+              "₹5,25,000",
+              "₹4,50,000"
+            ],
+            [
+              "Year 6 / Age 66",
+              "₹5,00,000",
+              "₹36,130",
+              "₹5,00,000",
+              "₹4,50,000"
+            ],
+            [
+              "Year 7 / Age 67",
+              "₹5,00,000",
+              "₹36,130",
+              "₹5,00,000",
+              "₹4,13,870"
+            ]
           ]
         },
         {
           "type": "table",
           "caption": "Official Illustration 2 — Option 10, Age 60, DP 5, Single Premium ₹10,00,000",
-          "headers": ["Policy Year / Age", "Purchase Price", "Annual Annuity (after deferment)", "Death Benefit", "GSV Floor"],
+          "headers": [
+            "Policy Year / Age",
+            "Purchase Price",
+            "Annual Annuity (after deferment)",
+            "Death Benefit",
+            "GSV Floor"
+          ],
           "rows": [
-            ["Year 1 / Age 61", "₹10,00,000", "Nil", "₹10,50,000", "₹7,50,000"],
-            ["Year 2 / Age 62", "₹10,00,000", "Nil", "₹10,50,000", "₹7,50,000"],
-            ["Year 3 / Age 63", "₹10,00,000", "Nil", "₹10,50,000", "₹7,50,000"],
-            ["Year 4 / Age 64", "₹10,00,000", "Nil", "₹10,50,000", "₹9,00,000"],
-            ["Year 5 / Age 65", "₹10,00,000", "Nil", "₹10,50,000", "₹9,00,000"],
-            ["Year 6 / Age 66", "₹10,00,000", "₹91,100", "₹10,00,000", "₹9,00,000"],
-            ["Year 7 / Age 67", "₹10,00,000", "₹91,100", "₹10,00,000", "₹8,08,900"]
+            [
+              "Year 1 / Age 61",
+              "₹10,00,000",
+              "Nil",
+              "₹10,50,000",
+              "₹7,50,000"
+            ],
+            [
+              "Year 2 / Age 62",
+              "₹10,00,000",
+              "Nil",
+              "₹10,50,000",
+              "₹7,50,000"
+            ],
+            [
+              "Year 3 / Age 63",
+              "₹10,00,000",
+              "Nil",
+              "₹10,50,000",
+              "₹7,50,000"
+            ],
+            [
+              "Year 4 / Age 64",
+              "₹10,00,000",
+              "Nil",
+              "₹10,50,000",
+              "₹9,00,000"
+            ],
+            [
+              "Year 5 / Age 65",
+              "₹10,00,000",
+              "Nil",
+              "₹10,50,000",
+              "₹9,00,000"
+            ],
+            [
+              "Year 6 / Age 66",
+              "₹10,00,000",
+              "₹91,100",
+              "₹10,00,000",
+              "₹9,00,000"
+            ],
+            [
+              "Year 7 / Age 67",
+              "₹10,00,000",
+              "₹91,100",
+              "₹10,00,000",
+              "₹8,08,900"
+            ]
           ]
         },
         {
@@ -302,13 +776,37 @@
         {
           "type": "table",
           "caption": "Online Sale Incentive (% increase in tabular rate)",
-          "headers": ["Premium Type", "Deferment Period", "Online Incentive"],
+          "headers": [
+            "Premium Type",
+            "Deferment Period",
+            "Online Incentive"
+          ],
           "rows": [
-            ["Regular Premium", "DP 2–4", "2.00%"],
-            ["Regular Premium", "DP 5", "4.00%"],
-            ["Regular Premium", "DP 6–10", "3.50%"],
-            ["Regular Premium", "DP 11–15", "3.00%"],
-            ["Single Premium (Options 10–11)", "DP 1–15", "2.00%"]
+            [
+              "Regular Premium",
+              "DP 2–4",
+              "2.00%"
+            ],
+            [
+              "Regular Premium",
+              "DP 5",
+              "4.00%"
+            ],
+            [
+              "Regular Premium",
+              "DP 6–10",
+              "3.50%"
+            ],
+            [
+              "Regular Premium",
+              "DP 11–15",
+              "3.00%"
+            ],
+            [
+              "Single Premium (Options 10–11)",
+              "DP 1–15",
+              "2.00%"
+            ]
           ]
         },
         {
@@ -338,16 +836,52 @@
         {
           "type": "table",
           "caption": "Guaranteed Surrender Value (GSV) Floor Factors During Deferment",
-          "headers": ["Premium Type / Option", "Period / Policy Year", "GSV Floor Factor"],
+          "headers": [
+            "Premium Type / Option",
+            "Period / Policy Year",
+            "GSV Floor Factor"
+          ],
           "rows": [
-            ["Regular Options 1–9", "Policy Year 1", "0%"],
-            ["Regular Options 1–9", "Years 2–7 (unless DP ≤ Year + 1)", "Year 2: 30% · Year 3: 35% · Years 4–7: 50%"],
-            ["Regular Options 1–9", "Year 2–7 when DP ≤ Policy Year + 1", "90%"],
-            ["Regular Options 1–9", "Year 8 onwards", "90%"],
-            ["Single Options 10–11", "Policy Years 1–3", "75%"],
-            ["Single Options 10–11", "Policy Year 4 onwards", "90%"],
-            ["After deferment (Options 2–7, 9, 10, 11)", "Any annuity year", "90% of total premiums/purchase price minus annuities due and paid, minus early ROP already paid"],
-            ["After deferment (Options 1 & 8)", "Any annuity year", "Nil — no surrender value after deferment"]
+            [
+              "Regular Options 1–9",
+              "Policy Year 1",
+              "0%"
+            ],
+            [
+              "Regular Options 1–9",
+              "Years 2–7 (unless DP ≤ Year + 1)",
+              "Year 2: 30% · Year 3: 35% · Years 4–7: 50%"
+            ],
+            [
+              "Regular Options 1–9",
+              "Year 2–7 when DP ≤ Policy Year + 1",
+              "90%"
+            ],
+            [
+              "Regular Options 1–9",
+              "Year 8 onwards",
+              "90%"
+            ],
+            [
+              "Single Options 10–11",
+              "Policy Years 1–3",
+              "75%"
+            ],
+            [
+              "Single Options 10–11",
+              "Policy Year 4 onwards",
+              "90%"
+            ],
+            [
+              "After deferment (Options 2–7, 9, 10, 11)",
+              "Any annuity year",
+              "90% of total premiums/purchase price minus annuities due and paid, minus early ROP already paid"
+            ],
+            [
+              "After deferment (Options 1 & 8)",
+              "Any annuity year",
+              "Nil — no surrender value after deferment"
+            ]
           ]
         },
         {
@@ -425,15 +959,63 @@
         {
           "type": "table",
           "caption": "How LIC New Jeevan Dhara-II (Plan 892) Compares",
-          "headers": ["Product", "Type / Premium", "Deferment / Payout", "Guarantee & Return of Premium", "Best suited for"],
+          "headers": [
+            "Product",
+            "Type / Premium",
+            "Deferment / Payout",
+            "Guarantee & Return of Premium",
+            "Best suited for"
+          ],
           "rows": [
-            ["LIC New Jeevan Dhara-II (892)", "Non-par deferred annuity; regular Options 1–9 or single Options 10–11", "DP 2–15 regular; DP 1–15 single; lifelong annuity in arrears", "Guaranteed annuity rate at inception; ROP options available; no bonuses", "Savers wanting flexible regular or single premium deferred income with ROP and family joint-life choices"],
-            ["LIC New Jeevan Shanti (758/858)", "Non-par single-premium deferred annuity", "Deferred annuity (shorter deferment options)", "Guaranteed annuity; options with ROP", "Lump-sum savers wanting a deferred annuity start"],
-            ["LIC Jeevan Akshay-VII (857 · Legacy)", "Non-par single-premium immediate annuity", "Immediate lifetime annuity in arrears; 10 options", "Guaranteed; ROP only in Options F & J", "Immediate retirement income from a lump sum"],
-            ["LIC Saral Pension (862)", "IRDAI-standardised immediate annuity; single premium", "Immediate lifetime annuity; single or joint life", "100% return of purchase price on death; critical illness surrender", "Simple immediate annuity with 100% ROP and limited liquidity"],
-            ["LIC New Pension Plus (867)", "Unit-linked pension plan; regular or single premium", "Accumulation then commutation + annuity; market-linked", "No guaranteed return; fund value subject to market risk", "Long-term market-linked retirement corpus accumulation"],
-            ["SCSS", "Government small savings scheme", "Immediate interest payout; no deferment", "Government-backed fixed return; deposit capped", "Retirees seeking fixed regular interest income"],
-            ["NPS Tier 1", "Market-linked retirement account; regular contributions", "Accumulation to age 60; partial annuitisation", "No guaranteed return; regulated exit and annuity rules", "Low-cost, market-linked retirement saving with tax benefits"]
+            [
+              "LIC New Jeevan Dhara-II (892)",
+              "Non-par deferred annuity; regular Options 1–9 or single Options 10–11",
+              "DP 2–15 regular; DP 1–15 single; lifelong annuity in arrears",
+              "Guaranteed annuity rate at inception; ROP options available; no bonuses",
+              "Savers wanting flexible regular or single premium deferred income with ROP and family joint-life choices"
+            ],
+            [
+              "LIC New Jeevan Shanti (758/858)",
+              "Non-par single-premium deferred annuity",
+              "Deferred annuity (shorter deferment options)",
+              "Guaranteed annuity; options with ROP",
+              "Lump-sum savers wanting a deferred annuity start"
+            ],
+            [
+              "LIC Jeevan Akshay-VII (857 · Legacy)",
+              "Non-par single-premium immediate annuity",
+              "Immediate lifetime annuity in arrears; 10 options",
+              "Guaranteed; ROP only in Options F & J",
+              "Immediate retirement income from a lump sum"
+            ],
+            [
+              "LIC Saral Pension (862)",
+              "IRDAI-standardised immediate annuity; single premium",
+              "Immediate lifetime annuity; single or joint life",
+              "100% return of purchase price on death; critical illness surrender",
+              "Simple immediate annuity with 100% ROP and limited liquidity"
+            ],
+            [
+              "LIC New Pension Plus (867)",
+              "Unit-linked pension plan; regular or single premium",
+              "Accumulation then commutation + annuity; market-linked",
+              "No guaranteed return; fund value subject to market risk",
+              "Long-term market-linked retirement corpus accumulation"
+            ],
+            [
+              "SCSS",
+              "Government small savings scheme",
+              "Immediate interest payout; no deferment",
+              "Government-backed fixed return; deposit capped",
+              "Retirees seeking fixed regular interest income"
+            ],
+            [
+              "NPS Tier 1",
+              "Market-linked retirement account; regular contributions",
+              "Accumulation to age 60; partial annuitisation",
+              "No guaranteed return; regulated exit and annuity rules",
+              "Low-cost, market-linked retirement saving with tax benefits"
+            ]
           ]
         },
         {

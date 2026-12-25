@@ -9,7 +9,7 @@ import Link from "next/link";
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, stripBrandSuffix, buildLocaleRobots } from '@/lib/seo';
 
 
 export async function generateStaticParams() {
@@ -23,15 +23,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const pageUrl = `${siteUrl}/${lang}/loan-optimizer`;
 
   return {
-    title: "Home Loan Prepayment Calculator 2026 — EMI Reduction & Prepay vs SIP | BharatSaver",
+    title: stripBrandSuffix("Home Loan Prepayment Calculator 2026 — EMI Reduction & Prepay vs SIP | BharatSaver"),
     description: "Calculate how home loan prepayment cuts your EMI or loan tenure, and compare prepaying your loan vs investing surplus in an equity SIP. Download amortization CSV.",
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/loan-optimizer`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    robots: buildLocaleRobots(lang, '/loan-optimizer'),
+    alternates: buildAlternates(lang, '/loan-optimizer'),
       };
 }
 

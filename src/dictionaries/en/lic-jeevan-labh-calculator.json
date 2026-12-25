@@ -212,8 +212,8 @@
                 "body": "<strong>Scenario:</strong> A 30-year-old selects 25-year term (PPT 16 years). <br><strong>Yearly Premium:</strong> Approx. ₹42,200/year for 16 years. <br><strong>Total Premium Paid:</strong> ~₹6.75 Lakh. <br><strong>Estimated Maturity Payout:</strong> ₹10,00,000 (Sum Assured) + ~₹12,00,000 (SRB @ ₹48/1000) + ~₹1,00,000 (FAB) = <strong>~₹23,00,000 (Tax-Free)</strong>."
               },
               {
-                "title": "Example 2: LIC Jeevan Labh 1 Crore Premium (Age 35, Term 21)",
-                "body": "<strong>Scenario:</strong> A 35-year-old professional opts for ₹1 Crore Sum Assured with 21-year term (PPT 15 years). <br><strong>Yearly Premium:</strong> Approx. ₹5,10,000/year for 15 years. <br><strong>Total Outflow:</strong> ~₹76.5 Lakh. <br><strong>Estimated Maturity Payout:</strong> A tax-free lump sum of over <strong>₹2.03 Crore</strong>."
+                "title": "Example 2: High-Ticket HNI Policy — ₹1 Crore Sum Assured & ₹5 Lakh Cap Tax Rule (Age 35, Term 21)",
+                "body": "<strong>Scenario:</strong> A 35-year-old professional opts for ₹1 Crore Sum Assured with a 21-year term (PPT 15 years) and 0% GST. <br><strong>Yearly Premium:</strong> Approx. ₹5,10,000/year for 15 years (Total Outflow: ~₹76.5 Lakh). <br><strong>Estimated Gross Maturity Payout:</strong> ~<strong>₹2.03 Crore</strong> (₹1 Cr SA + SRB + FAB). <br><strong>CRITICAL Section 10(10D) / Sec 11 Tax Disclosure:</strong> Because the annual premium (₹5.10 Lakh) exceeds the <strong>₹5,00,000/year statutory cap</strong> for non-ULIP policies issued on or after 1 April 2023, the <strong>net maturity gain of ~₹1.265 Crore is NOT tax-free</strong> — it is taxable at your income-tax slab rate (~₹39.47 Lakh tax at 30% + 4% cess) with <strong>2% TDS u/s 194DA</strong> (₹2.53 Lakh) deducted on the net gain! (Death claim of ₹1 Cr+ remains 100% tax-free. To keep maturity tax-free, cap aggregate annual non-ULIP premiums at ≤ ₹5,00,000/year — e.g., ~₹95 Lakh SA or 25-year term / 16-year PPT where annual premium stays below ₹5L.)"
               }
             ]
           }
@@ -232,12 +232,12 @@
             "type": "examples",
             "items": [
               {
-                "title": "Section 80C Deduction (Annual Premium Savings)",
-                "body": "Premiums paid up to ₹1.5 Lakh per financial year qualify for deduction under Section 80C of the Income Tax Act."
+                "title": "Section 80C / Section 123 Deduction (Old Tax Regime Only)",
+                "body": "Premiums paid up to ₹1.5 Lakh per financial year qualify for deduction under Section 80C (Section 123 of the Income-tax Act, 2025) strictly under the <strong>Old Tax Regime</strong> (not available in the default New Tax Regime). Surrendering before 2 full policy years reverses prior 80C deductions."
               },
               {
-                "title": "Section 10(10D) Tax-Free Maturity",
-                "body": "The entire maturity sum (Sum Assured + SRB + FAB) is 100% tax-free under Section 10(10D), provided annual premium does not exceed 10% of the basic sum assured."
+                "title": "Section 10(10D) / Section 11 (Schedule II) Maturity Tax Exemption & ₹5 Lakh Cap",
+                "body": "Maturity proceeds (Sum Assured + SRB + FAB) are tax-free ONLY if: (1) annual premium does not exceed <strong>10% of Basic Sum Assured</strong>, AND (2) for policies issued on or after <strong>1 April 2023</strong>, aggregate annual premiums across all eligible non-ULIP life policies do not exceed <strong>₹5,00,000/year</strong> (CBDT Circular 15/2023 &amp; Income-tax Act, 2025). If aggregate premiums exceed ₹5L/yr, net maturity gain (Maturity minus Total Premiums Paid) is taxed at slab rates with 2% TDS u/s 194DA. Nominee death claims remain 100% tax-free without any cap."
               }
             ]
           }

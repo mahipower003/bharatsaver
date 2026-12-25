@@ -1,6 +1,5 @@
-
 {
-  "h1": "Loan Optimization Calculator India 2025 â€” EMI, Prepayment & Refinance Savings",
+  "h1": "Loan Optimization Calculator India 2025 — EMI, Prepayment & Refinance Savings",
   "summary": "This guide + interactive calculator helps you answer: How can I minimize total interest, reduce my EMI or tenure, and make the best choice between prepaying, refinancing, or investing my surplus?",
   "title": "Loan Optimization Calculator",
   "form_description": "Enter your loan details to calculate your EMI and see how prepayments can impact your loan.",
@@ -37,25 +36,25 @@
   },
   "why": {
     "h2": "Why Optimize Your Loan? The Hidden Cost of Interest",
-    "body": "<p>Taking a loan is often a necessary step towards achieving major life goals, like buying a home or a car. However, the total interest you pay over the loan's lifetime can be staggering. A â‚¹50 lakh home loan at 8.5% for 20 years means you pay over â‚¹55 lakh in interest aloneâ€”more than the loan amount itself! Loan optimization is the strategic process of minimizing this interest cost and becoming debt-free faster. This calculator is designed to be your primary tool in this process.</p>"
+    "body": "<p>Taking a loan is often a necessary step towards achieving major life goals, like buying a home or a car. However, the total interest you pay over the loan's lifetime can be staggering. A ₹50 lakh home loan at 8.5% for 20 years means you pay over ₹55 lakh in interest alone—more than the loan amount itself! Loan optimization is the strategic process of minimizing this interest cost and becoming debt-free faster. This calculator is designed to be your primary tool in this process.</p>"
   },
   "how_it_works": {
     "h2": "How This Loan Optimizer Works",
-    "body": "<p>Our calculator first determines your Equated Monthly Instalment (EMI) using the standard formula:</p><p><code>EMI = P Ã— r Ã— (1 + r)^n / ((1 + r)^n â€“ 1)</code></p><p>Where P is the principal loan amount, r is the monthly interest rate, and n is the number of monthly instalments. It then generates a full amortization schedule, showing how each EMI is split between principal and interest. If you add a prepayment amount, the calculator re-computes the schedule to show you the direct impact on interest saved and tenure reduction.</p>"
+    "body": "<p>Our calculator first determines your Equated Monthly Instalment (EMI) using the standard formula:</p><p><code>EMI = P × r × (1 + r)^n / ((1 + r)^n – 1)</code></p><p>Where P is the principal loan amount, r is the monthly interest rate, and n is the number of monthly instalments. It then generates a full amortization schedule, showing how each EMI is split between principal and interest. If you add a prepayment amount, the calculator re-computes the schedule to show you the direct impact on interest saved and tenure reduction.</p>"
   },
   "worked_examples": {
     "h2": "Worked Examples: Real-World Scenarios",
     "scenario1": {
       "title": "Scenario 1: Standard Home Loan",
-      "body": "<p><strong>Inputs:</strong> Loan: â‚¹40 Lakh, Rate: 8.75%, Tenure: 20 years, Prepayment: â‚¹0.</p><p><strong>Result:</strong> EMI is â‚¹35,338. Total interest paid over 20 years is â‚¹44.81 Lakh.</p>"
+      "body": "<p><strong>Inputs:</strong> Loan: ₹40 Lakh, Rate: 8.75%, Tenure: 20 years, Prepayment: ₹0.</p><p><strong>Result:</strong> EMI is ₹35,338. Total interest paid over 20 years is ₹44.81 Lakh.</p>"
     },
     "scenario2": {
       "title": "Scenario 2: The Power of a Small Prepayment",
-      "body": "<p><strong>Inputs:</strong> Same as above, but with a one-time prepayment of <strong>â‚¹2 Lakh</strong> at the end of the first year.</p><p><strong>Result:</strong> Total interest saved is over <strong>â‚¹4.5 Lakh</strong> and the loan is paid off <strong>25 months earlier!</strong></p>"
+      "body": "<p><strong>Inputs:</strong> Same as above, but with a one-time prepayment of <strong>₹2 Lakh</strong> at the end of the first year.</p><p><strong>Result:</strong> Total interest saved is over <strong>₹4.5 Lakh</strong> and the loan is paid off <strong>25 months earlier!</strong></p>"
     },
     "scenario3": {
       "title": "Scenario 3: Aggressive Prepayment",
-      "body": "<p><strong>Inputs:</strong> Same as above, but with a one-time prepayment of <strong>â‚¹5 Lakh</strong> at the end of the first year.</p><p><strong>Result:</strong> Total interest saved is a massive <strong>â‚¹9.8 Lakh</strong> and the loan tenure is reduced by <strong>56 months (4.6 years)!</strong></p>"
+      "body": "<p><strong>Inputs:</strong> Same as above, but with a one-time prepayment of <strong>₹5 Lakh</strong> at the end of the first year.</p><p><strong>Result:</strong> Total interest saved is a massive <strong>₹9.8 Lakh</strong> and the loan tenure is reduced by <strong>56 months (4.6 years)!</strong></p>"
     }
   },
   "optimization_masterclass": {
@@ -68,12 +67,32 @@
   },
   "comparison_table": {
     "title": "Prepay vs. Invest: Decision Matrix",
-    "headers": ["Factor", "Prepay Loan", "Invest Surplus"],
+    "headers": [
+      "Factor",
+      "Prepay Loan",
+      "Invest Surplus"
+    ],
     "rows": [
-      ["Return", "Guaranteed & Risk-Free (equal to loan rate)", "Market-linked & Variable"],
-      ["Psychological Benefit", "High (peace of mind, debt-free sooner)", "Lower (market volatility can cause stress)"],
-      ["Liquidity", "Low (money is locked in the asset)", "High (investments can be liquidated)"],
-      ["Tax Benefit", "None on prepayment itself (but you retain 80C interest deduction longer if you don't prepay)", "Depends on instrument (LTCG on equity, etc.)"]
+      [
+        "Return",
+        "Guaranteed & Risk-Free (equal to loan rate)",
+        "Market-linked & Variable"
+      ],
+      [
+        "Psychological Benefit",
+        "High (peace of mind, debt-free sooner)",
+        "Lower (market volatility can cause stress)"
+      ],
+      [
+        "Liquidity",
+        "Low (money is locked in the asset)",
+        "High (investments can be liquidated)"
+      ],
+      [
+        "Tax Benefit",
+        "None on prepayment itself (but you retain 80C interest deduction longer if you don't prepay)",
+        "Depends on instrument (LTCG on equity, etc.)"
+      ]
     ]
   },
   "refinance": {
@@ -82,7 +101,7 @@
   },
   "tax_notes": {
     "h2": "Important Tax Considerations",
-    "body": "<p>For a home loan, the principal repayment is eligible for deduction under Section 80C (up to â‚¹1.5 lakh) and the interest paid is eligible for deduction under Section 24(b) (up to â‚¹2 lakh for a self-occupied property). While prepaying your loan is financially prudent, be aware that paying it off too quickly means you can no longer claim these tax benefits for the full original tenure. Use our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>Old vs New Tax Regime Calculator</a> to see how this impacts your decision.</p>"
+    "body": "<p>For a home loan, the principal repayment is eligible for deduction under Section 80C (up to ₹1.5 lakh) and the interest paid is eligible for deduction under Section 24(b) (up to ₹2 lakh for a self-occupied property). While prepaying your loan is financially prudent, be aware that paying it off too quickly means you can no longer claim these tax benefits for the full original tenure. Use our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>Old vs New Tax Regime Calculator</a> to see how this impacts your decision.</p>"
   },
   "faq": {
     "h2": "Frequently Asked Questions",
@@ -108,9 +127,21 @@
   "related_tools": {
     "h2": "Also Read: Related Tools & Guides",
     "links": [
-      { "href": "/tax-regime-calculator", "title": "Old vs New Tax Regime Calculator", "description": "See if your loan deductions make the Old Regime better for you." },
-      { "href": "/retirement-corpus-calculator", "title": "Retirement Corpus Calculator", "description": "Plan how becoming debt-free faster impacts your retirement goals." },
-      { "href": "/ppf-calculator", "title": "PPF Calculator", "description": "Compare risk-free PPF returns against your loan's interest rate." }
+      {
+        "href": "/tax-regime-calculator",
+        "title": "Old vs New Tax Regime Calculator",
+        "description": "See if your loan deductions make the Old Regime better for you."
+      },
+      {
+        "href": "/retirement-corpus-calculator",
+        "title": "Retirement Corpus Calculator",
+        "description": "Plan how becoming debt-free faster impacts your retirement goals."
+      },
+      {
+        "href": "/ppf-calculator",
+        "title": "PPF Calculator",
+        "description": "Compare risk-free PPF returns against your loan's interest rate."
+      }
     ]
   },
   "conclusion": {
@@ -118,5 +149,3 @@
     "body": "Becoming debt-free is a key milestone on the path to financial independence. By using this optimizer to strategically prepay or refinance your loans, you can save lakhs in interest and significantly shorten your journey to financial freedom. Play with the numbers and find the strategy that works best for you."
   }
 }
-
-    

@@ -6,7 +6,8 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { Calculator, ShieldCheck } from 'lucide-react';
+import { Calculator, ShieldCheck, AlertTriangle } from 'lucide-react';
+import { evaluateSection10_10D } from '@/data/statutory-rates';
 
 // Approximate tabular base premium per ₹1,000 Sum Assured for LIC Jeevan Lakshya (Plan 733 / 933)
 // Indexed by Policy Term (PPT = Term - 3) and Age brackets
@@ -56,8 +57,9 @@ export function LicJeevanLakshyaCalculator() {
     const netRate = Math.max(10, baseRate - saRebate + riderRate);
 
     const annualBasePremium = (safeSA / 1000) * netRate * 0.98;
-    const firstYearTotal = annualBasePremium * 1.045; // 0% GST Year 1
-    const renewalYearTotal = annualBasePremium * 1.0225; // 0% GST Year 2+
+    // 0% GST on individual life & rider premiums w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025)
+    const firstYearTotal = annualBasePremium;
+    const renewalYearTotal = annualBasePremium;
     const totalPremiumPaid = firstYearTotal + renewalYearTotal * Math.max(0, ppt - 1);
 
     // Bonus rates for Jeevan Lakshya (Plan 733 / 933)
@@ -67,6 +69,12 @@ export function LicJeevanLakshyaCalculator() {
     const totalSrb = (safeSA / 1000) * srbPerThousand * safeTerm;
     const totalFab = (safeSA / 1000) * fabPerThousand;
     const maturityAmount = safeSA + totalSrb + totalFab;
+    const taxEval = evaluateSection10_10D({
+      annualizedPremium: firstYearTotal,
+      basicSumAssured: safeSA * 1.1,
+      totalPremiumPaid,
+      projectedMaturityOrPayout: maturityAmount,
+    });
 
     // Death Benefit ("Kanyadan" Protection Structure)
     const annualIncomeOnDeath = safeSA * 0.1; // 10% of Basic SA every year
@@ -86,6 +94,7 @@ export function LicJeevanLakshyaCalculator() {
       annualIncomeOnDeath,
       finalMaturityOnDeath,
       srbPerThousand,
+      taxEval,
     };
   }, [age, term, sumAssured, addbRider, termRider]);
 
@@ -194,10 +203,19 @@ export function LicJeevanLakshyaCalculator() {
 
             <div className="rounded-xl bg-primary/10 border border-primary/30 p-4 text-center">
               <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
-                Estimated Tax-Free Maturity (Year {result.safeTerm})
+                {result.taxEval.isMaturityTaxFree
+                  ? `Estimated Maturity (Year ${result.safeTerm} · Sec 10(10D) Eligible)`
+                  : `Estimated Maturity (Year ${result.safeTerm} · Taxable · Fails Sec 10(10D))`}
               </p>
               <p className="text-3xl font-extrabold text-primary mt-1">{formatINR(result.maturityAmount)}</p>
             </div>
+
+            {!result.taxEval.isMaturityTaxFree && (
+              <div className="rounded-lg border border-amber-500/40 bg-amber-50/60 dark:bg-amber-950/30 p-3 text-xs flex items-start gap-2">
+                <AlertTriangle className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+                <span>{result.taxEval.explanation}</span>
+              </div>
+            )}
           </CardContent>
         </Card>
       </div>

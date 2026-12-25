@@ -1,7 +1,7 @@
 {
   "meta_title": "PLI Calculator 2026 – Santosh, Suraksha & Sumangal Bonus",
   "meta_description": "Calculate Postal Life Insurance (PLI) premium, bonus & maturity for Santosh (₹52/1k), Suraksha (₹76/1k) & Sumangal (₹48/1k). Eligibility up to ₹50 lakh.",
-  "og_title": "PLI Calculator 2026 – Santosh, Suraksha & Sumangal | BharatSaver",
+  "og_title": "PLI Calculator 2026 – Santosh, Suraksha & Sumangal",
   "og_description": "Estimate PLI Santosh, Suraksha, and Sumangal premiums, vested bonus, and maturity payouts up to ₹50 lakh.",
   "h1": "Postal Life Insurance (PLI) Calculator — Santosh, Suraksha & Sumangal",
   "hero_subtitle": "Estimate monthly premiums, vested annual bonuses, and maturity payouts across India Post's three flagship PLI plans up to ₹50 lakh Sum Assured.",
@@ -43,11 +43,31 @@
         {
           "type": "table",
           "caption": "PLI Core Plans Comparison (Sum Assured ₹20,000 to ₹50,00,000)",
-          "headers": ["PLI Plan", "Policy Type", "Standard Bonus (per ₹1,000 SA)", "Maturity / Payout Structure"],
+          "headers": [
+            "PLI Plan",
+            "Policy Type",
+            "Standard Bonus (per ₹1,000 SA)",
+            "Maturity / Payout Structure"
+          ],
           "rows": [
-            ["Santosh", "Endowment Assurance", "₹52 / year", "100% Sum Assured + Bonus at chosen maturity age (35–60)"],
-            ["Suraksha", "Whole Life Assurance", "₹76 / year", "Cover till Age 80 (PPT ends at 55, 58, or 60); SA + Bonus at 80 or death"],
-            ["Sumangal", "Anticipated Endowment (Money Back)", "₹48 / year", "20% × 3 survival payouts + 40% Sum Assured & Bonus at Year 15 or 20"]
+            [
+              "Santosh",
+              "Endowment Assurance",
+              "₹52 / year",
+              "100% Sum Assured + Bonus at chosen maturity age (35–60)"
+            ],
+            [
+              "Suraksha",
+              "Whole Life Assurance",
+              "₹76 / year",
+              "Cover till Age 80 (PPT ends at 55, 58, or 60); SA + Bonus at 80 or death"
+            ],
+            [
+              "Sumangal",
+              "Anticipated Endowment (Money Back)",
+              "₹48 / year",
+              "20% × 3 survival payouts + 40% Sum Assured & Bonus at Year 15 or 20"
+            ]
           ]
         }
       ]
@@ -74,8 +94,17 @@
     }
   ],
   "sources": [
-    { "label": "India Post – Postal Life Insurance (PLI) Official Portal", "url": "https://pli.indiapost.gov.in/" },
-    { "label": "Department of Posts – PLI & RPLI Schemes", "url": "https://www.indiapost.gov.in/" },
-    { "label": "Income Tax India – Section 80C & 10(10D)", "url": "https://www.incometaxindia.gov.in/" }
+    {
+      "label": "India Post – Postal Life Insurance (PLI) Official Portal",
+      "url": "https://pli.indiapost.gov.in/"
+    },
+    {
+      "label": "Department of Posts – PLI & RPLI Schemes",
+      "url": "https://www.indiapost.gov.in/"
+    },
+    {
+      "label": "Income Tax India – Section 80C & 10(10D)",
+      "url": "https://www.incometaxindia.gov.in/"
+    }
   ]
 }

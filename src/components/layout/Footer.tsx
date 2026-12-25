@@ -1,8 +1,7 @@
 import Link from 'next/link';
 import type { Locale } from '@/lib/i18n-config';
 import type { Dictionary } from '@/lib/types';
-import { Twitter, Facebook, Linkedin, ShieldCheck, TrendingUp, Landmark, Layers } from 'lucide-react';
-import { CATEGORIES } from '@/lib/categories';
+import { Twitter, Facebook, Linkedin, ShieldCheck, Landmark, Layers } from 'lucide-react';
 
 type FooterProps = {
   lang: Locale;
@@ -28,12 +27,12 @@ export function Footer({ lang, dictionary }: FooterProps) {
               </li>
               <li>
                 <Link href={`/${lang}/lic-jeevan-umang-calculator`} className="text-muted-foreground hover:text-primary transition-colors">
-                  LIC Jeevan Umang (Plan 945)
+                  LIC Jeevan Umang (Plan 745 / 945)
                 </Link>
               </li>
               <li>
                 <Link href={`/${lang}/lic-jeevan-labh-calculator`} className="text-muted-foreground hover:text-primary transition-colors">
-                  LIC Jeevan Labh (Plan 936)
+                  LIC Jeevan Labh (Plan 736 / 936)
                 </Link>
               </li>
               <li>
@@ -128,7 +127,7 @@ export function Footer({ lang, dictionary }: FooterProps) {
               </li>
               <li>
                 <Link href={`/${lang}/calculators`} className="font-bold text-primary hover:underline">
-                  All 25+ Calculators →
+                  All 98 Calculators &amp; Guides →
                 </Link>
               </li>
             </ul>
@@ -143,6 +142,11 @@ export function Footer({ lang, dictionary }: FooterProps) {
               <li>
                 <Link href={`/${lang}/about`} className="text-muted-foreground hover:text-primary transition-colors">
                   About BharatSaver
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${lang}/editorial-policy`} className="text-muted-foreground hover:text-primary transition-colors">
+                  Editorial &amp; Calculation Policy
                 </Link>
               </li>
               <li>

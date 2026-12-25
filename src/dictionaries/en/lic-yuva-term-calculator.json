@@ -8,12 +8,30 @@
   "faq_title": "LIC Yuva Term (Plan 875): Common Questions",
   "related_title": "Compare Active LIC Term & Loan-Cover Calculators",
   "related_links": [
-    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876 — Online Direct Twin)" },
-    { "href": "lic-new-tech-term-calculator", "label": "LIC New Tech-Term (Plan 954 — Ages 18–65 Online)" },
-    { "href": "lic-bima-kavach-calculator", "label": "LIC Bima Kavach (Plan 887 — ₹2 Cr+ Cover till Age 100)" },
-    { "href": "lic-yuva-credit-life-calculator", "label": "LIC Yuva Credit Life (Plan 877 — Offline Loan Cover)" },
-    { "href": "lic-jeevan-raksha-calculator", "label": "LIC Jeevan Raksha (Plan 894 — ₹5L–₹24L Term)" },
-    { "href": "lic-riders-guide", "label": "LIC Official Accident Benefit Rider Guide" }
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC Digi Term (Plan 876 — Online Direct Twin)"
+    },
+    {
+      "href": "lic-new-tech-term-calculator",
+      "label": "LIC New Tech-Term (Plan 954 — Ages 18–65 Online)"
+    },
+    {
+      "href": "lic-bima-kavach-calculator",
+      "label": "LIC Bima Kavach (Plan 887 — ₹2 Cr+ Cover till Age 100)"
+    },
+    {
+      "href": "lic-yuva-credit-life-calculator",
+      "label": "LIC Yuva Credit Life (Plan 877 — Offline Loan Cover)"
+    },
+    {
+      "href": "lic-jeevan-raksha-calculator",
+      "label": "LIC Jeevan Raksha (Plan 894 — ₹5L–₹24L Term)"
+    },
+    {
+      "href": "lic-riders-guide",
+      "label": "LIC Official Accident Benefit Rider Guide"
+    }
   ],
   "sections": [
     {
@@ -27,17 +45,47 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's Yuva Term (Plan 875, UIN: 512N355V02).",
-          "headers": ["Parameter", "Official Plan 875 Rule"],
+          "headers": [
+            "Parameter",
+            "Official Plan 875 Rule"
+          ],
           "rows": [
-            ["Plan Number &amp; Active UIN", "<strong>875 / 512N355V02</strong> (Supersedes 512N355V01)"],
-            ["Distribution Channel", "<strong>Offline</strong> (LIC Agents, Corporate Agents, Brokers, IMF)"],
-            ["Online Twin", "<strong>LIC Digi Term (Plan 876, UIN: 512N356V02)</strong> — direct online without commission"],
-            ["Entry Age &amp; Maturity Age", "<strong>18 to 45 years</strong> (last birthday) · Maturity Age: <strong>33 to 75 years</strong>"],
-            ["Policy Term", "<strong>15 to 40 years</strong> (min 20 years when choosing 15-year Limited PPT)"],
-            ["Basic Sum Assured", "<strong>₹50,00,000 to ₹5,00,00,000</strong> (higher cover considered case-by-case)"],
-            ["Death Benefit Options", "<strong>Option I: Level SA</strong> · <strong>Option II: Increasing SA</strong> (+10% BSA/yr Y6–Y15 → 2× BSA)"],
-            ["Premium Payment Options", "<strong>Regular Pay</strong>, <strong>Limited Pay (10 or 15 years)</strong>, or <strong>Single Premium</strong>"],
-            ["GST on Premium", "<strong>0%</strong> effective 22 September 2025"]
+            [
+              "Plan Number &amp; Active UIN",
+              "<strong>875 / 512N355V02</strong> (Supersedes 512N355V01)"
+            ],
+            [
+              "Distribution Channel",
+              "<strong>Offline</strong> (LIC Agents, Corporate Agents, Brokers, IMF)"
+            ],
+            [
+              "Online Twin",
+              "<strong>LIC Digi Term (Plan 876, UIN: 512N356V02)</strong> — direct online without commission"
+            ],
+            [
+              "Entry Age &amp; Maturity Age",
+              "<strong>18 to 45 years</strong> (last birthday) · Maturity Age: <strong>33 to 75 years</strong>"
+            ],
+            [
+              "Policy Term",
+              "<strong>15 to 40 years</strong> (min 20 years when choosing 15-year Limited PPT)"
+            ],
+            [
+              "Basic Sum Assured",
+              "<strong>₹50,00,000 to ₹5,00,00,000</strong> (higher cover considered case-by-case)"
+            ],
+            [
+              "Death Benefit Options",
+              "<strong>Option I: Level SA</strong> · <strong>Option II: Increasing SA</strong> (+10% BSA/yr Y6–Y15 → 2× BSA)"
+            ],
+            [
+              "Premium Payment Options",
+              "<strong>Regular Pay</strong>, <strong>Limited Pay (10 or 15 years)</strong>, or <strong>Single Premium</strong>"
+            ],
+            [
+              "GST on Premium",
+              "<strong>0%</strong> effective 22 September 2025"
+            ]
           ]
         }
       ]

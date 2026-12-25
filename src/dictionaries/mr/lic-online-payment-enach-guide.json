@@ -8,10 +8,22 @@
   "faq_title": "LIC ऑनलाइन पेमेंट आणि eNACH मँडेट: सामान्य प्रश्न",
   "related_title": "संबंधित LIC पावती, रिव्हायव्हल आणि स्टेटस साधने",
   "related_links": [
-    { "href": "lic-premium-receipt-download", "label": "LIC प्रीमियम कर पावती PDF ऑनलाइन डाउनलोड करा" },
-    { "href": "lic-revival-late-fee-calculator", "label": "LIC लॅप्स पॉलिसी रिव्हायव्हल व विलंब शुल्क कॅल्क्युलेटर" },
-    { "href": "lic-policy-status", "label": "पोर्टल व WhatsApp द्वारे LIC पॉलिसी स्टेटस तपासा" },
-    { "href": "nri-lic-policy-guide", "label": "NRI QuickPay आणि NRE/NRO पेमेंट नियम" }
+    {
+      "href": "lic-premium-receipt-download",
+      "label": "LIC प्रीमियम कर पावती PDF ऑनलाइन डाउनलोड करा"
+    },
+    {
+      "href": "lic-revival-late-fee-calculator",
+      "label": "LIC लॅप्स पॉलिसी रिव्हायव्हल व विलंब शुल्क कॅल्क्युलेटर"
+    },
+    {
+      "href": "lic-policy-status",
+      "label": "पोर्टल व WhatsApp द्वारे LIC पॉलिसी स्टेटस तपासा"
+    },
+    {
+      "href": "nri-lic-policy-guide",
+      "label": "NRI QuickPay आणि NRE/NRO पेमेंट नियम"
+    }
   ],
   "sections": [
     {
@@ -21,13 +33,43 @@
         {
           "type": "table",
           "caption": "पडताळलेले अधिकृत LIC प्रीमियम भरणा मार्ग (UPI / NetBanking / Direct वर 0% अतिरिक्त शुल्क).",
-          "headers": ["माध्यम", "लॉगिन आवश्यक?", "उपलब्ध पर्याय", "लगेच PDF पावती?"],
+          "headers": [
+            "माध्यम",
+            "लॉगिन आवश्यक?",
+            "उपलब्ध पर्याय",
+            "लगेच PDF पावती?"
+          ],
           "rows": [
-            ["<strong>LIC Pay Direct (licindia.in)</strong>", "<strong>नाही</strong> (पॉलिसी क्र. + प्रीमियम + DOB + ईमेल/मोबाईल)", "UPI, NetBanking, डेबिट कार्ड, क्रेडिट कार्ड", "<strong>होय</strong> (ईमेल + लगेच डाउनलोड)"],
-            ["<strong>LIC Digital अॅप / कस्टमर पोर्टल</strong>", "होय (MPIN / OTP)", "सर्व पॉलिसी + कर्ज व्याज + रिव्हायव्हल", "<strong>होय</strong> (+ एकत्रित 80C स्टेटमेंट)"],
-            ["<strong>eNACH / NACH ऑटो-डेबिट</strong>", "एकदाच ई-मँडेट सेटअप", "<strong>मासिक मोडसाठी अनिवार्य</strong>; Q/HY/Y साठी ऐच्छिक", "बँक कपातीनंतर 2–3 दिवसांत आपोआप तयार"],
-            ["<strong>UPI / BBPS अॅप्स</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)", "नाही (पॉलिसी क्र. + ईमेल/DOB)", "वार्षिक, सहामाही, तिमाही रिन्यूअल", "BBPS पावती लगेच; LIC PDF पोर्टलवरून"],
-            ["<strong>अधिकृत बँका / CSC / LIC शाखा / प्रीमियम पॉईंट</strong>", "नाही", "रोख (मर्यादेत), चेक, DD", "काउंटरवर लगेच पावती मिळते"]
+            [
+              "<strong>LIC Pay Direct (licindia.in)</strong>",
+              "<strong>नाही</strong> (पॉलिसी क्र. + प्रीमियम + DOB + ईमेल/मोबाईल)",
+              "UPI, NetBanking, डेबिट कार्ड, क्रेडिट कार्ड",
+              "<strong>होय</strong> (ईमेल + लगेच डाउनलोड)"
+            ],
+            [
+              "<strong>LIC Digital अॅप / कस्टमर पोर्टल</strong>",
+              "होय (MPIN / OTP)",
+              "सर्व पॉलिसी + कर्ज व्याज + रिव्हायव्हल",
+              "<strong>होय</strong> (+ एकत्रित 80C स्टेटमेंट)"
+            ],
+            [
+              "<strong>eNACH / NACH ऑटो-डेबिट</strong>",
+              "एकदाच ई-मँडेट सेटअप",
+              "<strong>मासिक मोडसाठी अनिवार्य</strong>; Q/HY/Y साठी ऐच्छिक",
+              "बँक कपातीनंतर 2–3 दिवसांत आपोआप तयार"
+            ],
+            [
+              "<strong>UPI / BBPS अॅप्स</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)",
+              "नाही (पॉलिसी क्र. + ईमेल/DOB)",
+              "वार्षिक, सहामाही, तिमाही रिन्यूअल",
+              "BBPS पावती लगेच; LIC PDF पोर्टलवरून"
+            ],
+            [
+              "<strong>अधिकृत बँका / CSC / LIC शाखा / प्रीमियम पॉईंट</strong>",
+              "नाही",
+              "रोख (मर्यादेत), चेक, DD",
+              "काउंटरवर लगेच पावती मिळते"
+            ]
           ]
         }
       ]

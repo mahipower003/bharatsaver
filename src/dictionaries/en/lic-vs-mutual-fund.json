@@ -80,13 +80,48 @@
             "Winner"
           ],
           "rows": [
-            ["<strong>Monthly Investment</strong>", "₹10,000", "₹10,000", "Tie"],
-            ["<strong>Life Cover</strong>", "₹12–15 Lakhs", "₹1 Crore", "Mutual Fund Route (6.5× more)"],
-            ["<strong>Corpus at 20 Years</strong>", "~₹40 Lakhs", "~₹90 Lakhs", "Mutual Fund Route"],
-            ["<strong>Effective Return</strong>", "0%–5.5% IRR (see <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>maturity returns</a>)", "12% CAGR (Historical)", "Mutual Fund Route"],
-            ["<strong>Flexibility</strong>", "Locked-in; surrender penalties", "Pause/stop/withdraw anytime", "Mutual Fund Route"],
-            ["<strong>Transparency</strong>", "Low — opaque bonus system", "High — daily NAV published", "Mutual Fund Route"],
-            ["<strong>Wealth Gap at Maturity</strong>", "—", "₹50 Lakhs more wealth", "Mutual Fund Route"]
+            [
+              "<strong>Monthly Investment</strong>",
+              "₹10,000",
+              "₹10,000",
+              "Tie"
+            ],
+            [
+              "<strong>Life Cover</strong>",
+              "₹12–15 Lakhs",
+              "₹1 Crore",
+              "Mutual Fund Route (6.5× more)"
+            ],
+            [
+              "<strong>Corpus at 20 Years</strong>",
+              "~₹40 Lakhs",
+              "~₹90 Lakhs",
+              "Mutual Fund Route"
+            ],
+            [
+              "<strong>Effective Return</strong>",
+              "0%–5.5% IRR (see <a href='/{lang}/lic-maturity-calculator' class='text-primary hover:underline'>maturity returns</a>)",
+              "12% CAGR (Historical)",
+              "Mutual Fund Route"
+            ],
+            [
+              "<strong>Flexibility</strong>",
+              "Locked-in; surrender penalties",
+              "Pause/stop/withdraw anytime",
+              "Mutual Fund Route"
+            ],
+            [
+              "<strong>Transparency</strong>",
+              "Low — opaque bonus system",
+              "High — daily NAV published",
+              "Mutual Fund Route"
+            ],
+            [
+              "<strong>Wealth Gap at Maturity</strong>",
+              "—",
+              "₹50 Lakhs more wealth",
+              "Mutual Fund Route"
+            ]
           ],
           "footer": "Over 20 years, the mutual fund route creates approximately <strong>₹50 Lakhs more wealth</strong> with the <em>same monthly budget</em> — while providing 6.5× more life coverage."
         }
@@ -150,11 +185,31 @@
             "Equity Mutual Funds (SIP)"
           ],
           "rows": [
-            ["<strong>Tax Deduction on Investment</strong>", "Section 80C — up to ₹1.5 Lakh/year", "ELSS funds only — up to ₹1.5 Lakh/year"],
-            ["<strong>Maturity / Redemption Tax</strong>", "Tax-free under Sec 10(10D) if annual premium ≤ 10% of sum assured", "LTCG at 12.5% on gains above ₹1.25 Lakh/year (after 1 year holding)"],
-            ["<strong>New Rule (Post-April 2023)</strong>", "Taxable at slab rate if annual premium > ₹5 Lakh", "No change"],
-            ["<strong>Short-Term Withdrawal Tax</strong>", "Surrender charges apply; may reverse 80C benefits", "STCG at 20% (if redeemed within 12 months)"],
-            ["<strong>TDS</strong>", "2% TDS under Sec 194DA if taxable payout > ₹1 Lakh", "No TDS on equity fund redemptions"]
+            [
+              "<strong>Tax Deduction on Investment</strong>",
+              "Section 80C — up to ₹1.5 Lakh/year",
+              "ELSS funds only — up to ₹1.5 Lakh/year"
+            ],
+            [
+              "<strong>Maturity / Redemption Tax</strong>",
+              "Tax-free under Sec 10(10D) if annual premium ≤ 10% of sum assured",
+              "LTCG at 12.5% on gains above ₹1.25 Lakh/year (after 1 year holding)"
+            ],
+            [
+              "<strong>New Rule (Post-April 2023)</strong>",
+              "Taxable at slab rate if annual premium > ₹5 Lakh",
+              "No change"
+            ],
+            [
+              "<strong>Short-Term Withdrawal Tax</strong>",
+              "Surrender charges apply; may reverse 80C benefits",
+              "STCG at 20% (if redeemed within 12 months)"
+            ],
+            [
+              "<strong>TDS</strong>",
+              "2% TDS under Sec 194DA if taxable payout > ₹1 Lakh",
+              "No TDS on equity fund redemptions"
+            ]
           ],
           "footer": "<strong>Verdict:</strong> The post-2023 LIC tax rule significantly erodes the tax advantage for high-premium policyholders. For most long-term investors, a well-managed equity SIP redeemed strategically can be as tax-efficient as an LIC policy — with far superior returns."
         }

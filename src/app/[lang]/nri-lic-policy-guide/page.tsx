@@ -4,7 +4,7 @@ import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
@@ -34,6 +34,7 @@ export async function generateMetadata({
   return {
     title: dict.meta_title,
     description: dict.meta_description,
+    robots: buildLocaleRobots(lang, '/nri-lic-policy-guide'),
     alternates: buildAlternates(lang, "/nri-lic-policy-guide"),
     openGraph: buildOpenGraph(lang, "/nri-lic-policy-guide", dict.og_title, dict.og_description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title, dict.og_description, ogImageUrl),

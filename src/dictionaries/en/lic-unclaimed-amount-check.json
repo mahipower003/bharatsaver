@@ -8,10 +8,22 @@
   "faq_title": "LIC Unclaimed Policy Amounts: Common Questions",
   "related_title": "Related Claim, Status & Fraud-Protection Guides",
   "related_links": [
-    { "href": "lic-claim-settlement-process", "label": "LIC Claim Settlement Forms (3825 / 3783) & Nomination Guide" },
-    { "href": "lic-policy-status", "label": "LIC Policy Status Check Online" },
-    { "href": "lic-grievance-ombudsman-fraud-guide", "label": "Fake 'Unclaimed Bonus' Call Warning & Ombudsman Guide" },
-    { "href": "lic-jeevan-saral-calculator", "label": "Old LIC Jeevan Saral (Plan 165) Maturity Check" }
+    {
+      "href": "lic-claim-settlement-process",
+      "label": "LIC Claim Settlement Forms (3825 / 3783) & Nomination Guide"
+    },
+    {
+      "href": "lic-policy-status",
+      "label": "LIC Policy Status Check Online"
+    },
+    {
+      "href": "lic-grievance-ombudsman-fraud-guide",
+      "label": "Fake 'Unclaimed Bonus' Call Warning & Ombudsman Guide"
+    },
+    {
+      "href": "lic-jeevan-saral-calculator",
+      "label": "Old LIC Jeevan Saral (Plan 165) Maturity Check"
+    }
   ],
   "sections": [
     {
@@ -39,11 +51,31 @@
         {
           "type": "table",
           "caption": "Statutory custody & interest timeline on unclaimed LIC policyholder funds.",
-          "headers": ["Time Since Due Date", "Where Your Money Sits", "Can You Claim It?", "Interest Earned"],
+          "headers": [
+            "Time Since Due Date",
+            "Where Your Money Sits",
+            "Can You Claim It?",
+            "Interest Earned"
+          ],
           "rows": [
-            ["<strong>6 Months to 10 Years</strong>", "LIC Unclaimed Policyholder Account", "<strong>Yes — 100% via LIC branch</strong>", "Earns mandatory IRDAI-prescribed return (linked to fixed/savings benchmark)"],
-            ["<strong>10 Years to 35 Years</strong> (up to 25 yrs after SCWF transfer)", "Transferred to Govt. <strong>Senior Citizens' Welfare Fund (SCWF)</strong>", "<strong>Yes — still claimed through LIC!</strong>", "Settled through LIC under SCWF Rules, 2016 upon KYC &amp; entitlement proof"],
-            ["<strong>Beyond 35 Years</strong> (25 yrs in SCWF unclaimed)", "Escheats to Central Government u/s 126 Finance Act 2015", "Statutory claim window closes", "Do not leave old parent bonds sitting in cupboard drawers!"]
+            [
+              "<strong>6 Months to 10 Years</strong>",
+              "LIC Unclaimed Policyholder Account",
+              "<strong>Yes — 100% via LIC branch</strong>",
+              "Earns mandatory IRDAI-prescribed return (linked to fixed/savings benchmark)"
+            ],
+            [
+              "<strong>10 Years to 35 Years</strong> (up to 25 yrs after SCWF transfer)",
+              "Transferred to Govt. <strong>Senior Citizens' Welfare Fund (SCWF)</strong>",
+              "<strong>Yes — still claimed through LIC!</strong>",
+              "Settled through LIC under SCWF Rules, 2016 upon KYC &amp; entitlement proof"
+            ],
+            [
+              "<strong>Beyond 35 Years</strong> (25 yrs in SCWF unclaimed)",
+              "Escheats to Central Government u/s 126 Finance Act 2015",
+              "Statutory claim window closes",
+              "Do not leave old parent bonds sitting in cupboard drawers!"
+            ]
           ]
         },
         {

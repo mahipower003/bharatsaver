@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useMemo } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowRight, Sparkles } from 'lucide-react';
@@ -8,12 +8,21 @@ import { calculators } from '@/data/calculators';
 import type { Locale } from '@/lib/i18n-config';
 import { getCategoryBySlug, getCalculatorsByCategory } from '@/lib/categories';
 
+function hashSlugToSeed(str: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
 function seededShuffle<T>(arr: T[], seed: number): T[] {
   const a = [...arr];
-  let s = seed;
+  let s = seed || 1;
   for (let i = a.length - 1; i > 0; i--) {
-    s = (s * 1664525 + 1013904223) & 0xffffffff;
-    const j = Math.abs(s) % (i + 1);
+    s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+    const j = s % (i + 1);
     [a[i], a[j]] = [a[j], a[i]];
   }
   return a;
@@ -32,52 +41,41 @@ interface RelatedCalculatorsWidgetProps {
   count?: number;
 }
 
+/**
+ * Deterministic SSR-compatible related tools widget:
+ * Renders same-pillar internal links directly in static HTML (zero skeleton CLS, 100% crawlable).
+ */
 export function RelatedCalculatorsWidget({
   lang,
   title = 'Related Tools in This Category',
   count = 3,
 }: RelatedCalculatorsWidgetProps) {
-  const pathname = usePathname();
-  const [picks, setPicks] = useState<typeof calculators | null>(null);
+  const pathname = usePathname() || '';
 
-  useEffect(() => {
-    const currentSlug = pathname.split('/').pop() ?? '';
+  const picks = useMemo(() => {
+    const currentSlug = pathname.split('/').filter(Boolean).pop() ?? '';
+    const seed = hashSlugToSeed(currentSlug || 'bharatsaver');
     const currentCategory = getCategoryBySlug(currentSlug);
 
-    let sameCategoryPool = currentCategory
-      ? getCalculatorsByCategory(currentCategory.id).filter((c) => c.slug !== currentSlug)
+    const sameCategoryPool = currentCategory
+      ? seededShuffle(
+          getCalculatorsByCategory(currentCategory.id).filter((c) => c.slug !== currentSlug),
+          seed
+        )
       : [];
 
-    let fallbackPool = calculators.filter(
-      (c) => c.slug !== currentSlug && !sameCategoryPool.some((sc) => sc.slug === c.slug)
+    const fallbackPool = seededShuffle(
+      calculators.filter(
+        (c) =>
+          !c.noindex &&
+          c.slug !== currentSlug &&
+          !sameCategoryPool.some((sc) => sc.slug === c.slug)
+      ),
+      seed ^ 0x9e3779b9
     );
 
-    const seed = Math.floor(Date.now() / 3_600_000);
-    const combined = [...sameCategoryPool, ...seededShuffle(fallbackPool, seed)];
-    setPicks(combined.slice(0, count));
+    return [...sameCategoryPool, ...fallbackPool].slice(0, count);
   }, [pathname, count]);
-
-  if (!picks) {
-    return (
-      <section
-        aria-label="Related calculators"
-        className="mt-12 rounded-2xl border bg-gradient-to-br from-muted/40 to-muted/10 p-6 shadow-sm"
-      >
-        <div className="mb-6 flex items-center gap-2">
-          <Sparkles className="h-5 w-5 text-primary shrink-0" aria-hidden="true" />
-          <h2 className="text-xl font-bold tracking-tight">{title}</h2>
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {Array.from({ length: count }).map((_, i) => (
-            <div
-              key={i}
-              className="h-36 animate-pulse rounded-xl border bg-muted/40"
-            />
-          ))}
-        </div>
-      </section>
-    );
-  }
 
   if (picks.length === 0) return null;
 

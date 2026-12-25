@@ -11,7 +11,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 
 export async function generateStaticParams() {
@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: title,
     description: description,
+    robots: buildLocaleRobots(lang, '/mutual-fund-overlap-calculator'),
     alternates: buildAlternates(lang, '/mutual-fund-overlap-calculator'),
     openGraph: buildOpenGraph(lang, '/mutual-fund-overlap-calculator', dict.og_title || title, dict.og_description || description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title || title, dict.og_description || description, ogImageUrl),
@@ -68,7 +69,8 @@ export default async function MutualFundOverlapCalculatorPage({ params }: { para
     "@context":"https://schema.org",
     "@type":"Article",
     "headline": dict.h1,
-    "author":{"@type":"Person","name":"Mahesh Chaube","jobTitle":"CFP","url":`${siteUrl}/${lang}/author/mahesh-chaube`},
+    "author":{"@type":"Person","name":"Mahesh Chaube","jobTitle":"Founder & Lead Financial Researcher, BharatSaver","url":`${siteUrl}/${lang}/author/mahesh-chaube`},
+    "reviewedBy":{"@type":"Person","name":"Laveena Vijayi","jobTitle":"Senior Financial Research Analyst — BharatSaver Editorial Team","url":`${siteUrl}/${lang}/editorial-policy`},
     "datePublished":"2025-09-01","dateModified": "2026-11-29",
     "publisher":{"@type":"Organization","name":"BharatSaver","logo":{"@type":"ImageObject","url":`${siteUrl}/icon.svg`}}
   };

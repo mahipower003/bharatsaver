@@ -4,7 +4,7 @@ import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { AuthorCard } from "@/components/layout/AuthorCard";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -16,15 +16,10 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/about`;
   return {
-    title: dictionary.about_page.meta_title,
+    title: { absolute: dictionary.about_page.meta_title },
     description: dictionary.about_page.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/about`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    robots: buildLocaleRobots(lang, '/about'),
+    alternates: buildAlternates(lang, '/about'),
   };
 }
 
@@ -53,7 +48,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: Lo
             <div>
                 <Image 
                     src="/images/about-us.png" 
-                    alt="A team of financial experts collaborating in a modern office."
+                    alt="A research team collaborating in a modern office."
                     width={600}
                     height={400}
                     className="rounded-lg shadow-xl"

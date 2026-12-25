@@ -1,142 +1,180 @@
-
 {
-  "meta_title": "Tax Regime Calculator 2025 â€” Compare Old vs New Tax Regime (India)",
-  "meta_description": "Enter your salary and deductions to instantly compare tax under the old vs new regime. Updated for FY 2025-26 â€” includes HRA, 80C, 80D, and worked examples. Free downloadable summary & ITR filing options.",
-  "h1": "Old vs New Tax Regime Calculator (FY 2024-25 / AY 2025-26)",
-  "description": "Confused about which tax regime to choose? Enter your income and deductions to instantly find out whether the Old or New Tax Regime is more beneficial for you for the current financial year.",
+  "meta_title": "टॅक्स रिजीम कॅल्क्युलेटर 2026–27 — जुनी विरुद्ध नवीन कर प्रणाली (₹12.75L शून्य कर)",
+  "meta_description": "आयकर कायदा 2025 (कर वर्ष 2026–27 / FY 2026–27) नुसार जुनी व नवीन कर प्रणाली तपासा: ₹75,000 स्टँडर्ड डिडक्शन, ₹12.75L पगारापर्यंत ₹0 कर आणि 8-मेट्रो 50% HRA.",
+  "h1": "जुनी विरुद्ध नवीन कर प्रणाली कॅल्क्युलेटर (कर वर्ष 2026–27 / FY 2026–27)",
+  "description": "आयकर कायदा 2025 (1 एप्रिल 2026 पासून लागू) नुसार 7-स्लॅब नवीन कर प्रणाली (₹75,000 स्टँडर्ड डिडक्शन + ₹60,000 सवलत = ₹12.75 लाख पगारापर्यंत ₹0 कर) आणि जुनी कर प्रणाली यांची अचूक तुलना करा.",
   "last_updated": "Updated:",
-  "title": "Old vs New Tax Regime Calculator",
-  "form_description": "Fill in your income and potential deductions to get a clear comparison.",
-  "gross_salary_label": "Gross Annual Salary",
-  "basic_salary_label": "Basic Salary (for HRA calculation)",
-  "other_income_label": "Income from Other Sources",
-  "age_label": "Your Age",
+  "title": "जुनी विरुद्ध नवीन कर प्रणाली कॅल्क्युलेटर (2026–27)",
+  "form_description": "Enter your salary and deductions to compare Tax Year 2026–27 (FY 2026–27 / AY 2027–28) liability side-by-side.",
+  "gross_salary_label": "Gross Annual Salary (₹)",
+  "basic_salary_label": "Annual Basic Salary + DA (for HRA & Employer NPS)",
+  "other_income_label": "Income from Other Sources (Interest / Rental, ₹)",
+  "age_label": "Your Age Bracket",
   "age_below_60": "Below 60 years",
-  "age_60_to_80": "60 to 80 years (Senior Citizen)",
-  "age_above_80": "Above 80 years (Super Senior Citizen)",
-  "deductions_title": "Deductions (for Old Regime)",
-  "section80C_label": "Section 80C (e.g., PPF, ELSS, Life Insurance)",
-  "section80D_label": "Section 80D (Health Insurance Premium)",
-  "section80CCD1B_label": "Section 80CCD(1B) (NPS Contribution)",
-  "section80TTA_label": "Section 80TTA (Savings Account Interest)",
-  "hra_label": "HRA Received",
-  "rent_paid_label": "Total Annual Rent Paid",
-  "metro_city_label": "Do you live in a metro city? (Delhi, Mumbai, Kolkata, Chennai)",
-  "home_loan_interest_label": "Home Loan Interest (Self-occupied)",
-  "lta_label": "Leave Travel Allowance (LTA)",
-  "calculate_button": "Compare Tax Regimes",
+  "age_60_to_80": "60 to 79 years (Senior Citizen)",
+  "age_above_80": "80+ years (Super Senior Citizen)",
+  "deductions_title": "Deductions & Exemptions (80C/80D/HRA for Old Regime; Employer NPS 80CCD(2) for Both)",
+  "section80C_label": "Section 80C / Sec 123 (PPF, EPF, ELSS, LIC — Max ₹1.5L, Old Only)",
+  "section80D_label": "Section 80D (Health Insurance — Old Only)",
+  "section80CCD1B_label": "Self NPS u/s 80CCD(1B) (Max ₹50,000 — Old Only)",
+  "section80TTA_label": "Savings Interest 80TTA (₹10k) / 80TTB Senior (₹50k) — Old Only",
+  "hra_label": "Annual HRA Received (₹ — Old Only)",
+  "rent_paid_label": "Total Annual Rent Paid (₹ — Old Only)",
+  "metro_city_label": "Live in one of the 8 Metros (50% HRA: Mumbai, Delhi, Kolkata, Chennai, Bengaluru, Hyderabad, Pune, Ahmedabad)?",
+  "home_loan_interest_label": "Home Loan Interest Sec 24(b) (Self-occupied, Max ₹2L — Old Only)",
+  "lta_label": "Leave Travel Allowance (LTA, ₹ — Old Only)",
+  "calculate_button": "Compare Tax Regimes (2026–27)",
   "loading": "Comparing...",
-  "results_title": "Tax Comparison Result",
-  "result_recommendation": "The {winner} is better for you, saving you {savings} in taxes!",
+  "results_title": "Tax Year 2026–27 Comparison Result",
+  "result_recommendation": "{winner} is better for you, saving you {savings} in taxes!",
   "old_regime": "Old Tax Regime",
   "new_regime": "New Tax Regime (Default)",
-  "total_tax_label": "Total Tax Payable",
-  "taxable_income_label": "Taxable Income",
+  "total_tax_label": "Total Tax Payable (incl. 4% Cess)",
+  "taxable_income_label": "Net Taxable Income",
   "net_income_label": "Net Take-Home Income",
   "assumptions": {
-    "title": "Assumptions & Notes",
-    "body": "<ul><li>This calculator is for Assessment Year 2025-26 (Financial Year 2024-25).</li><li>It assumes you are a salaried individual.</li><li>The New Tax Regime is the default regime. You must explicitly opt for the Old Regime if it is more beneficial.</li><li>Standard Deduction of â‚¹50,000 is applied to salary income under both regimes as per latest rules.</li></ul>"
+    "title": "Statutory Rules Applied (Tax Year 2026–27 / Income-tax Act, 2025)",
+    "body": "<ul><li><strong>Effective Law:</strong> Income-tax Act, 2025 (effective 1 April 2026 for Tax Year 2026–27 / FY 2026–27).</li><li><strong>Standard Deduction:</strong> <strong>₹75,000</strong> for salaried individuals under the Default New Tax Regime (Section 202) vs <strong>₹50,000</strong> under the Old Tax Regime.</li><li><strong>New Regime 7 Slabs:</strong> 0% up to ₹4L · 5% ₹4–8L · 10% ₹8–12L · 15% ₹12–16L · 20% ₹16–20L · 25% ₹20–24L · 30% above ₹24L.</li><li><strong>Zero-Tax Threshold &amp; Marginal Relief:</strong> Section 157 (formerly 87A) rebate of up to <strong>₹60,000</strong> makes taxable income up to <strong>₹12,00,000</strong> (<strong>₹12,75,000 gross salary</strong>) completely tax-free under the New Regime, with statutory marginal relief just above ₹12L.</li><li><strong>8-Metro 50% HRA (Rule 279):</strong> Old Regime HRA applies 50% cap across Mumbai, Delhi, Kolkata, Chennai, Bengaluru, Hyderabad, Pune &amp; Ahmedabad.</li></ul>"
   },
   "comparison_table": {
-    "title": "Old vs New Regime: Key Differences",
-    "description": "Hereâ€™s a quick look at whatâ€™s allowed under each regime.",
+    "title": "Old vs New Tax Regime (Tax Year 2026–27): Key Differences",
+    "description": "Side-by-side allowance matrix under the Income-tax Act, 2025.",
     "table": {
-      "headers": ["Deduction/Exemption", "Old Regime", "New Regime"],
+      "headers": [
+        "Deduction / Feature",
+        "Old Tax Regime",
+        "New Tax Regime (Default — Sec 202)"
+      ],
       "rows": [
-        ["Standard Deduction", "âœ… (â‚¹50,000)", "âœ… (â‚¹50,000)"],
-        ["Section 80C (PPF, ELSS, etc.)", "âœ… (Up to â‚¹1.5 Lakh)", "âŒ Not Allowed"],
-        ["Section 80D (Health Insurance)", "âœ…", "âŒ Not Allowed"],
-        ["HRA Exemption", "âœ…", "âŒ Not Allowed"],
-        ["Home Loan Interest (Sec 24b)", "âœ… (Up to â‚¹2 Lakh)", "âŒ Not Allowed"],
-        ["Section 80CCD(1B) (NPS)", "âœ… (Up to â‚¹50,000)", "âŒ Not Allowed"]
+        [
+          "Salaried Standard Deduction",
+          "₹50,000",
+          "₹75,000"
+        ],
+        [
+          "Zero-Tax Rebate Ceiling (Sec 87A / 157)",
+          "Up to ₹5,00,000 taxable (₹12,500 max rebate)",
+          "Up to ₹12,00,000 taxable / ₹12.75L salaried (₹60,000 max rebate + marginal relief)"
+        ],
+        [
+          "30% Top Slab Trigger",
+          "Above ₹10,00,000",
+          "Above ₹24,00,000"
+        ],
+        [
+          "Employer NPS u/s 80CCD(2)",
+          "Allowed (Up to 10% Basic+DA private / 14% Govt)",
+          "Allowed (Up to 14% of Basic+DA)"
+        ],
+        [
+          "Section 80C / Sec 123 (PPF, EPF, ELSS, LIC)",
+          "Allowed (Up to ₹1,50,000)",
+          "Not Allowed"
+        ],
+        [
+          "Section 80D Health Insurance & 80CCD(1B) Self NPS",
+          "Allowed",
+          "Not Allowed"
+        ],
+        [
+          "HRA Exemption (Rule 279 — 8 Metros @ 50%)",
+          "Allowed",
+          "Not Allowed"
+        ],
+        [
+          "Self-Occupied Home Loan Interest Sec 24(b)",
+          "Allowed (Up to ₹2,00,000)",
+          "Not Allowed"
+        ]
       ]
     }
   },
   "checklist": {
-    "title": "Which Regime Should You Choose?",
-    "body": "<ul><li><strong>Choose the Old Regime if:</strong> You have significant deductions like HRA, home loan interest, and utilize the full 80C limit. Typically, if your total deductions are above â‚¹2.5 - â‚¹3.75 lakh, the old regime is often better.</li><li><strong>Choose the New Regime if:</strong> You have few or no deductions, prefer simplicity, and want lower tax rates at most income levels without the hassle of tracking investments for tax purposes.</li></ul>"
+    "title": "Which Tax Regime Should You Choose in 2026–27?",
+    "body": "<ul><li><strong>Choose the New Tax Regime if:</strong> Your gross salary is up to <strong>₹12,75,000</strong> (₹0 tax!), OR your total Old-Regime deductions (HRA + 80C + 80D + Home Loan) are below roughly <strong>₹4.5 Lakh to ₹5.5 Lakh</strong> (at ₹18L–₹25L+ salaries).</li><li><strong>Choose the Old Tax Regime if:</strong> You earn above ₹15 Lakh AND stack large <a href='/{lang}/hra-exemption-calculator' class='text-primary hover:underline'>8-Metro HRA exemption</a> + ₹2L Home Loan interest + ₹1.5L 80C + ₹50k NPS + 80D (total deductions exceeding ~₹5.5L–₹6.5L).</li></ul>"
   },
   "how_we_calculate": {
-    "title": "How We Calculate Your Tax",
-    "body": "<p><strong>Old Regime:</strong> We first calculate your total deductions, including HRA exemption and all sections (80C, 80D, etc.). This is subtracted from your gross income to get your 'Taxable Income'. Tax is then calculated based on the old tax slabs, which vary for different age groups.</p><p><strong>New Regime:</strong> The calculation is simpler. We only apply the standard deduction of â‚¹50,000 to your salary. No other deductions are allowed. Tax is then calculated based on the new, lower tax slabs. For a detailed breakdown of slabs, you can refer to the <a href='https://incometaxindia.gov.in/' target='_blank' rel='noopener noreferrer' class='text-primary hover:underline'>official Income Tax Department website</a>.</p>"
+    "title": "How We Calculate Your Tax Liability",
+    "body": "<p><strong>Old Regime:</strong> Subtracts ₹50,000 salaried standard deduction, Rule 279 HRA exemption (50% in 8 metros / 40% elsewhere), Section 80C/123 (up to ₹1.5L), 80D, 80CCD(1B), 10% Employer NPS, and Section 24(b) home loan interest, then applies age-specific Old Regime slabs (0%/5%/20%/30%) + ₹12,500 rebate up to ₹5L + 4% Health &amp; Education Cess.</p><p><strong>New Regime (Section 202):</strong> Subtracts ₹75,000 salaried standard deduction and eligible Employer NPS (up to 14% of Basic+DA), applies the 7 progressive slabs up to ₹24L+, deducts up to ₹60,000 rebate u/s 157 (or statutory marginal relief above ₹12,00,000 taxable income), and adds 4% cess. Source: <a href='https://www.incometax.gov.in/' target='_blank' rel='noopener noreferrer' class='text-primary hover:underline'>Income Tax Department of India</a>.</p>"
   },
   "common_scenarios": {
-    "title": "Common Scenarios",
+    "title": "Worked Tax Year 2026–27 Scenarios",
     "scenario1": {
-      "title": "Young Professional Renting in a Metro (Salary: â‚¹12 Lakh)",
-      "body": "<p>With full 80C (â‚¹1.5L) and 80D (â‚¹25k) deductions, plus HRA exemption, the <strong>Old Regime</strong> is likely better, saving significant tax.</p>"
+      "title": "Scenario 1: Salaried Professional Earning ₹12.75 Lakh",
+      "body": "<p>Under the <strong>New Tax Regime</strong>, ₹12,75,000 minus ₹75,000 standard deduction = ₹12,00,000 taxable income. Slab tax of ₹60,000 is wiped out 100% by the ₹60,000 rebate — <strong>Total Tax = ₹0</strong> without locking a single rupee into tax-saving products.</p>"
     },
     "scenario2": {
-      "title": "Homeowner with a Home Loan (Salary: â‚¹20 Lakh)",
-      "body": "<p>With â‚¹2L home loan interest deduction, 80C, 80D, and NPS, the <strong>Old Regime</strong> is almost certainly more beneficial due to the large volume of deductions.</p>"
+      "title": "Scenario 2: ₹18 Lakh Salary with ₹2.25L Deductions (80C + 80D + NPS)",
+      "body": "<p>New Regime tax on ₹17.25L taxable = <strong>₹1,53,400</strong> (incl. cess). Old Regime taxable income (₹18L − ₹50k std − ₹2.25L) = ₹15.25L, resulting in <strong>₹2,80,800</strong> tax. <strong>New Regime saves ₹1,27,400!</strong></p>"
     },
     "scenario3": {
-      "title": "Investor with Low Deductions (Salary: â‚¹15 Lakh)",
-      "body": "<p>If you don't have HRA or a home loan and only make minimal 80C investments, the <strong>New Regime's</strong> lower slab rates will likely result in lower tax payable.</p>"
+      "title": "Scenario 3: ₹25 Lakh Salary with ₹3.5L Bengaluru HRA + ₹2L Home Loan + ₹2.5L 80C/80D/NPS",
+      "body": "<p>With ₹8.50L total deductions (including ₹50k std deduction), Old Regime taxable income drops to ₹16.50L (Tax = <strong>₹3,19,800</strong>), beating New Regime tax on ₹24.25L taxable (<strong>₹3,19,800 vs ₹3,19,800+</strong> break-even zone around ₹8L+ deductions).</p>"
     }
   },
-  "faq_title": "Frequently Asked Questions",
+  "faq_title": "Frequently Asked Questions (Tax Year 2026–27)",
   "faqs": [
     {
-      "question": "Which tax regime is the default for FY 2024-25?",
-      "answer": "The New Tax Regime is the default option for all taxpayers. If you want to opt for the Old Regime, you must do so specifically when filing your Income Tax Return (ITR)."
+      "question": "Which tax regime is the default for Tax Year 2026–27 (FY 2026–27)?",
+      "answer": "The New Tax Regime (Section 202 of the Income-tax Act, 2025; formerly Section 115BAC) is the default regime. Salaried taxpayers can opt into the Old Tax Regime when filing their ITR on or before the due date if their deductions exceed the break-even threshold."
     },
     {
-      "question": "Can I switch between the old and new regimes every year?",
-      "answer": "Salaried individuals can choose between the old and new regimes every financial year. However, individuals with business income can only switch once in their lifetime."
+      "question": "Is income up to ₹12.75 Lakh really zero-tax for salaried employees?",
+      "answer": "Yes, for normal slab income (excluding special-rate incomes like Section 112A/198 LTCG or Section 111A/196 STCG). A gross salary of ₹12,75,000 gets a ₹75,000 standard deduction, leaving ₹12,00,000 taxable income, where the ₹60,000 slab tax is fully offset by the ₹60,000 Section 157 / 87A rebate."
     },
     {
-      "question": "Is the standard deduction of â‚¹50,000 available in the new tax regime?",
-      "answer": "Yes, from FY 2023-24 onwards, the standard deduction of â‚¹50,000 is available for salaried individuals and pensioners under the New Tax Regime as well."
+      "question": "What is the standard deduction in the New vs Old Tax Regime?",
+      "answer": "Salaried employees and family/regular pensioners receive a ₹75,000 standard deduction under the New Tax Regime, compared to ₹50,000 under the Old Tax Regime."
     },
     {
-      "question": "How does choosing the old regime affect my investment planning?",
-      "answer": "The old regime allows deductions under Section 80C, making investments in <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS</a>, and ELSS more tax-efficient. Use our <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a> to find ELSS funds that qualify for 80C deductions."
+      "question": "Which deductions are still allowed in the New Tax Regime?",
+      "answer": "Along with the ₹75,000 salaried standard deduction, Employer NPS contribution under Section 80CCD(2) (up to 14% of Basic + DA), employer EPF contribution (up to ₹7.5L aggregate employer retirement cap), and statutory gratuity/leave-encashment exemptions remain tax-free under the New Regime."
     },
     {
-      "question": "What if I have a home loan? Which regime should I choose?",
-      "answer": "If you have a home loan, the old regime is typically better due to home loan interest deductions. Use our <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> to compare loan options and maximize your tax benefits under the old regime."
-    },
-    {
-      "question": "How does the tax regime choice impact my retirement planning?",
-      "answer": "Your tax regime choice affects long-term savings. The old regime favors tax-saving investments, while the new regime offers simplicity. Use our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a> to plan your retirement corpus considering your tax regime choice."
-    },
-    {
-      "question": "Can I compare my tax savings with different investment options?",
-      "answer": "Yes, use our <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF calculator</a> to compare fixed deposits with PPF, and our <a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>mutual fund overlap calculator</a> to optimize your investment portfolio for maximum tax efficiency."
+      "question": "How much total deduction do I need for the Old Tax Regime to beat the New Regime?",
+      "answer": "Because the New Regime now reaches the 30% slab only above ₹24 Lakh (versus ₹10 Lakh in the Old Regime), a taxpayer earning ₹24L+ needs roughly ₹8,00,000+ in total Old-Regime deductions (including the ₹50k standard deduction) merely to break even with the New Regime."
     }
   ],
   "next_steps": {
     "title": "Download & Next Steps",
     "cta1_title": "Download Summary (CSV)",
-    "cta1_desc": "Export your tax calculation for your records.",
-    "cta2_title": "Optimize Your Tax Savings",
-    "cta2_desc": "Explore our tax-saving investment calculators like PPF and ELSS."
+    "cta1_desc": "Export your 2026–27 tax comparison for payroll & ITR records.",
+    "cta2_title": "Check 8-Metro HRA Exemption",
+    "cta2_desc": "Verify your exact Rule 279 HRA deduction before choosing Old Regime."
   },
   "conclusion": {
-    "title": "Make an Informed Choice",
-    "body": "Choosing the right tax regime is a critical financial decision that can save you thousands of rupees. This choice depends entirely on your individual income and deduction profile. Use this calculator to run your numbers and make the most financially prudent decision for the year. For more savings options, check our <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a> or <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS</a> calculators. For broader financial planning, explore our <a href='/{lang}/loan-optimizer' class='text-primary hover:underline'>loan optimizer</a> for debt management and <a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>mutual fund overlap calculator</a> for portfolio optimization. Compare with other investment options using our <a href='/{lang}/fd-vs-ppf-calculator' class='text-primary hover:underline'>FD vs PPF calculator</a> and <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>mutual fund screener</a>."
+    "title": "Verify Your Break-Even Before Locking Payroll Declarations",
+    "body": "Under the expanded Tax Year 2026–27 slabs, the New Tax Regime wins for the vast majority of salaried Indians unless you combine high 8-Metro <a href='/{lang}/hra-exemption-calculator' class='text-primary hover:underline'>HRA exemption</a> with a home loan and full 80C/80D/NPS deductions. Compare your long-term wealth building regardless of tax regime using our <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF</a>, <a href='/{lang}/epf-calculator' class='text-primary hover:underline'>EPF (₹25k ceiling)</a>, <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS</a>, and <a href='/{lang}/mutual-fund-screener' class='text-primary hover:underline'>Direct Mutual Fund Screener</a>."
   },
   "related_calculators": {
     "title": "Explore Related Tax & Financial Planning Tools",
-    "description": "Complement your tax regime strategy with these essential calculators:",
+    "description": "Complement your tax regime comparison with these updated 2026–27 calculators:",
     "tools": [
-      { "name": "PPF Calculator", "description": "Calculate PPF maturity and tax-saving investment strategy for the old regime", "link": "/{lang}/ppf-calculator" },
-      { "name": "NPS Calculator", "description": "Plan your retirement corpus and maximize Section 80CCD tax deductions", "link": "/{lang}/nps-calculator" },
-      { "name": "Retirement Corpus Calculator", "description": "Determine your total retirement needs considering your tax regime choice", "link": "/{lang}/retirement-corpus-calculator" },
-      { "name": "FD vs PPF Calculator", "description": "Compare Fixed Deposits with PPF for tax-efficient returns under old regime", "link": "/{lang}/fd-vs-ppf-calculator" },
-      { "name": "Loan Optimizer", "description": "Optimize your loans to maximize tax deductions under old regime", "link": "/{lang}/loan-optimizer" }
-    ]
-  },
-  "related_calculators": {
-    "title": "Explore Related Tax & Financial Planning Tools",
-    "description": "Complement your tax regime strategy with these essential calculators:",
-    "tools": [
-      { "name": "PPF Calculator", "description": "Calculate PPF maturity and tax-saving investment strategy for the old regime", "link": "/{lang}/ppf-calculator" },
-      { "name": "NPS Calculator", "description": "Plan your retirement corpus and maximize Section 80CCD tax deductions", "link": "/{lang}/nps-calculator" },
-      { "name": "Retirement Corpus Calculator", "description": "Determine your total retirement needs considering your tax regime choice", "link": "/{lang}/retirement-corpus-calculator" },
-      { "name": "FD vs PPF Calculator", "description": "Compare Fixed Deposits with PPF for tax-efficient returns under old regime", "link": "/{lang}/fd-vs-ppf-calculator" },
-      { "name": "Loan Optimizer", "description": "Optimize your loans to maximize tax deductions under old regime", "link": "/{lang}/loan-optimizer" }
+      {
+        "name": "HRA Exemption Calculator (8-Metro Rule 279)",
+        "description": "Calculate 50% HRA across Bengaluru, Pune, Hyderabad, Ahmedabad & 4 metros",
+        "link": "/{lang}/hra-exemption-calculator"
+      },
+      {
+        "name": "EPF Calculator (₹25,000 Ceiling)",
+        "description": "Check PF corpus & ₹2,083/mo EPS split under S.O. 5109(E)",
+        "link": "/{lang}/epf-calculator"
+      },
+      {
+        "name": "NPS Calculator",
+        "description": "Maximize 14% Employer NPS u/s 80CCD(2) under the New Tax Regime",
+        "link": "/{lang}/nps-calculator"
+      },
+      {
+        "name": "PPF Calculator",
+        "description": "100% tax-free EEE sovereign compounding at 7.1%",
+        "link": "/{lang}/ppf-calculator"
+      },
+      {
+        "name": "Loan Prepayment Optimizer",
+        "description": "Compare home loan prepayment vs SIP returns",
+        "link": "/{lang}/loan-optimizer"
+      }
     ]
   }
 }

@@ -8,10 +8,22 @@
   "faq_title": "LIC Complaint Escalation, Ombudsman & Fraud Warnings: Common Questions",
   "related_title": "Related Claim, Unclaimed Fund & Servicing Guides",
   "related_links": [
-    { "href": "lic-claim-settlement-process", "label": "LIC Claim Settlement Forms & 15-Day IRDAI SLA Guide" },
-    { "href": "lic-unclaimed-amount-check", "label": "Official LIC Unclaimed Amount Lookup Guide" },
-    { "href": "lic-surrender-value-calculator", "label": "LIC Surrender Value Calculator" },
-    { "href": "lic-policy-status", "label": "Check Official LIC Policy Status Online" }
+    {
+      "href": "lic-claim-settlement-process",
+      "label": "LIC Claim Settlement Forms & 15-Day IRDAI SLA Guide"
+    },
+    {
+      "href": "lic-unclaimed-amount-check",
+      "label": "Official LIC Unclaimed Amount Lookup Guide"
+    },
+    {
+      "href": "lic-surrender-value-calculator",
+      "label": "LIC Surrender Value Calculator"
+    },
+    {
+      "href": "lic-policy-status",
+      "label": "Check Official LIC Policy Status Online"
+    }
   ],
   "sections": [
     {
@@ -21,12 +33,37 @@
         {
           "type": "table",
           "caption": "Exact statutory escalation timeline for LIC complaints.",
-          "headers": ["Escalation Level", "Where to File", "Statutory Window", "Key Tip"],
+          "headers": [
+            "Escalation Level",
+            "Where to File",
+            "Statutory Window",
+            "Key Tip"
+          ],
           "rows": [
-            ["<strong>Tier 1: Branch GRO &amp; LIC IGMS Portal</strong>", "Servicing Branch Grievance Redressal Officer (GRO) or LIC Online Grievance Management System", "Day 1 (15-day resolution SLA)", "Always get a written/portal <strong>Grievance Token Number</strong> — verbal branch visits don't start the legal clock!"],
-            ["<strong>Tier 2: Divisional CRM / Zonal GRO</strong>", "Manager (CRM) at LIC Divisional Office / Zonal Office", "If unresolved after <strong>15 days</strong>", "Attach policy number, NEFT proof, and Tier-1 token"],
-            ["<strong>Tier 3: IRDAI Bima Bharosa</strong>", "<code>bimabharosa.irdai.gov.in</code> · Toll-free <strong>155255</strong> / <strong>1800-4254-732</strong> · <code>complaints@irdai.gov.in</code>", "Mirrors directly into LIC Central Office IGMS", "Regulator-monitored dashboard forces formal written response"],
-            ["<strong>Tier 4: Insurance Ombudsman (17 Centres)</strong>", "<code>cioins.co.in</code> (Council for Insurance Ombudsmen — Mumbai, Delhi, Chennai, Hyderabad, Pune, Bengaluru, Kolkata &amp; 10 others)", "After <strong>30 days</strong> of unanswered LIC complaint OR within <strong>1 year</strong> of LIC's final rejection", "<strong>100% Free</strong> · No lawyer needed · Binding award on LIC up to <strong>₹50,00,000</strong>!"]
+            [
+              "<strong>Tier 1: Branch GRO &amp; LIC IGMS Portal</strong>",
+              "Servicing Branch Grievance Redressal Officer (GRO) or LIC Online Grievance Management System",
+              "Day 1 (15-day resolution SLA)",
+              "Always get a written/portal <strong>Grievance Token Number</strong> — verbal branch visits don't start the legal clock!"
+            ],
+            [
+              "<strong>Tier 2: Divisional CRM / Zonal GRO</strong>",
+              "Manager (CRM) at LIC Divisional Office / Zonal Office",
+              "If unresolved after <strong>15 days</strong>",
+              "Attach policy number, NEFT proof, and Tier-1 token"
+            ],
+            [
+              "<strong>Tier 3: IRDAI Bima Bharosa</strong>",
+              "<code>bimabharosa.irdai.gov.in</code> · Toll-free <strong>155255</strong> / <strong>1800-4254-732</strong> · <code>complaints@irdai.gov.in</code>",
+              "Mirrors directly into LIC Central Office IGMS",
+              "Regulator-monitored dashboard forces formal written response"
+            ],
+            [
+              "<strong>Tier 4: Insurance Ombudsman (17 Centres)</strong>",
+              "<code>cioins.co.in</code> (Council for Insurance Ombudsmen — Mumbai, Delhi, Chennai, Hyderabad, Pune, Bengaluru, Kolkata &amp; 10 others)",
+              "After <strong>30 days</strong> of unanswered LIC complaint OR within <strong>1 year</strong> of LIC's final rejection",
+              "<strong>100% Free</strong> · No lawyer needed · Binding award on LIC up to <strong>₹50,00,000</strong>!"
+            ]
           ]
         }
       ]

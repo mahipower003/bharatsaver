@@ -8,7 +8,7 @@ import { CheckCircle2, TrendingUp, Landmark, ArrowRight, ShieldCheck, Scale, Sta
 import Link from "next/link";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard, buildArticleSchema } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildArticleSchema, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
   return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     description,
     openGraph: buildOpenGraph(lang, path, title, description, ogImageUrl),
     twitter: buildTwitterCard(title, description, ogImageUrl),
+    robots: buildLocaleRobots(lang, '/ppf-calculator'),
     alternates: buildAlternates(lang, path),
       };
 }

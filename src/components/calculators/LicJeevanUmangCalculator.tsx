@@ -12,6 +12,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Input } from '@/components/ui/input';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
+import { evaluateSection10_10D, type Section10_10DEvaluation } from '@/data/statutory-rates';
 
 const formSchema = z.object({
   age: z.coerce.number().min(0, "Minimum entry age is 90 days (0 years)").max(55, "Maximum entry age is 55"),
@@ -60,6 +61,7 @@ type CalculationResult = {
   };
   deathBenefit: number;
   lifecycle: LifecycleRow[];
+  taxEval: Section10_10DEvaluation;
 };
 
 // Base tabular premium rates per 1,000 Sum Assured for Plan 745 (representative actuarial scale)
@@ -143,15 +145,16 @@ export function LicJeevanUmangCalculator({ dictionary }: { dictionary: any }) {
 
       const modes: ModeDetail[] = modeFactors.map((m) => {
         const baseModePremium = totalAnnualNet * m.factor * m.discount;
-        const gst1st = baseModePremium * 0.045;
-        const gst2nd = baseModePremium * 0.0225;
+        // 0% GST on individual life & rider premiums w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025)
+        const gst1st = 0;
+        const gst2nd = 0;
         return {
           mode: m.name,
           basePremium: Math.round(baseModePremium),
-          gst1st: Math.round(gst1st),
-          total1st: Math.round(baseModePremium + gst1st),
-          gst2nd: Math.round(gst2nd),
-          total2nd: Math.round(baseModePremium + gst2nd),
+          gst1st,
+          total1st: Math.round(baseModePremium),
+          gst2nd,
+          total2nd: Math.round(baseModePremium),
         };
       });
 
@@ -172,6 +175,12 @@ export function LicJeevanUmangCalculator({ dictionary }: { dictionary: any }) {
       const maturityTotal = sumAssured + totalBonus + fab;
 
       const deathBenefit = sumAssured * 1.25 + totalBonus;
+      const taxEval = evaluateSection10_10D({
+        annualizedPremium: yearlyMode.total1st,
+        basicSumAssured: sumAssured * 1.25,
+        totalPremiumPaid,
+        projectedMaturityOrPayout: totalSurvivalPayout + maturityTotal,
+      });
 
       // 6. Year-by-Year Lifecycle Table (Age to 100)
       const maxYears = 100 - age;
@@ -216,6 +225,7 @@ export function LicJeevanUmangCalculator({ dictionary }: { dictionary: any }) {
         },
         deathBenefit,
         lifecycle,
+        taxEval,
       });
     });
   };
@@ -416,12 +426,18 @@ export function LicJeevanUmangCalculator({ dictionary }: { dictionary: any }) {
           {/* Guaranteed 8% Survival Income Hero Card */}
           <Card className="border-2 border-emerald-500 bg-gradient-to-br from-emerald-950/20 via-teal-900/10 to-background shadow-xl">
             <CardHeader className="pb-2">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4" /> Guaranteed Lifelong Tax-Free Income
+                  <CheckCircle2 className="h-4 w-4" /> Guaranteed Lifelong 8% Survival Income
                 </span>
-                <span className="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 font-semibold">
-                  Section 10(10D) Tax-Free
+                <span
+                  className={`text-xs px-2.5 py-0.5 rounded-full font-semibold ${
+                    result.taxEval.isMaturityTaxFree
+                      ? 'bg-emerald-500/20 text-emerald-700 dark:text-emerald-300'
+                      : 'bg-amber-500/20 text-amber-800 dark:text-amber-200'
+                  }`}
+                >
+                  {result.taxEval.badgeLabel}
                 </span>
               </div>
               <CardTitle className="text-2xl sm:text-3xl font-extrabold text-foreground mt-1">
@@ -432,6 +448,12 @@ export function LicJeevanUmangCalculator({ dictionary }: { dictionary: any }) {
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 Starting at <strong>Age {result.survivalAgeStart}</strong> (immediately after paying premiums for {result.payingYears} years), LIC guarantees to pay you <strong>8% of your Basic Sum Assured ({formatCurrency(result.annualSurvivalIncome)}) every single year</strong> until you reach Age 100.
               </p>
+              {!result.taxEval.isMaturityTaxFree && (
+                <div className="rounded-lg border border-amber-400 bg-amber-50/80 dark:bg-amber-950/40 p-3 text-xs text-amber-950 dark:text-amber-200 flex items-start gap-2">
+                  <ShieldAlert className="h-4 w-4 text-amber-600 shrink-0 mt-0.5" />
+                  <span>{result.taxEval.explanation}</span>
+                </div>
+              )}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
                 <div className="p-3 bg-emerald-500/10 rounded-lg border border-emerald-500/20">
                   <span className="text-xs text-muted-foreground block">Income Start Age</span>

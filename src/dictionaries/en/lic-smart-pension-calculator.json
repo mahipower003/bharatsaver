@@ -8,15 +8,42 @@
   "faq_title": "LIC Smart Pension (Plan 879): Common Questions",
   "related_title": "Related LIC Pension & Retirement Calculators",
   "related_links": [
-    { "href": "lic-jeevan-akshay-vii-calculator", "label": "LIC Jeevan Akshay-VII (Plan 857 — Legacy) Calculator" },
-    { "href": "lic-saral-pension-calculator", "label": "LIC Saral Pension (Plan 862) Calculator" },
-    { "href": "lic-new-jeevan-shanti-calculator", "label": "LIC New Jeevan Shanti (Deferred Annuity) Calculator" },
-    { "href": "lic-new-jeevan-dhara-ii-calculator", "label": "LIC New Jeevan Dhara-II (Plan 892) Calculator" },
-    { "href": "lic-new-pension-plus-calculator", "label": "LIC New Pension Plus (Plan 867 ULIP) Calculator" },
-    { "href": "nps-calculator", "label": "NPS Corpus & Annuity Calculator" },
-    { "href": "scss-calculator", "label": "Senior Citizen Savings Scheme (SCSS 8.2%) Calculator" },
-    { "href": "post-office-mis-calculator", "label": "Post Office MIS (7.4%) Calculator" },
-    { "href": "swp-calculator", "label": "Mutual Fund SWP Calculator" }
+    {
+      "href": "lic-jeevan-akshay-vii-calculator",
+      "label": "LIC Jeevan Akshay-VII (Plan 857 — Legacy) Calculator"
+    },
+    {
+      "href": "lic-saral-pension-calculator",
+      "label": "LIC Saral Pension (Plan 862) Calculator"
+    },
+    {
+      "href": "lic-new-jeevan-shanti-calculator",
+      "label": "LIC New Jeevan Shanti (Deferred Annuity) Calculator"
+    },
+    {
+      "href": "lic-new-jeevan-dhara-ii-calculator",
+      "label": "LIC New Jeevan Dhara-II (Plan 892) Calculator"
+    },
+    {
+      "href": "lic-new-pension-plus-calculator",
+      "label": "LIC New Pension Plus (Plan 867 ULIP) Calculator"
+    },
+    {
+      "href": "nps-calculator",
+      "label": "NPS Corpus & Annuity Calculator"
+    },
+    {
+      "href": "scss-calculator",
+      "label": "Senior Citizen Savings Scheme (SCSS 8.2%) Calculator"
+    },
+    {
+      "href": "post-office-mis-calculator",
+      "label": "Post Office MIS (7.4%) Calculator"
+    },
+    {
+      "href": "swp-calculator",
+      "label": "Mutual Fund SWP Calculator"
+    }
   ],
   "sections": [
     {
@@ -44,19 +71,55 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's Smart Pension (Plan 879, UIN 512N386V01), researched December 2026.",
-          "headers": ["Parameter", "Official Plan 879 Rule"],
+          "headers": [
+            "Parameter",
+            "Official Plan 879 Rule"
+          ],
           "rows": [
-            ["Plan Number / UIN", "<strong>879 / 512N386V01</strong> (Active; launched 18 Feb 2025)"],
-            ["Plan Category", "Non-linked, non-participating, individual/group immediate annuity"],
-            ["Minimum Entry Age", "<strong>18 years</strong> (completed)"],
-            ["Maximum Entry Age", "<strong>65 to 100 years</strong> depending on option (85 for most; 100 for Option F; 65/70 for E1–E5)"],
-            ["Minimum Purchase Price", "<strong>₹1,00,000</strong> (₹50,000 under special Divyangjan dependant provision), subject to minimum annuity"],
-            ["Maximum Purchase Price", "No upper limit"],
-            ["Minimum Annuity Payout", "₹1,000/month · ₹3,000/quarter · ₹6,000/half-year · ₹12,000/year"],
-            ["Eligible Joint-Life Relations", "Spouse, parents, children, grandchildren, grandparents, siblings, or parents-in-law"],
-            ["Direct / NPS Incentives", "<strong>+2.5%</strong> Online Direct boost OR <strong>+3.0%</strong> NPS Subscriber boost (mutually exclusive — pick one)"],
-            ["Other Rate Incentives", "High Purchase Price slab boost (₹5L+) and loyalty boost for existing LIC policyholders / maturity or death-claim nominees"],
-            ["GST on Purchase Price", "<strong>0%</strong> effective 22 September 2025 (earlier 1.8% single-premium annuity GST removed)"]
+            [
+              "Plan Number / UIN",
+              "<strong>879 / 512N386V01</strong> (Active; launched 18 Feb 2025)"
+            ],
+            [
+              "Plan Category",
+              "Non-linked, non-participating, individual/group immediate annuity"
+            ],
+            [
+              "Minimum Entry Age",
+              "<strong>18 years</strong> (completed)"
+            ],
+            [
+              "Maximum Entry Age",
+              "<strong>65 to 100 years</strong> depending on option (85 for most; 100 for Option F; 65/70 for E1–E5)"
+            ],
+            [
+              "Minimum Purchase Price",
+              "<strong>₹1,00,000</strong> (₹50,000 under special Divyangjan dependant provision), subject to minimum annuity"
+            ],
+            [
+              "Maximum Purchase Price",
+              "No upper limit"
+            ],
+            [
+              "Minimum Annuity Payout",
+              "₹1,000/month · ₹3,000/quarter · ₹6,000/half-year · ₹12,000/year"
+            ],
+            [
+              "Eligible Joint-Life Relations",
+              "Spouse, parents, children, grandchildren, grandparents, siblings, or parents-in-law"
+            ],
+            [
+              "Direct / NPS Incentives",
+              "<strong>+2.5%</strong> Online Direct boost OR <strong>+3.0%</strong> NPS Subscriber boost (mutually exclusive — pick one)"
+            ],
+            [
+              "Other Rate Incentives",
+              "High Purchase Price slab boost (₹5L+) and loyalty boost for existing LIC policyholders / maturity or death-claim nominees"
+            ],
+            [
+              "GST on Purchase Price",
+              "<strong>0%</strong> effective 22 September 2025 (earlier 1.8% single-premium annuity GST removed)"
+            ]
           ]
         },
         {
@@ -81,16 +144,61 @@
         {
           "type": "table",
           "caption": "Single-life annuity options under LIC Smart Pension Plan 879.",
-          "headers": ["Option", "How Pension Is Paid", "Capital Refund / Death Benefit", "Max Entry Age"],
+          "headers": [
+            "Option",
+            "How Pension Is Paid",
+            "Capital Refund / Death Benefit",
+            "Max Entry Age"
+          ],
           "rows": [
-            ["<strong>Option A</strong>", "Fixed pension for life", "None — stops on death (highest starting payout)", "85 yrs"],
-            ["<strong>B1 / B2 / B3 / B4</strong>", "Guaranteed for <strong>5 / 10 / 15 / 20 years</strong>, and for life thereafter", "If death occurs inside the guaranteed period, nominee receives remaining guaranteed installments; nil thereafter", "85 yrs"],
-            ["<strong>C1 / C2</strong>", "Increases every year by simple <strong>3% (C1)</strong> or <strong>6% (C2)</strong> p.a. for life", "None — stops on death", "85 yrs"],
-            ["<strong>Option D</strong>", "Fixed pension for life", "<strong>Balance Purchase Price</strong> (Purchase Price minus total annuity already paid) refunded on death", "85 yrs"],
-            ["<strong>E1 / E2</strong>", "Fixed pension continues for life", "<strong>50% (E1)</strong> or <strong>100% (E2)</strong> of Purchase Price refunded <em>alive</em> at <strong>Age 75</strong> (unrefunded balance on earlier death)", "65 yrs"],
-            ["<strong>E3 / E4</strong>", "Fixed pension continues for life", "<strong>50% (E3)</strong> or <strong>100% (E4)</strong> of Purchase Price refunded <em>alive</em> at <strong>Age 80</strong> (unrefunded balance on earlier death)", "70 yrs"],
-            ["<strong>Option E5</strong>", "Fixed pension continues for life", "<strong>5% of Purchase Price refunded every year</strong> from Age 76 to Age 95 (unrefunded balance on earlier death)", "65 yrs"],
-            ["<strong>Option F</strong>", "Fixed pension for life", "<strong>100% of Purchase Price</strong> refunded to nominee on death + unlocks <strong>Loan &amp; 5-Yr Liquidity</strong>", "<strong>100 yrs</strong>"]
+            [
+              "<strong>Option A</strong>",
+              "Fixed pension for life",
+              "None — stops on death (highest starting payout)",
+              "85 yrs"
+            ],
+            [
+              "<strong>B1 / B2 / B3 / B4</strong>",
+              "Guaranteed for <strong>5 / 10 / 15 / 20 years</strong>, and for life thereafter",
+              "If death occurs inside the guaranteed period, nominee receives remaining guaranteed installments; nil thereafter",
+              "85 yrs"
+            ],
+            [
+              "<strong>C1 / C2</strong>",
+              "Increases every year by simple <strong>3% (C1)</strong> or <strong>6% (C2)</strong> p.a. for life",
+              "None — stops on death",
+              "85 yrs"
+            ],
+            [
+              "<strong>Option D</strong>",
+              "Fixed pension for life",
+              "<strong>Balance Purchase Price</strong> (Purchase Price minus total annuity already paid) refunded on death",
+              "85 yrs"
+            ],
+            [
+              "<strong>E1 / E2</strong>",
+              "Fixed pension continues for life",
+              "<strong>50% (E1)</strong> or <strong>100% (E2)</strong> of Purchase Price refunded <em>alive</em> at <strong>Age 75</strong> (unrefunded balance on earlier death)",
+              "65 yrs"
+            ],
+            [
+              "<strong>E3 / E4</strong>",
+              "Fixed pension continues for life",
+              "<strong>50% (E3)</strong> or <strong>100% (E4)</strong> of Purchase Price refunded <em>alive</em> at <strong>Age 80</strong> (unrefunded balance on earlier death)",
+              "70 yrs"
+            ],
+            [
+              "<strong>Option E5</strong>",
+              "Fixed pension continues for life",
+              "<strong>5% of Purchase Price refunded every year</strong> from Age 76 to Age 95 (unrefunded balance on earlier death)",
+              "65 yrs"
+            ],
+            [
+              "<strong>Option F</strong>",
+              "Fixed pension for life",
+              "<strong>100% of Purchase Price</strong> refunded to nominee on death + unlocks <strong>Loan &amp; 5-Yr Liquidity</strong>",
+              "<strong>100 yrs</strong>"
+            ]
           ]
         },
         {
@@ -100,13 +208,43 @@
         {
           "type": "table",
           "caption": "Joint-life annuity options covering two eligible family members.",
-          "headers": ["Option", "Primary Annuitant Alive", "After First Death (Survivor)", "After Second Death (Nominee)"],
+          "headers": [
+            "Option",
+            "Primary Annuitant Alive",
+            "After First Death (Survivor)",
+            "After Second Death (Nominee)"
+          ],
           "rows": [
-            ["<strong>Option G1</strong>", "100% fixed pension", "<strong>50%</strong> pension continues to survivor", "Stops — no ROP"],
-            ["<strong>Option G2</strong>", "100% fixed pension", "<strong>100%</strong> pension continues to survivor", "Stops — no ROP"],
-            ["<strong>H1 / H2</strong>", "Simple <strong>+3% (H1)</strong> or <strong>+6% (H2)</strong> increasing pension", "<strong>50%</strong> of last drawn pension to survivor", "Stops — no ROP"],
-            ["<strong>I1 / I2</strong>", "Simple <strong>+3% (I1)</strong> or <strong>+6% (I2)</strong> increasing pension", "<strong>100%</strong> pension continues increasing while survivor lives", "Stops — no ROP"],
-            ["<strong>Option J</strong>", "100% fixed pension", "<strong>100%</strong> fixed pension to survivor (+ Advanced Annuity option)", "<strong>100% Purchase Price refunded</strong> (+ Loan &amp; 5-Yr Liquidity)"]
+            [
+              "<strong>Option G1</strong>",
+              "100% fixed pension",
+              "<strong>50%</strong> pension continues to survivor",
+              "Stops — no ROP"
+            ],
+            [
+              "<strong>Option G2</strong>",
+              "100% fixed pension",
+              "<strong>100%</strong> pension continues to survivor",
+              "Stops — no ROP"
+            ],
+            [
+              "<strong>H1 / H2</strong>",
+              "Simple <strong>+3% (H1)</strong> or <strong>+6% (H2)</strong> increasing pension",
+              "<strong>50%</strong> of last drawn pension to survivor",
+              "Stops — no ROP"
+            ],
+            [
+              "<strong>I1 / I2</strong>",
+              "Simple <strong>+3% (I1)</strong> or <strong>+6% (I2)</strong> increasing pension",
+              "<strong>100%</strong> pension continues increasing while survivor lives",
+              "Stops — no ROP"
+            ],
+            [
+              "<strong>Option J</strong>",
+              "100% fixed pension",
+              "<strong>100%</strong> fixed pension to survivor (+ Advanced Annuity option)",
+              "<strong>100% Purchase Price refunded</strong> (+ Loan &amp; 5-Yr Liquidity)"
+            ]
           ]
         }
       ]
@@ -185,14 +323,56 @@
         {
           "type": "table",
           "caption": "How Plan 879 compares against LIC's other pension plans and Senior Citizen Savings Scheme (SCSS).",
-          "headers": ["Feature", "LIC Smart Pension (879)", "LIC Saral Pension (862)", "LIC New Jeevan Shanti (758)", "SCSS (Govt. Post Office/Bank)"],
+          "headers": [
+            "Feature",
+            "LIC Smart Pension (879)",
+            "LIC Saral Pension (862)",
+            "LIC New Jeevan Shanti (758)",
+            "SCSS (Govt. Post Office/Bank)"
+          ],
           "rows": [
-            ["When pension starts", "<strong>Immediately</strong>", "Immediately", "Deferred by 1 to 12 years", "Quarterly (immediately)"],
-            ["Entry age", "<strong>18 to 65–100 yrs</strong>", "40 to 80 yrs", "30 to 79 yrs", "60+ yrs (55/50 retired rules)"],
-            ["Number of options", "<strong>21 variants (A–J)</strong>", "Only 2 IRDAI standard ROP options", "2 deferred ROP options", "1 fixed 5-yr deposit (+3 yr ext.)"],
-            ["Maximum investment", "<strong>No limit</strong>", "No limit", "No limit", "Capped at <strong>₹30,00,000</strong>"],
-            ["Rate lock-in", "<strong>Guaranteed for life</strong>", "Guaranteed for life", "Guaranteed for life", "8.2% p.a. for 5 years only"],
-            ["Emergency liquidity", "<strong>Up to 60% after 5 yrs (F &amp; J)</strong> + loan after 3 mos", "95% surrender on listed critical illnesses; loan after 6 mos", "Surrender &amp; loan allowed (ROP)", "Premature closure with 1%–1.5% penalty"]
+            [
+              "When pension starts",
+              "<strong>Immediately</strong>",
+              "Immediately",
+              "Deferred by 1 to 12 years",
+              "Quarterly (immediately)"
+            ],
+            [
+              "Entry age",
+              "<strong>18 to 65–100 yrs</strong>",
+              "40 to 80 yrs",
+              "30 to 79 yrs",
+              "60+ yrs (55/50 retired rules)"
+            ],
+            [
+              "Number of options",
+              "<strong>21 variants (A–J)</strong>",
+              "Only 2 IRDAI standard ROP options",
+              "2 deferred ROP options",
+              "1 fixed 5-yr deposit (+3 yr ext.)"
+            ],
+            [
+              "Maximum investment",
+              "<strong>No limit</strong>",
+              "No limit",
+              "No limit",
+              "Capped at <strong>₹30,00,000</strong>"
+            ],
+            [
+              "Rate lock-in",
+              "<strong>Guaranteed for life</strong>",
+              "Guaranteed for life",
+              "Guaranteed for life",
+              "8.2% p.a. for 5 years only"
+            ],
+            [
+              "Emergency liquidity",
+              "<strong>Up to 60% after 5 yrs (F &amp; J)</strong> + loan after 3 mos",
+              "95% surrender on listed critical illnesses; loan after 6 mos",
+              "Surrender &amp; loan allowed (ROP)",
+              "Premature closure with 1%–1.5% penalty"
+            ]
           ]
         },
         {

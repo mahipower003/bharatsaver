@@ -8,10 +8,22 @@
   "faq_title": "LIC ऑनलाइन पेमेंट और eNACH मैंडेट: सामान्य प्रश्न",
   "related_title": "संबंधित LIC रसीद, रिवाइवल और स्टेटस टूल्स",
   "related_links": [
-    { "href": "lic-premium-receipt-download", "label": "LIC प्रीमियम टैक्स रसीद PDF ऑनलाइन डाउनलोड करें" },
-    { "href": "lic-revival-late-fee-calculator", "label": "LIC लैप्स पॉलिसी रिवाइवल और लेट फीस कैलकुलेटर" },
-    { "href": "lic-policy-status", "label": "पोर्टल व WhatsApp से LIC पॉलिसी स्टेटस चेक करें" },
-    { "href": "nri-lic-policy-guide", "label": "NRI QuickPay और NRE/NRO भुगतान नियम" }
+    {
+      "href": "lic-premium-receipt-download",
+      "label": "LIC प्रीमियम टैक्स रसीद PDF ऑनलाइन डाउनलोड करें"
+    },
+    {
+      "href": "lic-revival-late-fee-calculator",
+      "label": "LIC लैप्स पॉलिसी रिवाइवल और लेट फीस कैलकुलेटर"
+    },
+    {
+      "href": "lic-policy-status",
+      "label": "पोर्टल व WhatsApp से LIC पॉलिसी स्टेटस चेक करें"
+    },
+    {
+      "href": "nri-lic-policy-guide",
+      "label": "NRI QuickPay और NRE/NRO भुगतान नियम"
+    }
   ],
   "sections": [
     {
@@ -21,13 +33,43 @@
         {
           "type": "table",
           "caption": "सत्यापित आधिकारिक LIC प्रीमियम भुगतान चैनल (UPI / NetBanking / Direct पर 0% सुविधा शुल्क)।",
-          "headers": ["माध्यम", "लॉगिन जरूरी?", "समर्थित तरीके", "तुरंत PDF रसीद?"],
+          "headers": [
+            "माध्यम",
+            "लॉगिन जरूरी?",
+            "समर्थित तरीके",
+            "तुरंत PDF रसीद?"
+          ],
           "rows": [
-            ["<strong>LIC Pay Direct (licindia.in)</strong>", "<strong>नहीं</strong> (पॉलिसी नं. + प्रीमियम + DOB + ईमेल/मोबाइल)", "UPI, NetBanking, डेबिट कार्ड, क्रेडिट कार्ड", "<strong>हाँ</strong> (ईमेल + तुरंत डाउनलोड)"],
-            ["<strong>LIC Digital ऐप / कस्टमर पोर्टल</strong>", "हाँ (MPIN / OTP)", "सभी पॉलिसियाँ + लोन ब्याज + रिवाइवल", "<strong>हाँ</strong> (+ समेकित 80C स्टेटमेंट)"],
-            ["<strong>eNACH / NACH ऑटो-डेबिट</strong>", "एक बार ई-मैंडेट सेटअप", "<strong>मासिक मोड के लिए अनिवार्य</strong>; Q/HY/Y हेतु वैकल्पिक", "बैंक डेबिट के 2–3 दिन बाद स्वतः जनरेट"],
-            ["<strong>UPI / BBPS ऐप्स</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)", "नहीं (पॉलिसी नं. + ईमेल/DOB)", "वार्षिक, अर्धवार्षिक, त्रैमासिक रिन्यूअल", "BBPS रसीद तुरंत; LIC PDF पोर्टल से"],
-            ["<strong>अधिकृत बैंक / CSC / LIC शाखा / प्रीमियम पॉइंट</strong>", "नहीं", "नकद (सीमा तक), चेक, DD", "काउंटर रसीद तुरंत मिलती है"]
+            [
+              "<strong>LIC Pay Direct (licindia.in)</strong>",
+              "<strong>नहीं</strong> (पॉलिसी नं. + प्रीमियम + DOB + ईमेल/मोबाइल)",
+              "UPI, NetBanking, डेबिट कार्ड, क्रेडिट कार्ड",
+              "<strong>हाँ</strong> (ईमेल + तुरंत डाउनलोड)"
+            ],
+            [
+              "<strong>LIC Digital ऐप / कस्टमर पोर्टल</strong>",
+              "हाँ (MPIN / OTP)",
+              "सभी पॉलिसियाँ + लोन ब्याज + रिवाइवल",
+              "<strong>हाँ</strong> (+ समेकित 80C स्टेटमेंट)"
+            ],
+            [
+              "<strong>eNACH / NACH ऑटो-डेबिट</strong>",
+              "एक बार ई-मैंडेट सेटअप",
+              "<strong>मासिक मोड के लिए अनिवार्य</strong>; Q/HY/Y हेतु वैकल्पिक",
+              "बैंक डेबिट के 2–3 दिन बाद स्वतः जनरेट"
+            ],
+            [
+              "<strong>UPI / BBPS ऐप्स</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)",
+              "नहीं (पॉलिसी नं. + ईमेल/DOB)",
+              "वार्षिक, अर्धवार्षिक, त्रैमासिक रिन्यूअल",
+              "BBPS रसीद तुरंत; LIC PDF पोर्टल से"
+            ],
+            [
+              "<strong>अधिकृत बैंक / CSC / LIC शाखा / प्रीमियम पॉइंट</strong>",
+              "नहीं",
+              "नकद (सीमा तक), चेक, DD",
+              "काउंटर रसीद तुरंत मिलती है"
+            ]
           ]
         }
       ]

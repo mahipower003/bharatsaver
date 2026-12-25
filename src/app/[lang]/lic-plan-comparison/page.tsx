@@ -5,7 +5,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
 import { LicPlanComparisonTool } from "@/components/calculators/LicPlanComparisonTool";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export async function generateStaticParams() {
@@ -28,6 +28,7 @@ export async function generateMetadata({
   return {
     title: dict.meta_title,
     description: dict.meta_description,
+    robots: buildLocaleRobots(lang, '/lic-plan-comparison'),
     alternates: buildAlternates(lang, "/lic-plan-comparison"),
     openGraph: buildOpenGraph(lang, "/lic-plan-comparison", dict.og_title, dict.og_description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title, dict.og_description, ogImageUrl),

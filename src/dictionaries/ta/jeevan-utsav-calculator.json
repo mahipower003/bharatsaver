@@ -2,7 +2,7 @@
   "meta_title": "LIC ஜீவன் உத்ஸவ் கால்குலேட்டர் 2026 — திட்டம் 771 & 883 பிரீமியம் & 10% உத்தரவாத வருமானம்",
   "meta_description": "LIC ஜீவன் உத்ஸவ் (திட்டம் 771 & 883) பிரீமியம், ₹40/₹1,000 உத்தரவாத சேர்க்கை மற்றும் வாழ்நாள் 10% வருமானத்தை உடனே கணக்கிடுங்கள்.",
   "h1": "LIC ஜீவன் உத்ஸவ் கால்குலேட்டர் 2026 (திட்டம் 771 / 883) — 10% வாழ்நாள் வருமானம்",
-  "trust_blurb": "<em>As a financial planner for over 20 years, I've seen countless plans. Jeevan Utsav is different. This calculator is based on LICâ€™s official brochure (UIN 512N363V02), but my goal is to give you the clarity that official documents often lack. Let's find out if it's right for you.</em>",
+  "trust_blurb": "<em>Based on official LIC policy brochures and actuarial tables, Jeevan Utsav is different. This calculator is based on LIC’s official brochure (UIN 512N363V02), but my goal is to give you the clarity that official documents often lack. Let's find out if it's right for you.</em>",
   "calculator_ui": {
     "title": "Your Personal Jeevan Utsav Calculator (Plan 871)",
     "description": "No jargon, just answers. Enter your details below, and I'll show you exactly what your premiums and guaranteed lifetime income could look like.",
@@ -40,7 +40,10 @@
           "label": "Premium Waiver Benefit",
           "description": "A safety net for your safety net. If you (the policyholder) become disabled, LIC waives all future premiums, but your policy benefits continue uninterrupted."
         }
-      }
+      },
+      "planType": "Select Plan Variant",
+      "plan771": "Plan 771 (Limited Premium Pay: 5-16 Yrs) · UIN: 512N363V02",
+      "plan883": "Plan 883 (Single Premium Pay: 1-Time) · UIN: 512N392V01"
     },
     "outputs": {
       "premium": {
@@ -78,7 +81,7 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "Before we dive deep, you probably just want to know: 'What does this look like in real numbers?' I get it. Here are two common scenarios I run for my clients, crunched through the <strong>LIC Jeevan Utsav Plan Calculator</strong>."
+          "text": "Before we dive deep, you probably just want to know: 'What does this look like in real numbers?' Here are two common scenarios crunched through the <strong>LIC Jeevan Utsav Plan Calculator</strong>."
         },
         {
           "type": "table",
@@ -91,18 +94,18 @@
           ],
           "rows": [
             [
-              "Age 30, â‚¹10L Cover",
+              "Age 30, ₹10L Cover",
               "Steady Lifelong Income",
               "12 Years",
-              "<strong>â‚¹1L/year for life</strong> (Regular Income)",
-              "â‚¹4.8 Lakh total"
+              "<strong>₹1L/year for life</strong> (Regular Income)",
+              "₹4.8 Lakh total"
             ],
             [
-              "Age 40, â‚¹20L Cover",
+              "Age 40, ₹20L Cover",
               "Build a Flexible Kitty",
               "10 Years",
               "Pool grows @ <strong>5.5% p.a.</strong> (Flexi Income)",
-              "â‚¹8 Lakh total"
+              "₹8 Lakh total"
             ]
           ],
           "footer": "My Take: These are solid, guaranteed numbers in a world of market uncertainty. The real premiums will depend on LIC's final underwriting, but this gives you a rock-solid starting point."
@@ -116,12 +119,12 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "After analyzing dozens of plans, I can tell you Jeevan Utsav stands out. Itâ€™s a <strong>whole-life savings plan</strong> where you pay premiums for a short, fixed period (5-16 years) but get benefits for life. Here are the two things you absolutely need to know:"
+          "text": "After analyzing dozens of plans, I can tell you Jeevan Utsav stands out. It’s a <strong>whole-life savings plan</strong> where you pay premiums for a short, fixed period (5-16 years) but get benefits for life. Here are the two things you absolutely need to know:"
         },
         {
           "type": "list",
           "items": [
-            "<strong>Guaranteed 'Bonus' Every Year You Pay:</strong> During your premium paying term, LIC adds a 'Guaranteed Addition' of <strong>â‚¹40 for every â‚¹1,000 of your Basic Sum Assured</strong>. This is not a market-linked bonus; it's a contractual promise.",
+            "<strong>Guaranteed 'Bonus' Every Year You Pay:</strong> During your premium paying term, LIC adds a 'Guaranteed Addition' of <strong>₹40 for every ₹1,000 of your Basic Sum Assured</strong>. This is not a market-linked bonus; it's a contractual promise.",
             "<strong>A Lifelong Paycheck After You Stop Paying:</strong> Once your premium payment term (PPT) ends, there's a 2-year deferment period. After that, you start receiving a lifetime income. You have two choices: get a fixed <strong>10% of your Sum Assured</strong> every year (Regular Income), or let that money sit with LIC and grow at a guaranteed <strong>5.5% interest rate</strong> (Flexi Income), which you can withdraw later."
           ]
         },
@@ -139,7 +142,7 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "<h3>1. Your Premium Calculation</h3><p>I start with LIC's base premium rates and then add the standard 'modal loadings' to show you the precise cost for half-yearly, quarterly, or monthly payments. No surprises. You can see the full breakdown using our main <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC Premium Calculator</a>.</p><h3>2. Your Guaranteed Additions (GAs)</h3><p>This is your reward for staying invested. The formula is simple and powerful: <code>GA per year = (Your Sum Assured / 1000) Ã— 40</code>. These are added every single year you pay premiums.</p><h3>3. Your Lifetime Income</h3><ul><li><strong>Regular Income:</strong> After your premium term and a 2-year deferment, you get a straight <code>10% Ã— Your Sum Assured</code> every year, for life. Simple and predictable.</li><li><strong>Flexi Income:</strong> If you don't take the 10% income, it goes into a pot that grows at a <strong>guaranteed 5.5% compounded annually</strong>. My calculator shows you how this 'kitty' can grow over time.</li></ul><h3>4. Your Family's Protection (Death Benefit)</h3><p>This is crucial. The death benefit is your 'Sum Assured on Death' (which is equal to your Basic Sum Assured) plus all the Guaranteed Additions you've collected. Crucially, LIC guarantees this will never be less than 105% of all the premiums you've paid. It's a powerful safety net.</p>"
+          "text": "<h3>1. Your Premium Calculation</h3><p>I start with LIC's base premium rates and then add the standard 'modal loadings' to show you the precise cost for half-yearly, quarterly, or monthly payments. No surprises. You can see the full breakdown using our main <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC Premium Calculator</a>.</p><h3>2. Your Guaranteed Additions (GAs)</h3><p>This is your reward for staying invested. The formula is simple and powerful: <code>GA per year = (Your Sum Assured / 1000) × 40</code>. These are added every single year you pay premiums.</p><h3>3. Your Lifetime Income</h3><ul><li><strong>Regular Income:</strong> After your premium term and a 2-year deferment, you get a straight <code>10% × Your Sum Assured</code> every year, for life. Simple and predictable.</li><li><strong>Flexi Income:</strong> If you don't take the 10% income, it goes into a pot that grows at a <strong>guaranteed 5.5% compounded annually</strong>. My calculator shows you how this 'kitty' can grow over time.</li></ul><h3>4. Your Family's Protection (Death Benefit)</h3><p>This is crucial. The death benefit is your 'Sum Assured on Death' (which is equal to your Basic Sum Assured) plus all the Guaranteed Additions you've collected. Crucially, LIC guarantees this will never be less than 105% of all the premiums you've paid. It's a powerful safety net.</p>"
         }
       ]
     },
@@ -151,9 +154,9 @@
         {
           "type": "list",
           "items": [
-            "<strong>Total Guaranteed Additions</strong> = <code>(Sum Assured / 1000) Ã— 40 Ã— Premium Paying Term</code>",
-            "<strong>Annual Regular Income Payout</strong> = <code>0.10 Ã— Sum Assured</code>",
-            "<strong>Your Flexi Income Growth (after N years of not withdrawing)</strong> = <code>(Annual Income) Ã— [((1.055)^N - 1) / 0.055]</code>"
+            "<strong>Total Guaranteed Additions</strong> = <code>(Sum Assured / 1000) × 40 × Premium Paying Term</code>",
+            "<strong>Annual Regular Income Payout</strong> = <code>0.10 × Sum Assured</code>",
+            "<strong>Your Flexi Income Growth (after N years of not withdrawing)</strong> = <code>(Annual Income) × [((1.055)^N - 1) / 0.055]</code>"
           ]
         }
       ]
@@ -167,24 +170,24 @@
           "type": "examples",
           "items": [
             {
-              "title": "The 'Early Bird' Plan: Age 30, â‚¹10L Cover, Regular Income",
-              "body": "<p><strong>Client's Goal:</strong> A simple, guaranteed income stream for retirement.</p><p><strong>My Suggestion:</strong> A 12-year premium term (PPT). They'll pay about <strong>â‚¹85,500/year</strong>. Over 12 years, their total outgo is ~â‚¹10.26 Lakh.</p><p><strong>The Payoff:</strong> During these 12 years, they accumulate <strong>â‚¹4.8 Lakh in Guaranteed Additions</strong>. Two years after they stop paying, they start receiving <strong>â‚¹1,00,000 every year for the rest of their life</strong>. That's the power of locking in a plan early.</p>"
+              "title": "The 'Early Bird' Plan: Age 30, ₹10L Cover, Regular Income",
+              "body": "<p><strong>Client's Goal:</strong> A simple, guaranteed income stream for retirement.</p><p><strong>My Suggestion:</strong> A 12-year premium term (PPT). They'll pay about <strong>₹85,500/year</strong>. Over 12 years, their total outgo is ~₹10.26 Lakh.</p><p><strong>The Payoff:</strong> During these 12 years, they accumulate <strong>₹4.8 Lakh in Guaranteed Additions</strong>. Two years after they stop paying, they start receiving <strong>₹1,00,000 every year for the rest of their life</strong>. That's the power of locking in a plan early.</p>"
             },
             {
-              "title": "The 'Mid-Career Boost': Age 40, â‚¹20L Cover, Flexi Income",
-              "body": "<p><strong>Client's Goal:</strong> Build a flexible fund for post-60 life, maybe for travel or a grandchild's education.</p><p><strong>My Suggestion:</strong> A 10-year PPT. Premium is ~â‚¹2.1L/year. Over 10 years, they accumulate <strong>â‚¹8 Lakh in GAs</strong>. Their annual income right is â‚¹2L (10% of â‚¹20L).</p><p><strong>The 'Flexi' Magic:</strong> Instead of taking the â‚¹2L yearly, they let it accumulate for 5 years. That pot grows at 5.5% compounded to over <strong>â‚¹11 Lakh</strong>. Combined with their GAs, they now have a flexible fund of over <strong>â‚¹19 Lakh</strong> to draw from as they wish.</p>"
+              "title": "The 'Mid-Career Boost': Age 40, ₹20L Cover, Flexi Income",
+              "body": "<p><strong>Client's Goal:</strong> Build a flexible fund for post-60 life, maybe for travel or a grandchild's education.</p><p><strong>My Suggestion:</strong> A 10-year PPT. Premium is ~₹2.1L/year. Over 10 years, they accumulate <strong>₹8 Lakh in GAs</strong>. Their annual income right is ₹2L (10% of ₹20L).</p><p><strong>The 'Flexi' Magic:</strong> Instead of taking the ₹2L yearly, they let it accumulate for 5 years. That pot grows at 5.5% compounded to over <strong>₹11 Lakh</strong>. Combined with their GAs, they now have a flexible fund of over <strong>₹19 Lakh</strong> to draw from as they wish.</p>"
             },
             {
-              "title": "The 'Pre-Retirement Power-Up': Age 50, â‚¹15L Cover, with Riders",
-              "body": "<p><strong>Client's Goal:</strong> A final, powerful savings push before retirement, with extra safety.</p><p><strong>My Suggestion:</strong> An 8-year PPT. The base premium is ~â‚¹2.5L/year. We add an Accidental Death Rider for about â‚¹2,000/year extra. Total cost: ~â‚¹2.52L/year.</p><p><strong>The Outcome:</strong> They accumulate <strong>â‚¹4.8 Lakh in GAs</strong>. After the term, they get a guaranteed <strong>â‚¹1.5 Lakh/year for life</strong>, with the added peace of mind from the rider.</p>"
+              "title": "The 'Pre-Retirement Power-Up': Age 50, ₹15L Cover, with Riders",
+              "body": "<p><strong>Client's Goal:</strong> A final, powerful savings push before retirement, with extra safety.</p><p><strong>My Suggestion:</strong> An 8-year PPT. The base premium is ~₹2.5L/year. We add an Accidental Death Rider for about ₹2,000/year extra. Total cost: ~₹2.52L/year.</p><p><strong>The Outcome:</strong> They accumulate <strong>₹4.8 Lakh in GAs</strong>. After the term, they get a guaranteed <strong>₹1.5 Lakh/year for life</strong>, with the added peace of mind from the rider.</p>"
             },
             {
-              "title": "Deep Dive: How the Famous 'â‚¹17.7 Lakh' Flexi Pool is Calculated",
-              "body": "<p>You'll see this number everywhere for a â‚¹10L policy with a 12-year PPT and a 10-year deferral. Hereâ€™s how I get to it, so you can trust the math:</p><ol><li>Your annual income right is â‚¹1 Lakh (10% of â‚¹10L).</li><li>You don't touch it for 10 years. That's an annuity of â‚¹1L growing at 5.5%. The future value is <strong>â‚¹12.87 Lakh</strong>.</li><li>Now, add the Guaranteed Additions you earned while paying premiums: (â‚¹40,000/year * 12 years) = <strong>â‚¹4.8 Lakh</strong>.</li><li><strong>Total Pot:</strong> â‚¹12.87 Lakh (from income growth) + â‚¹4.8 Lakh (from GAs) = <strong>â‚¹17.67 Lakh</strong>. That's your flexible, withdrawable fund.</p>"
+              "title": "Deep Dive: How the Famous '₹17.7 Lakh' Flexi Pool is Calculated",
+              "body": "<p>You'll see this number everywhere for a ₹10L policy with a 12-year PPT and a 10-year deferral. Here’s how I get to it, so you can trust the math:</p><ol><li>Your annual income right is ₹1 Lakh (10% of ₹10L).</li><li>You don't touch it for 10 years. That's an annuity of ₹1L growing at 5.5%. The future value is <strong>₹12.87 Lakh</strong>.</li><li>Now, add the Guaranteed Additions you earned while paying premiums: (₹40,000/year * 12 years) = <strong>₹4.8 Lakh</strong>.</li><li><strong>Total Pot:</strong> ₹12.87 Lakh (from income growth) + ₹4.8 Lakh (from GAs) = <strong>₹17.67 Lakh</strong>. That's your flexible, withdrawable fund.</p>"
             },
             {
-              "title": "The 'High Net Worth' Play: â‚¹1 Crore Cover Snapshot",
-              "body": "<p>For my HNI clients, this plan offers a surprisingly stable, tax-efficient legacy tool. For a â‚¹1 Crore Sum Assured (Age 35, 10-year PPT):</p><ul><li>You accumulate a whopping <strong>â‚¹40 Lakh in Guaranteed Additions</strong>.</li><li>Your lifelong, tax-free annual income is <strong>â‚¹10,00,000 per year</strong>. It's a powerful way to create a guaranteed income stream for yourself or your spouse.</li></ul>"
+              "title": "The 'High Net Worth' Play: ₹1 Crore Cover Snapshot",
+              "body": "<p>For my HNI clients, this plan offers a surprisingly stable, tax-efficient legacy tool. For a ₹1 Crore Sum Assured (Age 35, 10-year PPT):</p><ul><li>You accumulate a whopping <strong>₹40 Lakh in Guaranteed Additions</strong>.</li><li>Your lifelong, tax-free annual income is <strong>₹10,00,000 per year</strong>. It's a powerful way to create a guaranteed income stream for yourself or your spouse.</li></ul>"
             },
             {
               "title": "What If I Stop Paying? Surrender vs. Paid-Up Value",
@@ -198,7 +201,7 @@
       "id": "comparison",
       "icon": "GitCompareArrows",
       "title": "Jeevan Utsav vs. The Classics: Head-to-Head with Jeevan Utsav Calculator",
-      "description": "How does Jeevan Utsav stack up against other LIC fan-favorites like Jeevan Umang and New Jeevan Anand? Hereâ€™s my take.",
+      "description": "How does Jeevan Utsav stack up against other LIC fan-favorites like Jeevan Umang and New Jeevan Anand? Here’s my take.",
       "content": [
         {
           "type": "table",
@@ -236,7 +239,7 @@
           "type": "list",
           "items": [
             "<strong>Who can buy it?</strong> Almost anyone, from a 90-day-old infant to a 65-year-old.",
-            "<strong>Minimum Cover (BSA):</strong> You have to start with at least â‚¹5,00,000.",
+            "<strong>Minimum Cover (BSA):</strong> You have to start with at least ₹5,00,000.",
             "<strong>Premium Terms:</strong> You can choose to pay for as little as 5 years or as long as 16 years.",
             "<strong>Benefit Triggers:</strong> GAs accrue during the PPT. Income begins 2 years after the PPT ends (the deferment period).",
             "<strong>Riders:</strong> Yes, you can add riders for Accidental Death, Disability, Critical Illness, and a Premium Waiver Benefit. I highly recommend the AD&DB rider for the primary earner.",
@@ -278,7 +281,7 @@
             },
             {
               "q": "What's the absolute minimum I can invest?",
-              "a": "The minimum Basic Sum Assured is â‚¹5,00,000. Your premium will depend on your age and the term you choose for this amount."
+              "a": "The minimum Basic Sum Assured is ₹5,00,000. Your premium will depend on your age and the term you choose for this amount."
             },
             {
               "q": "When do the Guaranteed Additions actually stop accruing?",
@@ -334,7 +337,7 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "After reviewing hundreds of financial products, I can tell you that Jeevan Utsav is a compelling option for a specific type of investor: someone who values <strong>certainty over speculation</strong>. If you want to lock in a guaranteed, lifelong, tax-free income stream for your retirement without being exposed to market risks, this plan is one of the strongest contenders LIC has ever offered. Itâ€™s not for the aggressive wealth builder, but for creating a foundation of absolute financial security, it's a top-tier choice. For a comprehensive retirement strategy, compare Jeevan Utsav with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>, explore <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF returns</a>, or check <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>Atal Pension Yojana</a> for government-backed pension options. I hope this guide and calculator have given you the clarity and confidence to decide if it fits into your financial story."
+          "text": "After reviewing hundreds of financial products, I can tell you that Jeevan Utsav is a compelling option for a specific type of investor: someone who values <strong>certainty over speculation</strong>. If you want to lock in a guaranteed, lifelong, tax-free income stream for your retirement without being exposed to market risks, this plan is one of the strongest contenders LIC has ever offered. It’s not for the aggressive wealth builder, but for creating a foundation of absolute financial security, it's a top-tier choice. For a comprehensive retirement strategy, compare Jeevan Utsav with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>, explore <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF returns</a>, or check <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>Atal Pension Yojana</a> for government-backed pension options. I hope this guide and calculator have given you the clarity and confidence to decide if it fits into your financial story."
         }
       ]
     }
@@ -367,8 +370,8 @@
   "article_schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "LIC Jeevan Utsav Calculator â€” An Honest Look at Premiums & Lifetime Income (Plan 871)",
-    "description": "I've built this free LIC Jeevan Utsav Calculator (Plan 871) to give you the unvarnished truth on its premiums, Guaranteed Additions (â‚¹40/â‚¹1,000), and lifetime income options. Get my 20-year expert take.",
+    "headline": "LIC ஜீவன் உத்ஸவ் கால்குலேட்டர் 2026 (திட்டம் 771 / 883) — 10% வாழ்நாள் வருமானம்",
+    "description": "Free LIC Jeevan Utsav Plan 771 & Plan 883 Calculator 2026. Calculate exact premiums, ₹40/₹1,000 Guaranteed Additions, 10% lifetime income & year-wise policy benefit tables.",
     "author": {
       "@type": "Person",
       "name": "Mahesh Chaube"
@@ -416,7 +419,7 @@
         "name": "What are the Guaranteed Additions in Jeevan Utsav?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For every year you pay the premium, LIC adds a guaranteed amount of â‚¹40 for every â‚¹1,000 of your Basic Sum Assured. This is not a variable bonus; it's a contractual guarantee."
+          "text": "For every year you pay the premium, LIC adds a guaranteed amount of ₹40 for every ₹1,000 of your Basic Sum Assured. This is not a variable bonus; it's a contractual guarantee."
         }
       },
       {
@@ -439,5 +442,62 @@
   },
   "og_title": "LIC ஜீவன் உத்ஸவ் கால்குலேட்டர் 2026 — திட்டம் 771 & 883",
   "og_description": "LIC ஜீவன் உத்ஸவ் உத்தரவாத வருமானம், Regular & Flexi Income மற்றும் பிரீமியம் அட்டவணையை இலவசமாகப் பாருங்கள்.",
-  "description": "5 முதல் 16 ஆண்டுகள் வரையிலான PPT தேர்வுகள், உத்தரவாத சேர்க்கைகள் மற்றும் வாழ்நாள் 10% வருமானத்தைத் துல்லியமாகக் கணக்கிடுங்கள்."
+  "description": "5 முதல் 16 ஆண்டுகள் வரையிலான PPT தேர்வுகள், உத்தரவாத சேர்க்கைகள் மற்றும் வாழ்நாள் 10% வருமானத்தைத் துல்லியமாகக் கணக்கிடுங்கள்.",
+  "seo_sections": [
+    {
+      "id": "plan-771-vs-883-regular-vs-flexi",
+      "title": "Jeevan Utsav Plan 771 vs 883 & Regular vs Flexi Income Comparison",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Unlike Jeevan Umang (which depends on annual bonus declarations), LIC Jeevan Utsav is a <strong>non-participating guaranteed plan</strong> that credits ₹40 per ₹1,000 Sum Assured as Guaranteed Additions during the Premium Paying Term (5–16 years) and then pays 10% of Basic Sum Assured every year for life."
+        },
+        {
+          "type": "table",
+          "caption": "Option 1 (Regular Income) vs Option 2 (Flexi Income) & Plan 871/771 vs 883",
+          "headers": [
+            "Feature",
+            "Option 1: Regular Income Benefit",
+            "Option 2: Flexi Income Benefit"
+          ],
+          "rows": [
+            [
+              "Annual Payout Rate",
+              "10% of Basic Sum Assured paid out every year",
+              "10% of Basic Sum Assured deferred & accumulated"
+            ],
+            [
+              "Interest on Deferred Payouts",
+              "Not applicable (paid directly to bank)",
+              "5.5% p.a. compounded on accumulated Flexi balance"
+            ],
+            [
+              "Liquidity",
+              "Fixed annual cashflow",
+              "Withdraw up to 75% of accumulated Flexi balance anytime"
+            ],
+            [
+              "Plan 871/771 vs 883",
+              "871/771: Standard PPT (5–16 yrs) regular/limited pay",
+              "883: Revised UIN variant with updated surrender/single-pay options"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare Jeevan Utsav's 10% lifelong income with <a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">LIC Bima Platinum (Plan 770)</a> (fixed 17–40 yr maturity + 70% booster, closes 31 Mar 2027), <a href=\"/{lang}/lic-jeevan-umang-calculator\" class=\"text-primary underline\">Jeevan Umang (8% + bonus)</a>, or market-linked retirement income in our <a href=\"/{lang}/swp-calculator\" class=\"text-primary underline\">SWP Calculator</a>."
+        }
+      ]
+    }
+  ],
+  "seo_sources": [
+    {
+      "label": "LIC of India – Jeevan Utsav (Plan 771 / 883)",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI – Non-Participating Guaranteed Plans",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
 }

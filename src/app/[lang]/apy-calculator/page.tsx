@@ -7,7 +7,7 @@ import { Shield, BarChart2, UserCheck, Landmark, GitCompareArrows, AlertTriangle
 import { ApyPremiumChart } from "@/components/calculators/ApyPremiumChart";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildTwitterCard } from '@/lib/seo';
+import { buildTwitterCard, stripBrandSuffix, buildAlternates, buildLocaleRobots } from '@/lib/seo';
 
 export async function generateStaticParams() {
   return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const ogImageUrl = `${siteUrl}/images/APY-Calculator-online.png`;
 
   return {
-    title: pageDict.meta_title || "2026 APY Calculator – Atal Pension Yojana (APY) Contribution Calculator | BharatSaver",
+    title: stripBrandSuffix(pageDict.meta_title || "2026 APY Calculator – Atal Pension Yojana (APY) Contribution Calculator | BharatSaver"),
     description: pageDict.meta_description || "Free APY (Atal Pension Yojana) Calculator 2026. Calculate monthly premium, total contribution & indicative corpus for ₹1,000–₹5,000 guaranteed pensions. Includes age-wise PFRDA charts & rules.",
     openGraph: {
       title: pageDict.og_title || "2026 APY Calculator – Atal Pension Yojana Premium & Pension Chart | BharatSaver",
@@ -36,13 +36,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
       pageDict.meta_description || "Free APY (Atal Pension Yojana) Calculator 2026. Calculate monthly premium, total contribution & indicative corpus for ₹1,000–₹5,000 guaranteed pensions.",
       ogImageUrl
     ),
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/apy-calculator`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    robots: buildLocaleRobots(lang, '/apy-calculator'),
+    alternates: buildAlternates(lang, '/apy-calculator'),
   };
 }
 

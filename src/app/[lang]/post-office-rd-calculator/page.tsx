@@ -5,7 +5,7 @@ import { getDictionary } from "@/lib/dictionaries";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { PostOfficeRdCalculator } from "@/components/calculators/PostOfficeRdCalculator";
 import { ArticleSectionsRenderer } from "@/components/layout/ArticleSectionsRenderer";
-import { buildAlternates, buildOpenGraph, buildTwitterCard } from "@/lib/seo";
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export async function generateStaticParams() {
@@ -33,6 +33,7 @@ export async function generateMetadata({
   return {
     title: dict.meta_title,
     description: dict.meta_description,
+    robots: buildLocaleRobots(lang, '/post-office-rd-calculator'),
     alternates: buildAlternates(lang, "/post-office-rd-calculator"),
     openGraph: buildOpenGraph(lang, "/post-office-rd-calculator", dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),
     twitter: buildTwitterCard(dict.og_title || dict.meta_title, dict.og_description || dict.meta_description, ogImageUrl),

@@ -51,7 +51,7 @@ export function LatestGuides({ lang, dictionary }: LatestGuidesProps) {
     },
     {
       title: "EPF + EPS (8.25%) Split & ₹2.5 Lakh Tax Cap Explained",
-      subtitle: "Understand how your employer's 12% splits into 8.33% EPS (capped at ₹1,250/month) and 3.67% EPF, plus monthly EPS pension math.",
+      subtitle: "Understand how your employer's 12% splits into 8.33% EPS (statutory ceiling ₹2,083/month from 17 Sep 2026; was ₹1,250/month at the old ₹15,000 wage ceiling) and 3.67% EPF, plus monthly EPS pension math.",
       link: `/${lang}/epf-calculator`,
       image: '/images/calculate-ppf-online.png',
       alt: 'EPF and EPS 8.25 percent calculator guide',

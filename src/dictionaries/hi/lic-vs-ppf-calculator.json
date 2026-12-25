@@ -14,7 +14,7 @@
     "calculating": "Calculating...",
     "download_pdf": "Download PDF",
     "share_results": "Share Results",
-    "contact_cfp": "Consult a CFP Expert"
+    "contact_cfp": "Explore Editorial Methodology"
   },
   "sections": [
     {
@@ -68,12 +68,32 @@
         },
         {
           "type": "table",
-          "headers": ["Feature / Plan", "PPF (7.1% fixed)", "LIC Endowment (~5.5%)"],
+          "headers": [
+            "Feature / Plan",
+            "PPF (7.1% fixed)",
+            "LIC Endowment (~5.5%)"
+          ],
           "rows": [
-            ["Annual Investment", "₹50,000", "₹50,000 (premiums)"],
-            ["Term", "20 years", "20 years"],
-            ["Return Type", "7.10% p.a. compounded", "~5–6% effective CAGR"],
-            ["Estimated Final Corpus", "<strong>~₹20.7 lakh</strong>", "<strong>~₹17.4 lakh</strong>"]
+            [
+              "Annual Investment",
+              "₹50,000",
+              "₹50,000 (premiums)"
+            ],
+            [
+              "Term",
+              "20 years",
+              "20 years"
+            ],
+            [
+              "Return Type",
+              "7.10% p.a. compounded",
+              "~5–6% effective CAGR"
+            ],
+            [
+              "Estimated Final Corpus",
+              "<strong>~₹20.7 lakh</strong>",
+              "<strong>~₹17.4 lakh</strong>"
+            ]
           ],
           "footer": "Note: LIC returns are illustrative based on historical bonus rates. PPF rates are subject to quarterly government review."
         },

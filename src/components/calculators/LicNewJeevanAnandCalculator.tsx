@@ -15,6 +15,7 @@ import { Checkbox } from '../ui/checkbox';
 import { BarChart, Bar, XAxis, YAxis, Tooltip as RechartsTooltip, ResponsiveContainer, CartesianGrid } from 'recharts';
 import { Alert, AlertTitle, AlertDescription } from '../ui/alert';
 import { Info } from 'lucide-react';
+import { evaluateSection10_10D, type Section10_10DEvaluation } from '@/data/statutory-rates';
 
 const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
@@ -59,6 +60,7 @@ export type CalculationResult = {
   postMaturityLifeCover: number;
   chartData: any[];
   lifecycleSchedule: LifecycleRow[];
+  taxEval: Section10_10DEvaluation;
 };
 
 // Actuarial tabular base rates per 1,000 SA for Plan 715 / Plan 915
@@ -143,23 +145,24 @@ export function LicNewJeevanAnandCalculator({ dictionary }: { dictionary: any })
       { name: 'Monthly (NACH)', factor: 0.0865, rebate: 0 },
     ];
 
-    const calculatePremiums = (gstBaseRate: number) => modes.map(mode => {
+    // 0% GST on individual life policies & attached individual riders w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025)
+    const calculatePremiums = () => modes.map(mode => {
       const modalBase = (baseYearlyPremium * mode.factor) * (1 - mode.rebate);
       const modalRider = riderPremium * mode.factor;
       const totalBaseRiders = modalBase + modalRider;
-      const gst = (modalBase * gstBaseRate) + (modalRider * 0.18);
+      const gst = 0;
       return {
         mode: mode.name,
         premium: totalBaseRiders,
         gst,
-        total: Math.round(totalBaseRiders + gst),
+        total: Math.round(totalBaseRiders),
         base: Math.round(modalBase),
         riders: Math.round(modalRider)
       };
     });
 
-    const firstYearPremiums = calculatePremiums(0.045);
-    const secondYearPremiums = calculatePremiums(0.0225);
+    const firstYearPremiums = calculatePremiums();
+    const secondYearPremiums = calculatePremiums();
 
     const yearly1stYearTotal = firstYearPremiums[0].total;
     const yearly2ndYearTotal = secondYearPremiums[0].total;
@@ -176,6 +179,12 @@ export function LicNewJeevanAnandCalculator({ dictionary }: { dictionary: any })
     // Death Benefit during term: Higher of 125% Sum Assured or 7x Annual Premium + Bonuses
     const deathBenefitInTerm = Math.max(values.sumAssured * 1.25, 7 * firstYearPremiums[0].base);
     const postMaturityLifeCover = values.sumAssured; // Jeevan Anand signature: Lifetime death cover equal to SA post maturity!
+    const taxEval = evaluateSection10_10D({
+      annualizedPremium: yearly1stYearTotal,
+      basicSumAssured: values.sumAssured * 1.25,
+      totalPremiumPaid,
+      projectedMaturityOrPayout: estimatedMaturityValue,
+    });
 
     // 100-Year Lifecycle Table Generation
     const lifecycleSchedule: LifecycleRow[] = [];
@@ -230,6 +239,7 @@ export function LicNewJeevanAnandCalculator({ dictionary }: { dictionary: any })
       postMaturityLifeCover: values.sumAssured,
       chartData,
       lifecycleSchedule,
+      taxEval,
     });
 
     setIsLoading(false);
@@ -383,10 +393,15 @@ export function LicNewJeevanAnandCalculator({ dictionary }: { dictionary: any })
             <Alert className="bg-emerald-50/70 border-emerald-300 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200">
               <Info className="h-5 w-5 text-emerald-600" />
               <AlertTitle className="font-semibold text-emerald-900 dark:text-emerald-100">
-                {dictionary?.assumptions_title || "Double Death Cover Highlight"}
+                {dictionary?.assumptions_title || "Double Death Cover & 2026 Tax Highlight"}
               </AlertTitle>
-              <AlertDescription className="text-sm">
-                Jeevan Anand (Plan 715) offers <strong>Double Risk Cover</strong>: (1) Maturity Lump Sum + Bonuses paid at end of policy term, AND (2) <strong>Basic Sum Assured ({formatCurrency(result.postMaturityLifeCover)}) continues as lifelong death cover</strong> after maturity at any age!
+              <AlertDescription className="text-sm space-y-1">
+                <p>
+                  Jeevan Anand (Plan 715) offers <strong>Double Risk Cover</strong>: (1) Maturity Lump Sum + Bonuses paid at end of policy term, AND (2) <strong>Basic Sum Assured ({formatCurrency(result.postMaturityLifeCover)}) continues as lifelong death cover</strong> after maturity at any age!
+                </p>
+                <p className="text-xs">
+                  <strong>Tax Status ({result.taxEval.badgeLabel}):</strong> {result.taxEval.explanation} Section 80C / Sec 123 deduction up to ₹1.5L/yr applies under the <strong>Old Tax Regime only</strong>.
+                </p>
               </AlertDescription>
             </Alert>
 

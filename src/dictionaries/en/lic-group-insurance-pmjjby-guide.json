@@ -8,12 +8,30 @@
   "faq_title": "LIC PMJJBY & Corporate Group Insurance: Frequently Asked Questions",
   "related_title": "Related Gratuity, EPF, Pension & Term Tools",
   "related_links": [
-    { "href": "gratuity-calculator", "label": "Employee Gratuity Calculator (15/26 Formula & ₹20L Tax-Free Limit)" },
-    { "href": "epf-calculator", "label": "EPF + EPS Salaried Provident Fund Calculator" },
-    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876 — ₹50L to ₹5 Cr Individual Term)" },
-    { "href": "lic-saral-jeevan-bima-calculator", "label": "LIC Saral Jeevan Bima (Plan 859 — ₹5L to ₹25L Term)" },
-    { "href": "lic-plan-selector", "label": "Interactive LIC Plan Selector (All 42 Active Retail Plans)" },
-    { "href": "lic-claim-settlement-process", "label": "LIC Death Claim & Nomination Checklist Guide" }
+    {
+      "href": "gratuity-calculator",
+      "label": "Employee Gratuity Calculator (15/26 Formula & ₹20L Tax-Free Limit)"
+    },
+    {
+      "href": "epf-calculator",
+      "label": "EPF + EPS Salaried Provident Fund Calculator"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC Digi Term (Plan 876 — ₹50L to ₹5 Cr Individual Term)"
+    },
+    {
+      "href": "lic-saral-jeevan-bima-calculator",
+      "label": "LIC Saral Jeevan Bima (Plan 859 — ₹5L to ₹25L Term)"
+    },
+    {
+      "href": "lic-plan-selector",
+      "label": "Interactive LIC Plan Selector (All 42 Active Retail Plans)"
+    },
+    {
+      "href": "lic-claim-settlement-process",
+      "label": "LIC Death Claim & Nomination Checklist Guide"
+    }
   ],
   "sections": [
     {
@@ -45,23 +63,103 @@
         {
           "type": "table",
           "caption": "Official LIC Pension & Group Schemes (P&GS) product portfolio cross-checked with verified IRDAI UINs.",
-          "headers": ["Official LIC Group Product", "Verified UIN", "Target Buyer", "Core Mechanism &amp; Tax Edge"],
+          "headers": [
+            "Official LIC Group Product",
+            "Verified UIN",
+            "Target Buyer",
+            "Core Mechanism &amp; Tax Edge"
+          ],
           "rows": [
-            ["<strong>Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)</strong>", "<code>512G300V01</code>", "Savings-bank holders (18–50 yrs)", "₹2,00,000 renewable 1-year life cover @ ₹436/yr (June 1 – May 31 cycle)"],
-            ["<strong>LIC's New Group Gratuity Cash Accumulation Plan</strong>", "<code>512N281V04</code>", "Employers (10+ staff Gratuity Trusts)", "Funds statutory 15/26 gratuity pool + life cover for future service; employer contribution deductible u/s <strong>36(1)(v)</strong> up to 8.33% salary"],
-            ["<strong>LIC's New Group Superannuation Cash Accumulation Plan</strong>", "<code>512N274V03</code>", "Corporate Defined-Contribution / DB Trusts", "Builds employee retirement pension corpus; employer contribution deductible u/s <strong>36(1)(iv)</strong> (up to ₹7.5L/yr combined cap u/s 17(2)(vii))"],
-            ["<strong>LIC's New Group Leave Encashment Plan</strong>", "<code>512N282V04</code>", "Employers funding earned-leave liability", "Actuarially funds accrued privilege-leave encashment + flat life cover; employee retirement leave encashment exempt up to <strong>₹25 Lakh</strong> u/s 10(10AA)"],
-            ["<strong>LIC's New One Year Renewable Group Term Assurance Plan-I (OYRGTA-I)</strong>", "<code>512N275V03</code>", "Employers &amp; homogeneous affinity groups", "1-year renewable flat or graded employee life cover; also used for <strong>EPFO Section 17(2A) EDLI replacement</strong>"],
-            ["<strong>LIC's New One Year Renewable Group Term Assurance Plan-II (OYRGTA-II)</strong>", "<code>512N276V04</code>", "Large corporates &amp; institutional employers", "Enhanced yearly renewable group pure-risk cover with experience-rated corporate pricing"],
-            ["<strong>LIC's Group Term Ease Plan</strong>", "<code>512N366V01</code>", "SMEs &amp; mid-market employers", "Streamlined yearly renewable group term life protection with simplified onboarding"],
-            ["<strong>LIC's Group Benefits Secure Plan</strong>", "<code>512N367V01</code>", "Employers &amp; structured employee trusts", "Comprehensive group employee benefit &amp; risk-protection master policy"],
-            ["<strong>LIC's Group Post-Retirement Medical Benefit Plan</strong>", "<code>512N352V01</code>", "PSUs &amp; corporates with retiree medical commitments", "Actuarial cash-accumulation fund financing post-retirement medical liabilities (AS-15 / Ind AS 19 compliant)"],
-            ["<strong>LIC's Group Credit Life Insurance Plan</strong>", "<code>512N302V02</code>", "Banks, HFCs, NBFCs &amp; Co-op lenders", "Single-premium decreasing group loan cover for housing, vehicle, education &amp; MSME borrowers"],
-            ["<strong>LIC's Single Premium Group Micro Term Insurance Plan</strong>", "<code>512N359V01</code>", "MFIs, SHGs, NGOs &amp; cooperative societies", "Low-ticket single-premium micro-group pure risk cover (₹5,000 to ₹2,00,000) for vulnerable borrower/member groups"],
-            ["<strong>LIC's Group Assurance Plan</strong>", "<code>512G344V01</code>", "Govt./PSU bodies for Project Affected Persons (PAPs)", "Single-premium group savings &amp; protection plan tailored for rehabilitation / PAP beneficiaries"],
-            ["<strong>LIC's Group Accident Benefit Rider</strong>", "<code>512B213V01</code>", "Employers holding eligible OYRGTA master policies", "Adds double accidental death cover on top of yearly renewable group term policies"],
-            ["<strong>LIC Group Linked (ULIP) Gratuity / Superannuation / Leave Variants</strong>", "<code>512L Series</code>", "Corporates preferring market-linked NAV debt/balanced funds", "Unit-linked P&amp;GS fund options (Bond, Secured, Balanced, Growth) for AS-15 / Ind AS 19 liability matching"],
-            ["<strong>LIC Group Immediate Annuity / Superannuation Vesting Solutions</strong>", "<code>P&amp;GS Annuity</code>", "Retiring members of corporate Superannuation Trusts", "Converts accumulated Group Superannuation corpus into lifelong guaranteed pension options upon retirement"]
+            [
+              "<strong>Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)</strong>",
+              "<code>512G300V01</code>",
+              "Savings-bank holders (18–50 yrs)",
+              "₹2,00,000 renewable 1-year life cover @ ₹436/yr (June 1 – May 31 cycle)"
+            ],
+            [
+              "<strong>LIC's New Group Gratuity Cash Accumulation Plan</strong>",
+              "<code>512N281V04</code>",
+              "Employers (10+ staff Gratuity Trusts)",
+              "Funds statutory 15/26 gratuity pool + life cover for future service; employer contribution deductible u/s <strong>36(1)(v)</strong> up to 8.33% salary"
+            ],
+            [
+              "<strong>LIC's New Group Superannuation Cash Accumulation Plan</strong>",
+              "<code>512N274V03</code>",
+              "Corporate Defined-Contribution / DB Trusts",
+              "Builds employee retirement pension corpus; employer contribution deductible u/s <strong>36(1)(iv)</strong> (up to ₹7.5L/yr combined cap u/s 17(2)(vii))"
+            ],
+            [
+              "<strong>LIC's New Group Leave Encashment Plan</strong>",
+              "<code>512N282V04</code>",
+              "Employers funding earned-leave liability",
+              "Actuarially funds accrued privilege-leave encashment + flat life cover; employee retirement leave encashment exempt up to <strong>₹25 Lakh</strong> u/s 10(10AA)"
+            ],
+            [
+              "<strong>LIC's New One Year Renewable Group Term Assurance Plan-I (OYRGTA-I)</strong>",
+              "<code>512N275V03</code>",
+              "Employers &amp; homogeneous affinity groups",
+              "1-year renewable flat or graded employee life cover; also used for <strong>EPFO Section 17(2A) EDLI replacement</strong>"
+            ],
+            [
+              "<strong>LIC's New One Year Renewable Group Term Assurance Plan-II (OYRGTA-II)</strong>",
+              "<code>512N276V04</code>",
+              "Large corporates &amp; institutional employers",
+              "Enhanced yearly renewable group pure-risk cover with experience-rated corporate pricing"
+            ],
+            [
+              "<strong>LIC's Group Term Ease Plan</strong>",
+              "<code>512N366V01</code>",
+              "SMEs &amp; mid-market employers",
+              "Streamlined yearly renewable group term life protection with simplified onboarding"
+            ],
+            [
+              "<strong>LIC's Group Benefits Secure Plan</strong>",
+              "<code>512N367V01</code>",
+              "Employers &amp; structured employee trusts",
+              "Comprehensive group employee benefit &amp; risk-protection master policy"
+            ],
+            [
+              "<strong>LIC's Group Post-Retirement Medical Benefit Plan</strong>",
+              "<code>512N352V01</code>",
+              "PSUs &amp; corporates with retiree medical commitments",
+              "Actuarial cash-accumulation fund financing post-retirement medical liabilities (AS-15 / Ind AS 19 compliant)"
+            ],
+            [
+              "<strong>LIC's Group Credit Life Insurance Plan</strong>",
+              "<code>512N302V02</code>",
+              "Banks, HFCs, NBFCs &amp; Co-op lenders",
+              "Single-premium decreasing group loan cover for housing, vehicle, education &amp; MSME borrowers"
+            ],
+            [
+              "<strong>LIC's Single Premium Group Micro Term Insurance Plan</strong>",
+              "<code>512N359V01</code>",
+              "MFIs, SHGs, NGOs &amp; cooperative societies",
+              "Low-ticket single-premium micro-group pure risk cover (₹5,000 to ₹2,00,000) for vulnerable borrower/member groups"
+            ],
+            [
+              "<strong>LIC's Group Assurance Plan</strong>",
+              "<code>512G344V01</code>",
+              "Govt./PSU bodies for Project Affected Persons (PAPs)",
+              "Single-premium group savings &amp; protection plan tailored for rehabilitation / PAP beneficiaries"
+            ],
+            [
+              "<strong>LIC's Group Accident Benefit Rider</strong>",
+              "<code>512B213V01</code>",
+              "Employers holding eligible OYRGTA master policies",
+              "Adds double accidental death cover on top of yearly renewable group term policies"
+            ],
+            [
+              "<strong>LIC Group Linked (ULIP) Gratuity / Superannuation / Leave Variants</strong>",
+              "<code>512L Series</code>",
+              "Corporates preferring market-linked NAV debt/balanced funds",
+              "Unit-linked P&amp;GS fund options (Bond, Secured, Balanced, Growth) for AS-15 / Ind AS 19 liability matching"
+            ],
+            [
+              "<strong>LIC Group Immediate Annuity / Superannuation Vesting Solutions</strong>",
+              "<code>P&amp;GS Annuity</code>",
+              "Retiring members of corporate Superannuation Trusts",
+              "Converts accumulated Group Superannuation corpus into lifelong guaranteed pension options upon retirement"
+            ]
           ]
         }
       ]

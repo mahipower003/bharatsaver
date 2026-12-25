@@ -8,12 +8,30 @@
   "faq_title": "LIC Health Shield (Plan 907): Frequently Asked Questions",
   "related_title": "Compare LIC Health, Riders & Pure Protection Tools",
   "related_links": [
-    { "href": "lic-new-cancer-cover-calculator", "label": "LIC New Cancer Cover (Plan 908) Calculator" },
-    { "href": "lic-riders-guide", "label": "LIC Official Riders Guide (Critical Illness & AD&DB)" },
-    { "href": "lic-new-tech-term-calculator", "label": "LIC New Tech-Term (Plan 954) Calculator" },
-    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876) Calculator" },
-    { "href": "tax-regime-calculator", "label": "Section 80D & Old vs New Tax Regime Calculator" },
-    { "href": "lic-plan-selector", "label": "Interactive LIC Plan Selector Tool" }
+    {
+      "href": "lic-new-cancer-cover-calculator",
+      "label": "LIC New Cancer Cover (Plan 908) Calculator"
+    },
+    {
+      "href": "lic-riders-guide",
+      "label": "LIC Official Riders Guide (Critical Illness & AD&DB)"
+    },
+    {
+      "href": "lic-new-tech-term-calculator",
+      "label": "LIC New Tech-Term (Plan 954) Calculator"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC Digi Term (Plan 876) Calculator"
+    },
+    {
+      "href": "tax-regime-calculator",
+      "label": "Section 80D & Old vs New Tax Regime Calculator"
+    },
+    {
+      "href": "lic-plan-selector",
+      "label": "Interactive LIC Plan Selector Tool"
+    }
   ],
   "sections": [
     {
@@ -27,17 +45,47 @@
         {
           "type": "table",
           "caption": "Verified official parameters for LIC's Health Shield (Plan 907, UIN: 512N369V01).",
-          "headers": ["Parameter", "Official Plan 907 Specification"],
+          "headers": [
+            "Parameter",
+            "Official Plan 907 Specification"
+          ],
           "rows": [
-            ["Plan Number &amp; UIN", "<strong>907 / 512N369V01</strong> (Active Fixed-Benefit Health Plan)"],
-            ["Who Can Be Covered", "<strong>Principal Insured (PI)</strong> + Spouse + Children + Parents under one policy"],
-            ["Entry Age", "Adults (PI / Spouse / Parents): <strong>18 to 65 years</strong> · Children: <strong>90 days to 20 years</strong>"],
-            ["Policy Term &amp; PPT", "Fixed <strong>15-year Policy Term</strong> (Regular Pay)"],
-            ["Initial Daily Benefit (IDB)", "<strong>₹2,500 to ₹10,000 per day</strong> per insured life (multiples of ₹500; aggregate cap ₹10,000/life)"],
-            ["Major Surgical Pool (MSB)", "<strong>100 × Applicable Daily Benefit (ADB)</strong> (₹2,50,000 to ₹10,00,000+ base pool per life)"],
-            ["No-Claim Benefit (NCB)", "<strong>+10% of IDB</strong> added to ADB after every <strong>3 consecutive claim-free policy years</strong> (no upper cap)"],
-            ["Maturity / Surrender / Loan", "<strong>Nil</strong> — pure fixed-benefit health risk cover"],
-            ["GST &amp; Tax Benefit", "<strong>0% GST</strong> effective 22 September 2025 (down from 18%) · <strong>Section 80D</strong> eligible"]
+            [
+              "Plan Number &amp; UIN",
+              "<strong>907 / 512N369V01</strong> (Active Fixed-Benefit Health Plan)"
+            ],
+            [
+              "Who Can Be Covered",
+              "<strong>Principal Insured (PI)</strong> + Spouse + Children + Parents under one policy"
+            ],
+            [
+              "Entry Age",
+              "Adults (PI / Spouse / Parents): <strong>18 to 65 years</strong> · Children: <strong>90 days to 20 years</strong>"
+            ],
+            [
+              "Policy Term &amp; PPT",
+              "Fixed <strong>15-year Policy Term</strong> (Regular Pay)"
+            ],
+            [
+              "Initial Daily Benefit (IDB)",
+              "<strong>₹2,500 to ₹10,000 per day</strong> per insured life (multiples of ₹500; aggregate cap ₹10,000/life)"
+            ],
+            [
+              "Major Surgical Pool (MSB)",
+              "<strong>100 × Applicable Daily Benefit (ADB)</strong> (₹2,50,000 to ₹10,00,000+ base pool per life)"
+            ],
+            [
+              "No-Claim Benefit (NCB)",
+              "<strong>+10% of IDB</strong> added to ADB after every <strong>3 consecutive claim-free policy years</strong> (no upper cap)"
+            ],
+            [
+              "Maturity / Surrender / Loan",
+              "<strong>Nil</strong> — pure fixed-benefit health risk cover"
+            ],
+            [
+              "GST &amp; Tax Benefit",
+              "<strong>0% GST</strong> effective 22 September 2025 (down from 18%) · <strong>Section 80D</strong> eligible"
+            ]
           ]
         }
       ]

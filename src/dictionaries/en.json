@@ -1,4 +1,3 @@
-
 {
   "header": {
     "nav": {
@@ -14,32 +13,62 @@
     "about": {
       "title": "About BharatSaver",
       "links": [
-        { "title": "About Us", "href": "/about" },
-        { "title": "Guides", "href": "/guides" },
-        { "title": "Blog", "href": "/blog" }
+        {
+          "title": "About Us",
+          "href": "/about"
+        },
+        {
+          "title": "Guides",
+          "href": "/guides"
+        },
+        {
+          "title": "Blog",
+          "href": "/blog"
+        }
       ]
     },
     "calculators": {
       "title": "Calculators",
       "links": [
-        { "title": "NPS Calculator", "href": "/nps-calculator" },
-        { "title": "PPF Calculator", "href": "/ppf-calculator" },
-        { "title": "LIC Term Insurance", "href": "/lic-term-insurance" },
-        { "title": "All Calculators", "href": "/calculators" }
+        {
+          "title": "NPS Calculator",
+          "href": "/nps-calculator"
+        },
+        {
+          "title": "PPF Calculator",
+          "href": "/ppf-calculator"
+        },
+        {
+          "title": "LIC Term Insurance",
+          "href": "/lic-term-insurance"
+        },
+        {
+          "title": "All Calculators",
+          "href": "/calculators"
+        }
       ]
     },
     "resources": {
       "title": "Resources",
       "links": [
-        { "title": "Terms & Conditions", "href": "/terms" },
-        { "title": "Sitemap", "href": "/sitemap.xml" },
-        { "title": "Contact", "href": "/contact" }
+        {
+          "title": "Terms & Conditions",
+          "href": "/terms"
+        },
+        {
+          "title": "Sitemap",
+          "href": "/sitemap.xml"
+        },
+        {
+          "title": "Contact",
+          "href": "/contact"
+        }
       ]
     },
     "contact": {
       "title": "Contact"
     },
-    "copyright": "© Copyright 2025 BharatSaver.com. All Rights Reserved.",
+    "copyright": "© Copyright 2026 BharatSaver.com. All Rights Reserved.",
     "disclaimer": "We are an independent financial information website and are not affiliated with LIC or any government body."
   },
   "home": {
@@ -49,10 +78,22 @@
       "cta_primary": "Get Started",
       "cta_secondary": "Explore Calculators",
       "stats": {
-        "high_roi": { "title": "High Returns on PPF", "description": "Maximize your long-term savings with top-tier returns." },
-        "tax_saved": { "title": "Save Tax with ELSS", "description": "Invest in ELSS to save on taxes under Section 80C." },
-        "retirement_ready": { "title": "Plan for Retirement", "description": "Secure your golden years with our NPS calculator." },
-        "loan_emi": { "title": "Optimize Loan EMIs", "description": "Manage your loan payments effectively and save money." }
+        "high_roi": {
+          "title": "High Returns on PPF",
+          "description": "Maximize your long-term savings with top-tier returns."
+        },
+        "tax_saved": {
+          "title": "Save Tax with ELSS",
+          "description": "Invest in ELSS to save on taxes under Section 80C."
+        },
+        "retirement_ready": {
+          "title": "Plan for Retirement",
+          "description": "Secure your golden years with our NPS calculator."
+        },
+        "loan_emi": {
+          "title": "Optimize Loan EMIs",
+          "description": "Manage your loan payments effectively and save money."
+        }
       }
     },
     "popular_tools": {
@@ -71,29 +112,29 @@
     }
   },
   "calculators_page": {
-    "meta_title": "Financial Calculators for Indian Schemes (PPF, NPS, SSY) | BharatSaver",
+    "meta_title": "Financial Calculators for Indian Schemes (PPF, NPS, SSY)",
     "meta_description": "A comprehensive suite of free financial calculators for PPF, NPS, SSY, and more. Plan your investments, savings, and taxes in India with our easy-to-use tools.",
     "h1": "Financial Calculators"
   },
   "guides_page": {
-    "meta_title": "Financial Guides for Indian Investors (PPF, NPS, Tax) | BharatSaver",
-    "meta_description": "In-depth guides on financial planning, investment schemes (PPF, NPS), and savings strategies for Indians. Make informed decisions with our expert advice.",
+    "meta_title": "Financial Guides for Indian Investors (PPF, NPS, Tax)",
+    "meta_description": "In-depth guides on financial planning, investment schemes (PPF, NPS), and savings strategies for Indians. Make informed decisions with our independent research.",
     "h1": "Financial Guides"
   },
   "blog_page": {
-    "meta_title": "Personal Finance Blog for India | Savings, Investing, Tax | BharatSaver",
+    "meta_title": "Personal Finance Blog for India | Savings, Investing, Tax",
     "meta_description": "Latest articles and updates on personal finance, tax planning, and investment strategies in India. Stay informed and manage your money better.",
     "h1": "Latest Updates & Articles",
     "subtitle": "Explore our latest calculators, guides, and financial insights."
   },
   "about_page": {
     "meta_title": "About BharatSaver | Our Mission and Team",
-    "meta_description": "Learn about BharatSaver's mission to simplify financial decision-making for every Indian. Meet our team of experts dedicated to providing clear, unbiased, and accessible financial tools and guides.",
+    "meta_description": "Learn about BharatSaver's mission to simplify financial decision-making for every Indian. Meet our research and editorial team dedicated to providing clear, unbiased, and accessible financial tools and guides.",
     "h1": "Simplifying Finance for Every Indian",
     "p1": "Our mission is to empower you with the clarity and confidence to make smarter financial decisions.",
     "h2_1": "Our Story",
     "p2": "BharatSaver was founded on a simple principle: financial planning shouldn't be complicated. We saw millions of Indians struggling with complex financial products, confusing jargon, and a lack of accessible, unbiased tools. We decided to change that.",
-    "p3": "We are a team of financial planners, software engineers, and content creators dedicated to building free, high-quality calculators and guides in multiple Indian languages. Whether you're planning for retirement, saving for your child's education, or choosing a tax regime, we're here to help you navigate your financial journey."
+    "p3": "We are an independent team of financial researchers, software engineers, and content creators dedicated to building free, high-quality calculators and guides in multiple Indian languages. Whether you're planning for retirement, saving for your child's education, or choosing a tax regime, we're here to help you navigate your financial journey."
   },
   "author_card": {
     "name": "Mahesh Chaube",
@@ -107,14 +148,14 @@
     "h2": "Calculators and Articles by Mahesh Chaube",
     "view_calculator": "View Calculator"
   },
-   "contact_page": {
-    "meta_title": "Contact Us | BharatSaver",
+  "contact_page": {
+    "meta_title": "Contact Us",
     "meta_description": "Get in touch with the BharatSaver team for questions, feedback, or inquiries. We're here to help you answer your financial questions.",
     "h1": "Contact Us",
     "p1": "We're here to help. Reach out to us with any questions or feedback."
   },
   "terms_page": {
-    "meta_title": "Terms and Conditions | BharatSaver",
+    "meta_title": "Terms and Conditions",
     "meta_description": "Read the terms and conditions for using the BharatSaver website and its tools. By using our services, you agree to these terms.",
     "h1": "Terms & Conditions",
     "p1": "Welcome to BharatSaver. By using this website, you agree to comply with and be bound by the following terms and conditions of use.",

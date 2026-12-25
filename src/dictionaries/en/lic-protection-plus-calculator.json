@@ -8,14 +8,38 @@
   "faq_title": "LIC Protection Plus (Plan 886): Common Questions",
   "related_title": "Compare LIC ULIPs, Term Plans & Mutual Fund SIPs",
   "related_links": [
-    { "href": "lic-siip-calculator", "label": "LIC SIIP (Plan 752 / 852 — Regular ULIP) Calculator" },
-    { "href": "lic-index-plus-calculator", "label": "LIC Index Plus (Plan 873 — Nifty ULIP) Calculator" },
-    { "href": "lic-nivesh-plus-calculator", "label": "LIC Nivesh Plus (Plan 749 — Single-Premium ULIP) Calculator" },
-    { "href": "lic-new-pension-plus-calculator", "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator" },
-    { "href": "lic-5-lakh-tax-free-guide", "label": "LIC Tax-Free Maturity Guide (₹2.5L ULIP & ₹5L Rules)" },
-    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876) Pure Term Calculator" },
-    { "href": "lic-vs-sip-calculator", "label": "LIC vs Mutual Fund SIP Calculator" },
-    { "href": "lic-plan-comparison", "label": "Compare All LIC Plans Side-by-Side" }
+    {
+      "href": "lic-siip-calculator",
+      "label": "LIC SIIP (Plan 752 / 852 — Regular ULIP) Calculator"
+    },
+    {
+      "href": "lic-index-plus-calculator",
+      "label": "LIC Index Plus (Plan 873 — Nifty ULIP) Calculator"
+    },
+    {
+      "href": "lic-nivesh-plus-calculator",
+      "label": "LIC Nivesh Plus (Plan 749 — Single-Premium ULIP) Calculator"
+    },
+    {
+      "href": "lic-new-pension-plus-calculator",
+      "label": "LIC New Pension Plus (Plan 867 — ULIP Pension) Calculator"
+    },
+    {
+      "href": "lic-5-lakh-tax-free-guide",
+      "label": "LIC Tax-Free Maturity Guide (₹2.5L ULIP & ₹5L Rules)"
+    },
+    {
+      "href": "lic-digi-term-calculator",
+      "label": "LIC Digi Term (Plan 876) Pure Term Calculator"
+    },
+    {
+      "href": "lic-vs-sip-calculator",
+      "label": "LIC vs Mutual Fund SIP Calculator"
+    },
+    {
+      "href": "lic-plan-comparison",
+      "label": "Compare All LIC Plans Side-by-Side"
+    }
   ],
   "sections": [
     {
@@ -33,18 +57,51 @@
         {
           "type": "table",
           "caption": "Verified specifications for LIC's Protection Plus (Plan 886, UIN 512L361V01), researched December 2026.",
-          "headers": ["Parameter", "Official Plan 886 Rule"],
+          "headers": [
+            "Parameter",
+            "Official Plan 886 Rule"
+          ],
           "rows": [
-            ["Plan Number / UIN", "<strong>886 / 512L361V01</strong> (Active)"],
-            ["Plan Category", "Unit-Linked, Non-Participating, Limited-Pay Individual Life Savings Plan"],
-            ["Entry Age &amp; Max Maturity", "<strong>18 to 65 years</strong> · Maximum Maturity Age: <strong>90 years</strong>"],
-            ["Policy Terms", "<strong>10, 15, 20, or 25 years</strong>"],
-            ["Premium Paying Terms (PPT)", "<strong>5, 7, 10, or 15 years</strong> (PPT cannot exceed Policy Term)"],
-            ["Minimum Annualized Premium", "<strong>₹60,000/yr</strong> for PPT 5 / 7 / 10 yrs · <strong>₹36,000/yr</strong> for PPT 15 yrs"],
-            ["Base Sum Assured (Minimum)", "<strong>7 × Annualized Premium</strong> (Age &lt; 50) · <strong>5 × Annualized Premium</strong> (Age ≥ 50)"],
-            ["Higher Optional Cover", "Can opt higher cover multiples (up to age-based underwriting limits, e.g. 10× to 40×)"],
-            ["Top-Up Premiums", "Allowed anytime (except last 5 policy years) once due base premiums are paid"],
-            ["GST on ULIP Charges", "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP fees removed)"]
+            [
+              "Plan Number / UIN",
+              "<strong>886 / 512L361V01</strong> (Active)"
+            ],
+            [
+              "Plan Category",
+              "Unit-Linked, Non-Participating, Limited-Pay Individual Life Savings Plan"
+            ],
+            [
+              "Entry Age &amp; Max Maturity",
+              "<strong>18 to 65 years</strong> · Maximum Maturity Age: <strong>90 years</strong>"
+            ],
+            [
+              "Policy Terms",
+              "<strong>10, 15, 20, or 25 years</strong>"
+            ],
+            [
+              "Premium Paying Terms (PPT)",
+              "<strong>5, 7, 10, or 15 years</strong> (PPT cannot exceed Policy Term)"
+            ],
+            [
+              "Minimum Annualized Premium",
+              "<strong>₹60,000/yr</strong> for PPT 5 / 7 / 10 yrs · <strong>₹36,000/yr</strong> for PPT 15 yrs"
+            ],
+            [
+              "Base Sum Assured (Minimum)",
+              "<strong>7 × Annualized Premium</strong> (Age &lt; 50) · <strong>5 × Annualized Premium</strong> (Age ≥ 50)"
+            ],
+            [
+              "Higher Optional Cover",
+              "Can opt higher cover multiples (up to age-based underwriting limits, e.g. 10× to 40×)"
+            ],
+            [
+              "Top-Up Premiums",
+              "Allowed anytime (except last 5 policy years) once due base premiums are paid"
+            ],
+            [
+              "GST on ULIP Charges",
+              "<strong>0%</strong> effective 22 September 2025 (earlier 18% GST on ULIP fees removed)"
+            ]
           ]
         }
       ]
@@ -75,14 +132,56 @@
         {
           "type": "table",
           "caption": "The 6 segregated funds available inside LIC Protection Plus (Plan 886).",
-          "headers": ["Fund Name", "Risk Level", "Equity Band", "Govt. / Corporate Debt", "Money Market"],
+          "headers": [
+            "Fund Name",
+            "Risk Level",
+            "Equity Band",
+            "Govt. / Corporate Debt",
+            "Money Market"
+          ],
           "rows": [
-            ["<strong>Bond Fund</strong>", "Low", "0%", "60% – 100%", "0% – 40%"],
-            ["<strong>Secured Fund</strong>", "Lower–Medium", "15% – 45%", "45% – 85%", "0% – 40%"],
-            ["<strong>Balanced Fund</strong>", "Medium", "30% – 70%", "30% – 70%", "0% – 40%"],
-            ["<strong>Growth Fund</strong>", "High (Active)", "40% – 100%", "0% – 60%", "0% – 40%"],
-            ["<strong>Flexi Growth Fund</strong>", "Very High (Nifty 100)", "40% – 100%", "0% – 40%", "0% – 40%"],
-            ["<strong>Flexi Smart Growth Fund</strong>", "Very High (Nifty 50)", "40% – 100%", "0% – 40%", "0% – 40%"]
+            [
+              "<strong>Bond Fund</strong>",
+              "Low",
+              "0%",
+              "60% – 100%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Secured Fund</strong>",
+              "Lower–Medium",
+              "15% – 45%",
+              "45% – 85%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Balanced Fund</strong>",
+              "Medium",
+              "30% – 70%",
+              "30% – 70%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Growth Fund</strong>",
+              "High (Active)",
+              "40% – 100%",
+              "0% – 60%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Flexi Growth Fund</strong>",
+              "Very High (Nifty 100)",
+              "40% – 100%",
+              "0% – 40%",
+              "0% – 40%"
+            ],
+            [
+              "<strong>Flexi Smart Growth Fund</strong>",
+              "Very High (Nifty 50)",
+              "40% – 100%",
+              "0% – 40%",
+              "0% – 40%"
+            ]
           ]
         },
         {
@@ -147,13 +246,43 @@
         {
           "type": "table",
           "caption": "Choosing between LIC's three regular/limited-pay life ULIPs.",
-          "headers": ["Feature", "Protection Plus (886)", "LIC SIIP (752)", "LIC Index Plus (873)"],
+          "headers": [
+            "Feature",
+            "Protection Plus (886)",
+            "LIC SIIP (752)",
+            "LIC Index Plus (873)"
+          ],
           "rows": [
-            ["Premium Paying Term", "<strong>Limited: 5, 7, 10, or 15 yrs</strong>", "Full term (10–25 yrs)", "Full term (10–25 yrs)"],
-            ["Fund Choices", "<strong>All 6 (Debt + Active + Nifty)</strong>", "4 (Debt + Active Equity)", "2 (Nifty 100 &amp; Nifty 50 only)"],
-            ["Top-Up Facility", "<strong>Yes</strong>", "No", "No"],
-            ["Guaranteed Additions", "None", "5% to 25% (75% total)", "Up to 5% to 30% (90% total)"],
-            ["Default Cover Multiple", "7× (&lt;50) / 5× (≥50); <strong>opt 10×+</strong>", "10× (&lt;55) / 7× (≥55)", "10× (≤50) / 7× (51–60)"]
+            [
+              "Premium Paying Term",
+              "<strong>Limited: 5, 7, 10, or 15 yrs</strong>",
+              "Full term (10–25 yrs)",
+              "Full term (10–25 yrs)"
+            ],
+            [
+              "Fund Choices",
+              "<strong>All 6 (Debt + Active + Nifty)</strong>",
+              "4 (Debt + Active Equity)",
+              "2 (Nifty 100 &amp; Nifty 50 only)"
+            ],
+            [
+              "Top-Up Facility",
+              "<strong>Yes</strong>",
+              "No",
+              "No"
+            ],
+            [
+              "Guaranteed Additions",
+              "None",
+              "5% to 25% (75% total)",
+              "Up to 5% to 30% (90% total)"
+            ],
+            [
+              "Default Cover Multiple",
+              "7× (&lt;50) / 5× (≥50); <strong>opt 10×+</strong>",
+              "10× (&lt;55) / 7× (≥55)",
+              "10× (≤50) / 7× (51–60)"
+            ]
           ]
         },
         {
