@@ -67,6 +67,7 @@ export default async function LicFiveLakhTaxFreeGuidePage({
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     headline: dict.meta_title,
     description: dict.meta_description,
+    inLanguage: lang,
     image: ogImageUrl,
     author: {
       "@type": "Person",
@@ -112,7 +113,7 @@ export default async function LicFiveLakhTaxFreeGuidePage({
         </Card>
       }
       faqs={dict.faqs}
-      faqTitle="Section 10(10D) & ₹5 Lakh LIC Tax-Free FAQs"
+      faqTitle={dict.faq_title || "Section 10(10D) & ₹5 Lakh LIC Tax-Free FAQs"}
       pageUrl={pageUrl}
     >
       <script

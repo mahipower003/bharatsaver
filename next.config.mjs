@@ -31,6 +31,11 @@ const nextConfig = {
         destination: '/:lang/lic-jeevan-anand-calculator',
         permanent: true,
       },
+      {
+        source: '/:lang/mutual-fund-scheme-selector',
+        destination: '/:lang/mutual-fund-screener',
+        permanent: true,
+      },
     ];
   },
   async headers() {
@@ -48,21 +53,24 @@ const nextConfig = {
           },
         ],
       },
+      // Explicit defence-in-depth no-store policy for intentionally request-dynamic routes.
+      // Static SSG routes and purposeful ISR routes (e.g. lic-bima-platinum-calculator with revalidate = 86400)
+      // use Next.js / Vercel native route-level cache headers without a blanket s-maxage override.
       {
-        source: '/:lang(en|hi|mr|ta|te)',
+        source: '/:lang(en|hi|mr|ta|te)/search',
         headers: [
           {
             key: 'Cache-Control',
-            value: 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800',
+            value: 'private, no-cache, no-store, max-age=0, must-revalidate',
           },
         ],
       },
       {
-        source: '/:lang(en|hi|mr|ta|te)/:path*',
+        source: '/:lang(en|hi|mr|ta|te)/lic-premium-calculator',
         headers: [
           {
             key: 'Cache-Control',
-            value: 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800',
+            value: 'private, no-cache, no-store, max-age=0, must-revalidate',
           },
         ],
       },

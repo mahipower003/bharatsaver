@@ -22,7 +22,11 @@ export async function generateMetadata({
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/nri-lic-policy-guide`;
-  const dict = (await import("@/dictionaries/en/nri-lic-policy-guide.json")).default;
+  const dict = (
+    await import(`@/dictionaries/${lang}/nri-lic-policy-guide.json`).catch(
+      () => import("@/dictionaries/en/nri-lic-policy-guide.json")
+    )
+  ).default;
   const ogImageUrl = `${siteUrl}/images/lic-surrender-value-calculator.png`;
 
 
@@ -43,7 +47,11 @@ export default async function NriLicPolicyGuidePage({
 }) {
   const { lang } = await params;
   const dictionary = await getDictionary(lang);
-  const dict = (await import("@/dictionaries/en/nri-lic-policy-guide.json")).default;
+  const dict = (
+    await import(`@/dictionaries/${lang}/nri-lic-policy-guide.json`).catch(
+      () => import("@/dictionaries/en/nri-lic-policy-guide.json")
+    )
+  ).default;
   const siteUrl = process.env.SITE_URL || "https://bharatsaver.com";
   const pageUrl = `${siteUrl}/${lang}/nri-lic-policy-guide`;
 
@@ -55,10 +63,11 @@ export default async function NriLicPolicyGuidePage({
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     headline: dict.meta_title,
     description: dict.meta_description,
+    inLanguage: lang,
     author: { "@type": "Person", name: "Mahesh Chaube", url: `${siteUrl}/${lang}/author/mahesh-chaube` },
     publisher: { "@type": "Organization", name: "BharatSaver", logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` } },
     datePublished: "2026-11-29",
-    dateModified: "2026-11-29",
+    dateModified: "2026-12-24",
   };
   return (
     <>
@@ -70,7 +79,7 @@ export default async function NriLicPolicyGuidePage({
       pageDict={dict}
       h1={dict.h1}
       description={dict.hero_subtitle}
-      lastUpdated="November 2026"
+      lastUpdated="December 2026"
       calculator={
         <Card className="shadow-lg border-primary/20">
           <CardHeader>
@@ -84,7 +93,7 @@ export default async function NriLicPolicyGuidePage({
               <Table>
                 <TableHeader>
                   <TableRow>
-                    {dict.comparison.headers.map((h) => (
+                    {dict.comparison.headers.map((h: string) => (
                       <TableHead key={h} className="font-semibold">
                         {h}
                       </TableHead>
@@ -92,9 +101,9 @@ export default async function NriLicPolicyGuidePage({
                   </TableRow>
                 </TableHeader>
                 <TableBody>
-                  {dict.comparison.rows.map((row, idx) => (
+                  {dict.comparison.rows.map((row: string[], idx: number) => (
                     <TableRow key={idx}>
-                      {row.map((cell, cIdx) => (
+                      {row.map((cell: string, cIdx: number) => (
                         <TableCell key={cIdx} className={cIdx === 0 ? "font-medium" : ""}>
                           {cell}
                         </TableCell>
@@ -108,7 +117,7 @@ export default async function NriLicPolicyGuidePage({
         </Card>
       }
       faqs={dict.faqs}
-      faqTitle="NRI LIC Policyholder FAQs"
+      faqTitle={(dict as any).faq_title || "NRI LIC Policyholder FAQs"}
       pageUrl={pageUrl}
     >
       <div className="mt-8 space-y-6 print-hide">

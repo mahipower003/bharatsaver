@@ -860,6 +860,136 @@ const rawCalculators: CalculatorType[] = [
     lastModified: '2026-12-23',
     image: '/images/lic-single-premium-calculator.png'
   },
+  {
+    slug: 'lic-health-shield-calculator',
+    title: 'LIC Health Shield Calculator (Plan 907)',
+    description: 'Fixed-benefit family hospital cash (₹2.5k–₹10k/day), 2× ICU, 100× Major Surgical Pool, NCB & 0% GST.',
+    summary: 'Active fixed-benefit health calculator (UIN: 512N369V01): Applicable Daily Benefit, 2× ICU, 100× Major Surgical Pool, Section 80D & 0% GST.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Health Shield',
+    lastModified: '2026-12-24',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
+  {
+    slug: 'lic-bima-kavach-calculator',
+    title: 'LIC Bima Kavach Calculator (Plan 887)',
+    description: '₹2 Crore+ high-cover pure term protection up to Age 100, Level vs 2× Increasing SA, Limited Pay & 0% GST.',
+    summary: 'Active high-value pure term calculator (UIN: 512N360V01): min ₹2 Cr cover, up to Age 100, 5/10/15Y PPT, Life Stage top-up & 0% GST.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Bima Kavach',
+    lastModified: '2026-12-24',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
+  {
+    slug: 'lic-new-tech-term-calculator',
+    title: 'LIC New Tech-Term Calculator (Plan 954)',
+    description: 'Direct online pure term insurance for ages 18–65 (cover till age 80), ₹50L+ cover, 2× Increasing SA & 0% GST.',
+    summary: 'Active online pure term calculator (UIN: 512N351V02): ages 18–65, max maturity 80, Non-Smoker vs Smoker rates & 0% GST savings.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Tech-Term 954',
+    lastModified: '2026-12-24',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
+  {
+    slug: 'lic-yuva-term-calculator',
+    title: 'LIC Yuva Term Calculator (Plan 875)',
+    description: 'Active offline pure term plan for ages 18–45 (₹50L–₹5 Cr+) compared side-by-side against online Digi Term 876.',
+    summary: 'Active offline young-adult term calculator (UIN: 512N355V02): Level vs 2× Increasing cover, 10/15Y Limited Pay & 0% GST.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Yuva Term',
+    lastModified: '2026-12-24',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
+  {
+    slug: 'lic-yuva-credit-life-calculator',
+    title: 'LIC Yuva Credit Life Calculator (Plan 877)',
+    description: 'Offline decreasing home/business loan protection schedule (6%–12% interest rate), Single/Limited Pay & 0% GST.',
+    summary: 'Active decreasing loan-cover calculator (UIN: 512N357V01): year-by-year 6%–12% Risk Cover Schedule vs bank loan balance.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 877',
+    lastModified: '2026-12-24',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
+  {
+    slug: 'lic-digi-credit-life-calculator',
+    title: 'LIC Digi Credit Life Calculator (Plan 878)',
+    description: 'Online direct decreasing loan-liability term cover schedule (6%–12% rate) without bank/agent commission & 0% GST.',
+    summary: 'Active online decreasing loan-cover calculator (UIN: 512N358V01): 6%–12% amortization schedule vs mortgage principal & 0% GST.',
+    icon: ShieldCheck,
+    link_text: 'Calculate Plan 878',
+    lastModified: '2026-12-24',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
+  {
+    slug: 'lic-gift-city-wealth-builder-plus-calculator',
+    title: 'LIC GIFT City Wealth Builder Plus (USD ULIP)',
+    description: 'USD-denominated regular-premium ULIP (UIN IIOLIC001V01202526) via GIFT City IFSC for NRIs & LRS investors.',
+    summary: 'IFSCA-regulated USD ULIP simulator: 4 USD funds (Growth, Balanced, Secured, Bond), 7× USD cover & INR depreciation hedge.',
+    icon: TrendingUp,
+    link_text: 'Simulate USD ULIP',
+    lastModified: '2026-12-24',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-riders-guide',
+    title: 'LIC Official Riders Guide & Cap Calculator',
+    description: 'All 7 active LIC Riders by UIN (AD&DB, Accident, PWB, New Term, Linked ADB, Critical Illness & Female CI).',
+    summary: 'Interactive LIC 7-Rider simulator checking IRDAI 30% non-health & 100% health premium caps, ₹1 Cr / ₹25L limits & 0% GST.',
+    icon: Shield,
+    link_text: 'Check Rider Eligibility',
+    lastModified: '2026-12-24',
+    image: '/images/lic-term-insurance-calculator.png'
+  },
+  {
+    slug: 'lic-plan-selector',
+    title: 'LIC Plan Selector Tool (All 43 Active Plans)',
+    description: 'Match your age, goal, budget & tax slab to the right active LIC policy — filtering out withdrawn legacy plans.',
+    summary: 'Interactive LIC plan recommendation engine across all 43 active Term, Endowment, Money Back, Pension, Child, ULIP & Health plans.',
+    icon: Filter,
+    link_text: 'Find My LIC Plan',
+    lastModified: '2026-12-24',
+    image: '/images/lic-premium-calculator.png'
+  },
+  {
+    slug: 'lic-claim-settlement-process',
+    title: 'LIC Claim Settlement & Nomination Checklist',
+    description: 'Exact LIC Form 3825 (Maturity) & Form 3783/3784 (Death) document packet, Section 39 nomination & 15-day SLA.',
+    summary: 'Interactive LIC claim checklist generator for Maturity, Survival, Early/Non-Early Death, Accident & delayed-claim penal interest.',
+    icon: FileText,
+    link_text: 'Generate Claim Checklist',
+    lastModified: '2026-12-24',
+    image: '/images/lic-maturity-calculator.png'
+  },
+  {
+    slug: 'lic-unclaimed-amount-check',
+    title: 'LIC Unclaimed Amount Check & SCWF Guide',
+    description: 'Search forgotten LIC maturity & death payouts by Name, DOB & PAN, check accrued interest & 10-yr SCWF recovery.',
+    summary: 'Step-by-step LIC unclaimed policyholder lookup workflow, mandatory IRDAI unclaimed interest estimator & 25-yr SCWF claim window.',
+    icon: Calculator,
+    link_text: 'Check Unclaimed Rules',
+    lastModified: '2026-12-24',
+    image: '/images/lic-status-check-online.png'
+  },
+  {
+    slug: 'lic-online-payment-enach-guide',
+    title: 'LIC Online Payment, Pay Direct & eNACH Guide',
+    description: 'Compare 2% Yearly rebate vs Monthly eNACH, register/cancel NACH mandates, check grace periods & avoid bounce fees.',
+    summary: 'Complete LIC renewal payment channels hub: Pay Direct without login, eNACH debit dates, mode-rebate savings & grace-period rules.',
+    icon: BadgePercent,
+    link_text: 'Compare Payment Modes',
+    lastModified: '2026-12-24',
+    image: '/images/lic-status-check-online.png'
+  },
+  {
+    slug: 'lic-grievance-ombudsman-fraud-guide',
+    title: 'LIC Grievance, Ombudsman & Fraud Call Guide',
+    description: 'Escalate LIC claim disputes (GRO → Bima Bharosa 155255 → ₹50L Insurance Ombudsman) & verify fake bonus scam calls.',
+    summary: 'Interactive 4-tier LIC complaint escalation tracker, 30-day Free-Look cancellation rules & spurious-call fraud red-flag checker.',
+    icon: ShieldCheck,
+    link_text: 'Check Escalation Steps',
+    lastModified: '2026-12-24',
+    image: '/images/lic-status-check-online.png'
+  },
 ];
 
 export const calculators: CalculatorType[] = rawCalculators.map((calc) => {

@@ -4,7 +4,7 @@ import { useState, useEffect, useMemo, useDeferredValue } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { useSearchParams, usePathname } from 'next/navigation';
+import { usePathname } from 'next/navigation';
 import { Download, Baby, Twitter, Printer, Info } from 'lucide-react';
 import { Area, AreaChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip as RechartsTooltip, XAxis, YAxis } from 'recharts';
 
@@ -112,7 +112,6 @@ function calculateSsyLocal(annualInvestment: number, girlAge: number, interestRa
 
 export function SsyCalculator({ dictionary }: SsyCalculatorProps) {
   const pathname = usePathname();
-  const searchParams = useSearchParams();
 
   const [withdrawalPctAt18, setWithdrawalPctAt18] = useState<number>(0);
 
@@ -130,7 +129,7 @@ export function SsyCalculator({ dictionary }: SsyCalculatorProps) {
   const investmentMode = formValues.investmentMode;
 
   useEffect(() => {
-    const params = new URLSearchParams(searchParams.toString());
+    const params = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
     const investment = params.get('investment');
     const girlAge = params.get('age');
     const interestRate = params.get('rate');

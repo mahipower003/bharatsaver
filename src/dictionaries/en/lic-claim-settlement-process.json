@@ -1,0 +1,100 @@
+{
+  "meta_title": "LIC Claim Settlement Process 2026 – Forms 3825/3783, Nomination & Documents",
+  "meta_description": "Step-by-step LIC Maturity, Death & Accident Claim settlement workflow: exact Form 3825, 3783, 3784, 3801 checklist, Section 39 Beneficial Nominee rules & IRDAI 15-day SLA.",
+  "og_title": "LIC Claim Settlement & Nomination Workflow Guide — Forms, NEFT & Timelines",
+  "og_description": "Generate your exact LIC claim document packet for Maturity, Early/Non-Early Death, Accident & Open-Title claims, plus IRDAI delay-interest rules.",
+  "h1": "LIC Claim Settlement & Nomination Guide (2026): Forms, Documents & NEFT Workflow",
+  "hero_subtitle": "Generate your exact document packet for LIC Maturity (Form 3825), Survival Benefits, Death Claims (Form 3783 / 3784 / 3801), and Section 39 Nomination changes — plus IRDAI's mandatory 15-day settlement and delay-interest rules.",
+  "faq_title": "LIC Claim Settlement & Nomination: Frequently Asked Questions",
+  "related_title": "Related LIC Policyholder Servicing Tools",
+  "related_links": [
+    { "href": "lic-unclaimed-amount-check", "label": "Check Unclaimed LIC Maturity / Death Amounts Online" },
+    { "href": "lic-grievance-ombudsman-fraud-guide", "label": "LIC Claim Rejection Escalation & Insurance Ombudsman Guide" },
+    { "href": "lic-policy-status", "label": "LIC Policy Status Check Online" },
+    { "href": "lic-maturity-calculator", "label": "LIC Maturity & Bonus Calculator" },
+    { "href": "nri-lic-policy-guide", "label": "NRI LIC Claim & FATCA/CRS Repatriation Guide" }
+  ],
+  "sections": [
+    {
+      "id": "maturity-and-survival-claim-workflow",
+      "title": "1. Maturity & Money-Back Survival Claim Workflow (Form 3825)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "LIC branches typically send a Maturity Intimation letter 2 months ahead of your maturity date. Even if you never receive the letter, you can submit your packet <strong>30 days before maturity</strong> at <em>any</em> LIC branch (via Anywhere Submission / Customer Zone) or upload scanned KYC via the LIC Customer Portal:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Form No. 3825 (Discharge Form):</strong> Signed by the policyholder across a <strong>₹1 revenue stamp</strong> and witnessed by one adult.",
+            "<strong>Original Policy Bond:</strong> Must be surrendered physically (unless assigned to LIC for a policy loan, in which case LIC already holds the bond and deducts outstanding loan principal + interest automatically).",
+            "<strong>NEFT Mandate + Cancelled Cheque:</strong> LIC pays 100% of claims via NEFT/RTGS — no physical cheques. Ensure your name is printed on the cheque leaf (if not, attach a bank-attested passbook front page).",
+            "<strong>Section 194DA TDS Check:</strong> If your policy is tax-free u/s 10(10D), TDS is ₹0. If taxable and payout ≥ ₹1,00,000, LIC deducts <strong>2% TDS on net income</strong> (ensure PAN is linked so 20% non-PAN TDS isn't triggered!)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "death-claim-early-vs-non-early",
+      "title": "2. Death Claim Settlement: Non-Early (>3 Yrs) vs Early (<3 Yrs) & Section 45",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Official LIC death claim document & investigation rules.",
+          "headers": ["Claim Category", "Forms Required", "IRDAI Settlement SLA", "Section 45 Protection"],
+          "rows": [
+            ["<strong>Non-Early Death Claim</strong> (&gt;3 continuous years from issue/revival)", "<strong>Form 3783</strong> + Original Bond + Death Cert + Claimant KYC/NEFT", "<strong>15 days</strong> from document receipt", "<strong>Protected u/s 45</strong> — cannot be questioned on any ground after 3 full years!"],
+            ["<strong>Early Death Claim</strong> (&lt;3 years from issue or last revival)", "Form 3783 + <strong>3784 (Doctor) + 3816 (Hospital) + 3785 (Employer) + 3801 (Cremation)</strong>", "<strong>45 days</strong> max (30d inquiry + 15d payout)", "LIC verifies medical non-disclosure / pre-existing illnesses"],
+            ["<strong>Accidental Death / AD&amp;DB Rider</strong>", "Above + <strong>FIR, Panchnama &amp; Post-Mortem Report</strong>", "15–45 days", "Accident must cause death within 180 days"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-39-nomination-workflow",
+      "title": "3. Nomination & Assignment Rules (Section 39 Beneficial Nominee Update)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Beneficial Nominee Rule (Section 39(7), Post-2015 Amendment):</strong> When you nominate immediate family — <strong>spouse, parents, or children</strong> — they become <em>Beneficial Nominees</em> (owners of the claim money, not mere caretaker trustees), preventing ugly family disputes.",
+            "<strong>How to Add or Change a Nominee (Form 3750):</strong> Submit Form No. 3750 with the original policy bond (for endorsement) and nominee ID copy at your servicing branch, or update e-nomination online inside LIC's Customer Portal if KYC/PAN/Aadhaar is linked. You can change nominees as many times as needed before maturity.",
+            "<strong>Lost Original Policy Bond?</strong> Never pay touts — file an Indemnity Bond (Form 3815) with notarized stamp paper and KYC; for small matured policies LIC waives newspaper advertisement requirements."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I submit LIC maturity documents at a branch in another city?",
+      "answer": "Yes. Under LIC's Anywhere Maturity Claim Submission facility, policyholders can submit Form 3825, original bond, KYC, and NEFT cancelled cheque at the nearest LIC branch or Customer Zone regardless of their home servicing branch."
+    },
+    {
+      "question": "What is Section 45 of the Insurance Act, and why is the 3-year mark critical?",
+      "answer": "Under amended Section 45 of the Insurance Act, 1938, no life insurance policy can be called into question on ANY ground whatsoever (even alleged misstatement or fraud) after completion of 3 continuous years from policy issuance, risk commencement, or revival."
+    },
+    {
+      "question": "What happens if the policyholder died without registering a nominee?",
+      "answer": "That is called an 'Open Title' claim. Up to LIC's prescribed waiver threshold, LIC can settle the claim on an Indemnity + Legal Heir Declaration (Form 3806) without a court Succession Certificate; higher amounts require a Succession Certificate, Probated Will, or Letter of Administration."
+    },
+    {
+      "question": "Does LIC pay interest if my maturity or death claim is delayed?",
+      "answer": "Yes. Under IRDAI Protection of Policyholders' Interests Regulations, if an insurer delays settlement beyond 15 days from receiving all required documents (or 45 days where investigation is warranted), the insurer must pay penal interest at Bank Rate + 2% automatically."
+    },
+    {
+      "question": "What if my policy was assigned to a bank for a loan?",
+      "answer": "Under Section 38, absolute/conditional assignment transfers title to the lender until the loan is cleared and the bank executes a Re-Assignment endorsement back to you on the policy bond. Always get the bank's Re-Assignment stamped at LIC as soon as your loan closes!"
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official — Claims Settlement Requirements & Policy Servicing Forms (3825, 3783, 3750)",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI — Protection of Policyholders' Interests Regulations 2024 (Claim Turnaround & Penal Interest)",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
+}

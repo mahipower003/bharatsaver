@@ -8,20 +8,47 @@
   "faq_title": "LIC New Pension Plus (Plan 867) FAQs",
   "related_title": "Compare Pension, Annuity & Retirement Tools",
   "related_links": [
-    { "href": "lic-smart-pension-calculator", "label": "LIC Smart Pension (Plan 879 — Active Immediate Annuity)" },
-    { "href": "lic-new-jeevan-dhara-ii-calculator", "label": "LIC New Jeevan Dhara-II (Plan 892 — Deferred Annuity)" },
-    { "href": "lic-saral-pension-calculator", "label": "LIC Saral Pension (Plan 862 — 100% ROP)" },
-    { "href": "lic-new-jeevan-shanti-calculator", "label": "LIC New Jeevan Shanti (758 / 858 — Deferred)" },
-    { "href": "lic-jeevan-akshay-vii-calculator", "label": "LIC Jeevan Akshay-VII (Plan 857 — Legacy)" },
-    { "href": "lic-index-plus-calculator", "label": "LIC Index Plus (Plan 873 — Nifty ULIP)" },
-    { "href": "nps-calculator", "label": "NPS Calculator (0.09% FMC)" },
-    { "href": "retirement-corpus-calculator", "label": "Retirement Corpus Calculator" },
-    { "href": "swp-calculator", "label": "SWP Calculator" }
+    {
+      "href": "lic-smart-pension-calculator",
+      "label": "LIC Smart Pension (Plan 879 — Active Immediate Annuity)"
+    },
+    {
+      "href": "lic-new-jeevan-dhara-ii-calculator",
+      "label": "LIC New Jeevan Dhara-II (Plan 892 — Deferred Annuity)"
+    },
+    {
+      "href": "lic-saral-pension-calculator",
+      "label": "LIC Saral Pension (Plan 862 — 100% ROP)"
+    },
+    {
+      "href": "lic-new-jeevan-shanti-calculator",
+      "label": "LIC New Jeevan Shanti (758 / 858 — Deferred)"
+    },
+    {
+      "href": "lic-jeevan-akshay-vii-calculator",
+      "label": "LIC Jeevan Akshay-VII (Plan 857 — Legacy)"
+    },
+    {
+      "href": "lic-index-plus-calculator",
+      "label": "LIC Index Plus (Plan 873 — Nifty ULIP)"
+    },
+    {
+      "href": "nps-calculator",
+      "label": "NPS Calculator (0.09% FMC)"
+    },
+    {
+      "href": "retirement-corpus-calculator",
+      "label": "Retirement Corpus Calculator"
+    },
+    {
+      "href": "swp-calculator",
+      "label": "SWP Calculator"
+    }
   ],
   "faqs": [
     {
       "question": "Is LIC New Pension Plus (Plan 867) still active in 2026?",
-      "answer": "Yes. LIC originally launched Plan 867 (UIN: 512L347V01) on 5 September 2022, withdrew the old version on 1 October 2024 to comply with IRDAI's 2024 product regulations, and immediately re-filed the modified version under the same Plan No. 867 and UIN 512L347V01 with updated partial-withdrawal reasons, death-benefit options, and a Customer Information Sheet (CIS). Always check the current CIS on licindia.in before buying."
+      "answer": "Note the official listing overlap: Plan 867 (UIN: 512L347V01, originally launched 5 September 2022 and revised for 2024 IRDAI norms) currently appears on both LIC's Pension Plans category page and LIC's Withdrawn Plans list under the same UIN. Confirm live new-proposal acceptance on licindia.in or at an LIC branch before applying; existing policyholders continue full fund switching, Guaranteed Additions, and vesting servicing."
     },
     {
       "question": "What is the difference between LIC Plan 867 and Plan 873?",
@@ -77,16 +104,43 @@
         {
           "type": "table",
           "caption": "LIC New Pension Plus (Plan 867) — Official Eligibility & Limits",
-          "headers": ["Parameter", "Official Rule (licindia.in)"],
+          "headers": [
+            "Parameter",
+            "Official Rule (licindia.in)"
+          ],
           "rows": [
-            ["Plan / UIN / Type", "Plan 867 · UIN: 512L347V01 · Unit-Linked, Non-Participating Individual Pension"],
-            ["Entry Age", "25 to 75 years"],
-            ["Vesting Age (Maturity)", "35 to 85 years (extension allowed within 42-year cap & age 85 limit)"],
-            ["Policy Term", "10 to 42 years (Entry Age + Policy Term ≤ 85)"],
-            ["Minimum Regular Premium", "Yearly: ₹30,000 · Half-Yearly: ₹16,000 · Quarterly: ₹9,000 · Monthly (NACH): ₹3,000"],
-            ["Minimum Single Premium", "₹1,00,000 (no upper cap on Regular or Single premiums)"],
-            ["Lock-In & Loan", "5-year mandatory lock-in · Policy loans are NOT permitted"],
-            ["GST on Charges", "0% effective 22 Sep 2025 (previously 18% on allocation, admin, FMC & switches)"]
+            [
+              "Plan / UIN / Type",
+              "Plan 867 · UIN: 512L347V01 · Unit-Linked, Non-Participating Individual Pension"
+            ],
+            [
+              "Entry Age",
+              "25 to 75 years"
+            ],
+            [
+              "Vesting Age (Maturity)",
+              "35 to 85 years (extension allowed within 42-year cap & age 85 limit)"
+            ],
+            [
+              "Policy Term",
+              "10 to 42 years (Entry Age + Policy Term ≤ 85)"
+            ],
+            [
+              "Minimum Regular Premium",
+              "Yearly: ₹30,000 · Half-Yearly: ₹16,000 · Quarterly: ₹9,000 · Monthly (NACH): ₹3,000"
+            ],
+            [
+              "Minimum Single Premium",
+              "₹1,00,000 (no upper cap on Regular or Single premiums)"
+            ],
+            [
+              "Lock-In & Loan",
+              "5-year mandatory lock-in · Policy loans are NOT permitted"
+            ],
+            [
+              "GST on Charges",
+              "0% effective 22 Sep 2025 (previously 18% on allocation, admin, FMC & switches)"
+            ]
           ]
         }
       ]
@@ -102,12 +156,42 @@
         {
           "type": "table",
           "caption": "Plan 867 Official Fund Options & Asset-Allocation Ranges",
-          "headers": ["Fund Name", "Risk Profile", "Equity Shares", "Govt. Sec. / Debt", "Money Market"],
+          "headers": [
+            "Fund Name",
+            "Risk Profile",
+            "Equity Shares",
+            "Govt. Sec. / Debt",
+            "Money Market"
+          ],
           "rows": [
-            ["Pension Bond Fund", "Low", "0%", "60% – 100%", "0% – 40%"],
-            ["Pension Secured Fund", "Lower–Medium", "10% – 50%", "50% – 90%", "0% – 40%"],
-            ["Pension Balanced Fund", "Medium", "30% – 70%", "30% – 70%", "0% – 40%"],
-            ["Pension Growth Fund", "High", "40% – 100%", "0% – 60%", "0% – 40%"]
+            [
+              "Pension Bond Fund",
+              "Low",
+              "0%",
+              "60% – 100%",
+              "0% – 40%"
+            ],
+            [
+              "Pension Secured Fund",
+              "Lower–Medium",
+              "10% – 50%",
+              "50% – 90%",
+              "0% – 40%"
+            ],
+            [
+              "Pension Balanced Fund",
+              "Medium",
+              "30% – 70%",
+              "30% – 70%",
+              "0% – 40%"
+            ],
+            [
+              "Pension Growth Fund",
+              "High",
+              "40% – 100%",
+              "0% – 60%",
+              "0% – 40%"
+            ]
           ]
         },
         {
@@ -127,13 +211,43 @@
         {
           "type": "table",
           "caption": "Premium Allocation Charge (% Deducted Before Buying Units)",
-          "headers": ["Policy Year", "Offline (AP < ₹50,000)", "Offline (AP ≥ ₹50,000)", "Online (All AP)"],
+          "headers": [
+            "Policy Year",
+            "Offline (AP < ₹50,000)",
+            "Offline (AP ≥ ₹50,000)",
+            "Online (All AP)"
+          ],
           "rows": [
-            ["Regular — Year 1", "7.00%", "7.00%", "2.50%"],
-            ["Regular — Years 2 to 5", "4.50%", "4.00%", "1.50%"],
-            ["Regular — Year 6 onwards", "3.50%", "3.00%", "1.00%"],
-            ["Single Premium — Year 1", "3.30%", "3.30%", "1.50%"],
-            ["Single Premium — Year 2+", "Nil", "Nil", "Nil"]
+            [
+              "Regular — Year 1",
+              "7.00%",
+              "7.00%",
+              "2.50%"
+            ],
+            [
+              "Regular — Years 2 to 5",
+              "4.50%",
+              "4.00%",
+              "1.50%"
+            ],
+            [
+              "Regular — Year 6 onwards",
+              "3.50%",
+              "3.00%",
+              "1.00%"
+            ],
+            [
+              "Single Premium — Year 1",
+              "3.30%",
+              "3.30%",
+              "1.50%"
+            ],
+            [
+              "Single Premium — Year 2+",
+              "Nil",
+              "Nil",
+              "Nil"
+            ]
           ]
         },
         {
@@ -159,17 +273,57 @@
         {
           "type": "table",
           "caption": "Official Plan 867 Guaranteed Additions (% of One Annual / Single Premium)",
-          "headers": ["End of Policy Year", "Regular Premium (% p.a.)", "Single Premium (% p.a.)"],
+          "headers": [
+            "End of Policy Year",
+            "Regular Premium (% p.a.)",
+            "Single Premium (% p.a.)"
+          ],
           "rows": [
-            ["6th Year", "5.00%", "4.00%"],
-            ["10th Year", "10.00%", "5.00%"],
-            ["11th to 15th Year (each yr)", "4.00%", "1.25%"],
-            ["16th to 20th Year (each yr)", "5.50%", "1.50%"],
-            ["21st to 25th Year (each yr)", "7.00%", "2.00%"],
-            ["26th to 30th Year (each yr)", "8.75%", "2.50%"],
-            ["31st to 35th Year (each yr)", "10.75%", "3.00%"],
-            ["36th to 40th Year (each yr)", "13.00%", "3.75%"],
-            ["41st to 42nd Year (each yr)", "15.50%", "4.50%"]
+            [
+              "6th Year",
+              "5.00%",
+              "4.00%"
+            ],
+            [
+              "10th Year",
+              "10.00%",
+              "5.00%"
+            ],
+            [
+              "11th to 15th Year (each yr)",
+              "4.00%",
+              "1.25%"
+            ],
+            [
+              "16th to 20th Year (each yr)",
+              "5.50%",
+              "1.50%"
+            ],
+            [
+              "21st to 25th Year (each yr)",
+              "7.00%",
+              "2.00%"
+            ],
+            [
+              "26th to 30th Year (each yr)",
+              "8.75%",
+              "2.50%"
+            ],
+            [
+              "31st to 35th Year (each yr)",
+              "10.75%",
+              "3.00%"
+            ],
+            [
+              "36th to 40th Year (each yr)",
+              "13.00%",
+              "3.75%"
+            ],
+            [
+              "41st to 42nd Year (each yr)",
+              "15.50%",
+              "4.50%"
+            ]
           ]
         },
         {
@@ -233,17 +387,57 @@
         {
           "type": "table",
           "caption": "Plan 867 (Online) vs NPS Tier 1 — Honest Feature & Cost Comparison",
-          "headers": ["Feature", "LIC New Pension Plus (867)", "NPS Tier 1"],
+          "headers": [
+            "Feature",
+            "LIC New Pension Plus (867)",
+            "NPS Tier 1"
+          ],
           "rows": [
-            ["Fund Management Charge", "1.35% p.a. (active funds)", "0.09% p.a. baseline cap (slab-based, much lower)"],
-            ["Allocation / Upfront Fee", "2.5% Y1, 1.5% Y2–5, 1.0% Y6+ (Online)", "Nominal CRA/POP charges (no % trail on direct)"],
-            ["Guaranteed Additions", "Yes — 141.25% of AP over 30 yrs", "No"],
-            ["30-Yr Corpus (₹1L/yr @ 8% gross)", "₹94,35,795 (Net IRR 6.64%)", "₹1,20,07,851 (illustrative, 0.09% FMC)"],
-            ["Max Equity Exposure", "Up to 100% (Pension Growth Fund)", "Up to 75% (Active Choice, tapers with age)"],
-            ["Tax Deduction (Old Regime)", "Sec 80CCC (within ₹1.5L 80CCE cap)", "Sec 80CCD(1) + extra ₹50k u/s 80CCD(1B)"],
-            ["New Tax Regime Deduction", "None on individual premium", "Up to 14% employer contribution u/s 80CCD(2)"],
-            ["60% Lump-Sum Tax Clarity", "Sec 10(10A)(iii) — verify excess above 1/3rd", "Explicitly tax-free up to 60% u/s 10(12A)"],
-            ["Mandatory Annuity", "Min 40% (100% lump sum if below ₹1k/mo)", "Min 40% (small-corpus threshold allowed)"]
+            [
+              "Fund Management Charge",
+              "1.35% p.a. (active funds)",
+              "0.09% p.a. baseline cap (slab-based, much lower)"
+            ],
+            [
+              "Allocation / Upfront Fee",
+              "2.5% Y1, 1.5% Y2–5, 1.0% Y6+ (Online)",
+              "Nominal CRA/POP charges (no % trail on direct)"
+            ],
+            [
+              "Guaranteed Additions",
+              "Yes — 141.25% of AP over 30 yrs",
+              "No"
+            ],
+            [
+              "30-Yr Corpus (₹1L/yr @ 8% gross)",
+              "₹94,35,795 (Net IRR 6.64%)",
+              "₹1,20,07,851 (illustrative, 0.09% FMC)"
+            ],
+            [
+              "Max Equity Exposure",
+              "Up to 100% (Pension Growth Fund)",
+              "Up to 75% (Active Choice, tapers with age)"
+            ],
+            [
+              "Tax Deduction (Old Regime)",
+              "Sec 80CCC (within ₹1.5L 80CCE cap)",
+              "Sec 80CCD(1) + extra ₹50k u/s 80CCD(1B)"
+            ],
+            [
+              "New Tax Regime Deduction",
+              "None on individual premium",
+              "Up to 14% employer contribution u/s 80CCD(2)"
+            ],
+            [
+              "60% Lump-Sum Tax Clarity",
+              "Sec 10(10A)(iii) — verify excess above 1/3rd",
+              "Explicitly tax-free up to 60% u/s 10(12A)"
+            ],
+            [
+              "Mandatory Annuity",
+              "Min 40% (100% lump sum if below ₹1k/mo)",
+              "Min 40% (small-corpus threshold allowed)"
+            ]
           ]
         },
         {

@@ -25,7 +25,7 @@ const formSchema = z.object({
   plan: z.string().min(1, "Please select a plan"),
   basicSumAssured: z.coerce.number().min(50000, "Sum Assured must be at least 50,000"),
   policyTerm: z.coerce.number().min(10, "Policy term must be at least 10 years"),
-  premiumsPaid: z.coerce.number().min(2, "At least 2 full years of premiums required"),
+  premiumsPaid: z.coerce.number().min(1, "At least 1 full year of premium required (2024 IRDAI SSV norm)"),
   totalPremiumsPayable: z.coerce.number().min(5, "Total payable premiums must be at least 5"),
   vestedBonus: z.coerce.number().min(0).default(0),
   loanPrincipal: z.coerce.number().min(0).default(0),

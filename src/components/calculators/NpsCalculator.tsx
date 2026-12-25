@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useMemo } from 'react';
-import { useSearchParams, usePathname } from 'next/navigation';
+import { usePathname } from 'next/navigation';
 import { Download, TrendingUp, Twitter, Printer, Info, CheckCircle2 } from 'lucide-react';
 import { Area, AreaChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip as RechartsTooltip, XAxis, YAxis } from 'recharts';
 
@@ -64,7 +64,6 @@ function formatCurrency(value: number) {
 
 export function NpsCalculator({ dictionary }: NpsCalculatorProps) {
   const pathname = usePathname();
-  const searchParams = useSearchParams();
 
   const [contributionMode, setContributionMode] = useState<'monthly' | 'yearly'>('monthly');
   const [contribution, setContribution] = useState<number>(6000);
@@ -77,6 +76,7 @@ export function NpsCalculator({ dictionary }: NpsCalculatorProps) {
   const [taxSlab, setTaxSlab] = useState<number>(30);
 
   useEffect(() => {
+    const searchParams = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
     const mode = searchParams.get('mode');
     if (mode === 'monthly' || mode === 'yearly') setContributionMode(mode);
     const qC = searchParams.get('contribution');

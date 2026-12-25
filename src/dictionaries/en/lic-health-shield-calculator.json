@@ -1,0 +1,146 @@
+{
+  "meta_title": "LIC Health Shield Calculator (Plan 907) 2026 – Hospital Cash, MSB & 0% GST",
+  "meta_description": "Calculate LIC Health Shield (Plan 907, UIN 512N369V01) daily hospital cash (₹2,500–₹10,000), 2× ICU benefit, 100× Major Surgical Pool, No-Claim step-ups, Sec 80D & 0% GST.",
+  "og_title": "LIC Health Shield (Plan 907) Calculator — Fixed Hospital Cash & Surgical Pool",
+  "og_description": "Simulate Applicable Daily Benefit, 2× ICU cash, 100× Major Surgical Benefit, Auto Health Cover waiver on Principal Insured death, and 0% GST savings.",
+  "h1": "LIC Health Shield Calculator (Plan 907)",
+  "hero_subtitle": "Estimate your daily Hospital Cash (₹2,500 to ₹10,000/day), 2× ICU payout, 100× Major Surgical Benefit pool, and 3-year No-Claim step-ups under LIC's active fixed-benefit family health plan (UIN: 512N369V01) — now with 0% GST.",
+  "faq_title": "LIC Health Shield (Plan 907): Frequently Asked Questions",
+  "related_title": "Compare LIC Health, Riders & Pure Protection Tools",
+  "related_links": [
+    { "href": "lic-new-cancer-cover-calculator", "label": "LIC New Cancer Cover (Plan 908) Calculator" },
+    { "href": "lic-riders-guide", "label": "LIC Official Riders Guide (Critical Illness & AD&DB)" },
+    { "href": "lic-new-tech-term-calculator", "label": "LIC New Tech-Term (Plan 954) Calculator" },
+    { "href": "lic-digi-term-calculator", "label": "LIC Digi Term (Plan 876) Calculator" },
+    { "href": "tax-regime-calculator", "label": "Section 80D & Old vs New Tax Regime Calculator" },
+    { "href": "lic-plan-selector", "label": "Interactive LIC Plan Selector Tool" }
+  ],
+  "sections": [
+    {
+      "id": "what-is-health-shield-907",
+      "title": "What Is LIC's Health Shield (Plan 907, UIN: 512N369V01)?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Following the withdrawal of older Arogya Rakshak (Plan 906), <strong>LIC's Health Shield (Plan No. 907, UIN: 512N369V01)</strong> is LIC's active non-linked, non-participating <strong>fixed-benefit family health insurance plan</strong>. Unlike standard hospital mediclaim (which reimburses actual hospital bills subject to sub-limits and insurer deductions), Health Shield pays <strong>pre-fixed lump-sum and daily cash payouts straight to you</strong> whenever an insured family member is hospitalized or undergoes a listed surgery — <strong>even if your corporate or retail mediclaim already paid 100% of the hospital bill</strong>."
+        },
+        {
+          "type": "table",
+          "caption": "Verified official parameters for LIC's Health Shield (Plan 907, UIN: 512N369V01).",
+          "headers": ["Parameter", "Official Plan 907 Specification"],
+          "rows": [
+            ["Plan Number &amp; UIN", "<strong>907 / 512N369V01</strong> (Active Fixed-Benefit Health Plan)"],
+            ["Who Can Be Covered", "<strong>Principal Insured (PI)</strong> + Spouse + Children + Parents under one policy"],
+            ["Entry Age", "Adults (PI / Spouse / Parents): <strong>18 to 65 years</strong> · Children: <strong>90 days to 20 years</strong>"],
+            ["Policy Term &amp; PPT", "Fixed <strong>15-year Policy Term</strong> (Regular Pay)"],
+            ["Initial Daily Benefit (IDB)", "<strong>₹2,500 to ₹10,000 per day</strong> per insured life (multiples of ₹500; aggregate cap ₹10,000/life)"],
+            ["Major Surgical Pool (MSB)", "<strong>100 × Applicable Daily Benefit (ADB)</strong> (₹2,50,000 to ₹10,00,000+ base pool per life)"],
+            ["No-Claim Benefit (NCB)", "<strong>+10% of IDB</strong> added to ADB after every <strong>3 consecutive claim-free policy years</strong> (no upper cap)"],
+            ["Maturity / Surrender / Loan", "<strong>Nil</strong> — pure fixed-benefit health risk cover"],
+            ["GST &amp; Tax Benefit", "<strong>0% GST</strong> effective 22 September 2025 (down from 18%) · <strong>Section 80D</strong> eligible"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-adb-icu-and-msb-work",
+      "title": "How Hospital Cash, 2× ICU, and 100× Major Surgical Benefit Work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every payout inside Plan 907 scales directly off one number: your <strong>Applicable Daily Benefit (ADB)</strong>. In Year 1, ADB equals your chosen Initial Daily Benefit (for example, ₹5,000/day). After every 3 consecutive claim-free years, ADB increases by 10% of IDB (+₹500/day)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Hospital Cash Benefit (HCB):</strong> Pays <strong>1 × ADB per 24 hours</strong> in a general/special room (after continuous hospitalization exceeding 24 hours) and <strong>2 × ADB per 24 hours</strong> in an Intensive Care Unit (ICU), subject to annual day caps in the policy document.",
+            "<strong>Major Surgical Benefit (MSB = 100 × ADB):</strong> Pays a fixed category percentage (per LIC's surgical annexure) of <strong>100 × ADB</strong> upon undergoing a listed major surgery — including built-in Ambulance Benefit and MSB Restoration provisions.",
+            "<strong>Day Care, Other Surgical &amp; Medical Management Benefits:</strong> Fixed payouts for listed day-care procedures (that don't need 24-hour admission), minor surgeries, extended hospitalization beyond threshold days, and periodic Health Check-up allowances.",
+            "<strong>Auto Health Cover (Principal Insured Death Waiver):</strong> If the original Principal Insured unfortunately passes away during the 15-year term, future base premiums for surviving covered family members are waived under Auto Health Cover rules."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked Claim Illustration (₹5,000 Initial Daily Benefit)",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Sample Scenario: ₹5,000/day IDB · Claim occurs in Year 5 (after one 3-yr claim-free block)",
+          "points": [
+            "<strong>Applicable Daily Benefit (ADB) in Year 5:</strong> ₹5,000 + 10% NCB (₹500) = <strong>₹5,500/day</strong>.",
+            "<strong>Major Surgical Benefit Base (100 × ADB):</strong> 100 × ₹5,500 = <strong>₹5,50,000</strong>.",
+            "<strong>Suppose patient spends 2 days in ICU + 4 days in Ward for a Category-2 (60%) Surgery:</strong>",
+            "• ICU Cash: 2 days × (2 × ₹5,500) = <strong>₹22,000</strong>.",
+            "• General Ward Cash: 4 days × ₹5,500 = <strong>₹22,000</strong>.",
+            "• Major Surgical Lump Sum: 60% × ₹5,50,000 = <strong>₹3,30,000</strong>.",
+            "<strong>Total Fixed Cash Paid by LIC:</strong> <strong>₹3,74,000</strong> — paid directly to the policyholder even if regular Mediclaim settled the hospital invoice cashlessly!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zero-gst-and-80d",
+      "title": "0% GST Savings (Down from 18%) & Section 80D Strategy",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>18% → 0% GST Impact:</strong> Individual health insurance policies moved from 18% GST to <strong>0% GST effective 22 September 2025</strong>. On a ₹22,000/year family policy, that saves <strong>₹3,960 every year (₹59,400 over the 15-year term)</strong>.",
+            "<strong>Section 80D Deduction:</strong> Under the Old Tax Regime, premiums qualify u/s 80D up to ₹25,000/yr for self/spouse/children (₹50,000 if senior citizen) plus an additional ₹25,000–₹50,000 when covering parents.",
+            "<strong>Important Stack Advice:</strong> Fixed-benefit plans do <em>not</em> pay ₹15–₹25 lakh open-ended tertiary ICU bills on non-surgical admissions. Always hold a ₹10L–₹25L indemnity Mediclaim + Super Top-Up <em>first</em>, and use <strong>LIC Health Shield (907)</strong> + <a href=\"/{lang}/lic-new-cancer-cover-calculator\" class=\"text-primary underline\">New Cancer Cover (908)</a> as cash-buffer supplements for deductibles, non-medical consumables, travel, and lost income."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is LIC's Health Shield (Plan 907), and did it replace Arogya Rakshak (Plan 906)?",
+      "answer": "Yes. After Arogya Rakshak (Plan 906) was withdrawn in January 2025, LIC's Health Shield (Plan No. 907, UIN: 512N369V01) serves as LIC's active fixed-benefit family health plan covering Hospital Cash, 2× ICU Cash, 100× Major Surgical Benefit, Day Care, Medical Management, and Health Check-ups over a fixed 15-year policy term."
+    },
+    {
+      "question": "Does LIC Health Shield reimburse actual hospital bills like regular Mediclaim?",
+      "answer": "No. Plan 907 is a fixed-benefit health policy, not an indemnity reimbursement policy. It pays pre-determined daily cash and surgical percentages based on your Applicable Daily Benefit (ADB), regardless of actual hospital bill amounts and regardless of claims paid by any other Mediclaim policy."
+    },
+    {
+      "question": "What is the minimum and maximum Initial Daily Benefit (IDB) in Plan 907?",
+      "answer": "You can choose an Initial Daily Benefit from ₹2,500/day up to ₹10,000/day per insured member in multiples of ₹500 (with an aggregate ₹10,000/day cap per individual across policies). Your Major Surgical Benefit Sum Assured starts at 100 × IDB (₹2.5 lakh to ₹10 lakh) and grows with No-Claim Benefits."
+    },
+    {
+      "question": "How does the No-Claim Benefit (NCB) increase my cover?",
+      "answer": "After every block of 3 consecutive claim-free policy years, your Applicable Daily Benefit increases by 10% of your Initial Daily Benefit, with no maximum cap over the 15-year term — lifting both daily hospital/ICU cash and the 100× Major Surgical pool."
+    },
+    {
+      "question": "Who can be covered under a single LIC Health Shield policy?",
+      "answer": "A Principal Insured (aged 18–65) can cover themselves, their spouse (18–65), dependent children (90 days completed to 20 years), and parents (18–65) under one policy."
+    },
+    {
+      "question": "What happens to the family's health cover if the Principal Insured dies?",
+      "answer": "Under the Auto Health Cover / Premium Waiver provision, if the original Principal Insured dies during the policy term, future base premiums for surviving insured family members are waived and coverage continues per policy conditions."
+    },
+    {
+      "question": "Is there any maturity or surrender payout if we never make a health claim?",
+      "answer": "No. LIC Health Shield (Plan 907) is a pure-risk fixed-benefit health insurance policy with zero maturity value, zero surrender value, and no policy loan facility."
+    },
+    {
+      "question": "Is GST charged on LIC Health Shield premiums?",
+      "answer": "No. Effective 22 September 2025, GST on individual health insurance policies is 0% (reduced from 18%), and premiums qualify for Section 80D deduction under the Old Tax Regime."
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official — LIC's Health Shield (Plan No. 907, UIN: 512N369V01) Brochure & CIS",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "Department of Financial Services, Govt. of India — 0% GST on Individual Health Insurance (eff. 22 Sep 2025)",
+      "url": "https://financialservices.gov.in/"
+    },
+    {
+      "label": "Income Tax Department — Section 80D Health Insurance Deductions",
+      "url": "https://www.incometax.gov.in/"
+    }
+  ]
+}

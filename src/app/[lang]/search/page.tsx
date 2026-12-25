@@ -4,9 +4,7 @@ import { i18nConfig, type Locale } from "@/lib/i18n-config";
 import type { Metadata } from "next";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
 
-export async function generateStaticParams() {
-    return i18nConfig.locales.map(locale => ({ lang: locale }));
-}
+export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ 
     params,
@@ -58,7 +56,7 @@ export default async function SearchPage({
     <div className="py-12">
       <div className="mx-auto max-w-xl">
         <div className="mb-8">
-            <Search lang={lang} dictionary={{ placeholder: dictionary.header.search_placeholder }} />
+            <Search lang={lang} initialQuery={query || ''} dictionary={{ placeholder: dictionary.header.search_placeholder }} />
         </div>
         
         <h1 className="text-2xl font-bold tracking-tight sm:text-3xl font-headline">

@@ -76,6 +76,19 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-jan-suraksha-calculator',
       'lic-new-cancer-cover-calculator',
       'lic-nivesh-plus-calculator',
+      'lic-health-shield-calculator',
+      'lic-bima-kavach-calculator',
+      'lic-new-tech-term-calculator',
+      'lic-yuva-term-calculator',
+      'lic-yuva-credit-life-calculator',
+      'lic-digi-credit-life-calculator',
+      'lic-gift-city-wealth-builder-plus-calculator',
+      'lic-riders-guide',
+      'lic-plan-selector',
+      'lic-claim-settlement-process',
+      'lic-unclaimed-amount-check',
+      'lic-online-payment-enach-guide',
+      'lic-grievance-ombudsman-fraud-guide',
     ],
   },
   {
@@ -141,6 +154,8 @@ export const CATEGORIES: CategoryInfo[] = [
     slugs: [
       'loan-optimizer',
       'lic-loan-calculator',
+      'lic-digi-credit-life-calculator',
+      'lic-yuva-credit-life-calculator',
     ],
   },
 ];

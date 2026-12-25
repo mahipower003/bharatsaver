@@ -1,0 +1,85 @@
+{
+  "meta_title": "LIC Plan Selector 2026 – Find the Right Active LIC Policy for Your Goal",
+  "meta_description": "Interactive LIC Insurance Selector matching your age, goal, budget & tax slab across all 43 active LIC plans (Term, Endowment, Money Back, Pension, Child, ULIP & Health).",
+  "og_title": "LIC Plan Selector Tool 2026 — Match Your Goal to Active LIC Plans",
+  "og_description": "Filter out withdrawn policies and find the exact active LIC plan (with UIN, 0% GST & Section 10(10D) check) for your family goal.",
+  "h1": "LIC Plan Selector (2026): Which Active LIC Policy Fits Your Goal?",
+  "hero_subtitle": "Confused by 43 active LIC policy numbers and dozens of withdrawn legacy names? Pick your goal, age, budget, and guarantee preference above to shortlist the exact active LIC plans built for your situation.",
+  "faq_title": "How to Choose an LIC Policy: Common Questions",
+  "related_title": "Deep-Dive Comparison & Tax Tools",
+  "related_links": [
+    { "href": "lic-plan-comparison", "label": "Side-by-Side LIC Plan Comparison Matrix" },
+    { "href": "lic-premium-calculator", "label": "Universal LIC Premium Calculator" },
+    { "href": "lic-irr-calculator", "label": "LIC True IRR / XIRR Return Calculator" },
+    { "href": "lic-5-lakh-tax-free-guide", "label": "Section 10(10D) ₹5 Lakh Tax-Free Cap Guide" },
+    { "href": "lic-riders-guide", "label": "LIC Official 7-Rider Eligibility Guide" },
+    { "href": "lic-vs-sip-calculator", "label": "Term Insurance + SIP vs LIC Endowment Calculator" }
+  ],
+  "sections": [
+    {
+      "id": "rule-number-one-separate-cover-from-return",
+      "title": "The Golden Rule Before Picking Any LIC Plan in 2026",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most insurance regret comes from buying a ₹5 lakh endowment policy thinking it protects a family whose monthly expenses are ₹50,000. Always decide <strong>protection first, savings second</strong>:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Step 1 — Lock 15× Annual Income in Pure Term Cover:</strong> Under age 45? Compare <a href=\"/{lang}/lic-digi-term-calculator\" class=\"text-primary underline\">Digi Term (876)</a> online vs <a href=\"/{lang}/lic-yuva-term-calculator\" class=\"text-primary underline\">Yuva Term (875)</a> offline. Aged 46–65? Use <a href=\"/{lang}/lic-new-tech-term-calculator\" class=\"text-primary underline\">New Tech-Term (954)</a>. Need ₹2 Cr+ or cover till age 100? Check <a href=\"/{lang}/lic-bima-kavach-calculator\" class=\"text-primary underline\">Bima Kavach (887)</a>.",
+            "<strong>Step 2 — Decide Guaranteed Additions vs Bonus Participation:</strong> If you hate bonus uncertainty, pick non-participating guaranteed plans like <a href=\"/{lang}/jeevan-utsav-calculator\" class=\"text-primary underline\">Jeevan Utsav (771/883)</a>, <a href=\"/{lang}/lic-amritbaal-calculator\" class=\"text-primary underline\">Amritbaal (774)</a>, <a href=\"/{lang}/lic-nav-jeevan-shree-calculator\" class=\"text-primary underline\">Nav Jeevan Shree (912)</a>, or <a href=\"/{lang}/lic-bima-ratna-calculator\" class=\"text-primary underline\">Bima Ratna (764)</a>. If you want long-term bonus upside with low 10% SA tax risk, <a href=\"/{lang}/lic-jeevan-labh-calculator\" class=\"text-primary underline\">Jeevan Labh (736)</a> leads the participating lineup.",
+            "<strong>Step 3 — Check the Two Section 10(10D) Traps:</strong> Keep annual premium ≤ 10% of Basic Sum Assured AND total post-April-2023 non-ULIP premiums ≤ ₹5,00,000/yr (ULIPs ≤ ₹2,50,000/yr)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "active-vs-withdrawn-cheat-sheet",
+      "title": "Quick Cheat Sheet: Old Withdrawn Plan Numbers vs Active 2026 Replacements",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Don't ask your agent for a withdrawn plan number — use the active 2026 replacement.",
+          "headers": ["Old / Withdrawn Plan", "Status", "Active 2026 LIC Replacement"],
+          "rows": [
+            ["Jeevan Labh 936 / Anand 915 / Umang 945", "Re-numbered Oct 2024", "<strong>Plans 736, 715 &amp; 745</strong> (1-year surrender/loan norms)"],
+            ["New Jeevan Amar (Plan 955)", "Withdrawn FY 2026-27", "<strong>Yuva Term (875)</strong> under 45 · <strong>Bima Kavach (887)</strong> for ₹2 Cr+"],
+            ["Bima Jyoti (Plan 760 / 860)", "Withdrawn", "<strong>New Bima Jyoti (Plan 890)</strong>"],
+            ["Nav Jeevan Shree Single Pay (911)", "Withdrawn FY 2026-27", "<strong>Nav Jeevan Shree Limited Pay (Plan 912, V02)</strong> or Single Endowment 717"],
+            ["Arogya Rakshak (Plan 906)", "Withdrawn Jan 2025", "<strong>LIC Health Shield (Plan 907)</strong> + <strong>New Cancer Cover (908)</strong>"],
+            ["Jeevan Kiran ROP Term (Plan 870)", "Withdrawn Jan 2025", "Pure Term (876 / 954) + <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF</a> / SIP"]
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many active retail plans does LIC currently offer?",
+      "answer": "LIC's official product category pages list 43 active insurance plans across Endowment, Whole Life, Money Back, Term Assurance, Pension/Annuity, ULIP, Micro-Insurance, Health, and GIFT City USD segments, plus 7 optional riders — all 43 plans and 7 riders are covered on BharatSaver."
+    },
+    {
+      "question": "Why did LIC plan numbers change from the 900/800 series to the 700/800/900 series?",
+      "answer": "When IRDAI's Insurance Products Regulations 2024 mandated higher early Special Surrender Values (after 1 full policy year instead of 2–3 years) and Customer Information Sheets (CIS), LIC withdrew older versions (like 914, 915, 920, 921, 933, 936, 945, 948, 951, 871, 874) and re-issued compliant versions (714, 715, 720, 721, 733, 736, 745, 748, 751, 771, 774)."
+    },
+    {
+      "question": "Is 0% GST applicable across every active individual LIC plan?",
+      "answer": "Yes. Effective 22 September 2025, eligible individual life insurance, individual health insurance, individual annuity, and individual ULIP policies carry 0% GST."
+    },
+    {
+      "question": "Which LIC plan gives the highest guaranteed return without market risk?",
+      "answer": "Among traditional non-participating plans, LIC Amritbaal (774), Nav Jeevan Shree (912), Bima Ratna (764), and Jeevan Utsav (771/883) deliver 100% contractually fixed payouts (typically ~5.0%–5.8% IRR depending on entry age and PPT). Always compare against PPF (7.1% tax-free) and SCSS (8.2% for seniors) before committing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official — Active Insurance Plans & Withdrawn Plans Directory",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "IRDAI — Insurance Products Regulations 2024",
+      "url": "https://irdai.gov.in/"
+    }
+  ]
+}

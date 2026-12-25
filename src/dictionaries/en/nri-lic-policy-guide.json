@@ -1,10 +1,11 @@
 {
-  "meta_title": "NRI LIC Policy Guide 2026 — Surrender, NRE/NRO & GST Exemption",
-  "meta_description": "Complete 2026 guide for NRIs holding LIC policies in USA, UAE, Singapore & UK: NRE GST exemption, Section 195 TDS, Form 15CA/15CB repatriation & surrender steps.",
-  "og_title": "NRI LIC Policy Guide 2026 — Surrender, Maturity & GST Exemption",
-  "og_description": "NRE vs NRO rules, Form 15CA/15CB repatriation, Section 195 TDS, and GST exemption checklist for NRI LIC policyholders.",
-  "h1": "NRI LIC Policy Guide (2026): Surrender, Maturity, NRE vs NRO & GST Exemption",
-  "hero_subtitle": "Living in the US, Singapore, UAE, or UK with an active or old LIC policy? Here is how NRE vs NRO payments, GST refunds, Section 195 TDS, and surrender claims actually work.",
+  "meta_title": "NRI LIC Policy Guide 2026 — FATCA/CRS, QuickPay, NRE/NRO, Surrender & 0% GST",
+  "meta_description": "Complete 2026 NRI LIC servicing guide for USA, UAE, UK & Singapore: FATCA/CRS declaration, NRI QuickPay, NRE vs NRO repatriation, Form 15CA/15CB, Section 195 TDS & GIFT City USD plans.",
+  "og_title": "NRI LIC Policy Guide 2026 — FATCA/CRS, QuickPay, NRE/NRO & Surrender",
+  "og_description": "Step-by-step NRI LIC servicing workflow: FATCA/CRS self-certification, NRI QuickPay, NRE vs NRO repatriation, Section 195 TDS, and surrender from abroad.",
+  "h1": "NRI LIC Policy Guide (2026): FATCA/CRS, QuickPay, NRE vs NRO, Surrender & Repatriation",
+  "hero_subtitle": "Living in the US, UAE, UK, Singapore, Canada, or Australia with an active or old LIC policy? Here is the exact workflow for FATCA/CRS compliance, NRI QuickPay, NRE vs NRO repatriation, Section 195 TDS, and remote surrender.",
+  "faq_title": "NRI LIC Servicing, FATCA/CRS & Repatriation FAQs",
   "comparison": {
     "title": "NRE vs NRO Account for LIC Policies — Quick Comparison",
     "headers": [
@@ -14,94 +15,139 @@
     ],
     "rows": [
       [
-        "GST Exemption (0% / 0%)",
-        "Eligible (with Non-Resident Master & foreign address proof)",
-        "Not eligible"
+        "GST on Individual Life Premium",
+        "0% effective 22 Sep 2025 (earlier NRE export-of-service refund route)",
+        "0% effective 22 Sep 2025 on eligible individual life policies"
       ],
       [
         "Repatriation Abroad",
-        "Freely repatriable (subject to proportionate NRE premium ratio)",
-        "Capped at USD $1M/financial year (needs Form 15CA/15CB)"
+        "Freely repatriable (proportionate to premiums paid in convertible forex / NRE)",
+        "Capped at USD 1 Million / FY under RBI FEMA scheme (Form 15CA/15CB)"
       ],
       [
-        "Online Payment Portal",
-        "Supported via NetBanking / NRE Debit Card",
-        "Supported via NetBanking / UPI (Indian mobile)"
+        "NRI QuickPay & Portal",
+        "Supported via NRE NetBanking / NRE Debit Card / SWIFT remittance",
+        "Supported via NRO NetBanking / UPI / BBPS"
+      ],
+      [
+        "FATCA / CRS Self-Certification",
+        "Mandatory (TIN / SSN / foreign tax residency declaration before payout)",
+        "Mandatory (required before maturity, survival, or surrender NEFT)"
       ],
       [
         "Section 195 TDS on Taxable Payout",
-        "Applies if 10(10D) fails (30% + surcharge unless DTAA used)",
+        "Applies if 10(10D) fails (30% + surcharge/cess unless DTAA TRC + Form 10F filed)",
         "Applies if 10(10D) fails"
       ]
     ]
   },
-  "faqs": [
-    {
-      "question": "Can an NRI surrender an LIC policy without visiting India?",
-      "answer": "You cannot submit a surrender request purely online through the LIC portal. However, you can send the physical Surrender Discharge Form (Form 5074), original policy bond, self-attested passport/visa copies, and a cancelled NRO/NRE cheque by courier to your servicing branch or via an authorized representative."
-    },
-    {
-      "question": "How do NRIs claim GST exemption on LIC premiums?",
-      "answer": "Register a Non-Resident Master (NRM) at your LIC servicing branch with Annexure I, passport/visa copies, foreign address proof, and a cancelled NRE cheque. Only premiums paid from an NRE account qualify for the export-of-service GST exemption."
-    },
-    {
-      "question": "Is LIC maturity or surrender amount taxable for NRIs?",
-      "answer": "If your policy qualifies under Section 10(10D) (annual premium <= 10% of Sum Assured, and aggregate traditional policy premiums <= ₹5 lakh/yr for policies issued after April 1, 2023), maturity is tax-free in India. Note that countries like the US (IRS) may still tax foreign life insurance gains under PFIC/income rules—check with a cross-border CPA."
-    },
-    {
-      "question": "Why does LIC deduct high TDS (Section 195) on taxable NRI payouts?",
-      "answer": "Under Section 195, LIC must deduct 30% (+ surcharge/cess) on the taxable gain portion for NRIs if Section 10(10D) conditions are breached. You can reduce this by submitting a Tax Residency Certificate (TRC) + Form 10F under DTAA or filing an ITR in India to claim a refund."
-    },
-    {
-      "question": "What happens to my LIC policy if I became an NRI after buying it?",
-      "answer": "Your existing policy remains completely valid. Submit a change-of-status form with your passport, visa/OCI, and updated foreign address + NRE/NRO bank mandate so NEFT maturity or survival payouts don't bounce."
-    }
-  ],
   "sections": [
     {
-      "id": "nri-gst-and-nre-rules",
-      "title": "How NRIs Can Save 0% / 0% GST on LIC Premiums",
+      "id": "fatca-crs-self-certification",
+      "title": "Mandatory FATCA / CRS Self-Certification for NRIs & OCIs",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Under Indian GST law, life insurance supplied to a Non-Resident Indian residing abroad qualifies as an export of service—meaning you can claim an exemption on the 0% first-year and 0% (exempt w.e.f. Sept 22, 2025) GST. However, LIC branches enforce two strict conditions:"
+          "text": "Under Income Tax Rules 114F–114H (implementing the US <strong>FATCA</strong> agreement and OECD <strong>Common Reporting Standard — CRS</strong>), LIC is legally required to verify the foreign tax residency of every NRI, PIO, and OCI policyholder before buying a new policy, reviving a lapsed bond, or releasing maturity/surrender proceeds."
         },
         {
           "type": "list",
           "items": [
-            "<strong>Payment Must Come From an NRE Account:</strong> Paying through an NRO account, Indian resident savings account, or UPI from a domestic account disqualifies the GST exemption.",
-            "<strong>Non-Resident Master (NRM) Registration:</strong> Submit Annexure I, passport &amp; valid visa/OCI copies, foreign address proof, and a cancelled NRE cheque at your servicing LIC branch."
+            "<strong>What You Must Submit:</strong> LIC's Individual <strong>FATCA/CRS Self-Certification Annexure</strong> declaring every country of tax residence outside India along with your foreign <strong>Tax Identification Number (TIN)</strong> — e.g., US SSN/ITIN, UK NI/UTR, Canada SIN, Australia TFN, or UAE Emirates ID + residency proof where no personal income tax TIN is issued.",
+            "<strong>Supporting KYC Packet:</strong> Self-attested Indian/foreign passport, valid visa / PR card / OCI card, overseas address proof (utility bill, bank statement, or driving licence), Indian PAN (or Form 60 if exempt), and cancelled NRE/NRO cheque leaf with printed name and IFSC.",
+            "<strong>Why Payouts Get Frozen:</strong> Many policyholders who bought an LIC policy as an Indian resident and moved abroad years later forget to update residential status. When maturity hits, NEFT gets held pending FATCA/CRS KYC — file your status update 3–6 months ahead of maturity!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nri-quickpay-and-payment-channels",
+      "title": "NRI QuickPay, International Remittance & Mail-Order Rules",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>LIC NRI QuickPay &amp; Pay Direct:</strong> NRIs can pay renewal premiums online without portal login via LIC's <em>Pay Direct / NRI QuickPay</em> channels using NRE/NRO NetBanking, supported international payment gateways, or authorised forex exchange houses in GCC countries.",
+            "<strong>eNACH Mandate Tip:</strong> When converting a resident savings account into an NRO account after moving abroad, check that your account number/IFSC on any active <a href=\"/{lang}/lic-online-payment-enach-guide\" class=\"text-primary underline\">LIC eNACH mandate</a> still clears cleanly so policies don't lapse.",
+            "<strong>Buying New Policies (Visit to India vs Mail-Order Business):</strong> NRIs visiting India can complete proposals and medicals locally across standard plans. Purchasing from abroad without visiting India (<em>Mail-Order Business</em>) is restricted to eligible countries (Residence Group categories), specific plans/sum-assured caps, and embassy/notary/LIC-official attestation rules — or NRIs can invest directly in USD via <a href=\"/{lang}/lic-gift-city-wealth-builder-plus-calculator\" class=\"text-primary underline\">LIC's GIFT City Wealth Builder Plus (USD ULIP)</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nri-gst-and-nre-rules",
+      "title": "0% GST Rule (From 22 Sep 2025) & Historical NRE Master Registration",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Effective <strong>22 September 2025</strong>, GST on eligible individual life insurance policies in India dropped to <strong>0%</strong> for both resident and NRI policyholders — eliminating the old 4.5% / 2.25% endowment GST and 18% pure-term GST automatically. However, registering your <strong>Non-Resident Master (NRM)</strong> and paying from an <strong>NRE account</strong> still matters hugely for <strong>FEMA repatriation</strong>:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "<strong>Proportionate Repatriation Rule:</strong> Under FEMA Life Insurance Memorandum rules, maturity/death/surrender proceeds of INR policies are freely repatriable into your NRE account <em>only to the extent premiums were paid in convertible foreign exchange or from an NRE/FCNR account</em>.",
+            "<strong>NRO Credit Route:</strong> Proceeds proportionate to premiums paid in INR from resident/NRO funds are credited to your <strong>NRO account</strong> and can be repatriated abroad within RBI's USD 1 Million per financial year facility using Form 15CA and CA-certified Form 15CB."
           ]
         }
       ]
     },
     {
       "id": "nri-tds-195-and-surrender",
-      "title": "Maturity, Section 195 TDS & Surrendering From Abroad",
+      "title": "Maturity, Section 195 TDS & Remote Surrender Workflow",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "If your LIC policy satisfies Section 10(10D) (annual premium ≤ 10% of Sum Assured, and aggregate traditional premiums ≤ ₹5 Lakh/year for policies issued after April 1, 2023), the maturity payout is <strong>tax-free in India</strong> with zero TDS."
+          "text": "If your LIC policy satisfies Section 10(10D) (annual premium ≤ 10% of Sum Assured, and aggregate non-ULIP premiums ≤ ₹5 lakh/yr for policies issued on/after 1 April 2023 — check our <a href=\"/{lang}/lic-5-lakh-tax-free-guide\" class=\"text-primary underline\">₹5 Lakh 10(10D) Guide</a>), maturity is <strong>100% tax-free in India</strong> with zero TDS."
         },
         {
           "type": "paragraph",
-          "text": "If a policy fails Section 10(10D) (for example, certain high-premium or early-surrendered plans), LIC must deduct <strong>30% + surcharge/cess TDS under Section 195</strong> on the taxable gain for NRIs. Submitting a Tax Residency Certificate (TRC) + Form 10F for DTAA relief, or filing an Indian ITR, helps recover excess TDS."
+          "text": "If a policy fails Section 10(10D), resident payouts face 2% TDS on net income u/s 194DA, whereas NRIs face <strong>30% + surcharge &amp; 4% cess TDS under Section 195</strong> on the taxable gain unless reduced via DTAA (submit foreign <strong>Tax Residency Certificate — TRC + electronic Form 10F</strong>) or recovered via an Indian ITR."
         },
         {
           "type": "paragraph",
-          "text": "Before couriering Form 5074 from abroad, estimate your exact exit payout with our <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value Calculator</a> and check whether keeping the policy till maturity gives a better <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">IRR %</a>."
+          "text": "<strong>Remote Surrender / Maturity Checklist from Abroad:</strong> Courier the signed Discharge Voucher (<a href=\"/{lang}/lic-claim-settlement-process\" class=\"text-primary underline\">Form 3825 for maturity</a> or Form 5074 for surrender, witnessed per NRI attestation norms), original policy bond, FATCA/CRS self-certification, self-attested passport/visa/OCI, PAN, and cancelled NRE/NRO cheque to your servicing branch after comparing exit value in our <a href=\"/{lang}/lic-surrender-value-calculator\" class=\"text-primary underline\">LIC Surrender Value Calculator</a> and <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR Calculator</a>."
         }
       ]
     }
   ],
+  "faqs": [
+    {
+      "question": "Is FATCA / CRS declaration mandatory for NRI LIC policyholders?",
+      "answer": "Yes. Under Income Tax Rules 114F–114H, every NRI/OCI policyholder must submit LIC's FATCA/CRS Self-Certification form with their country of tax residence, foreign Tax Identification Number (SSN/TIN/UTR, or Emirates ID + residence proof where applicable), passport/visa copy, and overseas address proof before policy issuance, revival, or claim/maturity NEFT release."
+    },
+    {
+      "question": "How does LIC NRI QuickPay work from abroad?",
+      "answer": "NRIs can pay renewal premiums online without logging in via LIC's Pay Direct / QuickPay portal using NRE or NRO NetBanking, NRE debit cards, or authorised exchange-house remittance tie-ups (popular in UAE/GCC). Always keep payment receipts showing NRE debit if you want direct NRE repatriation at maturity."
+    },
+    {
+      "question": "Can an NRI surrender or claim maturity without visiting India?",
+      "answer": "Yes. While surrender cannot be completed purely with a one-click web form, you can courier the signed Form 5074 (surrender) or Form 3825 (maturity), original policy bond, FATCA/CRS form, self-attested passport/visa/OCI copies, and cancelled NRE/NRO cheque directly to your servicing LIC branch (or submit through an authorised representative)."
+    },
+    {
+      "question": "Do NRIs still need NRE GST refund paperwork after 22 September 2025?",
+      "answer": "For eligible individual life insurance premiums paid on or after 22 September 2025, GST is already 0% across India. However, you should still register your Non-Resident Master (NRM) and pay via an NRE account if you want maturity proceeds to be directly repatriable to your NRE account under FEMA."
+    },
+    {
+      "question": "Why does LIC deduct 30%+ TDS under Section 195 on taxable NRI payouts?",
+      "answer": "When a policy does not qualify for Section 10(10D) exemption, Section 195 requires LIC to deduct 30% (+ applicable surcharge and 4% cess) on the net taxable gain for NRIs. Submitting a valid foreign Tax Residency Certificate (TRC) + Form 10F under DTAA or filing an Indian ITR lets you lower or reclaim excess TDS."
+    },
+    {
+      "question": "Can NRIs buy a USD-denominated LIC policy instead of an INR policy?",
+      "answer": "Yes. Through LIC's International Insurance Office at GIFT City IFSC (Gandhinagar), eligible NRIs, FNIOs, and LRS investors can purchase LIC's Wealth Builder Plus (UIN: IIOLIC001V01202526), where premiums, NAVs, and payouts are denominated directly in US Dollars (USD)."
+    }
+  ],
   "sources": [
     {
-      "label": "LIC of India Official Portal",
+      "label": "LIC of India Official — NRI Centre, QuickPay & FATCA/CRS Guidelines",
       "url": "https://licindia.in/"
     },
     {
-      "label": "Income Tax India (Sec 80C & 10(10D))",
-      "url": "https://www.incometaxindia.gov.in/"
+      "label": "Income Tax Department — Rules 114F–114H (FATCA/CRS), Section 10(10D) & Section 195",
+      "url": "https://www.incometax.gov.in/"
+    },
+    {
+      "label": "Reserve Bank of India — FEMA Repatriation & NRE/NRO Master Directions",
+      "url": "https://www.rbi.org.in/"
     }
   ]
 }

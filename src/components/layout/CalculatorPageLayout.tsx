@@ -1,4 +1,4 @@
-import { ReactNode } from "react";
+import { ReactNode, Suspense } from "react";
 import Link from "next/link";
 import { FolderOpen, Tag } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -135,9 +135,11 @@ export function CalculatorPageLayout({
           <div className="hidden sm:block mt-3 text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed" dangerouslySetInnerHTML={{__html: description}}></div>
         </div>
         
-        {/* The Interactive Calculator Component */}
+        {/* The Interactive Calculator Component (Isolated Suspense prevents CSR bailout of H1/article) */}
         <div className="mb-4 sm:mb-8">
-          {calculator}
+          <Suspense fallback={<div className="min-h-[360px] rounded-xl border bg-card/50 animate-pulse" />}>
+            {calculator}
+          </Suspense>
         </div>
         <div className="mb-6 flex justify-center">
           <CalculatorActions />

@@ -51,7 +51,7 @@ export const PRODUCT_GROUPS: ProductGroupDefinition[] = [
         shortName: 'Endowment Plans',
         metaTitle: 'LIC Endowment Plans 2026 – Compare All 14 Calculators, Bonuses & GA',
         metaDescription:
-          'Compare all active & legacy LIC Endowment Plans (714, 715, 717, 733, 736, 764, 768, 770, 881, 888, 889, 890, 912) with 0% GST calculators, bonuses, Guaranteed Additions & IRR.',
+          'Compare all active & legacy LIC Endowment Plans (714, 715, 717, 733, 736, 764, 768, 770, 881, 888, 889, 890, 912 & legacy 165) with 0% GST calculators, bonuses, Guaranteed Additions & IRR.',
         intro:
           'Endowment policies combine disciplined savings with life insurance cover and pay a lump sum at maturity. Below are all BharatSaver calculators and guides for bonus-participating, guaranteed-addition, single-premium, and joint-life LIC endowment plans — updated for 0% GST.',
         keyTakeaway:
@@ -235,9 +235,9 @@ export const PRODUCT_GROUPS: ProductGroupDefinition[] = [
       en: {
         title: 'LIC Term Assurance Plans (Pure High-Cover Protection)',
         shortName: 'Term Insurance Plans',
-        metaTitle: 'LIC Term Insurance Plans 2026 – Digi Term (876), Saral (859), Kiran & Raksha',
+        metaTitle: 'LIC Term Insurance Plans 2026 – Tech-Term (954), Digi (876), Yuva (875), Kavach (887) & Credit Life',
         metaDescription:
-          'Compare all LIC Term Plans with 0% GST: Digi Term (876), Tech-Term (954/854), Saral Jeevan Bima (859), Jeevan Kiran ROP (870) & Jeevan Raksha (894).',
+          'Compare all active LIC Term Plans with 0% GST: New Tech-Term (954), Digi Term (876), Yuva Term (875), Bima Kavach (887 — ₹2 Cr+), Credit Life (877/878), Saral (859) & Jeevan Raksha (894).',
         intro:
           'Pure term insurance gives your family ₹25 lakh to ₹5 crore+ of financial protection at the lowest possible cost — now 18% cheaper effective 22 September 2025 under 0% GST.',
         keyTakeaway:
@@ -483,9 +483,9 @@ export const PRODUCT_GROUPS: ProductGroupDefinition[] = [
       en: {
         title: 'LIC Micro-Insurance & Health Plans',
         shortName: 'Micro & Health Plans',
-        metaTitle: 'LIC Micro Insurance & Health Plans 2026 – Micro Bachat (751), Jan Suraksha (880) & Cancer Cover (908)',
+        metaTitle: 'LIC Micro & Health Plans 2026 – Health Shield (907), Cancer Cover (908), Micro Bachat (751) & 880',
         metaDescription:
-          'Compare LIC Micro Bachat (751/951), LIC Jan Suraksha (880 with 4% GA & Auto Cover), and LIC New Cancer Cover (908/905 fixed-benefit health plan) — all with 0% GST.',
+          'Compare LIC Health Shield (907), LIC New Cancer Cover (908), LIC Micro Bachat (751), and LIC Jan Suraksha (880 with 4% GA & Auto Cover) — all with 0% GST.',
         intro:
           'Small-ticket no-medical micro-savings plans (₹1L–₹2L Sum Assured with 2-year Auto Cover protection) and fixed-benefit cancer health protection (lump sum + 10-year monthly income) — all carrying 0% GST.',
         keyTakeaway:
@@ -765,7 +765,7 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   'lic-bima-jyoti-calculator': {
     primaryGroup: 'lic-endowment-plans',
     groups: ['lic-endowment-plans'],
-    tags: ['LIC', 'Endowment', 'Guaranteed Additions', 'Plan 890 / 760 / 860', 'Limited Pay', '0% GST'],
+    tags: ['LIC', 'Endowment', 'Guaranteed Additions', 'Active Plan 890 (Legacy 760 Withdrawn)', 'Limited Pay', '0% GST'],
   },
   'lic-bima-ratna-calculator': {
     primaryGroup: 'lic-endowment-plans',
@@ -851,12 +851,37 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   'lic-term-insurance': {
     primaryGroup: 'lic-term-insurance-plans',
     groups: ['lic-term-insurance-plans'],
-    tags: ['LIC', 'Term Insurance', 'Tech-Term 954 / 854', 'Pure Life Cover', '0% GST'],
+    tags: ['LIC', 'Term Insurance Comparison', '954 vs 876 vs 875 vs 887', 'Pure Life Cover', '0% GST'],
+  },
+  'lic-new-tech-term-calculator': {
+    primaryGroup: 'lic-term-insurance-plans',
+    groups: ['lic-term-insurance-plans'],
+    tags: ['LIC', 'Term Insurance', 'Online Direct', 'Plan 954 (512N351V02)', 'Ages 18–65', '0% GST'],
   },
   'lic-digi-term-calculator': {
     primaryGroup: 'lic-term-insurance-plans',
     groups: ['lic-term-insurance-plans'],
-    tags: ['LIC', 'Term Insurance', 'Online Direct', 'Plan 876', 'Level & Increasing Cover', '0% GST'],
+    tags: ['LIC', 'Term Insurance', 'Online Direct', 'Plan 876 (512N356V02)', 'Level & Increasing Cover', '0% GST'],
+  },
+  'lic-yuva-term-calculator': {
+    primaryGroup: 'lic-term-insurance-plans',
+    groups: ['lic-term-insurance-plans'],
+    tags: ['LIC', 'Term Insurance', 'Offline Agent Channel', 'Plan 875 (512N355V02)', 'Ages 18–45', '0% GST'],
+  },
+  'lic-bima-kavach-calculator': {
+    primaryGroup: 'lic-term-insurance-plans',
+    groups: ['lic-term-insurance-plans', 'lic-whole-life-plans'],
+    tags: ['LIC', 'Term Insurance', '₹2 Crore+ Cover', 'Plan 887 (512N360V01)', 'Cover Till Age 100', '0% GST'],
+  },
+  'lic-yuva-credit-life-calculator': {
+    primaryGroup: 'lic-term-insurance-plans',
+    groups: ['lic-term-insurance-plans', 'mutual-funds-tax-loan-tools'],
+    tags: ['LIC', 'Decreasing Loan Cover', 'Offline Channel', 'Plan 877 (512N357V01)', '6%–12% Schedule', '0% GST'],
+  },
+  'lic-digi-credit-life-calculator': {
+    primaryGroup: 'lic-term-insurance-plans',
+    groups: ['lic-term-insurance-plans', 'mutual-funds-tax-loan-tools'],
+    tags: ['LIC', 'Decreasing Loan Cover', 'Online Direct', 'Plan 878 (512N358V01)', '6%–12% Schedule', '0% GST'],
   },
   'lic-saral-jeevan-bima-calculator': {
     primaryGroup: 'lic-term-insurance-plans',
@@ -865,8 +890,8 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   },
   'lic-jeevan-kiran-calculator': {
     primaryGroup: 'lic-term-insurance-plans',
-    groups: ['lic-term-insurance-plans'],
-    tags: ['LIC', 'Term Insurance', 'Return of Premium (ROP)', 'Plan 870', '0% GST'],
+    groups: ['lic-term-insurance-plans', 'lic-servicing-bonus-tax-guides'],
+    tags: ['LIC', 'Withdrawn Plan Servicing', 'Return of Premium (ROP)', 'Plan 870 (Closed Jan 2025)', '0% GST'],
   },
   'lic-jeevan-raksha-calculator': {
     primaryGroup: 'lic-term-insurance-plans',
@@ -927,6 +952,11 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
     groups: ['lic-ulip-plans'],
     tags: ['LIC', 'ULIP', 'Limited Pay (5–15Y)', 'Plan 886', '6 Funds + Top-Ups', '0% GST'],
   },
+  'lic-gift-city-wealth-builder-plus-calculator': {
+    primaryGroup: 'lic-ulip-plans',
+    groups: ['lic-ulip-plans', 'lic-servicing-bonus-tax-guides'],
+    tags: ['LIC GIFT City', 'USD ULIP', 'UIN IIOLIC001V01202526', 'NRI & LRS Investors', 'IFSCA Regulated'],
+  },
 
   // 7. LIC Child Plans
   'lic-amritbaal-calculator': {
@@ -954,10 +984,45 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   'lic-new-cancer-cover-calculator': {
     primaryGroup: 'lic-micro-health-plans',
     groups: ['lic-micro-health-plans'],
-    tags: ['LIC', 'Health Insurance', 'Cancer Cover', 'Plan 908 / 905', 'Section 80D', '0% GST'],
+    tags: ['LIC', 'Health Insurance', 'Cancer Cover', 'Plan 908 (Legacy 905)', 'Section 80D', '0% GST'],
+  },
+  'lic-health-shield-calculator': {
+    primaryGroup: 'lic-micro-health-plans',
+    groups: ['lic-micro-health-plans'],
+    tags: ['LIC', 'Health Insurance', 'Hospital Cash & 100× MSB', 'Plan 907 (512N369V01)', 'Section 80D', '0% GST'],
   },
 
-  // 9. LIC Servicing, Surrender, Bonus, Loan & Tax Tools (16 older & core tools)
+  // 9. LIC Servicing, Riders, Surrender, Bonus, Loan & Tax Tools
+  'lic-plan-selector': {
+    primaryGroup: 'lic-servicing-bonus-tax-guides',
+    groups: ['lic-servicing-bonus-tax-guides'],
+    tags: ['LIC Selector', 'All 43 Active Plans', 'Goal & Budget Matcher', '0% GST'],
+  },
+  'lic-riders-guide': {
+    primaryGroup: 'lic-servicing-bonus-tax-guides',
+    groups: ['lic-servicing-bonus-tax-guides', 'lic-term-insurance-plans', 'lic-micro-health-plans'],
+    tags: ['LIC Riders', 'All 7 Active Riders', 'AD&DB 512B209V02', 'PWB 512B204V04', '30% IRDAI Cap'],
+  },
+  'lic-claim-settlement-process': {
+    primaryGroup: 'lic-servicing-bonus-tax-guides',
+    groups: ['lic-servicing-bonus-tax-guides'],
+    tags: ['LIC Claims', 'Form 3825 & 3783', 'Section 39 Nomination', '15-Day IRDAI SLA'],
+  },
+  'lic-unclaimed-amount-check': {
+    primaryGroup: 'lic-servicing-bonus-tax-guides',
+    groups: ['lic-servicing-bonus-tax-guides'],
+    tags: ['LIC Servicing', 'Unclaimed Maturity & Death', 'Name + DOB + PAN Search', 'SCWF 25-Yr Rule'],
+  },
+  'lic-online-payment-enach-guide': {
+    primaryGroup: 'lic-servicing-bonus-tax-guides',
+    groups: ['lic-servicing-bonus-tax-guides'],
+    tags: ['LIC Servicing', 'Pay Direct & eNACH', '2% Yearly Rebate', 'Grace Period Rules'],
+  },
+  'lic-grievance-ombudsman-fraud-guide': {
+    primaryGroup: 'lic-servicing-bonus-tax-guides',
+    groups: ['lic-servicing-bonus-tax-guides'],
+    tags: ['LIC Grievance', 'Insurance Ombudsman ₹50L', 'Bima Bharosa 155255', 'Spurious Call Warning'],
+  },
   'lic-premium-calculator': {
     primaryGroup: 'lic-servicing-bonus-tax-guides',
     groups: ['lic-servicing-bonus-tax-guides'],

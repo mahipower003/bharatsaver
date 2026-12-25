@@ -107,7 +107,10 @@ export function calculateLicSurrenderValue(values: LicSurrenderFormValues): Calc
   // --- SSV (Heuristic) Calculation ---
   // As per spec, implementing the heuristic method for now.
   // SSV_est ≈ (PuSA + vested_bonus) × SVF_est[year]
-  const ssvFactorEst = Math.min(0.9, 0.3 + (Math.max(0, policyYearCompleted - 2) * 0.05)); // Simplified curve
+  const ssvFactorEst =
+    policyYearCompleted === 1
+      ? 0.22
+      : Math.min(0.9, 0.3 + Math.max(0, policyYearCompleted - 2) * 0.05); // 2024 IRDAI 1-year SSV + progressive curve
   const ssvEstimated = (paidUpSumAssured + vestedBonus) * ssvFactorEst;
   const ssvDisplay = Math.max(gsvTotal, ssvEstimated);
 

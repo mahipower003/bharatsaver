@@ -22,32 +22,44 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
-type PlanId = 'tech-term' | 'digi-term' | 'jeevan-amar';
+type PlanId = 'tech-term' | 'digi-term' | 'yuva-term' | 'bima-kavach';
 
-const PLANS: Record<PlanId, { name: string; uin: string; maxEntryAge: number; maxMaturityAge: number; channelMultiplier: number; channel: string }> = {
+const PLANS: Record<PlanId, { name: string; uin: string; minSa: number; maxEntryAge: number; maxMaturityAge: number; channelMultiplier: number; channel: string }> = {
   'tech-term': {
     name: 'LIC New Tech-Term (Plan 954)',
-    uin: '512N351V01',
+    uin: '512N351V02',
+    minSa: 5000000,
     maxEntryAge: 65,
     maxMaturityAge: 80,
     channelMultiplier: 1.0,
-    channel: 'Online Direct (Lowest)',
+    channel: 'Online Direct (Ages 18–65)',
   },
   'digi-term': {
     name: 'LIC Digi Term (Plan 876)',
-    uin: '512N356V01',
+    uin: '512N356V02',
+    minSa: 5000000,
     maxEntryAge: 45,
     maxMaturityAge: 75,
     channelMultiplier: 0.99,
     channel: 'Online Direct (Ages 18–45)',
   },
-  'jeevan-amar': {
-    name: 'LIC New Jeevan Amar (Plan 955)',
-    uin: '512N350V01',
+  'yuva-term': {
+    name: 'LIC Yuva Term (Plan 875)',
+    uin: '512N355V02',
+    minSa: 5000000,
+    maxEntryAge: 45,
+    maxMaturityAge: 75,
+    channelMultiplier: 1.15,
+    channel: 'Offline via Agent (Ages 18–45)',
+  },
+  'bima-kavach': {
+    name: 'LIC Bima Kavach (Plan 887)',
+    uin: '512N360V01',
+    minSa: 20000000,
     maxEntryAge: 65,
-    maxMaturityAge: 80,
-    channelMultiplier: 1.18,
-    channel: 'Offline via Agent',
+    maxMaturityAge: 100,
+    channelMultiplier: 1.03,
+    channel: '₹2 Cr+ High-Cover Term (Up to Age 100)',
   },
 };
 
@@ -108,9 +120,9 @@ export function LicTermInsuranceCalculator() {
 
   const plan = PLANS[planId];
   const effectiveAge = Math.max(18, Math.min(plan.maxEntryAge, age || 18));
-  const maxTerm = Math.max(10, Math.min(40, plan.maxMaturityAge - effectiveAge));
+  const maxTerm = Math.max(10, Math.min(planId === 'bima-kavach' ? 82 : 40, plan.maxMaturityAge - effectiveAge));
   const effectiveTerm = Math.max(10, Math.min(maxTerm, policyTerm || 10));
-  const effectiveSa = Math.max(5000000, sumAssured || 5000000);
+  const effectiveSa = Math.max(plan.minSa, sumAssured || plan.minSa);
 
   const calcAnnual = (targetSmoker: 'no' | 'yes', targetPlan: PlanId) => {
     const baseAt30Y = interpolateBase1Cr(effectiveAge);
@@ -140,7 +152,7 @@ export function LicTermInsuranceCalculator() {
     const yearly = calcAnnual(smoker, planId);
     const nonSmokerYearly = calcAnnual('no', planId);
     const smokerYearly = calcAnnual('yes', planId);
-    const offlineYearly = calcAnnual(smoker, 'jeevan-amar');
+    const offlineYearly = calcAnnual(smoker, 'yuva-term');
     const onlineYearly = calcAnnual(smoker, 'tech-term');
 
     // Individual life insurance has 0% GST effective 22 Sep 2025 (previously 18%!)
@@ -170,7 +182,9 @@ export function LicTermInsuranceCalculator() {
   const handlePlanChange = (next: PlanId) => {
     setPlanId(next);
     if (age > PLANS[next].maxEntryAge) setAge(PLANS[next].maxEntryAge);
-    const nextMaxTerm = Math.max(10, Math.min(40, PLANS[next].maxMaturityAge - Math.min(age, PLANS[next].maxEntryAge)));
+    if (sumAssured < PLANS[next].minSa) setSumAssured(PLANS[next].minSa);
+    const maxCap = next === 'bima-kavach' ? 82 : 40;
+    const nextMaxTerm = Math.max(10, Math.min(maxCap, PLANS[next].maxMaturityAge - Math.min(age, PLANS[next].maxEntryAge)));
     if (policyTerm > nextMaxTerm) setPolicyTerm(nextMaxTerm);
   };
 
@@ -224,7 +238,7 @@ export function LicTermInsuranceCalculator() {
                 LIC Term Insurance Premium Calculator (2026)
               </CardTitle>
               <CardDescription className="mt-1">
-                Compare New Tech-Term (954), Digi Term (876) &amp; Jeevan Amar (955) instantly with 0% GST.
+                Compare active New Tech-Term (954), Digi Term (876), Yuva Term (875) &amp; Bima Kavach (887) with 0% GST.
               </CardDescription>
             </div>
             <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-800 px-3 py-1 text-xs font-semibold text-emerald-800 dark:text-emerald-300">
@@ -244,9 +258,10 @@ export function LicTermInsuranceCalculator() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="tech-term">New Tech-Term (Plan 954) — Online</SelectItem>
-                  <SelectItem value="digi-term">Digi Term (Plan 876) — Online (Age ≤ 45)</SelectItem>
-                  <SelectItem value="jeevan-amar">New Jeevan Amar (Plan 955) — Offline</SelectItem>
+                  <SelectItem value="tech-term">New Tech-Term (Plan 954, UIN 512N351V02) — Online</SelectItem>
+                  <SelectItem value="digi-term">Digi Term (Plan 876, UIN 512N356V02) — Online (Age ≤ 45)</SelectItem>
+                  <SelectItem value="yuva-term">Yuva Term (Plan 875, UIN 512N355V02) — Offline (Age ≤ 45)</SelectItem>
+                  <SelectItem value="bima-kavach">Bima Kavach (Plan 887, UIN 512N360V01) — ₹2 Cr+ Cover</SelectItem>
                 </SelectContent>
               </Select>
               <p className="text-[11px] text-muted-foreground">{plan.channel} · Max entry age {plan.maxEntryAge}</p>
@@ -499,7 +514,7 @@ export function LicTermInsuranceCalculator() {
           </div>
 
           <p className="text-xs text-center text-muted-foreground leading-relaxed">
-            Illustrative estimates calibrated to published LIC Plan 954/876/955 ranges with 0% GST (effective 22 Sep 2025 for individual policies). Final quote depends on LIC medical underwriting. Confirm live pricing on <a href="https://licindia.in/" target="_blank" rel="noopener noreferrer" className="text-primary underline">licindia.in</a>.
+            Illustrative estimates calibrated to published active LIC term ranges (Plans 954, 876, 875 &amp; 887; legacy offline Plan 955 New Jeevan Amar is withdrawn) with 0% GST (effective 22 Sep 2025). Final quote depends on LIC medical underwriting. Confirm live pricing on <a href="https://licindia.in/" target="_blank" rel="noopener noreferrer" className="text-primary underline">licindia.in</a>.
           </p>
         </CardContent>
       </Card>

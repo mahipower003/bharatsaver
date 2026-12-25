@@ -23,13 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   return {
     title: dictionary.author_page.meta_title,
     description: dictionary.author_page.meta_description,
-    alternates: {
-      canonical: pageUrl,
-      languages: i18nConfig.locales.reduce((acc, locale) => {
-        acc[locale] = `${siteUrl}/${locale}/author/mahesh-chaube`;
-        return acc;
-      }, {} as Record<string, string>),
-    },
+    alternates: buildAlternates(lang, '/author/mahesh-chaube'),
   };
 }
 
@@ -41,7 +35,10 @@ export default async function AuthorPage({ params }: { params: Promise<{ lang: L
   return (
     <div className="py-12">
       <div className="mx-auto max-w-4xl">
-        <header className="mb-12">
+        <header className="mb-12 space-y-6">
+            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">
+              {dictionary.author_card.name}
+            </h1>
             <AuthorCard dictionary={dictionary.author_card} />
         </header>
 

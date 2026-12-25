@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { useSearchParams, useRouter, usePathname } from 'next/navigation';
+import { useRouter, usePathname } from 'next/navigation';
 import { Loader2, Building, Download, Printer, Twitter, ChevronDown, Link as LinkIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -50,7 +50,6 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
 export function UpsPensionCalculator({ dictionary }: CalculatorProps) {
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
   const { toast } = useToast();
 
   const [result, setResult] = useState<CalculationResult | null>(null);
@@ -67,7 +66,7 @@ export function UpsPensionCalculator({ dictionary }: CalculatorProps) {
   });
 
   useEffect(() => {
-    const params = new URLSearchParams(searchParams.toString());
+    const params = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
     const values: Partial<FormValues> = {};
     if (params.get('basicPay')) values.basicPay = Number(params.get('basicPay'));
     if (params.get('da')) values.daPercentage = Number(params.get('da'));

@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { useSearchParams, useRouter, usePathname } from 'next/navigation';
+import { useRouter, usePathname } from 'next/navigation';
 import { Loader2, Shield, Twitter, Printer, IndianRupee, Calendar, Award, CheckCircle2, Share2 } from 'lucide-react';
 import { apyPremiums } from '@/data/apy-chart';
 
@@ -57,7 +57,6 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
 export function ApyCalculator({ dictionary }: ApyCalculatorProps) {
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
 
   const [result, setResult] = useState<CalculationResult | null>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -73,7 +72,7 @@ export function ApyCalculator({ dictionary }: ApyCalculatorProps) {
   });
 
   useEffect(() => {
-    const params = new URLSearchParams(searchParams.toString());
+    const params = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
     const ageParam = params.get('age');
     const pensionParam = params.get('pension');
     const freqParam = params.get('freq');

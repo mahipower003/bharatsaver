@@ -11,6 +11,10 @@ import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
 import { buildAlternates, buildOpenGraph, buildTwitterCard } from '@/lib/seo';
 
 
+export async function generateStaticParams() {
+  return i18nConfig.locales.map((locale) => ({ lang: locale }));
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ lang: Locale }> }): Promise<Metadata> {
   const { lang } = await params;
   const dict = (await import(`@/dictionaries/${lang}/mutual-fund-screener.json`)).default;

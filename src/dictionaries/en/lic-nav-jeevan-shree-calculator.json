@@ -8,7 +8,7 @@
   "faqs": [
     {
       "question": "What is LIC's Nav Jeevan Shree (Plan 912) — and how is it different from Plan 911?",
-      "answer": "Originally launched on <strong>4 July 2025</strong> (UIN: 512N387V01) and updated to active <strong>UIN: 512N387V02</strong> (which added the 15-year PPT option), <strong>LIC's Nav Jeevan Shree (Plan 912)</strong> is a non-linked, non-participating, <strong>limited-premium endowment savings plan</strong>. <strong>Plan 911</strong> is the separate single-premium counterpart."
+      "answer": "Originally launched on <strong>4 July 2025</strong> (UIN: 512N387V01) and updated to active <strong>UIN: 512N387V02</strong> (which added the 15-year PPT option), <strong>LIC's Nav Jeevan Shree (Plan 912)</strong> is a non-linked, non-participating, <strong>limited-premium endowment savings plan</strong>. <strong>Plan 911</strong> is the separate single-premium counterpart (listed on LIC's withdrawn plans list in FY 2026-27)."
     },
     {
       "question": "How are the 8.50%, 9.00%, and 9.50% Guaranteed Additions calculated?",
@@ -58,7 +58,7 @@
         },
         {
           "type": "paragraph",
-          "text": "You pay premiums for <strong>6, 8, 10, 12, or 15 years</strong> while your policy grows for <strong>10 to 20 years</strong>, with eligible individual policies enjoying <strong>0% GST</strong> (effective 22 September 2025). Do not confuse it with <strong>Plan 911</strong>, which is the separate single-premium version."
+          "text": "You pay premiums for <strong>6, 8, 10, 12, or 15 years</strong> while your policy grows for <strong>10 to 20 years</strong>, with eligible individual policies enjoying <strong>0% GST</strong> (effective 22 September 2025). Do not confuse it with <strong>Plan 911</strong>, which is the separate single-premium version (withdrawn from new sales in FY 2026-27)."
         }
       ]
     },
@@ -69,13 +69,49 @@
         {
           "type": "table",
           "caption": "Verified December 2026 against LIC Nav Jeevan Shree (Plan 912) product disclosures. Max maturity age: 75 years.",
-          "headers": ["PPT", "Allowed Policy Terms", "Entry Age (Nearest B'day)", "Base GA Band", "Exact Max GA Mult."],
+          "headers": [
+            "PPT",
+            "Allowed Policy Terms",
+            "Entry Age (Nearest B'day)",
+            "Base GA Band",
+            "Exact Max GA Mult."
+          ],
           "rows": [
-            ["6 years", "10 to 20 years", "30 days to 60 yrs", "8.5% / 9.0% / 9.5%", "3.825× (10Y) to 9.975× (20Y)"],
-            ["8 years", "15 to 20 years", "30 days to 60 yrs", "9.0% / 9.5%", "8.64× (15Y) to 12.16× (20Y)"],
-            ["10 years", "15 to 20 years", "30 days to 60 yrs", "9.0% / 9.5%", "9.45× (15Y) to 14.725× (20Y)"],
-            ["12 years", "16 to 20 years", "30 days to 59 yrs", "9.0% / 9.5%", "10.35× (16Y) to 16.53× (20Y)"],
-            ["15 years (V02)", "18 to 20 years", "30 days to 57 yrs", "9.5% p.a.", "15.675× (18Y) to 18.525× (20Y)"]
+            [
+              "6 years",
+              "10 to 20 years",
+              "30 days to 60 yrs",
+              "8.5% / 9.0% / 9.5%",
+              "3.825× (10Y) to 9.975× (20Y)"
+            ],
+            [
+              "8 years",
+              "15 to 20 years",
+              "30 days to 60 yrs",
+              "9.0% / 9.5%",
+              "8.64× (15Y) to 12.16× (20Y)"
+            ],
+            [
+              "10 years",
+              "15 to 20 years",
+              "30 days to 60 yrs",
+              "9.0% / 9.5%",
+              "9.45× (15Y) to 14.725× (20Y)"
+            ],
+            [
+              "12 years",
+              "16 to 20 years",
+              "30 days to 59 yrs",
+              "9.0% / 9.5%",
+              "10.35× (16Y) to 16.53× (20Y)"
+            ],
+            [
+              "15 years (V02)",
+              "18 to 20 years",
+              "30 days to 57 yrs",
+              "9.5% p.a.",
+              "15.675× (18Y) to 18.525× (20Y)"
+            ]
           ]
         },
         {
@@ -99,12 +135,57 @@
         {
           "type": "table",
           "caption": "Illustrative examples — NOT official LIC Green Book quotes. Enter your official Benefit Illustration premium above for exact figures.",
-          "headers": ["PPT / PT", "Illust. AP", "Total Paid (2% off)", "GA Rate (Mult.)", "Total GA", "Maturity", "IRR", "10% Rule"],
+          "headers": [
+            "PPT / PT",
+            "Illust. AP",
+            "Total Paid (2% off)",
+            "GA Rate (Mult.)",
+            "Total GA",
+            "Maturity",
+            "IRR",
+            "10% Rule"
+          ],
           "rows": [
-            ["6Y / 10Y", "₹1,90,000", "₹11,17,200", "8.5% (3.825×)", "₹7,26,750", "₹17,26,750", "<strong>5.91%</strong>", "<strong class=\"text-amber-700\">FAIL (19%)</strong>"],
-            ["10Y / 16Y", "₹1,15,000", "₹11,27,000", "9.0% (10.35×)", "₹11,90,250", "₹21,90,250", "<strong>5.83%</strong>", "<strong class=\"text-amber-700\">FAIL (11.5%)</strong>"],
-            ["12Y / 20Y", "₹1,00,000", "₹11,76,000", "9.5% (16.53×)", "₹16,53,000", "₹26,53,000", "<strong>5.64%</strong>", "<strong class=\"text-emerald-700\">PASS (10%)</strong>"],
-            ["15Y / 20Y", "₹85,000", "₹12,49,500", "9.5% (18.525×)", "₹15,74,625", "₹25,74,625", "<strong>5.50%</strong>", "<strong class=\"text-emerald-700\">PASS (8.5%)</strong>"]
+            [
+              "6Y / 10Y",
+              "₹1,90,000",
+              "₹11,17,200",
+              "8.5% (3.825×)",
+              "₹7,26,750",
+              "₹17,26,750",
+              "<strong>5.91%</strong>",
+              "<strong class=\"text-amber-700\">FAIL (19%)</strong>"
+            ],
+            [
+              "10Y / 16Y",
+              "₹1,15,000",
+              "₹11,27,000",
+              "9.0% (10.35×)",
+              "₹11,90,250",
+              "₹21,90,250",
+              "<strong>5.83%</strong>",
+              "<strong class=\"text-amber-700\">FAIL (11.5%)</strong>"
+            ],
+            [
+              "12Y / 20Y",
+              "₹1,00,000",
+              "₹11,76,000",
+              "9.5% (16.53×)",
+              "₹16,53,000",
+              "₹26,53,000",
+              "<strong>5.64%</strong>",
+              "<strong class=\"text-emerald-700\">PASS (10%)</strong>"
+            ],
+            [
+              "15Y / 20Y",
+              "₹85,000",
+              "₹12,49,500",
+              "9.5% (18.525×)",
+              "₹15,74,625",
+              "₹25,74,625",
+              "<strong>5.50%</strong>",
+              "<strong class=\"text-emerald-700\">PASS (8.5%)</strong>"
+            ]
           ]
         },
         {
@@ -120,15 +201,39 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Provision", "Official Rule"],
+          "headers": [
+            "Provision",
+            "Official Rule"
+          ],
           "rows": [
-            ["Surrender (SSV / GSV)", "<strong>SSV</strong> after 1 full policy year · <strong>GSV</strong> after 2 consecutive years (pays higher)"],
-            ["Paid-Up &amp; Loan", "Reduced paid-up after 2 full years · Loan available once surrender value accrues"],
-            ["Grace &amp; Free-Look", "30 days grace (Y/HY/Q) · 15 days (monthly) · <strong>30 days free-look</strong>"],
-            ["Installment Payout", "Maturity or Death proceeds in 5-, 10-, or 15-year installments"],
-            ["Optional Riders", "Accidental Death &amp; Disability Benefit Rider and eligible add-on riders (extra premium)"],
-            ["GA Enhancements", "Additional boosts may apply for online purchase, high Basic SA, or existing policyholders"],
-            ["GST (Individual Policy)", "<strong>0%</strong> effective 22 Sep 2025 (vs old 4.5% Yr 1 / 2.25% renewals)"]
+            [
+              "Surrender (SSV / GSV)",
+              "<strong>SSV</strong> after 1 full policy year · <strong>GSV</strong> after 2 consecutive years (pays higher)"
+            ],
+            [
+              "Paid-Up &amp; Loan",
+              "Reduced paid-up after 2 full years · Loan available once surrender value accrues"
+            ],
+            [
+              "Grace &amp; Free-Look",
+              "30 days grace (Y/HY/Q) · 15 days (monthly) · <strong>30 days free-look</strong>"
+            ],
+            [
+              "Installment Payout",
+              "Maturity or Death proceeds in 5-, 10-, or 15-year installments"
+            ],
+            [
+              "Optional Riders",
+              "Accidental Death &amp; Disability Benefit Rider and eligible add-on riders (extra premium)"
+            ],
+            [
+              "GA Enhancements",
+              "Additional boosts may apply for online purchase, high Basic SA, or existing policyholders"
+            ],
+            [
+              "GST (Individual Policy)",
+              "<strong>0%</strong> effective 22 Sep 2025 (vs old 4.5% Yr 1 / 2.25% renewals)"
+            ]
           ]
         },
         {
@@ -143,13 +248,49 @@
       "blocks": [
         {
           "type": "table",
-          "headers": ["Feature", "Nav Jeevan Shree (912)", "New Bima Jyoti (890)", "Bima Platinum (770)", "PPF"],
+          "headers": [
+            "Feature",
+            "Nav Jeevan Shree (912)",
+            "New Bima Jyoti (890)",
+            "Bima Platinum (770)",
+            "PPF"
+          ],
           "rows": [
-            ["Min SA / Deposit", "₹5,00,000", "₹1,25,000", "₹3,00,000", "₹500/yr"],
-            ["PPT / Policy Term", "6–15Y / 10–20Y", "PT−5Y / 15–20Y", "7–18Y / 17–40Y", "15Y (extendable)"],
-            ["GA / Return Engine", "8.5%–9.5% cum. AP GA", "6% cum. AP GA", "10% inc. + 70% booster + ₹70 GA", "7.1% EEE Govt rate"],
-            ["10(10D) Tax Risk", "High on 6Y/8Y/10Y PPT", "Moderate (15Y/10PPT)", "High (7–15Y PPT)", "<strong>100% EEE</strong>"],
-            ["Calculator", "Calculator above", "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>", "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>", "<a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF Calculator</a>"]
+            [
+              "Min SA / Deposit",
+              "₹5,00,000",
+              "₹1,25,000",
+              "₹3,00,000",
+              "₹500/yr"
+            ],
+            [
+              "PPT / Policy Term",
+              "6–15Y / 10–20Y",
+              "PT−5Y / 15–20Y",
+              "7–18Y / 17–40Y",
+              "15Y (extendable)"
+            ],
+            [
+              "GA / Return Engine",
+              "8.5%–9.5% cum. AP GA",
+              "6% cum. AP GA",
+              "10% inc. + 70% booster + ₹70 GA",
+              "7.1% EEE Govt rate"
+            ],
+            [
+              "10(10D) Tax Risk",
+              "High on 6Y/8Y/10Y PPT",
+              "Moderate (15Y/10PPT)",
+              "High (7–15Y PPT)",
+              "<strong>100% EEE</strong>"
+            ],
+            [
+              "Calculator",
+              "Calculator above",
+              "<a href=\"/{lang}/lic-bima-jyoti-calculator\" class=\"text-primary underline\">Plan 890</a>",
+              "<a href=\"/{lang}/lic-bima-platinum-calculator\" class=\"text-primary underline\">Plan 770</a>",
+              "<a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF Calculator</a>"
+            ]
           ]
         },
         {

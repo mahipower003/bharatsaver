@@ -1,22 +1,23 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { Search as SearchIcon } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import type { Locale } from '@/lib/i18n-config';
 
 type SearchProps = {
   lang: Locale;
+  initialQuery?: string;
   dictionary: {
     placeholder: string;
   };
 };
 
-export function Search({ lang, dictionary }: SearchProps) {
+export function Search({ lang, initialQuery = '', dictionary }: SearchProps) {
   const router = useRouter();
-  const searchParams = useSearchParams();
-  const [query, setQuery] = useState(searchParams.get('q') || '');
+  const pathname = usePathname();
+  const [query, setQuery] = useState(initialQuery);
 
   const handleSearch = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -27,8 +28,11 @@ export function Search({ lang, dictionary }: SearchProps) {
   };
 
   useEffect(() => {
-    setQuery(searchParams.get('q') || '');
-  }, [searchParams]);
+    if (typeof window !== 'undefined') {
+      const q = new URLSearchParams(window.location.search).get('q') || '';
+      setQuery(q);
+    }
+  }, [pathname, initialQuery]);
 
   return (
     <form onSubmit={handleSearch} className="relative w-full">

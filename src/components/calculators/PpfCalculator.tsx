@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useMemo } from 'react';
-import { useSearchParams, usePathname } from 'next/navigation';
+import { usePathname } from 'next/navigation';
 import { Download, Landmark, Twitter, Printer, Info, AlertCircle, CheckCircle2 } from 'lucide-react';
 import { Area, AreaChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip as RechartsTooltip, XAxis, YAxis } from 'recharts';
 
@@ -95,7 +95,6 @@ function formatCurrency(value: number) {
 
 export function PpfCalculator({ dictionary }: PpfCalculatorProps) {
   const pathname = usePathname();
-  const searchParams = useSearchParams();
 
   const [mode, setMode] = useState<'yearly' | 'monthly'>('yearly');
   const [inputAmount, setInputAmount] = useState<number>(150000);
@@ -104,6 +103,7 @@ export function PpfCalculator({ dictionary }: PpfCalculatorProps) {
   const [beforeFifth, setBeforeFifth] = useState<boolean>(true);
 
   useEffect(() => {
+    const searchParams = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
     const qInv = searchParams.get('investment');
     const qTen = searchParams.get('tenure');
     const qRate = searchParams.get('rate');

@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { useSearchParams, useRouter, usePathname } from 'next/navigation';
+import { useRouter, usePathname } from 'next/navigation';
 import { Loader2, ArrowRightLeft, Twitter, Printer, Download, AlertTriangle } from 'lucide-react';
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip as RechartsTooltip, XAxis, YAxis } from 'recharts';
 
@@ -51,7 +51,6 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
 export function FdVsPpfCalculator({ dictionary }: CalculatorProps) {
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
 
   const [result, setResult] = useState<CalculationResult | null>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -69,7 +68,7 @@ export function FdVsPpfCalculator({ dictionary }: CalculatorProps) {
   });
   
   useEffect(() => {
-    const params = new URLSearchParams(searchParams.toString());
+    const params = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
     const values: Partial<FormValues> = {};
     if (params.get('amount')) values.investmentAmount = Number(params.get('amount'));
     if (params.get('tenure')) values.fdTenure = Number(params.get('tenure'));

@@ -2,7 +2,7 @@
  * Pure TypeScript calculation engine for LIC's Nav Jeevan Shree (Plan No. 912)
  * Active UIN: 512N387V02 (updated from 512N387V01 launched 4 July 2025 — added PPT 15 yrs).
  * Type: Non-linked, non-participating, individual limited-premium endowment savings plan.
- * (Note: Plan 911 is the separate Single-Premium counterpart.)
+ * (Note: Plan 911 — Nav Jeevan Shree Single Premium — was withdrawn from new sales in FY 2026-27.)
  *
  * ACCURACY & HONEST SCOPE NOTES:
  * - LIC's proprietary (Age × PT × PPT × Option) tabular Annual Premium matrix and exact

@@ -1,0 +1,92 @@
+{
+  "meta_title": "LIC Online Payment & eNACH Mandate Guide 2026 – Pay Direct, UPI & Mode Rebates",
+  "meta_description": "Complete guide to LIC online premium payment channels: Pay Direct without login, eNACH mandate registration/cancellation/bounce rules, UPI, BBPS & 2% yearly mode rebate.",
+  "og_title": "LIC Online Premium Payment & eNACH Mandate Hub (2026)",
+  "og_description": "Compare Yearly 2% rebate vs Monthly eNACH, register/cancel LIC eNACH mandates online, avoid dishonour charges, and download instant 80C receipts.",
+  "h1": "LIC Online Payment & eNACH Mandate Guide (2026): Pay Direct, UPI, BBPS & Mode Rebates",
+  "hero_subtitle": "Everything you need to manage LIC renewal payments smoothly — Pay Direct without portal login, eNACH registration/modification/cancellation, bounced NACH recovery, 15/30-day grace periods, and how switching from Monthly NACH to Yearly saves 2% every year.",
+  "faq_title": "LIC Online Payment & eNACH Mandate: Common Questions",
+  "related_title": "Related LIC Receipt, Revival & Status Tools",
+  "related_links": [
+    { "href": "lic-premium-receipt-download", "label": "Download LIC Premium Tax Receipt PDF Online" },
+    { "href": "lic-revival-late-fee-calculator", "label": "LIC Lapsed Policy Revival & Late Fee Calculator" },
+    { "href": "lic-policy-status", "label": "Check LIC Policy Status via Portal & WhatsApp" },
+    { "href": "nri-lic-policy-guide", "label": "NRI QuickPay & NRE/NRO Payment Rules" }
+  ],
+  "sections": [
+    {
+      "id": "all-official-lic-payment-channels",
+      "title": "1. All Official LIC Renewal Payment Channels Compared",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Verified official LIC premium payment channels (0% convenience fee on UPI / NetBanking / Direct).",
+          "headers": ["Channel", "Login Needed?", "Supported Modes", "Instant PDF Receipt?"],
+          "rows": [
+            ["<strong>LIC Pay Direct (licindia.in)</strong>", "<strong>No</strong> (Policy No. + Installment Prem + DOB + Email/Mobile)", "UPI, NetBanking, Debit Card, Credit Card", "<strong>Yes</strong> (emailed + instant download)"],
+            ["<strong>LIC Digital App / Customer Portal</strong>", "Yes (MPIN / OTP)", "All policies + Loan Interest + Revival", "<strong>Yes</strong> (+ consolidated 80C statement)"],
+            ["<strong>eNACH / NACH Auto-Debit</strong>", "One-time e-Mandate setup", "<strong>Mandatory for Monthly mode</strong>; optional for Q/HY/Y", "Auto-generated 2–3 days post bank debit"],
+            ["<strong>UPI / BBPS Apps</strong> (GPay, PhonePe, Paytm, Amazon Pay, CRED)", "No (Policy No. + Email/DOB)", "Yearly, Half-Yearly, Quarterly renewals", "BBPS receipt instant; LIC PDF via portal"],
+            ["<strong>Authorised Banks / CSC / LIC Branch / Premium Point</strong>", "No", "Cash (up to limit), Cheque, DD", "Counter receipt issued immediately"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enach-registration-bounce-and-cancellation",
+      "title": "2. LIC eNACH Mandate Rules: Registration, Debit Dates, Bounce & Cancellation",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "<strong>Online eNACH Registration:</strong> Open <code>licindia.in → Pay Direct → e-NACH</code>, validate your Policy Number, Installment Premium (excluding tax — 0% GST applies), and authenticate via NetBanking or Debit Card / Aadhaar eSign. Standard LIC NACH pull dates are the <strong>7th, 15th, or 28th</strong> of the due month.",
+            "<strong>What Happens If an eNACH Debit Bounces?</strong> Your bank levies an ECS/NACH return fee (₹250–₹590!), and LIC does <em>not</em> automatically re-attempt a bounced monthly NACH unlimited times. Pay the missed installment manually at an LIC branch / Customer Portal (note: Pay Direct sometimes blocks policies locked under active NACH billing around the billing cycle date — wait until the NACH batch unlocks or pay at branch/portal).",
+            "<strong>How to Change Bank Account or Cancel LIC eNACH:</strong> To switch banks, submit a fresh eNACH mandate online or physical NACH form + cancelled cheque at your servicing branch at least 30 days before the next debit date. To stop NACH completely on a Monthly policy, you must either <strong>convert payment mode from Monthly to Quarterly/Half-Yearly/Yearly</strong> on the policy anniversary, or submit a written NACH deactivation / surrender request at your servicing LIC branch (cancelling only at your bank without informing LIC causes repeated bounce charges!)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "switch-monthly-to-yearly-save-2-percent",
+      "title": "3. Smart Move: Switch Monthly eNACH to Yearly Mode & Pocket 2% Guaranteed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On almost every traditional LIC endowment, money-back, and whole-life plan, LIC grants a <strong>2% tabular premium rebate on Yearly mode</strong> and <strong>1% on Half-Yearly mode</strong> (while pure term plans like Digi Term 876 add a 2% loading on Half-Yearly). Requesting a free mode change to Yearly on your next policy anniversary gives you a risk-free 2% discount every year for the rest of your policy term."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does LIC Pay Direct say 'Policy under NACH mode — online payment not allowed'?",
+      "answer": "When a policy is registered under NACH/eNACH auto-debit, LIC locks manual online payment roughly 7–15 days prior to the scheduled bank debit date so you don't accidentally get charged twice. Wait until the NACH return file updates if a debit failed, or contact your servicing branch."
+    },
+    {
+      "question": "What are LIC's official NACH auto-debit dates each month?",
+      "answer": "Depending on your policy commencement date or selected mandate window, LIC presents NACH auto-debits on the 7th, 15th, or 28th of the month (or next working banking day if a holiday)."
+    },
+    {
+      "question": "What is the grace period for LIC premium payment without late fee?",
+      "answer": "For Monthly payment mode, the grace period is 15 days from the due date. For Quarterly, Half-Yearly, and Yearly modes, the grace period is 30 days (or one calendar month). Full life risk cover remains active throughout the grace period."
+    },
+    {
+      "question": "Can I pay my LIC renewal premium by Credit Card or UPI without extra charges?",
+      "answer": "UPI and NetBanking via LIC Pay Direct carry ₹0 convenience fee. Credit card acceptance and any gateway convenience fee depend on card network/category rules displayed on LIC's payment gateway screen before OTP confirmation."
+    },
+    {
+      "question": "What if my policy lapsed because 6+ months of NACH debits failed?",
+      "answer": "Once premiums remain unpaid beyond the grace period for more than 6 months, online Pay Direct blocks standard renewal and requires Revival (with ~9.5% p.a. arrears interest + Declaration of Good Health Form 680). Estimate your exact arrears in our LIC Revival Late Fee Calculator."
+    }
+  ],
+  "sources": [
+    {
+      "label": "LIC of India Official — Pay Direct, e-NACH Mandate Registration & Alternate Payment Channels",
+      "url": "https://licindia.in/"
+    },
+    {
+      "label": "NPCI — NACH / e-Mandate & Bharat BillPay (BBPS) Guidelines",
+      "url": "https://www.npci.org.in/"
+    }
+  ]
+}
