@@ -63,12 +63,17 @@ export function LicNewJeevanShantiCalculator() {
   return (
     <Card className="border-primary/20 shadow-sm">
       <CardHeader className="bg-primary/5 border-b border-primary/10">
-        <div className="flex items-center gap-2">
-          <ShieldCheck className="h-5 w-5 text-primary" />
-          <CardTitle className="text-xl">LIC New Jeevan Shanti (Plan 758 / 858) Calculator</CardTitle>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <ShieldCheck className="h-5 w-5 text-primary" />
+            <CardTitle className="text-xl">LIC New Jeevan Shanti (Plan 758 / 858) Calculator</CardTitle>
+          </div>
+          <span className="rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-0.5 text-xs font-mono font-semibold text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200">
+            Active UIN: 512N338V08
+          </span>
         </div>
         <CardDescription>
-          Estimate guaranteed lifelong pension after a 1–5 year deferment period for Single Life (Option 1) or Joint Life (Option 2).
+          Estimate guaranteed lifelong pension after a 1–5 year deferment period for Single Life (Option 1) or Joint Life (Option 2) under active Plan 758 (UIN: 512N338V08).
         </CardDescription>
       </CardHeader>
 
@@ -190,7 +195,7 @@ export function LicNewJeevanShantiCalculator() {
         <Alert>
           <Info className="h-4 w-4" />
           <AlertDescription className="text-xs">
-            Illustrative estimate based on LIC Plan 758 (UIN: 512N338V07, deferment 1–5 years). Actual annuity rates depend on LIC&apos;s prevailing rate table on the date of policy purchase and whether GST applies. Minimum annuity payout is ₹12,000 per year.
+            Illustrative estimate based on LIC Plan 758 (UIN: 512N338V08, deferment 1–5 years; 0% GST effective 22 September 2025). Actual annuity rates depend on LIC&apos;s prevailing rate table on the date of policy purchase. Minimum annuity payout is ₹12,000 per year.
           </AlertDescription>
         </Alert>
       </CardContent>

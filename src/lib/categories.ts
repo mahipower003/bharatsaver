@@ -89,6 +89,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'lic-unclaimed-amount-check',
       'lic-online-payment-enach-guide',
       'lic-grievance-ombudsman-fraud-guide',
+      'lic-group-insurance-pmjjby-guide',
     ],
   },
   {
@@ -109,6 +110,7 @@ export const CATEGORIES: CategoryInfo[] = [
       'ups-pension-calculator',
       'retirement-corpus-calculator',
       'gratuity-calculator',
+      'lic-group-insurance-pmjjby-guide',
     ],
   },
   {

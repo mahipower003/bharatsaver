@@ -81,12 +81,24 @@ export function LicJeevanAzadCalculator() {
   return (
     <Card className="border-primary/20 shadow-sm">
       <CardHeader className="bg-primary/5 border-b border-primary/10">
-        <div className="flex items-center gap-2">
-          <ShieldCheck className="h-5 w-5 text-primary" />
-          <CardTitle className="text-xl">LIC Jeevan Azad (Plan 868 / 768) Calculator</CardTitle>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <ShieldCheck className="h-5 w-5 text-primary" />
+            <CardTitle className="text-xl">LIC Jeevan Azad (Plan 868 / 768) Servicing Calculator</CardTitle>
+          </div>
+          <span className="rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+            Withdrawn / Legacy Plan · Existing Policyholders
+          </span>
         </div>
         <CardDescription>
-          Estimate limited-pay premiums (Term minus 8 years), guaranteed maturity (₹2L to ₹5L), and death cover.
+          Jeevan Azad (868 / 768, UIN: 512N348V01) is withdrawn for new purchases — existing policyholders continue receiving 100% guaranteed maturity (₹2L–₹5L). New buyers can compare active{' '}
+          <a href="lic-jan-suraksha-calculator" className="text-primary font-semibold underline">
+            Jan Suraksha (Plan 880)
+          </a>{' '}
+          or{' '}
+          <a href="lic-bima-jyoti-calculator" className="text-primary font-semibold underline">
+            New Bima Jyoti (890)
+          </a>.
         </CardDescription>
       </CardHeader>
 

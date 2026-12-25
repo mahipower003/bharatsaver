@@ -39,8 +39,8 @@
       "answer": "<strong>Yes — 100% taxable at your income tax slab rate.</strong> Even though the Purchase Price returns to your nominee later, every rupee of pension received counts as taxable income. Use the slab buttons above to compare post-tax yield against <a href='/{lang}/scss-calculator' class='text-primary hover:underline'>SCSS (8.2%)</a>."
     },
     {
-      "question": "How does Saral Pension (862) differ from Jeevan Akshay-VII (857)?",
-      "answer": "<strong>Saral Pension (862)</strong> accepts ages <strong>40–80</strong>, has only 2 options (both 100% ROP), and allows flat <strong>95% critical-illness surrender after 6 months</strong>. <a href='/{lang}/lic-jeevan-akshay-vii-calculator' class='text-primary hover:underline'>Jeevan Akshay-VII (857)</a> accepts ages <strong>25–85</strong> (100 for Option F), offers <strong>10 options (A–J)</strong> including higher-yield non-ROP pensions, and allows Option F/J loan &amp; surrender after 3 months."
+      "question": "How does Saral Pension (862) differ from Jeevan Akshay-VII (857 · Legacy)?",
+      "answer": "<strong>Saral Pension (862)</strong> accepts ages <strong>40–80</strong>, has only 2 options (both 100% ROP), and allows flat <strong>95% critical-illness surrender after 6 months</strong>. <a href='/{lang}/lic-jeevan-akshay-vii-calculator' class='text-primary hover:underline'>Jeevan Akshay-VII (857 · Legacy)</a> accepts ages <strong>25–85</strong> (100 for Option F), offers <strong>10 options (A–J)</strong> including higher-yield non-ROP pensions, and allows Option F/J loan &amp; surrender after 3 months."
     },
     {
       "question": "Should I buy Saral Pension or put ₹30 lakh into SCSS first?",
@@ -93,11 +93,11 @@
     },
     {
       "id": "plan-862-vs-857-vs-758",
-      "title": "LIC Saral Pension (862) vs Jeevan Akshay-VII (857) vs New Jeevan Shanti (758)",
+      "title": "LIC Saral Pension (862) vs Jeevan Akshay-VII (857 · Legacy) vs New Jeevan Shanti (758)",
       "blocks": [
         {
           "type": "table",
-          "headers": ["Feature", "Saral Pension (862)", "Jeevan Akshay-VII (857)", "New Jeevan Shanti (758)"],
+          "headers": ["Feature", "Saral Pension (862)", "Jeevan Akshay-VII (857 · Legacy)", "New Jeevan Shanti (758)"],
           "rows": [
             ["Pension Type", "Immediate", "Immediate", "Deferred (1–5 yrs)"],
             ["Entry Age", "40–80 yrs", "25–85 (100 for Opt F)", "30–80 yrs"],
@@ -109,7 +109,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Compare all three directly using our <a href='/{lang}/lic-jeevan-akshay-vii-calculator' class='text-primary hover:underline'>Jeevan Akshay-VII (857) calculator</a>, <a href='/{lang}/lic-new-jeevan-shanti-calculator' class='text-primary hover:underline'>New Jeevan Shanti (758) calculator</a>, <a href='/{lang}/scss-calculator' class='text-primary hover:underline'>SCSS calculator</a>, and <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>."
+          "text": "Compare all three directly using our <a href='/{lang}/lic-jeevan-akshay-vii-calculator' class='text-primary hover:underline'>Jeevan Akshay-VII (857 · Legacy) calculator</a>, <a href='/{lang}/lic-new-jeevan-shanti-calculator' class='text-primary hover:underline'>New Jeevan Shanti (758) calculator</a>, <a href='/{lang}/scss-calculator' class='text-primary hover:underline'>SCSS calculator</a>, and <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>."
         }
       ]
     },

@@ -105,7 +105,7 @@ export function LicJeevanTarunCalculator() {
               Jeevan Tarun (Plan 734 / 834) Inputs
             </CardTitle>
             <CardDescription>
-              Policy matures at child&apos;s age <strong>25</strong>; premiums stop at age <strong>20</strong>.
+              Active Plan 734 (<strong>UIN: 512N299V03</strong>) · Matures at child&apos;s age <strong>25</strong>; premiums stop at age <strong>20</strong>.
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">

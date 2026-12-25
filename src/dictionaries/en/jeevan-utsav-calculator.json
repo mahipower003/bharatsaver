@@ -10,8 +10,8 @@
     "description": "Select your plan variant (Plan 771 Regular Pay or Plan 883 Single Pay), enter your age and desired coverage to calculate premiums and lifetime income.",
     "inputs": {
       "planType": "Select Plan Variant",
-      "plan771": "Plan 771 (Limited Premium Pay: 5-16 Yrs)",
-      "plan883": "Plan 883 (Single Premium Pay: 1-Time)",
+      "plan771": "Plan 771 (Limited Premium Pay: 5-16 Yrs) · UIN: 512N363V02",
+      "plan883": "Plan 883 (Single Premium Pay: 1-Time) · UIN: 512N392V01",
       "age": "Policyholder Age (Years)",
       "gender": "Gender",
       "tobacco": "Tobacco User",
@@ -69,7 +69,7 @@
       },
       "disclaimer": {
         "title": "Actuarial Disclaimer",
-        "body": "Calculations are based on official LIC Plan 771 & 883 sales brochures (UIN: 512N363V02). Premiums include modal loading discounts (2% for yearly, 1% for half-yearly) and applicable GST (0% 1st year, 0% (exempt w.e.f. Sept 22, 2025))."
+        "body": "Calculations are based on official LIC Plan 771 & 883 sales brochures (Plan 771 UIN: 512N363V02 · Single Premium Plan 883 UIN: 512N392V01). Premiums include modal loading discounts (2% for yearly, 1% for half-yearly) and applicable GST (0% 1st year, 0% (exempt w.e.f. Sept 22, 2025))."
       }
     },
     "calculate_button": "Calculate Jeevan Utsav Premium & Returns",

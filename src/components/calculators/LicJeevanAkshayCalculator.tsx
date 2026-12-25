@@ -187,12 +187,29 @@ export function LicJeevanAkshayCalculator() {
 
   return (
     <div id="top" className="space-y-5 sm:space-y-6">
+      <Alert className="border-amber-300 bg-amber-50/90 text-amber-950 dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-100">
+        <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400" />
+        <AlertTitle className="font-bold">
+          Official LIC Update (24 Dec 2026): Withdrawn for New Sales — Existing Policyholder Servicing Tool
+        </AlertTitle>
+        <AlertDescription className="text-xs sm:text-sm mt-1">
+          LIC moved <strong>Jeevan Akshay-VII (Plan 857, UIN: 512N337V07)</strong> to its Withdrawn Plans list on 24 December 2026. Existing Plan 857 bonds continue paying 100% of their guaranteed lifelong annuity unchanged. For new immediate pension purchases, compare LIC&apos;s active{' '}
+          <a href="lic-smart-pension-calculator" className="font-semibold underline">
+            Smart Pension (Plan 879)
+          </a>{' '}
+          and{' '}
+          <a href="lic-saral-pension-calculator" className="font-semibold underline">
+            Saral Pension (Plan 862)
+          </a>.
+        </AlertDescription>
+      </Alert>
+
       <div className="flex flex-wrap items-center justify-center gap-2 text-xs">
         <Badge
           variant="outline"
-          className="border-emerald-300 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300"
+          className="border-amber-300 bg-amber-50 text-amber-800 dark:bg-amber-950/40 dark:text-amber-300"
         >
-          0% GST (down from 1.8% · eff. 22 Sep 2025)
+          Withdrawn Dec 2026 · Existing Policyholder Servicing
         </Badge>
         <Badge
           variant="outline"

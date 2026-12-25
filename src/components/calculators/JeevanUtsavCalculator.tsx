@@ -302,7 +302,7 @@ export function JeevanUtsavCalculator({ dictionary }: { dictionary: any }) {
                             htmlFor="plan771"
                             className="flex flex-col justify-between rounded-xl border-2 border-muted bg-card p-4 hover:bg-accent hover:border-primary/50 peer-data-[state=checked]:border-primary peer-data-[state=checked]:bg-primary/5 w-full cursor-pointer transition-all"
                           >
-                            <span className="text-sm font-bold text-foreground">Plan 771 (Limited Premium Pay)</span>
+                            <span className="text-sm font-bold text-foreground">Plan 771 (Limited Pay · UIN: 512N363V02)</span>
                             <span className="text-xs text-muted-foreground mt-1 font-medium">Pay for 5 to 16 years • Get 10% annual income for life</span>
                           </FormLabel>
                         </FormItem>
@@ -315,7 +315,7 @@ export function JeevanUtsavCalculator({ dictionary }: { dictionary: any }) {
                             htmlFor="plan883"
                             className="flex flex-col justify-between rounded-xl border-2 border-muted bg-card p-4 hover:bg-accent hover:border-primary/50 peer-data-[state=checked]:border-primary peer-data-[state=checked]:bg-primary/5 w-full cursor-pointer transition-all"
                           >
-                            <span className="text-sm font-bold text-foreground">Plan 883 (Single Premium Pay)</span>
+                            <span className="text-sm font-bold text-foreground">Plan 883 (Single Premium · UIN: 512N392V01)</span>
                             <span className="text-xs text-muted-foreground mt-1 font-medium">One-time lump sum payment • Lifetime income option</span>
                           </FormLabel>
                         </FormItem>

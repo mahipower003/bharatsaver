@@ -40,7 +40,7 @@ export default async function LicPremiumCalculatorPage({ params }: { params: Pro
       "@id": `${siteUrl}/${lang}/${pagePath}`
     },
     "headline": "LIC Premium Calculator 2026 — Calculate LIC Premium, Maturity & Returns Online",
-    "description": "Free online LIC Premium Calculator to estimate premiums and maturity returns for Jeevan Labh (936), New Jeevan Anand (915), Jeevan Umang (945), Jeevan Utsav (871) & Term Insurance. Includes 0% GST reform rules.",
+    "description": "Free online LIC Premium Calculator to estimate premiums and maturity returns for Jeevan Labh (736/936), New Jeevan Anand (715/915), Jeevan Umang (745/945), Jeevan Utsav (771/883) & Term Insurance (954/876). Includes 0% GST reform rules.",
     "author": {
       "@type": "Person",
       "name": "Mahesh Chaube",      "url": `${siteUrl}/${lang}/author/mahesh-chaube`

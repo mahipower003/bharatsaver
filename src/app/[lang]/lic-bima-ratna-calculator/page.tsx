@@ -59,7 +59,7 @@ export default async function LicBimaRatnaCalculatorPage({
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "LIC Bima Ratna Calculator (Plan 864 / 764)",
+    name: "LIC Bima Ratna Calculator (Plan 864 / 764 — Legacy Policyholder Servicing)",
     url: pageUrl,
     applicationCategory: "FinanceApplication",
     operatingSystem: "Web",
@@ -75,7 +75,7 @@ export default async function LicBimaRatnaCalculatorPage({
     author: { "@type": "Person", name: "Mahesh Chaube", url: `${siteUrl}/${lang}/author/mahesh-chaube` },
     publisher: { "@type": "Organization", name: "BharatSaver", logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` } },
     datePublished: "2026-12-09",
-    dateModified: "2026-12-21",
+    dateModified: "2026-12-25",
   };
   return (
     <>

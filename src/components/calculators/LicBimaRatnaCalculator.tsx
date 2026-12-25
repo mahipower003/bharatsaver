@@ -72,12 +72,24 @@ export function LicBimaRatnaCalculator() {
   return (
     <Card className="border-primary/20 shadow-sm">
       <CardHeader className="bg-primary/5 border-b border-primary/10">
-        <div className="flex items-center gap-2">
-          <ShieldCheck className="h-5 w-5 text-primary" />
-          <CardTitle className="text-xl">LIC Bima Ratna (Plan 864 / 764) Calculator</CardTitle>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <ShieldCheck className="h-5 w-5 text-primary" />
+            <CardTitle className="text-xl">LIC Bima Ratna (Plan 864 / 764) Servicing Calculator</CardTitle>
+          </div>
+          <span className="rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+            Withdrawn / Legacy Plan · Existing Policyholders
+          </span>
         </div>
         <CardDescription>
-          Calculate step-up Guaranteed Additions (₹50 / ₹55 / ₹60 per ₹1,000 SA), dual 25% survival payouts, and 50% + GA maturity benefit.
+          Bima Ratna (864 / 764, UIN: 512N345V02) is withdrawn for new sales — existing bonds continue earning full step-up Guaranteed Additions (₹50 / ₹55 / ₹60 per ₹1,000 SA) &amp; dual 25% survival payouts. New buyers can compare active{' '}
+          <a href="lic-nav-jeevan-shree-calculator" className="text-primary font-semibold underline">
+            Nav Jeevan Shree (912)
+          </a>{' '}
+          or{' '}
+          <a href="lic-bima-jyoti-calculator" className="text-primary font-semibold underline">
+            New Bima Jyoti (890)
+          </a>.
         </CardDescription>
       </CardHeader>
 

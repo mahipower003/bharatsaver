@@ -769,13 +769,13 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   },
   'lic-bima-ratna-calculator': {
     primaryGroup: 'lic-endowment-plans',
-    groups: ['lic-endowment-plans', 'lic-money-back-plans'],
-    tags: ['LIC', 'Endowment', 'Money Back', 'Plan 764 / 864', 'Guaranteed Additions', '0% GST'],
+    groups: ['lic-endowment-plans', 'lic-money-back-plans', 'lic-servicing-bonus-tax-guides'],
+    tags: ['LIC', 'Withdrawn Plan Servicing', 'Money Back', 'Plan 764 / 864', 'Guaranteed Additions'],
   },
   'lic-jeevan-azad-calculator': {
     primaryGroup: 'lic-endowment-plans',
-    groups: ['lic-endowment-plans'],
-    tags: ['LIC', 'Endowment', 'Guaranteed Maturity', 'Plan 768 / 868', 'Limited Pay', '0% GST'],
+    groups: ['lic-endowment-plans', 'lic-servicing-bonus-tax-guides'],
+    tags: ['LIC', 'Withdrawn Plan Servicing', 'Guaranteed Maturity', 'Plan 768 / 868', 'Limited Pay'],
   },
   'lic-bima-platinum-calculator': {
     primaryGroup: 'lic-endowment-plans',
@@ -827,7 +827,7 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   'lic-jeevan-tarun-calculator': {
     primaryGroup: 'lic-money-back-plans',
     groups: ['lic-money-back-plans', 'lic-child-plans'],
-    tags: ['LIC', 'Money Back', 'Child Plan', 'Plan 734 / 934', 'Ages 20–24 Survival Options'],
+    tags: ['LIC', 'Money Back', 'Child Plan', 'Plan 734 (UIN 512N299V03)', 'Ages 20–24 Survival Options', '0% GST'],
   },
   'lic-bima-shree-calculator': {
     primaryGroup: 'lic-money-back-plans',
@@ -907,8 +907,8 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   },
   'lic-jeevan-akshay-vii-calculator': {
     primaryGroup: 'lic-pension-annuity-plans',
-    groups: ['lic-pension-annuity-plans'],
-    tags: ['LIC', 'Immediate Annuity', 'Plan 857', 'Legacy 10 Options', '0% GST'],
+    groups: ['lic-pension-annuity-plans', 'lic-servicing-bonus-tax-guides'],
+    tags: ['LIC', 'Withdrawn Plan Servicing', 'Plan 857 (Closed Dec 2026)', 'Legacy 10 Options'],
   },
   'lic-saral-pension-calculator': {
     primaryGroup: 'lic-pension-annuity-plans',
@@ -918,7 +918,7 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   'lic-new-jeevan-shanti-calculator': {
     primaryGroup: 'lic-pension-annuity-plans',
     groups: ['lic-pension-annuity-plans'],
-    tags: ['LIC', 'Deferred Annuity', 'Single Premium', 'Plan 758 / 858', '1–12 Yr Deferment', '0% GST'],
+    tags: ['LIC', 'Deferred Annuity', 'Single Premium', 'Plan 758 (512N338V08)', '1–5 Yr Deferment', '0% GST'],
   },
   'lic-new-jeevan-dhara-ii-calculator': {
     primaryGroup: 'lic-pension-annuity-plans',
@@ -984,7 +984,7 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   'lic-new-cancer-cover-calculator': {
     primaryGroup: 'lic-micro-health-plans',
     groups: ['lic-micro-health-plans'],
-    tags: ['LIC', 'Health Insurance', 'Cancer Cover', 'Plan 908 (Legacy 905)', 'Section 80D', '0% GST'],
+    tags: ['LIC', 'Health Insurance', 'Cancer Cover', 'Plan 908 (512N370V01)', 'Section 80D', '0% GST'],
   },
   'lic-health-shield-calculator': {
     primaryGroup: 'lic-micro-health-plans',
@@ -996,7 +996,12 @@ export const SLUG_TAXONOMY: Record<string, SlugTaxonomyEntry> = {
   'lic-plan-selector': {
     primaryGroup: 'lic-servicing-bonus-tax-guides',
     groups: ['lic-servicing-bonus-tax-guides'],
-    tags: ['LIC Selector', 'All 43 Active Plans', 'Goal & Budget Matcher', '0% GST'],
+    tags: ['LIC Selector', 'All 42 Active Plans', 'Goal & Budget Matcher', '0% GST'],
+  },
+  'lic-group-insurance-pmjjby-guide': {
+    primaryGroup: 'lic-servicing-bonus-tax-guides',
+    groups: ['lic-servicing-bonus-tax-guides', 'lic-pension-annuity-plans', 'post-office-govt-schemes'],
+    tags: ['LIC Group Schemes', 'PMJJBY ₹436 / ₹2L (512G300V01)', 'Group Gratuity & OYRGTA', '15 Official P&GS Plans'],
   },
   'lic-riders-guide': {
     primaryGroup: 'lic-servicing-bonus-tax-guides',

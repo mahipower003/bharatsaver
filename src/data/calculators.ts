@@ -532,22 +532,22 @@ const rawCalculators: CalculatorType[] = [
   },
   {
     slug: 'lic-jeevan-azad-calculator',
-    title: 'LIC Jeevan Azad Calculator (Plan 868 / 768)',
-    description: 'Calculate short-PPT premiums (Term − 8 yrs) and guaranteed maturity up to ₹5L.',
-    summary: 'Estimate limited-pay premiums, guaranteed lump sum maturity (₹2L–₹5L), and death cover for LIC Jeevan Azad (UIN: 512N348V01).',
+    title: 'LIC Jeevan Azad Calculator (Plan 868 / 768 — Withdrawn)',
+    description: 'Existing policyholder calculator for short-PPT premiums (Term − 8 yrs) & guaranteed ₹2L–₹5L maturity.',
+    summary: 'Existing policyholder servicing tool for LIC Jeevan Azad (UIN: 512N348V01 — Withdrawn): check guaranteed ₹2L–₹5L maturity & active replacements.',
     icon: ShieldCheck,
-    link_text: 'Calculate Jeevan Azad',
-    lastModified: '2026-12-21',
+    link_text: 'Check Jeevan Azad',
+    lastModified: '2026-12-25',
     image: '/images/lic-child-plan-calculator.png'
   },
   {
     slug: 'lic-new-jeevan-shanti-calculator',
     title: 'LIC New Jeevan Shanti Calculator (Plan 758 / 858)',
-    description: 'Estimate lifelong Single & Joint Life deferred pension after 1–5 year deferment.',
-    summary: 'Calculate monthly, quarterly, half-yearly, or yearly guaranteed annuity under LIC New Jeevan Shanti Plan 758.',
+    description: 'Estimate lifelong Single & Joint Life deferred pension after 1–5 year deferment (UIN: 512N338V08).',
+    summary: 'Calculate monthly, quarterly, half-yearly, or yearly guaranteed annuity under active LIC New Jeevan Shanti Plan 758 (UIN: 512N338V08).',
     icon: ShieldCheck,
     link_text: 'Calculate Jeevan Shanti',
-    lastModified: '2026-12-21',
+    lastModified: '2026-12-25',
     image: '/images/nps-calculator-online.png'
   },
   {
@@ -612,12 +612,12 @@ const rawCalculators: CalculatorType[] = [
   },
   {
     slug: 'lic-bima-ratna-calculator',
-    title: 'LIC Bima Ratna Calculator (Plan 864 / 764)',
-    description: 'Calculate step-up Guaranteed Additions (₹50/₹55/₹60), dual 25% survival payouts & maturity.',
-    summary: 'Estimate Guaranteed Additions, money-back survival payouts, and 50% + GA maturity value for LIC Bima Ratna (UIN: 512N345V02).',
+    title: 'LIC Bima Ratna Calculator (Plan 864 / 764 — Withdrawn)',
+    description: 'Existing policyholder calculator for step-up Guaranteed Additions (₹50/₹55/₹60), dual 25% payouts & maturity.',
+    summary: 'Existing policyholder servicing tool for LIC Bima Ratna (UIN: 512N345V02 — Withdrawn): check Guaranteed Additions, dual 25% survival payouts & maturity.',
     icon: ShieldCheck,
-    link_text: 'Calculate Bima Ratna',
-    lastModified: '2026-12-21',
+    link_text: 'Check Bima Ratna',
+    lastModified: '2026-12-25',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -742,12 +742,12 @@ const rawCalculators: CalculatorType[] = [
   },
   {
     slug: 'lic-jeevan-akshay-vii-calculator',
-    title: 'LIC Jeevan Akshay-VII Calculator (Plan 857)',
-    description: 'Compare all 10 immediate annuity options A–J, Age 60 rates, 1.8%→0% GST & SCSS vs POMIS.',
-    summary: "Immediate annuity pension calculator (UIN: 512N337V07): official A–D rates, post-tax slab check, Options F/J 95% surrender & 50%-annuity loan caps.",
+    title: 'LIC Jeevan Akshay-VII Calculator (Plan 857 — Withdrawn)',
+    description: 'Withdrawn Dec 2026: check existing policy options A–J, Age 60 rates, Options F/J loan/surrender & Smart Pension 879.',
+    summary: "Existing policyholder servicing tool for LIC Jeevan Akshay-VII (UIN: 512N337V07, withdrawn 24 Dec 2026): check A–J payouts & Options F/J surrender/loan caps.",
     icon: ShieldCheck,
-    link_text: 'Calculate Plan 857',
-    lastModified: '2026-12-22',
+    link_text: 'Check Plan 857',
+    lastModified: '2026-12-25',
     image: '/images/lic-maturity-calculator.png'
   },
   {
@@ -842,12 +842,12 @@ const rawCalculators: CalculatorType[] = [
   },
   {
     slug: 'lic-new-cancer-cover-calculator',
-    title: 'LIC New Cancer Cover Calculator (Plan 908 / 905)',
+    title: 'LIC New Cancer Cover Calculator (Plan 908)',
     description: 'Early Stage (25% + 3y waiver) & Major Stage (100% + 1%/mo × 10 yrs) payouts, Option I vs II & 0% GST.',
-    summary: "Fixed-benefit cancer cover simulator (Plan 908 / ex-905): Level vs Increasing (+10%/yr) SI, 180-day wait, Section 80D & 0% GST.",
+    summary: "Fixed-benefit cancer cover simulator (Plan 908, UIN: 512N370V01, ex-905): Level vs Increasing (+10%/yr) SI, 180-day wait, Section 80D & 0% GST.",
     icon: ShieldCheck,
     link_text: 'Calculate Cancer Cover',
-    lastModified: '2026-12-23',
+    lastModified: '2026-12-25',
     image: '/images/lic-term-insurance-calculator.png'
   },
   {
@@ -942,12 +942,12 @@ const rawCalculators: CalculatorType[] = [
   },
   {
     slug: 'lic-plan-selector',
-    title: 'LIC Plan Selector Tool (All 43 Active Plans)',
-    description: 'Match your age, goal, budget & tax slab to the right active LIC policy — filtering out withdrawn legacy plans.',
-    summary: 'Interactive LIC plan recommendation engine across all 43 active Term, Endowment, Money Back, Pension, Child, ULIP & Health plans.',
+    title: 'LIC Plan Selector Tool (All 42 Active Plans)',
+    description: 'Match your age, goal, budget & tax slab across all 42 verified active LIC plans — filtering out withdrawn legacy plans.',
+    summary: 'Interactive LIC plan recommendation engine & complete directory across all 42 active Term, Endowment, Money Back, Pension, Child, ULIP, Health & GIFT City plans.',
     icon: Filter,
     link_text: 'Find My LIC Plan',
-    lastModified: '2026-12-24',
+    lastModified: '2026-12-25',
     image: '/images/lic-premium-calculator.png'
   },
   {
@@ -989,6 +989,16 @@ const rawCalculators: CalculatorType[] = [
     link_text: 'Check Escalation Steps',
     lastModified: '2026-12-24',
     image: '/images/lic-status-check-online.png'
+  },
+  {
+    slug: 'lic-group-insurance-pmjjby-guide',
+    title: 'LIC Group Insurance, Employee Benefits & PMJJBY Guide',
+    description: 'All 15 official LIC Pension & Group Schemes (Gratuity, Superannuation, Leave Encashment, OYRGTA, Credit Life) + PMJJBY ₹436/₹2L calculator.',
+    summary: 'Interactive PMJJBY (UIN: 512G300V01) pro-rata ₹436/₹2L cover & Employer Group Gratuity / OYRGTA / EDLI estimator covering all 15 official LIC P&GS group schemes.',
+    icon: ShieldCheck,
+    link_text: 'Explore Group & PMJJBY',
+    lastModified: '2026-12-25',
+    image: '/images/lic-term-insurance-calculator.png'
   },
 ];
 

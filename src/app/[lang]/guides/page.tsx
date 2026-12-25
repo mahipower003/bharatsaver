@@ -20,9 +20,8 @@ export async function generateMetadata({
   const { lang } = await params;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const title =
-    'Financial Guides & Complete LIC Directory 2026: All 43 Active Plans, 7 Riders, Servicing & Post Office | BharatSaver';
-  const description =
-    'Explore all 97 BharatSaver guides & calculators organized by product type: all 43 active LIC plans, 7 official riders, claim/unclaimed/eNACH/Ombudsman servicing, Post Office SCSS/PPF/SSY, and SIP/Tax tools.';
+    'Financial Guides & Complete LIC Directory 2026: All 42 Active Plans, 7 Riders, Group/PMJJBY & Post Office | BharatSaver';
+  const description = `Explore all ${calculators.length} BharatSaver guides & calculators organized by product type: all 42 active LIC retail plans, 7 official riders, 15 Group Schemes & PMJJBY, claim/unclaimed/eNACH/Ombudsman servicing, Post Office SCSS/PPF/SSY, and SIP/Tax tools.`;
   const ogImage = `${siteUrl}/images/Bharat-saver-home-page-top.png`;
 
   return {
@@ -74,7 +73,7 @@ export default async function GuidesPage({
               {dictionary.guides_page?.h1 || 'Complete Financial Guides & Active LIC Plan Directory'}
             </h1>
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Every active LIC policy (all 43 plans &amp; 7 riders), policyholder servicing workflow, Post Office small-savings scheme, and tax/SIP comparison — dynamically organized by product category with zero outdated gaps.
+              Every active LIC policy (all 42 active plans, 7 riders &amp; 15 Group/PMJJBY schemes), policyholder servicing workflow, Post Office small-savings scheme, and tax/SIP comparison — dynamically organized by product category with zero outdated gaps.
             </p>
           </div>
 

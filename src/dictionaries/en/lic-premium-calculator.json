@@ -1,6 +1,6 @@
 {
   "h1": "LIC Premium Calculator 2026: Check Any Plan & 0% GST",
-  "description": "Calculate your LIC policy premiums & maturity payouts instantly. Compare Jeevan Labh (936/736), Jeevan Anand (915/715), Jeevan Umang (945/745), Jeevan Lakshya (933/733) & Jeevan Utsav (871/883). Includes 2026 0% GST reform rules.",
+  "description": "Calculate your LIC policy premiums & maturity payouts instantly. Compare Jeevan Labh (936/736), Jeevan Anand (915/715), Jeevan Umang (945/745), Jeevan Lakshya (933/733) & Jeevan Utsav (771 / 883). Includes 2026 0% GST reform rules.",
   "meta_title": "LIC Premium Calculator 2026: Check Any Plan & 0% GST",
   "meta_description": "Calculate LIC premium for any plan — Jeevan Labh, Jeevan Anand, Jeevan Umang & more. Get yearly/monthly 0% GST premium & maturity. Free instant tool.",
   "tool": {
@@ -33,7 +33,7 @@
     },
     "plans": {
       "endowment": {
-        "jeevan-utsav-calculator": "LIC Jeevan Utsav (871 / 883)",
+        "jeevan-utsav-calculator": "LIC Jeevan Utsav (771 / 883)",
         "lic-jeevan-umang-calculator": "LIC Jeevan Umang (945 / 745)",
         "lic-jeevan-anand-calculator": "LIC New Jeevan Anand (915 / 715)",
         "lic-jeevan-lakshya-calculator": "LIC Jeevan Lakshya (933 / 733)",
@@ -42,7 +42,7 @@
       },
       "whole_life": {
         "lic-jeevan-umang-calculator": "LIC Jeevan Umang (945 / 745)",
-        "jeevan-utsav-calculator": "LIC Jeevan Utsav (871 / 883)"
+        "jeevan-utsav-calculator": "LIC Jeevan Utsav (771 / 883)"
       },
       "term_insurance": {
         "lic-term-insurance": "LIC Tech Term (954 / 854)",
@@ -55,7 +55,7 @@
         "lic-smart-pension-calculator": "LIC Smart Pension (Plan 879 — Immediate Annuity)",
         "lic-new-jeevan-dhara-ii-calculator": "LIC New Jeevan Dhara-II (Plan 892 — Deferred Annuity)",
         "lic-new-pension-plus-calculator": "LIC New Pension Plus (Plan 867 — ULIP)",
-        "lic-jeevan-akshay-vii-calculator": "LIC Jeevan Akshay-VII (Plan 857)",
+        "lic-jeevan-akshay-vii-calculator": "LIC Jeevan Akshay-VII (Plan 857 · Legacy)",
         "lic-saral-pension-calculator": "LIC Saral Pension (Plan 862)",
         "nps-calculator": "NPS Calculator",
         "apy-calculator": "APY Calculator",
@@ -90,7 +90,7 @@
         "content": [
           {
             "type": "paragraph",
-            "text": "Buying a life insurance policy from the Life Insurance Corporation of India (LIC) is one of the most trusted financial commitments in Indian households. However, deciphering actuarial sales brochures, modal loading charges, High Sum Assured (HSA) rebates, and variable bonus declarations across popular plans like <a href='/{lang}/lic-jeevan-labh-calculator' class='text-primary hover:underline'>Jeevan Labh (Plan 936/736)</a>, <a href='/{lang}/lic-jeevan-anand-calculator' class='text-primary hover:underline'>New Jeevan Anand (Plan 915/715)</a>, <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline'>Jeevan Umang (Plan 945/745)</a>, <a href='/{lang}/jeevan-utsav-calculator' class='text-primary hover:underline'>Jeevan Utsav (Plan 871/883)</a>, <a href='/{lang}/lic-term-insurance' class='text-primary hover:underline'>LIC Tech Term (Plan 954/854)</a>, and <a href='/{lang}/lic-digi-term-calculator' class='text-primary hover:underline'>LIC Digi Term (Plan 876)</a> can quickly become overwhelming."
+            "text": "Buying a life insurance policy from the Life Insurance Corporation of India (LIC) is one of the most trusted financial commitments in Indian households. However, deciphering actuarial sales brochures, modal loading charges, High Sum Assured (HSA) rebates, and variable bonus declarations across popular plans like <a href='/{lang}/lic-jeevan-labh-calculator' class='text-primary hover:underline'>Jeevan Labh (Plan 936/736)</a>, <a href='/{lang}/lic-jeevan-anand-calculator' class='text-primary hover:underline'>New Jeevan Anand (Plan 915/715)</a>, <a href='/{lang}/lic-jeevan-umang-calculator' class='text-primary hover:underline'>Jeevan Umang (Plan 945/745)</a>, <a href='/{lang}/jeevan-utsav-calculator' class='text-primary hover:underline'>Jeevan Utsav (Plan 771 / 883)</a>, <a href='/{lang}/lic-term-insurance' class='text-primary hover:underline'>LIC Tech Term (Plan 954/854)</a>, and <a href='/{lang}/lic-digi-term-calculator' class='text-primary hover:underline'>LIC Digi Term (Plan 876)</a> can quickly become overwhelming."
           },
           {
             "type": "paragraph",
@@ -105,7 +105,7 @@
       {
         "id": "plan-eligibility-and-feature-comparison-matrix",
         "icon": "Layers",
-        "title": "LIC Policy Plan Eligibility & Feature Comparison Matrix (Plans 936, 915, 945, 933, 871)",
+        "title": "LIC Policy Plan Eligibility & Feature Comparison Matrix (Plans 736, 715, 745, 733, 771/883)",
         "content": [
           {
             "type": "paragraph",
@@ -155,7 +155,7 @@
                 "Child plan: Premiums waived on death + 10% annual income benefit."
               ],
               [
-                "<a href='/{lang}/jeevan-utsav-calculator' class='text-primary font-bold hover:underline'>Jeevan Utsav (Plan 871 / 883)</a>",
+                "<a href='/{lang}/jeevan-utsav-calculator' class='text-primary font-bold hover:underline'>Jeevan Utsav (Plan 771 / 883)</a>",
                 "90 Days to 65 Yrs",
                 "100 - Age Yrs",
                 "5 to 16 Yrs",

@@ -65,7 +65,7 @@ export default async function LicJeevanAkshayCalculatorPage({
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "LIC Jeevan Akshay-VII (Plan 857) Pension Calculator",
+    name: "LIC Jeevan Akshay-VII (Plan 857 — Withdrawn / Existing Policyholder) Pension Calculator",
     url: pageUrl,
     applicationCategory: "FinanceApplication",
     operatingSystem: "Web",
@@ -90,7 +90,7 @@ export default async function LicJeevanAkshayCalculatorPage({
       logo: { "@type": "ImageObject", url: `${siteUrl}/icon.svg` },
     },
     datePublished: "2026-12-22",
-    dateModified: "2026-12-22",
+    dateModified: "2026-12-25",
   };
 
   return (
@@ -100,10 +100,10 @@ export default async function LicJeevanAkshayCalculatorPage({
       pageDict={dict}
       h1={dict.h1}
       description={dict.hero_subtitle}
-      lastUpdated="December 2026"
+      lastUpdated="25 December 2026"
       calculator={<LicJeevanAkshayCalculator />}
       faqs={dict.faqs}
-      faqTitle="LIC Jeevan Akshay-VII (Plan 857) FAQs"
+      faqTitle={(dict as any).faq_title || "LIC Jeevan Akshay-VII (Plan 857 — Legacy Servicing) FAQs"}
       pageUrl={pageUrl}
     >
       <script

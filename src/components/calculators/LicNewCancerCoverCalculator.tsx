@@ -133,7 +133,7 @@ export function LicNewCancerCoverCalculator() {
                 <ShieldCheck className="mr-1 h-3.5 w-3.5" />
                 0% GST (Sep 2025)
               </Badge>
-              <Badge variant="outline">Active Plan 908</Badge>
+              <Badge variant="outline">Plan 908 · UIN: 512N370V01</Badge>
             </div>
           </div>
         </CardHeader>
