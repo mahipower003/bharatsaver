@@ -2,14 +2,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 /**
- * Post-Build & Dictionary Verification Gate (`npm run verify:seo`)
+ * Post-Build & CI Technical SEO, Encoding & Regulatory Guardrail (`npm run verify:seo`)
  *
- * Verifies:
- * 1. Zero CP1252/UTF-8 mojibake sequences across all 500+ dictionary JSON files.
+ * Enforces Blueprint Phase 6 Exit Gates:
+ * 1. Zero CP1252/UTF-8 mojibake sequences across all 510+ dictionary JSON files and built HTML.
  * 2. Zero cross-script leaks across hi, mr, ta, and te dictionaries.
- * 3. Zero unverified "CFP" / "Certified Financial Planner" / "Chaubey" claims in dictionaries or source.
+ * 3. Zero unverified "CFP" / "Certified Financial Planner" / "Chaubey" claims.
  * 4. Zero trailing "| BharatSaver" brand suffixes in dictionary meta_title fields.
- * 5. Built static HTML files in `.next/server/app` (when present after `next build`):
+ * 5. Zero internal links to redirected, soft-404, or noindex legacy slugs across src/.
+ * 6. Quarterly regulatory calendar check: warns if statutory-rates.ts lastVerifiedAt is >100 days old.
+ * 7. Built static HTML files in `.next/server/app`:
  *    - `<html lang="...">` matches each route's `[lang]` directory 100% of the time.
  *    - Zero duplicate brand `<title>` tags (`BharatSaver` appearing 2+ times).
  *    - Zero hardcoded `"Updated Aug 2026"` card badges.
@@ -23,22 +25,21 @@ const CREDENTIAL_LEAK_RE =
 
 const META_TITLE_BRAND_RE = /\s*(?:\||—|–|-)\s*BharatSaver(?:\.com)?\s*$/i;
 
-// Disallowed foreign Indic/Vietnamese scripts per locale
 const FORBIDDEN_SCRIPT_BY_LOCALE = {
-  hi: /[\u0B80-\u0BFF\u0C00-\u0C7F\u0C80-\u0CFF]/, // Tamil, Telugu, Kannada
-  mr: /[\u0B80-\u0BFF\u0C00-\u0C7F\u0C80-\u0CFF]/, // Tamil, Telugu, Kannada
-  ta: /[\u0900-\u097F\u0C00-\u0C7F\u0C80-\u0CFF\u1EA0-\u1EF9]/, // Devanagari, Telugu, Kannada, Vietnamese extended
-  te: /[\u0900-\u097F\u0B80-\u0BFF\u0C80-\u0CFF\u1EA0-\u1EF9]/, // Devanagari, Tamil, Kannada, Vietnamese extended
+  hi: /[\u0B80-\u0BFF\u0C00-\u0C7F\u0C80-\u0CFF]/,
+  mr: /[\u0B80-\u0BFF\u0C00-\u0C7F\u0C80-\u0CFF]/,
+  ta: /[\u0900-\u097F\u0C00-\u0C7F\u0C80-\u0CFF\u1EA0-\u1EF9]/,
+  te: /[\u0900-\u097F\u0B80-\u0BFF\u0C80-\u0CFF\u1EA0-\u1EF9]/,
 };
 
-function walkFiles(dir, extFilter) {
+function walkFiles(dir, exts) {
   const out = [];
   if (!fs.existsSync(dir)) return out;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      out.push(...walkFiles(full, extFilter));
-    } else if (!extFilter || full.endsWith(extFilter)) {
+      out.push(...walkFiles(full, exts));
+    } else if (!exts || exts.some((ext) => full.endsWith(ext))) {
       out.push(full);
     }
   }
@@ -51,8 +52,26 @@ function fail(msg) {
   failures++;
 }
 
+// 0. Quarterly Regulatory Calendar Staleness Check (>100 days warning)
+const statutoryPath = path.resolve('src/data/statutory-rates.ts');
+if (fs.existsSync(statutoryPath)) {
+  const statSrc = fs.readFileSync(statutoryPath, 'utf8');
+  const m = statSrc.match(/lastVerifiedAt:\s*'(\d{4}-\d{2}-\d{2})'/);
+  if (m) {
+    const verifiedTs = Date.parse(`${m[1]}T00:00:00Z`);
+    const ageDays = Math.floor((Date.now() - verifiedTs) / (1000 * 60 * 60 * 24));
+    if (ageDays > 100) {
+      console.warn(
+        `WARN [Quarterly Regulatory Calendar]: statutory-rates.ts lastVerifiedAt (${m[1]}) is ${ageDays} days old (>100 days). Review CBIC, CBDT, EPFO & MoF Small Savings notifications.`
+      );
+    } else {
+      console.log(`Statutory rates freshness verified: ${m[1]} (${Math.max(0, ageDays)}d old).`);
+    }
+  }
+}
+
 // 1. Audit all dictionary JSON files
-const dictFiles = walkFiles(path.resolve('src/dictionaries'), '.json');
+const dictFiles = walkFiles(path.resolve('src/dictionaries'), ['.json']);
 for (const file of dictFiles) {
   const rel = path.relative(process.cwd(), file).replace(/\\/g, '/');
   const raw = fs.readFileSync(file, 'utf8');
@@ -75,13 +94,10 @@ for (const file of dictFiles) {
     fail(`Trailing brand suffix in meta_title of ${rel}: "${parsed.meta_title}"`);
   }
 
-  // Determine locale of dictionary file (excluding intentional language switcher native labels)
   const parts = rel.split('/');
-  const localeCandidate =
-    parts.length === 3 ? path.basename(parts[2], '.json') : parts[2];
+  const localeCandidate = parts.length === 3 ? path.basename(parts[2], '.json') : parts[2];
   const forbiddenRe = FORBIDDEN_SCRIPT_BY_LOCALE[localeCandidate];
   if (forbiddenRe) {
-    // Strip any intentional native-language switcher maps if present
     const clone = structuredClone(parsed);
     if (clone.languages) delete clone.languages;
     if (clone.header?.languages) delete clone.header.languages;
@@ -100,12 +116,57 @@ for (const file of dictFiles) {
 
 console.log(`Audited ${dictFiles.length} dictionary JSON files.`);
 
-// 2. Audit built static HTML files in .next/server/app (if built)
+// 2. Audit internal hrefs across src/ for redirected, soft-404, or noindex slugs
+const calcsSrc = fs.readFileSync(path.resolve('src/data/calculators.ts'), 'utf8');
+const validSlugs = new Set([...calcsSrc.matchAll(/slug:\s*'([^']+)'/g)].map((m) => m[1]));
+for (const s of [
+  'calculators',
+  'guides',
+  'blog',
+  'about',
+  'contact',
+  'terms',
+  'privacy-policy',
+  'disclaimer',
+  'editorial-policy',
+  'author/mahesh-chaube',
+  'search',
+]) {
+  validSlugs.add(s);
+}
+const prodGroupsSrc = fs.readFileSync(path.resolve('src/lib/product-groups.ts'), 'utf8');
+const validGroups = new Set([...prodGroupsSrc.matchAll(/id:\s*'([^']+)'/g)].map((m) => m[1]));
+
+const srcFiles = walkFiles(path.resolve('src'), ['.json', '.ts', '.tsx']);
+const hrefRe =
+  /href=(?:\\?['"]|\{`)\/(?:\{lang\}|\$\{[a-zA-Z.]+\}|en|hi|mr|ta|te)\/([a-z0-9-\/]+)(?:[#?'"}`\\])/gi;
+
+for (const f of srcFiles) {
+  const rel = path.relative(process.cwd(), f).replace(/\\/g, '/');
+  if (rel.includes('locale-readiness.ts') || rel.includes('lic-vs-sip/')) continue;
+  const txt = fs.readFileSync(f, 'utf8');
+  for (const m of txt.matchAll(hrefRe)) {
+    const slug = m[1].replace(/\/+$/, '');
+    if (!slug) continue;
+    if (slug.startsWith('category/')) {
+      const grp = slug.slice('category/'.length);
+      if (!validGroups.has(grp)) {
+        fail(`Invalid category internal link in ${rel}: /${slug}`);
+      }
+    } else if (!validSlugs.has(slug)) {
+      fail(`Non-canonical / redirected / noindex internal link in ${rel}: /${slug}`);
+    }
+  }
+}
+
+// 3. Audit built static HTML files in .next/server/app
 const builtAppDir = path.resolve('.next/server/app');
-const htmlFiles = walkFiles(builtAppDir, '.html');
+const htmlFiles = walkFiles(builtAppDir, ['.html']);
 
 if (htmlFiles.length === 0) {
-  console.warn('WARN: No built HTML files found in .next/server/app — run after `npx next build` for full HTML audit.');
+  console.warn(
+    'WARN: No built HTML files found in .next/server/app — run after `npx next build` for full HTML audit.'
+  );
 } else {
   let langChecked = 0;
   let duplicateBrandTitles = 0;
@@ -116,7 +177,6 @@ if (htmlFiles.length === 0) {
     const firstSeg = rel.split('/')[0].replace(/\.html$/, '');
     const html = fs.readFileSync(file, 'utf8');
 
-    // Check <html lang="..."> on localized routes
     if (['en', 'hi', 'mr', 'ta', 'te'].includes(firstSeg)) {
       langChecked++;
       const langAttrMatch = html.match(/<html[^>]*\blang="([^"]+)"/i);
@@ -129,7 +189,6 @@ if (htmlFiles.length === 0) {
       }
     }
 
-    // Check <title> for duplicate BharatSaver brand suffix
     const titleMatch = html.match(/<title>([^<]*)<\/title>/i);
     if (titleMatch) {
       const titleText = titleMatch[1];
@@ -160,4 +219,4 @@ if (failures > 0) {
   process.exit(1);
 }
 
-console.log('\nAll SEO, HTML, UTF-8 encoding, cross-script, and E-E-A-T checks PASSED (0 errors).');
+console.log('\nAll SEO, HTML, UTF-8 encoding, cross-script, internal-link, and E-E-A-T checks PASSED (0 errors).');

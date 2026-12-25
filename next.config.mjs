@@ -36,6 +36,11 @@ const nextConfig = {
         destination: '/:lang/mutual-fund-screener',
         permanent: true,
       },
+      {
+        source: '/:lang/category/lic-life',
+        destination: '/:lang/calculators',
+        permanent: true,
+      },
     ];
   },
   async headers() {

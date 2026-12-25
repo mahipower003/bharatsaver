@@ -40,7 +40,7 @@ export function LicMoneyBack20Calculator() {
     const saRebate = safeSA >= 1000000 ? 2.5 : safeSA >= 500000 ? 1.5 : 0;
     const netRate = Math.max(20, baseRate - saRebate);
 
-    const annualBase = (safeSA / 1000) * netRate * 0.98;
+    const annualBase = Math.round((safeSA / 1000) * netRate * 0.98);
     // 0% GST on individual life policies w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025)
     const firstYearTotal = annualBase;
     const renewalYearTotal = annualBase;
@@ -179,7 +179,7 @@ export function LicMoneyBack20Calculator() {
         <CardHeader>
           <CardTitle className="text-base">20-Year Money Back Payout Schedule</CardTitle>
         </CardHeader>
-        <CardContent>
+        <CardContent className="overflow-x-auto">
           <Table>
             <TableHeader>
               <TableRow>

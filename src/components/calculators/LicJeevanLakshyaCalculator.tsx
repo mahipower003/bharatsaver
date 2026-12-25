@@ -56,7 +56,7 @@ export function LicJeevanLakshyaCalculator() {
     const riderRate = (addbRider ? 1.0 : 0) + (termRider ? 2.5 : 0);
     const netRate = Math.max(10, baseRate - saRebate + riderRate);
 
-    const annualBasePremium = (safeSA / 1000) * netRate * 0.98;
+    const annualBasePremium = Math.round((safeSA / 1000) * netRate * 0.98);
     // 0% GST on individual life & rider premiums w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025)
     const firstYearTotal = annualBasePremium;
     const renewalYearTotal = annualBasePremium;

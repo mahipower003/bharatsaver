@@ -54,7 +54,7 @@ export function LicAmritbaalCalculator() {
     const saRebate = safeSA >= 1000000 ? 3 : safeSA >= 500000 ? 1.5 : 0;
     const netRate = Math.max(50, baseRate - saRebate);
 
-    const basePremium = (safeSA / 1000) * netRate;
+    const basePremium = Math.round((safeSA / 1000) * netRate);
     const isSingle = pptOption === 'single';
     // 0% GST on individual life insurance policies w.e.f. 22 Sep 2025 (CBIC Notification No. 16/2025-Central Tax (Rate))
     const firstYearTotal = basePremium;

@@ -9,7 +9,7 @@ import { FileText, Download, TrendingUp, Star, AlertTriangle, CheckCircle, HelpC
 import Link from "next/link";
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import { CalculatorPageLayout } from "@/components/layout/CalculatorPageLayout";
-import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots } from '@/lib/seo';
+import { buildAlternates, buildOpenGraph, buildTwitterCard, buildLocaleRobots, buildArticleSchema, stripBrandSuffix } from '@/lib/seo';
 
 export async function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ lang: locale }));
@@ -20,23 +20,18 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
   const pageDict = (await import(`@/dictionaries/${lang}/tax-regime-calculator.json`)).default;
   const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
   const pageUrl = `${siteUrl}/${lang}/tax-regime-calculator`;
-  const ogImageUrl = `${siteUrl}/images/tax-regime-calculator-online.png`;
+  const ogImageUrl = `${siteUrl}/images/tax-regime-calculator-online.png`;
+
+
 
   return {
-    title: pageDict.meta_title,
+    title: stripBrandSuffix(pageDict.meta_title),
     description: pageDict.meta_description,
-    openGraph: {
-      title: pageDict.meta_title,
-      description: pageDict.meta_description,
-      url: pageUrl,
-      images: [{ url: ogImageUrl, width: 1200, height: 630, alt: 'BharatSaver Tax Regime Calculator' }],
-      "locale": lang === 'en' ? 'en_IN' : lang,
-      type: 'website',
-    },
+    openGraph: buildOpenGraph(lang, '/tax-regime-calculator', pageDict.meta_title, pageDict.meta_description, ogImageUrl),
     twitter: buildTwitterCard(pageDict.meta_title, pageDict.meta_description, ogImageUrl),
     robots: buildLocaleRobots(lang, '/tax-regime-calculator'),
     alternates: buildAlternates(lang, '/tax-regime-calculator'),
-      };
+  };
 }
 
 export default async function TaxRegimeCalculatorPage({ params }: { params: Promise<{ lang: Locale }> }) {
@@ -52,63 +47,33 @@ export default async function TaxRegimeCalculatorPage({ params }: { params: Prom
   const ogImageUrl = `${siteUrl}/images/tax-regime-calculator-online.png`;
 
 
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": pageUrl
-    },
-    "headline": "Tax Regime Calculator 2025 — Compare Old vs New Tax Regime (India)",
-    "description": "Enter your salary and deductions to instantly compare tax under the old vs new regime. Updated for FY 2025-26 — includes HRA, 80C, 80D, and worked examples. Free downloadable summary & ITR filing options.",
-    "image": ogImageUrl,
-    "author": {
-      "@type": "Person",
-      "name": "Mahesh Chaube",
-      "url": `${siteUrl}/${lang}/author/mahesh-chaube`,
-      "sameAs": "https://www.linkedin.com/in/mahi003/"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "BharatSaver",
-      "logo": {
-        "@type": "ImageObject",
-        "url": `${siteUrl}/icon.svg`
-      }
-    },
-    "review": {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Laveena Vijayi",
-          "jobTitle": "Finance Editor"
-        },
-        "reviewBody": "This calculator provides an accurate comparison based on the latest tax slabs for FY 2024-25, including detailed deduction options like HRA and 80C, which is essential for informed decision-making."
-    },
-    "about": ["Income Tax Calculator", "Old vs New Tax Regime", "Tax Planning India"],
-    "datePublished": "2024-07-30",
-    "dateModified": "2026-11-29"
-  };
-
+  const articleSchema = buildArticleSchema({
+    lang,
+    path: '/tax-regime-calculator',
+    headline: pageDict.h1 || 'Old vs New Tax Regime Calculator (Tax Year 2026–27 / FY 2026–27)',
+    description:
+      pageDict.meta_description ||
+      'Compare Old vs New Income Tax Regime for Tax Year 2026–27 (AY 2027–28) under the Income-tax Act, 2025 with ₹75,000 standard deduction, ₹60,000 rebate up to ₹12L (₹12.75L salaried), marginal relief, 8-Metro HRA & 80C.',
+    ogImageUrl,
+    datePublished: '2024-07-30',
+    dateModified: '2026-12-25',
+    about: ['Income Tax Calculator', 'Old vs New Tax Regime', 'Income-tax Act 2025', 'Tax Year 2026-27'],
+  });
 
   const softwareSchema = {
-    "@context":"https://schema.org",
-    "@type":"SoftwareApplication",
-    "name":"Tax Regime Calculator",
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": pageDict.h1 || "Tax Regime Calculator (Tax Year 2026–27)",
     "url": pageUrl,
-    "applicationCategory":"FinanceApplication",
-    "operatingSystem":"Web",
-    "description": "Compare old vs new tax regime for salaried and self-employed in India (FY 2024-25 / AY 2025-26). Includes HRA, 80C, 80D, home loan and CSV export.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "description":
+      "Compare Old vs New Tax Regime for salaried and self-employed taxpayers in India for Tax Year 2026–27 (FY 2026–27 / AY 2027–28) with ₹75k standard deduction, ₹12L zero-tax rebate, marginal relief, HRA, 80C, 80D, and CSV export.",
     "offers": {
-      "@type":"Offer",
+      "@type": "Offer",
       "url": pageUrl,
-      "price":"0",
-      "priceCurrency":"INR"
+      "price": "0",
+      "priceCurrency": "INR"
     }
   };
   return (
@@ -121,7 +86,7 @@ export default async function TaxRegimeCalculatorPage({ params }: { params: Prom
       pageDict={pageDict}
       h1={pageDict.h1}
       description={pageDict.description}
-      lastUpdated="November 2026"
+      lastUpdated="December 2026"
       calculator={<TaxRegimeCalculator dictionary={pageDict} />}
       faqs={pageDict.faqs}
       faqTitle={pageDict.faq_title}

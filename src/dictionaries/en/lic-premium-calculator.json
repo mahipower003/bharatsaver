@@ -408,7 +408,7 @@
             "items": [
               "<strong>Statutory Guarantee (Section 37 of LIC Act 1956):</strong> Under Section 37 of the LIC Act, 1956, sums assured and declared bonuses under LIC policies are guaranteed as to payment in cash by the Central Government, subject to policy terms and conditions. Mutual funds carry market risks.",
               "<strong>Internal Rate of Return (IRR):</strong> LIC endowment plans typically deliver net tax-free returns of <strong>5.2% to 5.8% IRR</strong>. Equity SIPs historically return 12% to 14% CAGR, but with market volatility.",
-              "<strong>Tax Exemptions:</strong> Premiums qualify for Section 80C deductions up to ₹1,50,000, while maturity payouts are completely tax-free under Section 10(10D)."
+              "<strong>Tax Exemptions:</strong> Premiums qualify for Section 80C / Section 123 deductions up to ₹1,50,000 (<strong>Old Tax Regime only</strong>), while maturity payouts qualify for exemption under Section 10(10D) / Section 11 when annual non-ULIP premiums stay within ₹5,00,000/yr (₹2,50,000/yr for ULIPs) and ≤10% of Basic Sum Assured."
             ]
           }
         ]
@@ -427,11 +427,11 @@
               },
               {
                 "q": "What is the premium for an LIC policy with ₹1 Lakh Sum Assured?",
-                "a": "For a ₹1,00,000 Sum Assured policy (e.g. Jeevan Anand Plan 915/715 for a 30-year-old over a 25-year term), the base annual premium is approximately <strong>₹3,750 per year</strong> plus applicable GST. Use our tool above to calculate exact age-specific premiums for ₹1 Lakh coverage."
+                "a": "For a ₹1,00,000 Sum Assured policy (e.g. Jeevan Anand Plan 915/715 for a 30-year-old over a 25-year term), the base annual premium is approximately <strong>₹3,750 per year</strong> (at <strong>0% GST</strong> w.e.f. 22 September 2025). Use our tool above to calculate exact age-specific premiums for ₹1 Lakh coverage."
               },
               {
-                "q": "What is the difference between LIC Jeevan Labh Plan 936 and legacy Plan 736?",
-                "a": "Plan 736 was the legacy version of Jeevan Labh. In recent years, LIC updated policy numbers to comply with IRDAI guidelines (Plan 736 became Plan 936). The core policy benefits (16, 21, and 25-year terms with limited premium payment terms of 10, 15, and 16 years) remain fundamentally identical."
+                "q": "What is the difference between active LIC Jeevan Labh Plan 736 and legacy Plan 936?",
+                "a": "Plan 936 was the earlier pre-October 2024 version of Jeevan Labh. Effective 1 October 2024, LIC introduced active Plan 736 (UIN: 512N304V03) to comply with the IRDAI June 2024 Master Circular—adding 1-year Special Surrender Value (SSV) eligibility and a ₹2,00,000 minimum Sum Assured while keeping the 16/21/25-year terms (10/15/16-year PPT) intact."
               },
               {
                 "q": "How does LIC Jeevan Lakshya (Plan 933 / 733) protect a child's future?",
@@ -451,7 +451,7 @@
               },
               {
                 "q": "Are LIC maturity payouts 100% tax-free?",
-                "a": "Yes. Maturity benefits from LIC policies issued before April 1, 2023, are completely tax-free under Section 10(10D) of the Income Tax Act. For policies issued after April 1, 2023, maturity returns remain tax-free as long as total annual premiums across non-ULIP policies do not exceed ₹5,00,000."
+                "a": "Death claims are 100% tax-free without any cap. Maturity benefits qualify for exemption under Section 10(10D) (Section 11 of the Income-tax Act, 2025) provided annual premium does not exceed 10% of Basic Sum Assured AND, for non-ULIP policies issued on or after 1 April 2023, aggregate annual premiums do not exceed ₹5,00,000 (₹2,50,000 for ULIPs issued on/after 1 Feb 2021); otherwise net gain is taxable with 2% TDS u/s 194DA."
               },
               {
                 "q": "Can I take a loan against my active LIC policy?",
@@ -469,7 +469,7 @@
     "disclaimer": "All premium estimates and bonus projections are indicative only, calculated based on official LIC tabular rates and historic bonus declarations. Actual premiums may vary based on medical underwriting. Please consult an authorized LIC agent or refer to official LIC brochures before purchasing."
   },
   "og_title": "LIC Premium Calculator 2026 — All Plans",
-  "og_description": "Free LIC premium calculator for all plans. Get yearly & monthly premium with GST, maturity amount & plan comparison. Instant results.",
+  "og_description": "Free LIC premium calculator for all plans (0% GST w.e.f. 22 Sep 2025). Get yearly & monthly premium, bonus maturity & plan comparison.",
   "seo_sources": [
     {
       "label": "LIC of India – Official Plan Brochures",

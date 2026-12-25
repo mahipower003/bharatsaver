@@ -3,7 +3,7 @@
 import { useMemo } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { ArrowRight, Sparkles } from 'lucide-react';
+import { ArrowRight, FolderOpen, Sparkles } from 'lucide-react';
 import { calculators } from '@/data/calculators';
 import type { Locale } from '@/lib/i18n-config';
 import { getCategoryBySlug, getCalculatorsByCategory } from '@/lib/categories';
@@ -35,6 +35,25 @@ const GRADIENTS = [
   'from-orange-500/10 to-amber-500/10 border-orange-200 dark:border-orange-800',
 ];
 
+/**
+ * Salary, small-savings & retirement tools that connect directly into the
+ * Tax Year 2026–27 Old vs New Tax Regime Calculator decision pathway.
+ */
+const SALARY_AND_TAX_PATHWAY_SLUGS = new Set([
+  'epf-calculator',
+  'ppf-calculator',
+  'nps-calculator',
+  'hra-exemption-calculator',
+  'gratuity-calculator',
+  'ups-pension-calculator',
+  'ssy-calculator',
+  'nsc-calculator',
+  'retirement-corpus-calculator',
+  'scss-calculator',
+  'post-office-td-calculator',
+  'ppf-vs-nps-calculator',
+]);
+
 interface RelatedCalculatorsWidgetProps {
   lang: Locale;
   title?: string;
@@ -42,24 +61,57 @@ interface RelatedCalculatorsWidgetProps {
 }
 
 /**
- * Deterministic SSR-compatible related tools widget:
- * Renders same-pillar internal links directly in static HTML (zero skeleton CLS, 100% crawlable).
+ * Deterministic SSR-compatible Decision-Pathway Internal Linking Widget:
+ * - LIC policies connect directly to LIC IRR/XIRR, LIC vs SIP, and LIC Surrender / Paid-Up Value + LIC Policies Hub.
+ * - Salary, retirement & tax-saving schemes connect directly to Tax Year 2026–27 Old vs New Tax Regime Calculator + Pillar Hub.
  */
 export function RelatedCalculatorsWidget({
   lang,
-  title = 'Related Tools in This Category',
+  title = 'Next Decision Steps & Related Calculators',
   count = 3,
 }: RelatedCalculatorsWidgetProps) {
   const pathname = usePathname() || '';
 
-  const picks = useMemo(() => {
+  const { picks, currentCategory } = useMemo(() => {
     const currentSlug = pathname.split('/').filter(Boolean).pop() ?? '';
     const seed = hashSlugToSeed(currentSlug || 'bharatsaver');
-    const currentCategory = getCategoryBySlug(currentSlug);
+    const category = getCategoryBySlug(currentSlug);
+    const bySlug = new Map(calculators.filter((c) => !c.noindex).map((c) => [c.slug, c]));
 
-    const sameCategoryPool = currentCategory
+    const prioritySlugs: string[] = [];
+
+    if (category?.id === 'lic-insurance') {
+      // Pure term / health vs savings/endowment LIC decision pathways
+      if (currentSlug.includes('term') || currentSlug.includes('kavach') || currentSlug.includes('cancer') || currentSlug.includes('health')) {
+        prioritySlugs.push('lic-term-insurance', 'lic-riders-guide', 'lic-vs-sip-calculator', 'lic-plan-selector');
+      } else {
+        prioritySlugs.push(
+          'lic-irr-calculator',
+          'lic-vs-sip-calculator',
+          currentSlug === 'lic-surrender-value-calculator' ? 'lic-paid-up-value' : 'lic-surrender-value-calculator',
+          'lic-5-lakh-tax-free-guide'
+        );
+      }
+    } else if (SALARY_AND_TAX_PATHWAY_SLUGS.has(currentSlug)) {
+      prioritySlugs.push('tax-regime-calculator');
+      if (currentSlug === 'hra-exemption-calculator' || currentSlug === 'gratuity-calculator') {
+        prioritySlugs.push('epf-calculator', 'nps-calculator');
+      } else if (currentSlug === 'epf-calculator') {
+        prioritySlugs.push('nps-calculator', 'gratuity-calculator');
+      }
+    }
+
+    const priorityItems = prioritySlugs
+      .filter((s) => s !== currentSlug && bySlug.has(s))
+      .map((s) => bySlug.get(s)!);
+
+    const prioritySet = new Set(priorityItems.map((c) => c.slug));
+
+    const sameCategoryPool = category
       ? seededShuffle(
-          getCalculatorsByCategory(currentCategory.id).filter((c) => c.slug !== currentSlug),
+          getCalculatorsByCategory(category.id).filter(
+            (c) => c.slug !== currentSlug && !prioritySet.has(c.slug)
+          ),
           seed
         )
       : [];
@@ -69,12 +121,16 @@ export function RelatedCalculatorsWidget({
         (c) =>
           !c.noindex &&
           c.slug !== currentSlug &&
+          !prioritySet.has(c.slug) &&
           !sameCategoryPool.some((sc) => sc.slug === c.slug)
       ),
       seed ^ 0x9e3779b9
     );
 
-    return [...sameCategoryPool, ...fallbackPool].slice(0, count);
+    return {
+      picks: [...priorityItems, ...sameCategoryPool, ...fallbackPool].slice(0, count),
+      currentCategory: category,
+    };
   }, [pathname, count]);
 
   if (picks.length === 0) return null;
@@ -84,9 +140,20 @@ export function RelatedCalculatorsWidget({
       aria-label="Related calculators"
       className="mt-12 rounded-2xl border bg-gradient-to-br from-muted/40 to-muted/10 p-6 shadow-sm"
     >
-      <div className="mb-6 flex items-center gap-2">
-        <Sparkles className="h-5 w-5 text-primary shrink-0" aria-hidden="true" />
-        <h2 className="text-xl font-bold tracking-tight">{title}</h2>
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-2">
+          <Sparkles className="h-5 w-5 text-primary shrink-0" aria-hidden="true" />
+          <h2 className="text-xl font-bold tracking-tight">{title}</h2>
+        </div>
+        {currentCategory && (
+          <Link
+            href={`/${lang}/calculators#${currentCategory.id}`}
+            className="inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-bold text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
+          >
+            <FolderOpen className="h-3.5 w-3.5" />
+            <span>Explore All {currentCategory.shortName} →</span>
+          </Link>
+        )}
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

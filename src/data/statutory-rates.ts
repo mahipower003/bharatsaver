@@ -20,6 +20,7 @@ export const STATUTORY_EFFECTIVE_META = {
 export const INSURANCE_GST_RATES = {
   effectiveDate: '2025-09-22',
   notificationCitation: 'CBIC Notification No. 16/2025-Central Tax (Rate), w.e.f. 22 September 2025',
+  sourceUrl: 'https://cbic-gst.gov.in/',
   individualLifeBase: 0,
   individualLifeRenewal: 0,
   individualLifeSingle: 0,
@@ -56,6 +57,7 @@ export const LIFE_INSURANCE_TAX_RULES = {
   tdsThresholdSection194DA: 100000,
   citation2025Act:
     'Section 11 read with Schedule II (Sl. No. 2) & Section 123 (Old Tax Regime only) of the Income-tax Act, 2025 (formerly Section 10(10D) & Section 80C)',
+  sourceUrl: 'https://incometaxindia.gov.in/',
 } as const;
 
 export interface Section10_10DEvaluation {
@@ -146,6 +148,7 @@ export const EPFO_STATUTORY_2026 = {
   effectiveDate: '2026-09-17',
   citation:
     'Ministry of Labour & Employment Gazette Notification S.O. 5109(E) (w.e.f. 17 Sep 2026) & EPFO Circular dated 28 Sep 2026',
+  sourceUrl: 'https://www.epfindia.gov.in/',
   currentInterestRatePct: 8.25,
   wageCeilingPostSep2026: 25000,
   wageCeilingHistoricalPreSep2026: 15000,
@@ -168,6 +171,7 @@ export const HRA_STATUTORY_2026 = {
   effectiveDate: '2026-04-01',
   citation:
     'Rule 279 of the Income-tax Rules, 2026 (effective 1 April 2026, Tax Year 2026–27; replacing Rule 2A) read with Section 11 / Old Tax Regime',
+  sourceUrl: 'https://incometaxindia.gov.in/',
   metros50PctTaxYear2026_27: [
     'Mumbai',
     'Delhi',
@@ -192,6 +196,7 @@ export const HRA_STATUTORY_2026 = {
 export const INCOME_TAX_2026_27 = {
   citation:
     'Section 202 (Default New Tax Regime), Section 157 (Rebate up to ₹60,000), and Schedule XV (Old Tax Regime deductions) of the Income-tax Act, 2025 — Tax Year 2026–27',
+  sourceUrl: 'https://incometaxindia.gov.in/',
   cessRate: 0.04,
   newRegime: {
     standardDeductionSalaried: 75000,
@@ -305,6 +310,7 @@ export function computeIncomeTax2026_27(
 export const CAPITAL_GAINS_EQUITY_2026 = {
   effectiveDate: '2024-07-23',
   citation: 'Section 198 (formerly Section 112A) & Section 196 (formerly Section 111A) of the Income-tax Act, 2025',
+  sourceUrl: 'https://incometaxindia.gov.in/',
   ltcgRate: 0.125, // 12.5% without indexation
   ltcgAnnualExemptionLimit: 125000, // ₹1.25 Lakh per financial year
   stcgRate: 0.20, // 20% for holdings <= 12 months
@@ -314,6 +320,10 @@ export const CAPITAL_GAINS_EQUITY_2026 = {
  * 7. SMALL SAVINGS & SURRENDER BENCHMARKS (Q3/Q4 FY 2026–27)
  */
 export const SAVINGS_BENCHMARKS_2026 = {
+  reviewQuarterLabel: 'Q3 FY 2026–27',
+  nextReviewDue: '2026-12-31',
+  sourceUrl: 'https://dea.gov.in/',
+  irdaiSourceUrl: 'https://irdai.gov.in/',
   ppfRatePct: 7.1,
   ssyRatePct: 8.2,
   scssRatePct: 8.2,
