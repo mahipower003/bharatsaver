@@ -2,10 +2,10 @@
   "meta_title": "LIC ஜீவன் உத்ஸவ் கால்குலேட்டர் 2026 — திட்டம் 771 & 883 பிரீமியம் & 10% உத்தரவாத வருமானம்",
   "meta_description": "LIC ஜீவன் உத்ஸவ் (திட்டம் 771 & 883) பிரீமியம், ₹40/₹1,000 உத்தரவாத சேர்க்கை மற்றும் வாழ்நாள் 10% வருமானத்தை உடனே கணக்கிடுங்கள்.",
   "h1": "LIC ஜீவன் உத்ஸவ் கால்குலேட்டர் 2026 (திட்டம் 771 / 883) — 10% வாழ்நாள் வருமானம்",
-  "trust_blurb": "<em>Based on official LIC policy brochures and actuarial tables, Jeevan Utsav is different. This calculator is based on LIC’s official brochure (UIN 512N363V02), but my goal is to give you the clarity that official documents often lack. Let's find out if it's right for you.</em>",
+  "trust_blurb": "<em>Built from LIC’s official Jeevan Utsav policy brochures and actuarial structure (Plan 771 / legacy Plan 871 &amp; Single Premium Plan 883) to help you evaluate premiums, Guaranteed Additions, and 10% lifetime income options clearly.</em>",
   "calculator_ui": {
     "title": "Your Personal Jeevan Utsav Calculator (Plan 871)",
-    "description": "No jargon, just answers. Enter your details below, and I'll show you exactly what your premiums and guaranteed lifetime income could look like.",
+    "description": "No jargon, just clear numbers. Enter your policy parameters below to estimate your premiums, Guaranteed Additions, and lifetime income stream.",
     "inputs": {
       "age": "Your Current Age",
       "gender": "Gender",
@@ -22,7 +22,7 @@
         "label": "Optional Riders (Your Safety Net)",
         "addb": {
           "label": "Accidental Death & Disability Benefit",
-          "description": "My take: A crucial add-on. It provides an extra payout if an accident causes death or disability. A must-have for the primary earner."
+          "description": "Optional add-on providing an additional lump-sum or installment benefit in the event of accidental death or permanent disability."
         },
         "ab": {
           "label": "Accident Benefit",
@@ -66,11 +66,11 @@
         "subtitle": "Sum Assured on Death + Your Accrued Guaranteed Additions."
       },
       "disclaimer": {
-        "title": "My Honest Disclaimer",
+        "title": "Important Disclaimer",
         "body": "These numbers are crunched based on LIC's official documents for Jeevan Utsav (Plan 871, Plan 771 UIN: 512N363V02 · Single Premium Plan 883 UIN: 512N392V01). Think of this as a highly reliable estimate. Your final, official figures will come from LIC after their underwriting process."
       }
     },
-    "calculate_button": "Calculate My Jeevan Utsav Benefits",
+    "calculate_button": "Calculate Jeevan Utsav Benefits",
     "calculating": "Crunching the numbers..."
   },
   "sections": [
@@ -108,18 +108,18 @@
               "₹8 Lakh total"
             ]
           ],
-          "footer": "My Take: These are solid, guaranteed numbers in a world of market uncertainty. The real premiums will depend on LIC's final underwriting, but this gives you a rock-solid starting point."
+          "footer": "Key Takeaway: Guaranteed Additions and 10% lifetime payouts offer predictable cashflows without market volatility. Final premiums depend on LIC underwriting and official benefit illustrations."
         }
       ]
     },
     {
       "id": "what-is-plan",
       "icon": "HelpCircle",
-      "title": "My Plain-English Guide to LIC Jeevan Utsav (Plan 871)",
+      "title": "Complete Guide to LIC Jeevan Utsav (Plan 771 / Legacy 871)",
       "content": [
         {
           "type": "paragraph",
-          "text": "After analyzing dozens of plans, I can tell you Jeevan Utsav stands out. It’s a <strong>whole-life savings plan</strong> where you pay premiums for a short, fixed period (5-16 years) but get benefits for life. Here are the two things you absolutely need to know:"
+          "text": "Among traditional non-linked plans, Jeevan Utsav stands out as a <strong>whole-life guaranteed income plan</strong> where you pay premiums for a fixed period (5–16 years) and receive benefits up to age 100. Two core mechanics define the policy:"
         },
         {
           "type": "list",
@@ -130,19 +130,19 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>My advice:</strong> If you want a guaranteed income stream in retirement without the headaches of the stock market, Jeevan Utsav is one of the most compelling options LIC has launched in years. Compare it with retirement-focused tools like our <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS Calculator</a> to see how it fits your overall plan."
+          "text": "<strong>Bottom Line:</strong> For savers seeking a contractually guaranteed retirement income floor without equity market volatility, Jeevan Utsav provides predictable lifelong payouts. Compare its post-tax IRR against market-linked retirement options using our <a href='/{lang}/nps-calculator' class='text-primary hover:underline'>NPS Calculator</a>."
         }
       ]
     },
     {
       "id": "how-it-works",
       "icon": "Calculator",
-      "title": "How My Jeevan Utsav Premium Calculator Works (No Black Box Here)",
-      "description": "I believe in transparency. Here's the exact logic I've built into this tool, straight from LIC's rulebook.",
+      "title": "How the Jeevan Utsav Premium Calculator Works",
+      "description": "Full formula transparency: here is the exact actuarial benefit structure built into this calculator from LIC's official plan brochure.",
       "content": [
         {
           "type": "paragraph",
-          "text": "<h3>1. Your Premium Calculation</h3><p>I start with LIC's base premium rates and then add the standard 'modal loadings' to show you the precise cost for half-yearly, quarterly, or monthly payments. No surprises. You can see the full breakdown using our main <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC Premium Calculator</a>.</p><h3>2. Your Guaranteed Additions (GAs)</h3><p>This is your reward for staying invested. The formula is simple and powerful: <code>GA per year = (Your Sum Assured / 1000) × 40</code>. These are added every single year you pay premiums.</p><h3>3. Your Lifetime Income</h3><ul><li><strong>Regular Income:</strong> After your premium term and a 2-year deferment, you get a straight <code>10% × Your Sum Assured</code> every year, for life. Simple and predictable.</li><li><strong>Flexi Income:</strong> If you don't take the 10% income, it goes into a pot that grows at a <strong>guaranteed 5.5% compounded annually</strong>. My calculator shows you how this 'kitty' can grow over time.</li></ul><h3>4. Your Family's Protection (Death Benefit)</h3><p>This is crucial. The death benefit is your 'Sum Assured on Death' (which is equal to your Basic Sum Assured) plus all the Guaranteed Additions you've collected. Crucially, LIC guarantees this will never be less than 105% of all the premiums you've paid. It's a powerful safety net.</p>"
+          "text": "<h3>1. Your Premium Calculation</h3><p>The calculator starts with LIC's base tabular premium rates and applies standard modal loadings for half-yearly, quarterly, or monthly installments (with 0% GST on individual policies w.e.f. 22 September 2025). See a full breakdown on our <a href='/{lang}/lic-premium-calculator' class='text-primary hover:underline'>LIC Premium Calculator</a>.</p><h3>2. Your Guaranteed Additions (GAs)</h3><p>During the Premium Paying Term, Guaranteed Additions accrue annually at a fixed rate: <code>GA per year = (Basic Sum Assured / 1000) × 40</code>.</p><h3>3. Your Lifetime Income</h3><ul><li><strong>Regular Income:</strong> After the premium-paying term and deferment period, LIC pays <code>10% × Basic Sum Assured</code> every year for life.</li><li><strong>Flexi Income:</strong> Deferred annual payouts accumulate with LIC at <strong>5.5% p.a. compounded annually</strong>. This calculator projects how that accumulated balance grows over time.</li></ul><h3>4. Your Family's Protection (Death Benefit)</h3><p>The death benefit equals Sum Assured on Death (higher of Basic Sum Assured or 7× annualized premium) plus accrued Guaranteed Additions, subject to a minimum of 105% of total premiums paid.</p>"
         }
       ]
     },
@@ -171,23 +171,23 @@
           "items": [
             {
               "title": "The 'Early Bird' Plan: Age 30, ₹10L Cover, Regular Income",
-              "body": "<p><strong>Client's Goal:</strong> A simple, guaranteed income stream for retirement.</p><p><strong>My Suggestion:</strong> A 12-year premium term (PPT). They'll pay about <strong>₹85,500/year</strong>. Over 12 years, their total outgo is ~₹10.26 Lakh.</p><p><strong>The Payoff:</strong> During these 12 years, they accumulate <strong>₹4.8 Lakh in Guaranteed Additions</strong>. Two years after they stop paying, they start receiving <strong>₹1,00,000 every year for the rest of their life</strong>. That's the power of locking in a plan early.</p>"
+              "body": "<p><strong>Goal:</strong> A predictable, guaranteed annual income floor for retirement.</p><p><strong>Sample Structure:</strong> A 12-year premium paying term (PPT) at ~<strong>₹85,500/year</strong> (0% GST w.e.f. 22 Sep 2025), totaling ~₹10.26 Lakh over 12 years.</p><p><strong>Outcome:</strong> Over the 12-year PPT, the policy accrues <strong>₹4.80 Lakh in Guaranteed Additions</strong>. Two years after premium completion, it pays <strong>₹1,00,000 every year for life</strong>, plus Basic Sum Assured + GAs to the nominee upon death.</p>"
             },
             {
               "title": "The 'Mid-Career Boost': Age 40, ₹20L Cover, Flexi Income",
-              "body": "<p><strong>Client's Goal:</strong> Build a flexible fund for post-60 life, maybe for travel or a grandchild's education.</p><p><strong>My Suggestion:</strong> A 10-year PPT. Premium is ~₹2.1L/year. Over 10 years, they accumulate <strong>₹8 Lakh in GAs</strong>. Their annual income right is ₹2L (10% of ₹20L).</p><p><strong>The 'Flexi' Magic:</strong> Instead of taking the ₹2L yearly, they let it accumulate for 5 years. That pot grows at 5.5% compounded to over <strong>₹11 Lakh</strong>. Combined with their GAs, they now have a flexible fund of over <strong>₹19 Lakh</strong> to draw from as they wish.</p>"
+              "body": "<p><strong>Goal:</strong> Build a flexible post-60 reserve for milestones or supplementary retirement needs.</p><p><strong>Sample Structure:</strong> ₹20L Basic Sum Assured on a 10-year PPT (~₹2.10L/year premium), accruing <strong>₹8.00 Lakh in Guaranteed Additions</strong> and a ₹2.00L/year survival payout entitlement.</p><p><strong>Flexi Income Option:</strong> Deferring the ₹2L annual payout for 5 years at 5.5% p.a. compounding builds an accumulated withdrawable Flexi Income balance of over <strong>₹11.16 Lakh</strong> alongside the underlying life cover and GAs.</p>"
             },
             {
               "title": "The 'Pre-Retirement Power-Up': Age 50, ₹15L Cover, with Riders",
-              "body": "<p><strong>Client's Goal:</strong> A final, powerful savings push before retirement, with extra safety.</p><p><strong>My Suggestion:</strong> An 8-year PPT. The base premium is ~₹2.5L/year. We add an Accidental Death Rider for about ₹2,000/year extra. Total cost: ~₹2.52L/year.</p><p><strong>The Outcome:</strong> They accumulate <strong>₹4.8 Lakh in GAs</strong>. After the term, they get a guaranteed <strong>₹1.5 Lakh/year for life</strong>, with the added peace of mind from the rider.</p>"
+              "body": "<p><strong>Goal:</strong> Pre-retirement income lock-in over a shorter payment window.</p><p><strong>Sample Structure:</strong> ₹15L Basic Sum Assured on an 8-year PPT (~₹2.50L/year base premium) with an optional Accidental Death &amp; Disability Benefit rider (~₹2,000/year).</p><p><strong>Outcome:</strong> The policy accrues <strong>₹4.80 Lakh in Guaranteed Additions</strong> and pays a guaranteed <strong>₹1.50 Lakh/year for life</strong> after the deferment window. (Note: verify Section 10(10D) 10%-of-SA and ₹5L aggregate limits when selecting 5–9 year PPTs.)</p>"
             },
             {
               "title": "Deep Dive: How the Famous '₹17.7 Lakh' Flexi Pool is Calculated",
-              "body": "<p>You'll see this number everywhere for a ₹10L policy with a 12-year PPT and a 10-year deferral. Here’s how I get to it, so you can trust the math:</p><ol><li>Your annual income right is ₹1 Lakh (10% of ₹10L).</li><li>You don't touch it for 10 years. That's an annuity of ₹1L growing at 5.5%. The future value is <strong>₹12.87 Lakh</strong>.</li><li>Now, add the Guaranteed Additions you earned while paying premiums: (₹40,000/year * 12 years) = <strong>₹4.8 Lakh</strong>.</li><li><strong>Total Pot:</strong> ₹12.87 Lakh (from income growth) + ₹4.8 Lakh (from GAs) = <strong>₹17.67 Lakh</strong>. That's your flexible, withdrawable fund.</p>"
+              "body": "<p>For a ₹10L policy with a 12-year PPT and a 10-year Flexi Income deferral, here is the step-by-step calculation:</p><ol><li>Annual survival payout entitlement is ₹1 Lakh (10% of ₹10L).</li><li>Leaving ₹1L/year untouched for 10 years at 5.5% p.a. compounding builds an accumulated income balance of <strong>₹12.87 Lakh</strong>.</li><li>Accrued Guaranteed Additions over the 12-year PPT equal ₹40,000/year × 12 years = <strong>₹4.80 Lakh</strong> (payable on death alongside Basic Sum Assured).</li><li><strong>Combined Value Illustrated:</strong> ₹12.87 Lakh (accumulated Flexi Income) + ₹4.80 Lakh (accrued GAs) = <strong>₹17.67 Lakh</strong>.</li></ol>"
             },
             {
               "title": "The 'High Net Worth' Play: ₹1 Crore Cover Snapshot",
-              "body": "<p>For my HNI clients, this plan offers a surprisingly stable, tax-efficient legacy tool. For a ₹1 Crore Sum Assured (Age 35, 10-year PPT):</p><ul><li>You accumulate a whopping <strong>₹40 Lakh in Guaranteed Additions</strong>.</li><li>Your lifelong, tax-free annual income is <strong>₹10,00,000 per year</strong>. It's a powerful way to create a guaranteed income stream for yourself or your spouse.</li></ul>"
+              "body": "<p>For high-sum-assured illustrations such as a ₹1 Crore Basic Sum Assured (Age 35, 10-year PPT):</p><ul><li>Guaranteed Additions accrue to <strong>₹40 Lakh</strong> over the 10-year PPT.</li><li>Annual lifelong survival income equals <strong>₹10,00,000 per year</strong>. <em>Important Tax Note:</em> Because annual premiums on a ₹1 Cr policy exceed ₹5,00,000 (for policies issued on or after 1 April 2023), survival and maturity payouts above net premiums are taxable at slab rates under Section 10(10D) (death proceeds remain tax-exempt).</li></ul>"
             },
             {
               "title": "What If I Stop Paying? Surrender vs. Paid-Up Value",
@@ -201,13 +201,13 @@
       "id": "comparison",
       "icon": "GitCompareArrows",
       "title": "Jeevan Utsav vs. The Classics: Head-to-Head with Jeevan Utsav Calculator",
-      "description": "How does Jeevan Utsav stack up against other LIC fan-favorites like Jeevan Umang and New Jeevan Anand? Here’s my take.",
+      "description": "How does Jeevan Utsav compare against popular LIC plans such as Jeevan Umang and New Jeevan Anand? Here is a side-by-side breakdown.",
       "content": [
         {
           "type": "table",
           "headers": [
             "Plan",
-            "My Verdict: What It's Really For",
+            "Best Suited For",
             "The Key Difference"
           ],
           "rows": [
@@ -242,7 +242,7 @@
             "<strong>Minimum Cover (BSA):</strong> You have to start with at least ₹5,00,000.",
             "<strong>Premium Terms:</strong> You can choose to pay for as little as 5 years or as long as 16 years.",
             "<strong>Benefit Triggers:</strong> GAs accrue during the PPT. Income begins 2 years after the PPT ends (the deferment period).",
-            "<strong>Riders:</strong> Yes, you can add riders for Accidental Death, Disability, Critical Illness, and a Premium Waiver Benefit. I highly recommend the AD&DB rider for the primary earner.",
+            "<strong>Riders:</strong> Eligible policyholders can add Accidental Death &amp; Disability Benefit (AD&amp;DB), Accident Benefit, New Term Assurance, Critical Illness, or Premium Waiver Benefit (PWB) riders subject to underwriting limits.",
             "<strong>Loan & Surrender:</strong> The policy acquires surrender value and loan eligibility after paying premiums for at least <strong>one full year</strong> (for PPT 5-9) or <strong>two full years</strong> (for PPT 10-16). While you *can* surrender, making it 'Paid-Up' is often a smarter financial move to preserve value."
           ]
         }
@@ -258,7 +258,7 @@
           "items": [
             "<strong>Your Investment (80C):</strong> The premiums you pay are usually eligible for deduction under Section 80C, which can lower your taxable income.",
             "<strong>Your Payout (10(10D)):</strong> The income and death benefits you receive are generally tax-free under Section 10(10D), but always check the latest rules as they can change. Use our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax regime calculator</a> to see how this impacts you.",
-            "<strong>GST on Premium:</strong> Yes, there's GST. It's typically around 0% (exempt w.e.f. Sept 22, 2025) and drops to about 0% thereafter. My calculator doesn't include this as it's a tax, not part of the investment return, but it's a real cost you should be aware of."
+            "<strong>GST on Premium (0%):</strong> Effective 22 September 2025 (CBIC Notification No. 16/2025), individual life insurance premiums attract <strong>0% GST</strong> across both first-year and renewal installments."
           ]
         }
       ]
@@ -301,7 +301,7 @@
             },
             {
               "q": "Are the optional riders actually worth the extra cost?",
-              "a": "In my professional opinion, riders for accidental death and critical illness are absolutely worth it. They add a crucial layer of protection for a relatively small increase in premium. They don't change your core Utsav benefits, but they protect your family from life's worst-case scenarios."
+              "a": "Accidental Death &amp; Disability Benefit (AD&amp;DB) and New Term Assurance riders can add meaningful risk cover for a modest incremental premium without altering core Jeevan Utsav survival payouts—compare rider costs against a standalone pure term policy before opting in."
             },
             {
               "q": "How does Jeevan Utsav compare with mutual fund investments?",
@@ -333,11 +333,11 @@
     {
       "id": "conclusion",
       "icon": "Star",
-      "title": "My Final Take: Is Jeevan Utsav the Right Choice for You?",
+      "title": "Final Assessment: Is Jeevan Utsav Right for Your Portfolio?",
       "content": [
         {
           "type": "paragraph",
-          "text": "After reviewing hundreds of financial products, I can tell you that Jeevan Utsav is a compelling option for a specific type of investor: someone who values <strong>certainty over speculation</strong>. If you want to lock in a guaranteed, lifelong, tax-free income stream for your retirement without being exposed to market risks, this plan is one of the strongest contenders LIC has ever offered. It’s not for the aggressive wealth builder, but for creating a foundation of absolute financial security, it's a top-tier choice. For a comprehensive retirement strategy, compare Jeevan Utsav with our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>retirement corpus calculator</a>, explore <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF returns</a>, or check <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>Atal Pension Yojana</a> for government-backed pension options. I hope this guide and calculator have given you the clarity and confidence to decide if it fits into your financial story."
+          "text": "Jeevan Utsav is designed for a specific investor profile: savers who prioritise <strong>contractual certainty over market-linked growth</strong>. If you want a guaranteed lifelong income floor without equity volatility—and your annual premium stays within Section 10(10D) limits (≤10% of Basic Sum Assured and ≤₹5 lakh aggregate non-ULIP premium)—it is one of LIC's clearest non-participating income plans. For broader retirement planning, compare Jeevan Utsav alongside our <a href='/{lang}/retirement-corpus-calculator' class='text-primary hover:underline'>Retirement Corpus Calculator</a>, <a href='/{lang}/ppf-calculator' class='text-primary hover:underline'>PPF Calculator</a>, and <a href='/{lang}/apy-calculator' class='text-primary hover:underline'>Atal Pension Yojana Calculator</a>."
         }
       ]
     }

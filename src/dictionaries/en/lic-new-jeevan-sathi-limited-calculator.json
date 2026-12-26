@@ -44,7 +44,7 @@
     },
     {
       "question": "Why does this calculator ask for my quoted LIC annual premium?",
-      "answer": "LIC prices two lives together using a proprietary joint-life matrix (Primary Age × Spouse Age × PPT × PT × Option) that is not fully published online. Rather than inventing fake Green Book rates, I run 100% exact contractual 7% cumulative GA, first-death waiver savings, Option I/II cover, 10(10D) checks, and IRR on whatever official quote you paste in."
+      "answer": "LIC prices two lives together using a proprietary joint-life matrix (Primary Age × Spouse Age × PPT × PT × Option) that is not fully published online. Rather than fabricating Green Book rates, this calculator computes contractual 7% cumulative Guaranteed Additions, first-death premium waiver savings, Option I/II death cover, Section 10(10D) checks, and IRR on any official quote you paste in."
     }
   ],
   "sections": [
@@ -323,7 +323,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>My plain-English take:</strong> If you genuinely want one joint-life bond with guaranteed additions and a built-in first-death premium waiver, Plan 889 is far easier on cashflow than <a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888 (Single Premium)</a>. Just watch the IRR (~3.75%–5.25% pre-tax): for most couples, two separate <a href=\"/{lang}/lic-term-insurance\" class=\"text-primary underline\">pure term plans</a> paired with <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF (7.1% EEE)</a> or an <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">equity SIP</a> buys dramatically higher life cover and stronger post-tax wealth. Test your own quote inside our <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR Calculator</a>."
+          "text": "<strong>Key Takeaway:</strong> If you genuinely want one joint-life bond with guaranteed additions and a built-in first-death premium waiver, Plan 889 is far easier on cashflow than <a href=\"/{lang}/lic-new-jeevan-sathi-calculator\" class=\"text-primary underline\">Plan 888 (Single Premium)</a>. Just watch the IRR (~3.75%–5.25% pre-tax): for most couples, two separate <a href=\"/{lang}/lic-term-insurance\" class=\"text-primary underline\">pure term plans</a> paired with <a href=\"/{lang}/ppf-calculator\" class=\"text-primary underline\">PPF (7.1% EEE)</a> or an <a href=\"/{lang}/lic-vs-sip-calculator\" class=\"text-primary underline\">equity SIP</a> buys dramatically higher life cover and stronger post-tax wealth. Test your own quote inside our <a href=\"/{lang}/lic-irr-calculator\" class=\"text-primary underline\">LIC IRR Calculator</a>."
         }
       ]
     },

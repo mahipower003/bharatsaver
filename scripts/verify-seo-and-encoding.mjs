@@ -23,6 +23,9 @@ const MOJIBAKE_RE =
 const CREDENTIAL_LEAK_RE =
   /\bCFP\b|Certified Financial Planner|\bChaubey\b|15\+\s*years of experience|over 20 years of experience/i;
 
+const EDITORIAL_COPY_LEAK_RE =
+  /\b(?:I've designed|I built this|I designed this|I personally use|I once had a client|I always recommend|I've seen|I always tell|I always point|I often get asked|I will show you|I will walk you|I will break down|Let me break|Let me introduce|Let Me Help|My Strategy|My Verdict|My Take|My Final Take|My Recommendation|My plain-English|My Honest Disclaimer|My Suggestion|my friend Rahul|Rahul's Emergency|My calculator|My tool|My selector)\b|over 85% of Indian buyers|around 4% of active LIC policies|typically around 0%|मैं आपको दिखाऊंगा|मेरा फैसला|मेरी सीधी (?:सलाह|राय)|आसान शब्दों में मेरी राय|मेरे दोस्त राहुल|राहुल की इमरजेंसी|माझा मित्र|माझा निष्कर्ष|माझे (?:साधे|सरळ|सोप्या शब्दांत) मत|सरळ शब्दांत माझे मत|मी 100% अचूक|என் நண்பர் ராகுல்|எனது (?:முடிவு|நேரடி கருத்து|நேரடியான கருத்து|எளிய கருத்து)|நான் வடிவமைத்துள்ளேன்|నా స్నేహితుడు రాహుల్|నా తీర్పు|నా (?:సూటి|సూటిగా|స్పష్టమైన) అభిప్రాయం|పైన ఉన్న నా క్యాలిక్యులేటర్/iu;
+
 const META_TITLE_BRAND_RE = /\s*(?:\||—|–|-)\s*BharatSaver(?:\.com)?\s*$/i;
 
 const FORBIDDEN_SCRIPT_BY_LOCALE = {
@@ -89,6 +92,10 @@ for (const file of dictFiles) {
   }
   if (CREDENTIAL_LEAK_RE.test(raw)) {
     fail(`Unverified credential / spelling leak in ${rel}`);
+  }
+  if (EDITORIAL_COPY_LEAK_RE.test(raw)) {
+    const m = raw.match(EDITORIAL_COPY_LEAK_RE);
+    fail(`Editorial first-person / anecdotal copy leak in ${rel}: "${m[0]}"`);
   }
   if (typeof parsed.meta_title === 'string' && META_TITLE_BRAND_RE.test(parsed.meta_title)) {
     fail(`Trailing brand suffix in meta_title of ${rel}: "${parsed.meta_title}"`);
@@ -206,6 +213,10 @@ if (htmlFiles.length === 0) {
 
     if (MOJIBAKE_RE.test(html)) {
       fail(`UTF-8 mojibake rendered in built HTML ${rel}`);
+    }
+    if (EDITORIAL_COPY_LEAK_RE.test(html)) {
+      const m = html.match(EDITORIAL_COPY_LEAK_RE);
+      fail(`Editorial first-person / anecdotal copy leak rendered in built HTML ${rel}: "${m[0]}"`);
     }
   }
 

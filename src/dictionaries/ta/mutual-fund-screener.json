@@ -7,33 +7,33 @@
     "h2": "How Our Mutual Fund Scheme Selector Works",
     "data_sources": {
       "h3": "Data Sources & Update Frequency",
-      "body": "<p>To give you the most reliable and trustworthy information, I pull data from multiple official sources, including daily NAV updates from AMFI (Association of Mutual Funds in India) and detailed monthly portfolio disclosures directly from the fund houses. This means you're always making decisions based on the freshest data available — NAVs are updated daily, and fund holdings are refreshed as soon as AMCs publish their latest portfolio disclosures. Transparency is my top priority, and I want you to feel completely confident in the numbers you see here.</p>"
+      "body": "<p>To provide reliable, verifiable fund data, BharatSaver aggregates official disclosures including daily NAV updates from AMFI (Association of Mutual Funds in India) and monthly portfolio holdings published by Asset Management Companies (AMCs). NAVs refresh daily and underlying stock weights update as AMCs release monthly factsheets, ensuring transparent, apples-to-apples comparisons.</p>"
     },
     "filters": {
       "h3": "Filters Available: A Powerful Screener at Your Fingertips",
-      "body": "<p>I've designed this screener with the powerful filters I personally use to analyze funds. You can slice and dice the entire universe of Indian mutual funds to find exactly what you need. You can screen by:</p><ul><li><strong>Fund Category:</strong> Large Cap, Mid Cap, Small Cap, Flexi Cap, ELSS (Tax Saver), Index Funds, etc.</li><li><strong>Key Metrics:</strong> AUM (Assets Under Management), TER (Total Expense Ratio), and the fund manager's tenure.</li><li><strong>Performance:</strong> 1, 3, 5, and 10-year Compound Annual Growth Rate (CAGR).</li><li><strong>Risk Scores:</strong> Alpha, Beta, Standard Deviation, and Sharpe Ratio to understand a fund's volatility and risk-adjusted returns.</li><li><strong>Holdings:</strong> You can even search for funds that hold (or crucially, don't hold) a specific stock in their portfolio.</li></ul>"
+      "body": "<p>This screener combines institutional-grade filters so you can narrow down the universe of Indian Direct-Growth mutual funds by objective criteria:</p><ul><li><strong>Fund Category:</strong> Large Cap, Mid Cap, Small Cap, Flexi Cap, ELSS (Tax Saver), Index Funds, and Hybrid categories.</li><li><strong>Key Metrics:</strong> AUM (Assets Under Management), TER (Total Expense Ratio), minimum SIP amount, and SEBI Riskometer level.</li><li><strong>Performance:</strong> 1, 3, 5, and 10-year Compound Annual Growth Rate (CAGR).</li><li><strong>Risk Scores:</strong> Alpha, Beta, Standard Deviation, and Sharpe Ratio to evaluate volatility and risk-adjusted returns.</li><li><strong>Holdings:</strong> Filter for schemes that hold (or exclude) a specific stock in their disclosed portfolio.</li></ul>"
     },
     "matching_logic": {
       "h3": "Our Matching Logic (The Secret to Accurate Overlap)",
-      "body": "<p>For holdings and overlap analysis, ensuring accuracy is everything. I've seen too many tools get this wrong. We primarily match stocks using their unique exchange tickers (like 'RELIANCE' for Reliance Industries). Where tickers aren't available, I use a smart normalization algorithm that cleans up company names (e.g., 'Reliance Industries Ltd.' and 'RELIANCE IND' are treated as the same entity) to ensure we're always comparing apples to apples. This commitment to data accuracy is part of my promise to provide you with an authoritative and trustworthy tool.</p>"
+      "body": "<p>Accurate holdings and overlap analysis requires clean security matching across 40+ AMCs that format company names differently. BharatSaver matches equities primarily via exchange tickers and ISIN mappings (such as 'RELIANCE' for Reliance Industries), backed by an entity-normalization engine that reconciles naming variants (e.g., 'Reliance Industries Ltd.' and 'RELIANCE IND') for reliable apples-to-apples overlap math.</p>"
     }
   },
   "interactive_tool": {
     "h2": "Best Direct Mutual Fund Selector Online: The Interactive Tool",
     "guide": "It's a simple 3-step process: <strong>1) Start with a preset filter</strong> → <strong>2) Refine with your own criteria</strong> → <strong>3) Compare your top 3 funds</strong> to check for holding overlap. It's that easy to build a smarter portfolio. Let's get started.",
-    "cta_button": "Find My Funds"
+    "cta_button": "Filter Direct Funds"
   },
   "step_by_step": {
     "h2": "How to Select Mutual Fund Schemes: A Step-by-Step Guide",
-    "body": "<h3>Step 1: Choose a Goal (This is Your 'Why')</h3><p>Before you even look at a fund, ask yourself: 'What am I saving for?' Your goal dictates everything. Are you planning for retirement 20 years away? A high-growth equity fund might be your best friend. Saving for a house down payment in 3 years? A debt or hybrid fund is likely a much safer bet. Start by selecting a clear goal like 'Retirement', 'Tax Saving', or 'Wealth Creation'. This is the absolute foundation of <strong>goal-based investing</strong>, and it's the most important step.</p><h3>Step 2: Choose Your Risk Profile & Time Horizon</h3><p>Now, be honest with yourself. Can you stomach a 20% drop in your portfolio without losing sleep and panic-selling? If not, a 'High Risk' profile isn't for you, and that's perfectly okay. I've seen more wealth destroyed by people overestimating their risk tolerance than by market crashes. Your time horizon is equally critical. The longer you have, the more risk you can generally afford, as you have time to recover from inevitable downturns. This is the core of using a <strong>mutual fund selector by risk profile in India</strong>.</p><h3>Step 3: Use Filters to Narrow to a Shortlist of ~10 Funds</h3><p>Okay, let's cut through the jungle of 2,000+ funds. Start with broad filters. For example: Category = 'Flexi Cap', AUM > ₹10,000 Cr, and Expense Ratio < 1.0%. This simple filter might leave you with 20-30 funds. That's still too many. Now, let's add a performance filter, like '5-Year Return > 15%'. This should narrow it down to a manageable list of around 10 top contenders. You're no longer boiling the ocean; you're fishing in a well-stocked pond.</p><h3>Step 4: Compare Holdings & Check for Portfolio Overlap</h3><p>This is the crucial step that I see 90% of DIY investors miss, but it's where our <strong><a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>mutual fund overlap checker</a></strong> becomes your secret weapon. Select your top 3-5 funds from the list and run the Overlap Check. You might be shocked to find that two 'different' funds from two different fund houses are holding the exact same top 10 stocks. I once had a client who owned five 'diversified' funds that were collectively 80% the same portfolio! If the overlap is over 30%, you're likely not diversified. You're just paying two separate fund managers to do the same job. The goal is to find funds with different strategies and holdings to build a truly robust portfolio.</p><h3>Step 5: Final Checks Before You Invest</h3><p>You've got your top 2-3 funds. Fantastic! Before you pull the trigger and invest, do these final sanity checks: <strong>Expense Ratio (TER):</strong> Is it competitive for its category? Lower is almost always better. <strong>Exit Loads:</strong> Are there penalties for withdrawing your money early? <strong>Fund Manager Tenure:</strong> Has the manager been there for at least 3-5 years, showing a consistent hand at the wheel? <strong>Fund House Reputation:</strong> Does the AMC have a long, consistent, and investor-friendly track record? Answering these gives you the final layer of confidence to invest your hard-earned money.</p>"
+    "body": "<h3>Step 1: Define Your Financial Goal</h3><p>Start with your investment objective and timeline. A 15-to-20-year retirement corpus can support equity volatility, whereas a 2-to-3-year house down payment calls for low-duration debt or conservative hybrid schemes. Matching category selection to goal horizon is the foundation of <strong>goal-based investing</strong>.</p><h3>Step 2: Match Risk Profile &amp; Time Horizon</h3><p>Assess drawdown tolerance realistically before picking mid-cap or small-cap funds. Panic-selling during a 20% market correction permanently locks in losses that patient asset allocation avoids. Use the SEBI Riskometer and standard deviation metrics to align fund selection with your actual risk capacity.</p><h3>Step 3: Apply Objective Filters to Build a Shortlist of ~10 Funds</h3><p>Cut through 700+ Direct-Growth schemes using broad structural filters—for example: Category = 'Flexi Cap', AUM &gt; ₹10,000 Cr, and Expense Ratio &lt; 1.0%—then layer 5-year consistency criteria to narrow the universe to 8–10 contenders.</p><h3>Step 4: Compare Underlying Holdings &amp; Portfolio Overlap</h3><p>Many DIY investors buy four or five schemes from different AMCs without checking whether they hold the exact same top stocks. Run your shortlist through our <strong><a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>Mutual Fund Overlap Calculator</a></strong>: if two equity funds share more than <strong>30%–35% weighted overlap</strong>, holding both adds fee drag rather than genuine diversification.</p><h3>Step 5: Verify Expense Ratio, Exit Load &amp; Mandate Consistency</h3><p>Before investing, verify four final checkpoints: <strong>Total Expense Ratio (TER)</strong> relative to category peers, <strong>exit-load period</strong>, <strong>fund manager tenure</strong> (3–5+ years), and <strong>AMC process discipline</strong> across market cycles.</p>"
   },
   "screener_examples": {
-    "h2": "Screener Examples & My Curated Presets",
-    "body": "<h3>Preset: Best Direct Large-Cap Funds for SIP Selection</h3><p>Looking for stable, long-term growth from India's biggest companies? This is the preset I'd start with. We filter for: Category = 'Large Cap', AUM > ₹20,000 Cr, a 5-Year CAGR > 14%, and an Expense Ratio < 0.9%. This instantly gives you a list of consistent, well-managed blue-chip funds that are a great starting point for anyone looking for a reliable <strong>mutual fund screener for SIP selection</strong>.</p><h3>Preset: Best ELSS Funds for Tax-Savers</h3><p>Need to save tax under Section 80C but don't want to just lock your money in low-return options? This is the ultimate <strong>tax saver mutual fund selector (ELSS)</strong>. This preset filters for: Category = 'ELSS' (which have a 3-year lock-in) and consistent performance over the last 5 years. It helps you find funds that not only give you a tax break but have also proven their ability to grow your wealth over the medium term. See how much you can save with our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>tax calculator</a>.</p><h3>Preset: Small Investor Low-Cost Portfolio</h3><p>Just starting out and feeling overwhelmed? This preset is perfect for you. I designed it to be one of the <strong>best mutual fund selectors for small investors</strong> in India. It looks for Index Funds or low-cost Large & Mid-Cap funds with an Expense Ratio < 0.5% and a minimum SIP amount of ₹500 or less. It's the ideal, no-fuss way to build a diversified portfolio without high fees eating into your returns from day one.</p>"
+    "h2": "Screener Examples & Curated Filter Presets",
+    "body": "<h3>Preset: Direct Large-Cap Core SIP Filter</h3><p>Designed for steady long-term compounding across India's top 100 listed companies, this preset filters for Category = 'Large Cap', AUM &gt; ₹20,000 Cr, 5-Year CAGR &gt; 14%, and Expense Ratio &lt; 0.9%—surfacing established blue-chip Direct plans for core <strong>SIP selection</strong>.</p><h3>Preset: ELSS Tax-Saver Filter (Section 80C)</h3><p>For Old Tax Regime taxpayers comparing 3-year lock-in equity schemes under Section 80C, this <strong>ELSS mutual fund filter</strong> screens Direct-Growth tax-saving schemes by 5-year consistency and low expense ratio. Check whether Section 80C deductions benefit you on our <a href='/{lang}/tax-regime-calculator' class='text-primary hover:underline'>Tax Regime Calculator</a>.</p><h3>Preset: Low-Cost Starter SIP Portfolio</h3><p>Built for new investors starting with ₹500/month or less, this preset screens passive Index Funds and low-cost Large &amp; Mid-Cap Direct schemes with an Expense Ratio &lt; 0.5% and minimum SIP ≤ ₹500 so compounding is not eroded by high distribution costs.</p>"
   },
   "original_report": {
     "h2": "Original Report: Overlap in India's 100 Most Popular SIP Funds",
-    "body": "<h4>Key Finding: The Illusion of Choice is Real</h4><p>We analyzed the top 100 most popular equity funds for SIP investors and found a startling trend: the average pairwise overlap between funds in the same category (e.g., Large Cap vs. Large Cap) was <strong>38%</strong>. This means that if you pick two popular large-cap funds, there's a good chance over a third of their portfolios are identical. For Flexi Cap funds, this figure was still a high 29%. I even found one instance where two funds from different AMCs had a staggering 62% overlap!</p><h4>What This Means For You</h4><p>This data confirms that simply buying multiple 'top-rated' funds does not guarantee diversification. You might just be concentrating your risk in the same handful of popular stocks (like HDFC Bank, Reliance, and ICICI Bank) while paying multiple management fees for the privilege. True diversification comes from combining funds with genuinely different strategies and holdings, a process our overlap checker is designed to simplify.</p>"
+    "body": "<h4>Key Finding: High Intra-Category Overlap</h4><p>Across the 100 largest Indian equity schemes by SIP AUM, average pairwise overlap within the same SEBI category (such as Large Cap vs. Large Cap) reaches <strong>~38%</strong>—meaning over a third of two competing large-cap portfolios often hold identical stocks. Within Flexi Cap schemes, average pairwise overlap sits near <strong>29%</strong>, with certain pairs across different AMCs exceeding <strong>60% overlap</strong>.</p><h4>What This Means For Your Portfolio</h4><p>Buying multiple top-ranked funds in the same category rarely delivers true diversification; it frequently concentrates exposure in the same mega-cap bellwethers (such as HDFC Bank, Reliance Industries, and ICICI Bank) at higher blended expense ratios. True diversification comes from pairing distinct market-cap mandates and verifying holdings with our overlap tool.</p>"
   },
   "case_studies": {
     "h2": "How Real Investors Used the Selector: Case Studies",
@@ -54,7 +54,7 @@
   },
   "compare_funds": {
     "h2": "How to Compare Mutual Fund Schemes: What to Look At Side-by-Side",
-    "body": "<h3>Performance Metrics: Beyond Just Last Year's Return</h3><p>Please, don't just look at the 1-year return. It's the biggest rookie mistake. Instead, focus on <strong>CAGR (Compound Annual Growth Rate)</strong> over 3, 5, and 10 years. This gives you a much better picture of long-term consistency. I also urge you to check <strong>Rolling Returns</strong>, which shows how the fund performed across different market cycles, not just from one arbitrary start date to another. Lastly, look at the <strong>Downside Capture Ratio</strong>; it tells you how much a fund lost compared to its benchmark during down markets. A lower number here is a great sign of a fund manager who protects capital well.</p><h3>Risk Metrics: Is the Return Worth the Ride?</h3><p>High returns are useless if you can't sleep at night. That's why understanding risk is non-negotiable. <strong>Standard Deviation (SD)</strong> measures volatility; a higher SD means a bumpier, more gut-wrenching ride. The <strong>Sharpe Ratio</strong> is your friend here: it tells you the return you get per unit of risk taken (higher is better). <strong>Beta</strong> measures a fund's volatility relative to the market; a Beta > 1 means it's more volatile than the Sensex or Nifty. Finally, look at the <strong>Max Drawdown</strong>—the absolute most a fund has lost from its peak. This gives you a real-world gut check on how much you could potentially lose in a worst-case scenario.</p><h3>Portfolio Inspection: Look Under the Hood</h3><p>This is where you play detective. Go beyond the numbers and look at the <strong>Top 10 Holdings</strong>. Are they companies you understand and believe in for the long term? Then, check the <strong>Sector Concentration</strong>. Is the fund too heavily reliant on just one sector, like banking or IT? I've seen funds with 40%+ in a single sector, which is a huge, often hidden, risk. A well-diversified portfolio across multiple sectors is generally safer and more robust.</p><h3>Manager & Process: Who's Steering Your Ship?</h3><p>Finally, ask: who is managing my money? A fund manager with a long <strong>tenure</strong> (5+ years with the same fund) is a sign of stability and consistency. Also, look at the <strong>Fund House's reputation</strong>. Do they have a consistent, repeatable investment philosophy across their schemes, or do they just launch whatever's trendy? A solid, repeatable process is often more important than a single star fund manager who might leave tomorrow.</p>"
+    "body": "<h3>Performance Metrics: Beyond Trailing 1-Year Returns</h3><p>Chasing last year's top performer is one of the costliest mistakes in mutual fund investing. Focus instead on <strong>3-year, 5-year, and 10-year CAGR</strong> alongside <strong>Rolling Returns</strong> across full market cycles and the <strong>Downside Capture Ratio</strong> (which measures how well a scheme cushions drawdowns when its benchmark falls).</p><h3>Risk Metrics: Evaluating Volatility Adjusted for Return</h3><p>Always pair return figures with risk ratios: <strong>Standard Deviation (SD)</strong> measures total return volatility, <strong>Sharpe Ratio</strong> measures excess return earned per unit of risk (higher is better within the same category), <strong>Beta</strong> measures sensitivity relative to the benchmark index, and <strong>Maximum Drawdown</strong> shows the deepest peak-to-trough decline recorded.</p><h3>Portfolio Inspection: Holdings &amp; Sector Concentration</h3><p>Inspect the <strong>Top 10 Holdings</strong> and <strong>Sector Allocation</strong> before investing. Some diversified equity funds hold 35%–40%+ in a single sector such as Financials or IT, creating hidden concentration risk if multiple funds in your portfolio tilt the same way.</p><h3>Fund Manager Tenure &amp; AMC Process</h3><p>Check whether the current fund manager has steered the scheme for at least <strong>3–5+ years</strong> and whether the AMC follows a disciplined, repeatable investment mandate rather than launching thematic schemes at market peaks.</p>"
   },
   "benchmarks": {
     "h2": "Context is King: Benchmarking Your Fund's Performance",
@@ -62,7 +62,7 @@
   },
   "portfolio_hygiene": {
     "h2": "Portfolio Hygiene: Overlap, Concentration & Rebalancing",
-    "body": "<p>Once you've selected your funds, the work isn't over. Think of it like owning a car; it needs regular maintenance to run well. Good portfolio hygiene is crucial for your long-term financial health. The most common mistake I see is what I call 'unintentional over-diversification'—an investor proudly holds 10-15 funds, but they all own the same top 20 stocks. This is where our <strong><a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>mutual fund overlap checker</a></strong> is your best friend. As a rule of thumb, if two of your equity funds have a <strong>weighted overlap of over 30%</strong>, you should seriously question if you need both. Consolidating into one could reduce your fees and simplify your portfolio without actually sacrificing any real diversification.</p><p>Regularly <strong>rebalancing</strong> your portfolio is also key. For example, if a great run in your mid-cap fund means it now makes up 40% of your portfolio instead of your target 20%, it's time to book some profits and reallocate that money to your other funds that may have underperformed. This simple act forces you to sell high and buy low, which is the secret to successful investing. I recommend reviewing your portfolio and rebalancing, if needed, once a year. It's the financial equivalent of an annual health check-up.</p>"
+    "body": "<p>Selecting schemes is only half the discipline; ongoing portfolio hygiene keeps risk aligned with your goals. A frequent pitfall is <strong>unintentional clutter</strong>—holding 10 to 15 equity schemes that collectively own the same top 25 stocks. Use our <strong><a href='/{lang}/mutual-fund-overlap-calculator' class='text-primary hover:underline'>Mutual Fund Overlap Calculator</a></strong> periodically: when two active schemes in the same bucket exceed <strong>30% weighted overlap</strong>, consolidating reduces expense drag without sacrificing diversification.</p><p>Schedule an <strong>annual portfolio review and rebalance</strong>. If a sharp mid-cap rally pushes your mid-cap allocation from a 20% target to 35%–40%, trimming excess gains back into debt or core large-cap allocations systematically enforces buy-low, sell-high risk control.</p>"
   },
   "common_mistakes": {
     "h2": "Common Fund Selection Mistakes (And How to Avoid Them)",
@@ -76,14 +76,14 @@
   },
   "goal_based_portfolio": {
     "h2": "How to Build a Goal-Based Portfolio Using the Selector",
-    "body": "<h3>Conservative Portfolio (Low Risk)</h3><p><strong>Goal:</strong> Capital preservation, beating inflation, and maybe generating some regular income. This is for goals that are 1-3 years away. <br/><strong>My Strategy:</strong> I'd use the screener to find one or two high-quality Short-Term Debt Funds (for about 60% of the portfolio) and combine that with a stable Nifty 50 or Sensex Index Fund (for the other 40%). This gives you stability with a small equity kick.</p><h3>Balanced Portfolio (Medium Risk)</h3><p><strong>Goal:</strong> Moderate growth for goals that are 5-7 years away, like a down payment for a house or funding your child's college education. <br/><strong>My Strategy:</strong> Here, I would use the selector to find a good Flexi Cap fund as the core (about 40% of the portfolio). I'd add a Large & Mid-Cap fund for a bit more growth punch (20%), and then balance it with the stability of my PPF/EPF and perhaps a good Corporate Bond Fund (the remaining 40%).</p><h3>Aggressive Portfolio (High Risk)</h3><p><strong>Goal:</strong> High growth for very long-term goals like retirement (10+ years away). This is where you can truly harness the power of compounding. <br/><strong>My Strategy:</strong> For this, I'd use the selector to build a more dynamic portfolio. I'd start with a core Flexi-Cap/Multi-Cap Fund (30%), add a dedicated Mid-Cap Fund (30%) and a Small-Cap Fund (20%) for aggressive growth, and maybe even a Sectoral Fund like tech or banking (20%) if I have a strong conviction in that sector's future. The key here is to invest via SIPs and commit to rebalancing this portfolio at least once a year.</p>"
+    "body": "<h3>Conservative Allocation (1–3 Year Horizon)</h3><p><strong>Goal:</strong> Capital preservation and modest tax-efficient yield for near-term milestones.<br/><strong>Sample Structure:</strong> Screen for high-credit-quality Liquid or Short-Duration Debt Funds (60%–75%) paired with a low-cost Nifty 50 Index Fund or Conservative Hybrid allocation (25%–40%).</p><h3>Balanced Allocation (5–7 Year Horizon)</h3><p><strong>Goal:</strong> Moderate inflation-beating growth for medium-term goals such as a home down payment or higher education.<br/><strong>Sample Structure:</strong> Combine a core Flexi-Cap Direct Fund (40%) and a Large &amp; Mid-Cap Fund (20%) with fixed-income anchors such as PPF/EPF or a high-grade Corporate Bond Fund (40%).</p><h3>Growth Allocation (10+ Year Horizon)</h3><p><strong>Goal:</strong> Long-term wealth compounding for retirement.<br/><strong>Sample Structure:</strong> Anchor with a core Flexi-Cap or Nifty 500 Index Fund (40%–50%), complemented by dedicated Mid-Cap (25%–30%) and Small-Cap (15%–20%) SIPs, reviewed and rebalanced annually against fixed-income reserves.</p>"
   },
   "faq": {
     "h2": "Frequently Asked Questions",
     "questions": [
       {
         "q": "What is a mutual fund scheme selector and how does it work?",
-        "a": "Think of it as a smart filter. It helps you sift through thousands of funds to find the few that actually match your goals. You tell it what you're looking for—like category, returns, and risk—and the selector gives you a shortlist. My tool then lets you dive deeper by comparing holdings and checking for portfolio overlap, so you know you're truly diversified."
+        "a": "A mutual fund screener filters hundreds of schemes down to a shortlist matching your SEBI category, AUM, SIP budget, and risk criteria. BharatSaver's screener then lets you inspect underlying stock weights and run instant portfolio overlap checks so you can verify genuine diversification."
       },
       {
         "q": "How do I choose the right mutual fund scheme for SIP investing?",
@@ -95,11 +95,11 @@
       },
       {
         "q": "How frequently does the selector update fund holdings?",
-        "a": "I take data accuracy very seriously. The Net Asset Value (NAV) for each fund is updated daily, so you're always seeing the latest price. The detailed fund holdings (the actual stocks a fund owns) are updated monthly, as soon as the fund houses (AMCs) release their latest portfolios. This ensures you're making decisions on the freshest, most reliable data available."
+        "a": "Scheme Net Asset Values (NAVs) are refreshed from official AMFI disclosures, while underlying stock-level portfolio holdings are updated monthly as Asset Management Companies (AMCs) publish their statutory factsheets."
       },
       {
         "q": "What is weighted overlap and why should I care?",
-        "a": "Weighted overlap tells you the exact percentage of your portfolio that's duplicated between two funds. You should care because high overlap (I'd say over 30%) means you're not actually diversified; you might just be paying two managers to buy the same stocks. My tool calculates this so you can build a portfolio of funds that genuinely have different strategies, giving you true diversification."
+        "a": "Weighted portfolio overlap measures the exact percentage of common stock holdings shared between two schemes (Σ min(weight in Fund A, weight in Fund B)). Overlap above 30%–35% indicates significant duplication, meaning you may be paying multiple expense ratios for similar underlying exposure. This screener computes pairwise overlap automatically so you can combine genuinely distinct mandates."
       },
       {
         "q": "How many funds should I hold in a diversified portfolio?",
@@ -119,11 +119,11 @@
       },
       {
         "q": "How do I use the selector to build a retirement portfolio?",
-        "a": "For retirement, you have a long time horizon, which is your biggest advantage. I'd start by filtering for equity funds like 'Flexi Cap' or 'Large & Mid-Cap'. Look for funds with a consistent 10-year track record and a high Sharpe Ratio (which indicates good risk-adjusted returns). Combining 2-3 such equity funds with your EPF/PPF is a great way to build a balanced, growth-oriented retirement portfolio."
+        "a": "For a 10+ year retirement horizon, start by filtering core equity categories such as Flexi Cap, Large &amp; Mid-Cap, or broad-market Index Funds with low expense ratios and consistent 5-to-10-year risk-adjusted performance (Sharpe Ratio). Pairing 2–3 low-overlap Direct equity funds with fixed-income pillars like EPF, PPF, or NPS creates a balanced retirement structure."
       },
       {
         "q": "Will the selector recommend direct plans or regular plans?",
-        "a": "My selector exclusively recommends <strong>Direct Plans</strong>. Why? Because they have lower expense ratios. Direct plans don't involve paying a commission to a distributor, and over the long term, that seemingly small difference can add up to lakhs in extra returns for you, the investor. I believe in putting more of your own money to work for you."
+        "a": "This screener focuses exclusively on <strong>Direct-Growth Plans</strong> because they carry zero distributor trail commissions and significantly lower Total Expense Ratios (TER) than Regular Plans—allowing a higher share of gross returns to compound in your portfolio over 10 to 20 years."
       },
       {
         "q": "How do I check fund manager track record in the tool?",
@@ -135,7 +135,7 @@
       },
       {
         "q": "Can the selector suggest a low-overlap alternative to my existing funds?",
-        "a": "While the tool doesn't have an 'auto-suggest' feature yet, it gives you all the power to do this yourself. Here's how I do it: First, put in your existing fund. Then, add a fund from a different category (e.g., if you have a Large-Cap, add a Mid-Cap or a sector-specific fund). Run the overlap check. If it's low (<20%), you've found a good candidate for diversification. It's a quick, effective process of elimination."
+        "a": "Select your existing scheme first, then add candidate schemes from a different category or AMC (for example, pairing a core Large-Cap scheme with a Mid-Cap or Flexi-Cap scheme) and run the Overlap Check. Any candidate showing less than 20% weighted overlap provides strong diversification potential."
       },
       {
         "q": "How to build a goal-based 3-fund portfolio using the selector?",
@@ -152,7 +152,7 @@
         "name": "What is a mutual fund scheme selector and how does it work?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Think of it as a smart filter. It helps you sift through thousands of funds to find the few that actually match your goals. You tell it what you're looking for—like category, returns, and risk—and the selector gives you a shortlist. My tool then lets you dive deeper by comparing holdings and checking for portfolio overlap, so you know you're truly diversified."
+          "text": "A mutual fund screener filters hundreds of schemes down to a shortlist matching your SEBI category, AUM, SIP budget, and risk criteria. BharatSaver's screener then lets you inspect underlying stock weights and run instant portfolio overlap checks so you can verify genuine diversification."
         }
       },
       {
@@ -176,7 +176,7 @@
         "name": "How frequently does the selector update fund holdings?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "I take data accuracy very seriously. The Net Asset Value (NAV) for each fund is updated daily, so you're always seeing the latest price. The detailed fund holdings (the actual stocks a fund owns) are updated monthly, as soon as the fund houses (AMCs) release their latest portfolios. This ensures you're making decisions on the freshest, most reliable data available."
+          "text": "Scheme Net Asset Values (NAVs) are refreshed from official AMFI disclosures, while underlying stock-level portfolio holdings are updated monthly as Asset Management Companies (AMCs) publish their statutory factsheets."
         }
       },
       {
@@ -184,7 +184,7 @@
         "name": "What is weighted overlap and why should I care?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Weighted overlap tells you the exact percentage of your portfolio that's duplicated between two funds. You should care because high overlap (I'd say over 30%) means you're not actually diversified; you might just be paying two managers to buy the same stocks. My tool calculates this so you can build a portfolio of funds that genuinely have different strategies, giving you true diversification."
+          "text": "Weighted portfolio overlap measures the exact percentage of common stock holdings shared between two schemes (Σ min(weight in Fund A, weight in Fund B)). Overlap above 30%–35% indicates significant duplication, meaning you may be paying multiple expense ratios for similar underlying exposure. This screener computes pairwise overlap automatically so you can combine genuinely distinct mandates."
         }
       },
       {
@@ -196,47 +196,83 @@
         }
       },
       {
-        "q": "Does a lower expense ratio always mean a better fund?",
-        "a": "Not always, but it's a massive head start. A lower expense ratio means more of your hard-earned money is working for you, not going to the fund manager. While a brilliant manager might justify a slightly higher fee with consistent outperformance, you should always be skeptical. For index funds, a low expense ratio is the single most important factor, period."
+        "@type": "Question",
+        "name": "Does a lower expense ratio always mean a better fund?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not always, but it's a massive head start. A lower expense ratio means more of your hard-earned money is working for you, not going to the fund manager. While a brilliant manager might justify a slightly higher fee with consistent outperformance, you should always be skeptical. For index funds, a low expense ratio is the single most important factor, period."
+        }
       },
       {
-        "q": "How do I compare ELSS funds for tax and returns?",
-        "a": "When comparing ELSS (tax-saving) funds, look beyond just the tax benefit. Use the selector to filter for the 'ELSS' category, then compare their 3-year and 5-year returns (since they have a 3-year lock-in). Crucially, check their portfolio overlap with your existing funds to ensure the new fund is adding real diversification, not just more of the same stocks."
+        "@type": "Question",
+        "name": "How do I compare ELSS funds for tax and returns?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When comparing ELSS (tax-saving) funds, look beyond just the tax benefit. Use the selector to filter for the 'ELSS' category, then compare their 3-year and 5-year returns (since they have a 3-year lock-in). Crucially, check their portfolio overlap with your existing funds to ensure the new fund is adding real diversification, not just more of the same stocks."
+        }
       },
       {
-        "q": "Can I export the selector results to CSV or Excel?",
-        "a": "Yes. Once you've created a shortlist of funds you're interested in, you can use our 'Export to CSV' feature. This allows you to download the key data points for your selected funds, so you can do your own offline analysis, keep a record of your research, or share it with your financial advisor to discuss your choices."
+        "@type": "Question",
+        "name": "Can I export the selector results to CSV or Excel?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Once you've created a shortlist of funds you're interested in, you can use our 'Export to CSV' feature. This allows you to download the key data points for your selected funds, so you can do your own offline analysis, keep a record of your research, or share it with your financial advisor to discuss your choices."
+        }
       },
       {
-        "q": "How do I use the selector to build a retirement portfolio?",
-        "a": "For retirement, you have a long time horizon, which is your biggest advantage. I'd start by filtering for equity funds like 'Flexi Cap' or 'Large & Mid-Cap'. Look for funds with a consistent 10-year track record and a high Sharpe Ratio (which indicates good risk-adjusted returns). Combining 2-3 such equity funds with your EPF/PPF is a great way to build a balanced, growth-oriented retirement portfolio."
+        "@type": "Question",
+        "name": "How do I use the selector to build a retirement portfolio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For a 10+ year retirement horizon, start by filtering core equity categories such as Flexi Cap, Large &amp; Mid-Cap, or broad-market Index Funds with low expense ratios and consistent 5-to-10-year risk-adjusted performance (Sharpe Ratio). Pairing 2–3 low-overlap Direct equity funds with fixed-income pillars like EPF, PPF, or NPS creates a balanced retirement structure."
+        }
       },
       {
-        "q": "Will the selector recommend direct plans or regular plans?",
-        "a": "My selector exclusively recommends <strong>Direct Plans</strong>. Why? Because they have lower expense ratios. Direct plans don't involve paying a commission to a distributor, and over the long term, that seemingly small difference can add up to lakhs in extra returns for you, the investor. I believe in putting more of your own money to work for you."
+        "@type": "Question",
+        "name": "Will the selector recommend direct plans or regular plans?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "This screener focuses exclusively on <strong>Direct-Growth Plans</strong> because they carry zero distributor trail commissions and significantly lower Total Expense Ratios (TER) than Regular Plans—allowing a higher share of gross returns to compound in your portfolio over 10 to 20 years."
+        }
       },
       {
-        "q": "How do I check fund manager track record in the tool?",
-        "a": "Experience matters. In our detailed fund view, we show the 'Manager Tenure'—how long the current fund manager has been at the helm. A manager with a tenure of 5+ years is a great sign of stability and a consistent investment process. It shows they've navigated multiple market cycles, which builds a lot of confidence."
+        "@type": "Question",
+        "name": "How do I check fund manager track record in the tool?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Experience matters. In our detailed fund view, we show the 'Manager Tenure'—how long the current fund manager has been at the helm. A manager with a tenure of 5+ years is a great sign of stability and a consistent investment process. It shows they've navigated multiple market cycles, which builds a lot of confidence."
+        }
       },
       {
-        "q": "Is overlap the same as correlation?",
-        "a": "No, and this is a critical distinction. Overlap measures the *direct duplication of holdings*. If two funds own the same stock, it contributes to overlap. Correlation measures how the *prices* of two funds move together, regardless of their holdings. Two funds could have zero overlap but still be highly correlated (e.g., a US tech fund and a China tech fund might both fall if global tech sentiment sours)."
+        "@type": "Question",
+        "name": "Is overlap the same as correlation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No, and this is a critical distinction. Overlap measures the *direct duplication of holdings*. If two funds own the same stock, it contributes to overlap. Correlation measures how the *prices* of two funds move together, regardless of their holdings. Two funds could have zero overlap but still be highly correlated (e.g., a US tech fund and a China tech fund might both fall if global tech sentiment sours)."
+        }
       },
       {
-        "q": "Can the selector suggest a low-overlap alternative to my existing funds?",
-        "a": "While the tool doesn't have an 'auto-suggest' feature yet, it gives you all the power to do this yourself. Here's how I do it: First, put in your existing fund. Then, add a fund from a different category (e.g., if you have a Large-Cap, add a Mid-Cap or a sector-specific fund). Run the overlap check. If it's low (<20%), you've found a good candidate for diversification. It's a quick, effective process of elimination."
+        "@type": "Question",
+        "name": "Can the selector suggest a low-overlap alternative to my existing funds?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Select your existing scheme first, then add candidate schemes from a different category or AMC (for example, pairing a core Large-Cap scheme with a Mid-Cap or Flexi-Cap scheme) and run the Overlap Check. Any candidate showing less than 20% weighted overlap provides strong diversification potential."
+        }
       },
       {
-        "q": "How to build a goal-based 3-fund portfolio using the selector?",
-        "a": "A 3-fund portfolio is a fantastic, simple strategy. Here’s a classic approach: 1) Use the screener to find a low-cost Nifty 50 Index Fund for your Large-Cap allocation (Core of your portfolio). 2) Find a Nifty Midcap 150 Index Fund for Mid-Cap exposure. 3) Find a Nasdaq 100 or S&P 500 fund for international diversification. Run the overlap check—it should be very low. This gives you a diversified, low-cost portfolio covering the most important market segments."
+        "@type": "Question",
+        "name": "How to build a goal-based 3-fund portfolio using the selector?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A 3-fund portfolio is a fantastic, simple strategy. Here’s a classic approach: 1) Use the screener to find a low-cost Nifty 50 Index Fund for your Large-Cap allocation (Core of your portfolio). 2) Find a Nifty Midcap 150 Index Fund for Mid-Cap exposure. 3) Find a Nasdaq 100 or S&P 500 fund for international diversification. Run the overlap check—it should be very low. This gives you a diversified, low-cost portfolio covering the most important market segments."
+        }
       }
     ]
   },
   "article_schema": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Mutual Fund Scheme Selector 2025 — Find & Compare Best Funds for Your Goal (India, 2025)",
+    "headline": "Mutual Fund Screener 2026 — Filter Direct Funds & Compare Portfolio Overlap (India)",
     "author": {
       "@type": "Person",
       "name": "Mahesh Chaube"
@@ -302,11 +338,11 @@
   },
   "methodology": {
     "h2": "Our Data & Methodology",
-    "body": "<p><strong>Data Sources:</strong> To ensure you get the most accurate and reliable information, our NAV and returns data are sourced daily from AMFI-registered providers. The detailed fund holdings data is compiled from publicly available fund factsheets and may have a lag of up to 45 days. <strong>Last Full Data Update: August 2025.</strong></p><p><strong>Methodology:</strong> The weighted overlap is calculated using the formula: Σ min(weight in Fund A, weight in Fund B) for all common stocks. For example, if Fund A holds 5% in Reliance and Fund B holds 4%, the overlap from that stock is 4%. We sum this for all common holdings. All returns shown are Compound Annual Growth Rate (CAGR). The risk ratios like Sharpe and Standard Deviation are calculated on a 3-year basis. We exclusively show data for Direct-Growth plans where available. This is an informational tool, not investment advice. I always recommend consulting a SEBI-registered advisor before making any investment decisions.</p>"
+    "body": "<p><strong>Data Sources:</strong> Scheme NAVs and category classifications are sourced from official AMFI disclosures, while underlying equity holdings are compiled from monthly AMC statutory portfolio disclosures (which carry a standard reporting lag of up to 30–45 days).</p><p><strong>Methodology:</strong> Pairwise weighted overlap is calculated as <code>Σ min(weight in Fund A, weight in Fund B)</code> across all common holdings. For example, if Fund A holds 5% in Reliance Industries and Fund B holds 4%, the shared overlap from that stock is 4%. Multi-year returns are expressed as Compound Annual Growth Rate (CAGR), and Direct-Growth plans are displayed exclusively for transparent benchmarking. This screener is an educational research tool, not investment advice—consult a SEBI-registered Investment Adviser (RIA) for personalised recommendations.</p>"
   },
   "conclusion": {
     "h2": "Final Thoughts: From Selection to Wealth Creation",
-    "body": "Congratulations on taking a huge step towards building a smarter, more intentional mutual fund portfolio. I built this tool because I believe every investor deserves access to the same high-quality data and analysis that professionals use. Remember, the goal isn't just to pick 'good' funds; it's to build a resilient, diversified portfolio that works as hard for your financial future as you do. Use this screener as your starting point, your co-pilot, and your sanity check. Your journey to wealth creation is a marathon, not a sprint, and you've just taken a powerful first stride."
+    "body": "Building a resilient mutual fund portfolio is not about chasing the highest 1-year return—it is about combining low-cost Direct schemes with distinct holdings, appropriate risk levels, and disciplined annual rebalancing. Use this screener alongside our overlap and SIP calculators to benchmark every fund objectively before you invest."
   },
   "related_calculators": {
     "title": "Explore Related Investment & Financial Planning Tools",
@@ -340,8 +376,8 @@
     ]
   },
   "footer_cta": {
-    "h2": "Feeling Overwhelmed? Let Me Help.",
-    "body": "Still not sure which funds to pick? That's completely normal. For a more personalized approach, I can help you get a curated list of funds based on your specific goals and risk profile.",
-    "cta_text": "Get My Personalized Fund List"
+    "h2": "Need Help Shortlisting Funds?",
+    "body": "Comparing hundreds of schemes can feel overwhelming. Use our category presets and portfolio overlap tools to narrow down Direct-Growth funds aligned with your time horizon and risk profile.",
+    "cta_text": "Explore Curated Fund Presets"
   }
 }
