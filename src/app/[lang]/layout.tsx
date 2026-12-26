@@ -11,8 +11,6 @@ import Loading from './loading';
 import { ScrollToTopButton } from '@/components/layout/ScrollToTopButton';
 import { ScrollToBottomButton } from '@/components/layout/ScrollToBottomButton';
 import { LeadCaptureModal } from '@/components/layout/LeadCaptureModal';
-import { YesBankPopClubExitPopup } from '@/components/campaigns/YesBankPopClubExitPopup';
-import { YesBankPopClubStickyMobile } from '@/components/campaigns/YesBankPopClubStickyMobile';
 import { Toaster } from '@/components/ui/toaster';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import Script from 'next/script';
@@ -136,8 +134,6 @@ export default async function RootLayout({
           <ScrollToTopButton />
           <ScrollToBottomButton />
           <LeadCaptureModal />
-          <YesBankPopClubExitPopup />
-          <YesBankPopClubStickyMobile />
         </div>
         <Toaster />
         <SpeedInsights />

@@ -2,13 +2,11 @@ import { ReactNode, Suspense } from "react";
 import Link from "next/link";
 import { FolderOpen, Tag, ShieldCheck } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { YesBankPopClubBanner } from "@/components/campaigns/YesBankPopClubBanner";
 import { AuthorCard } from "@/components/layout/AuthorCard";
 import { FooterCta } from "@/components/layout/FooterCta";
 import { CalculatorActions } from "@/components/layout/CalculatorActions";
 import { CalculatorErrorBoundary } from "@/components/layout/CalculatorErrorBoundary";
 import { RelatedCalculatorsWidget } from "@/components/layout/RelatedCalculatorsWidget";
-import { InlineLeadBanner } from "@/components/layout/InlineLeadBanner";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { TableOfContents, TocItem } from "@/components/ui/TableOfContents";
 import { getProductGroup, getTaxonomyForSlug, type ProductGroupDefinition } from "@/lib/product-groups";
@@ -190,8 +188,6 @@ export function CalculatorPageLayout({
         )}
 
         {/* Dynamic Descriptive Content */}
-        <YesBankPopClubBanner layout="horizontal" slotId="layout_after_calculator" />
-
         <div className="space-y-8 sm:space-y-12">
           {children}
         </div>
@@ -240,9 +236,6 @@ export function CalculatorPageLayout({
             </div>
           </div>
         )}
-
-        {/* Inline Lead Capture Banner */}
-        <InlineLeadBanner calculatorName={h1} />
 
         {/* Related Calculators — retention widget */}
         <RelatedCalculatorsWidget lang={lang} />

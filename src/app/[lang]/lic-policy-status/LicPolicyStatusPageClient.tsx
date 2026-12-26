@@ -9,7 +9,6 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { Button } from "@/components/ui/button";
 import Link from 'next/link';
 import { ShieldCheck, Users, Smartphone, HelpCircle, FileText, AlertTriangle, CheckCircle } from "lucide-react";
-import { YesBankPopClubBanner } from "@/components/campaigns/YesBankPopClubBanner";
 
 function getIcon(iconName: string) {
     const icons: { [key: string]: React.ElementType } = {
@@ -118,12 +117,8 @@ export default function LicPolicyStatusPageClient({
                 {pageDict.sections.map((section: any, index: number) => {
                     if (section.id === 'faq') return null;
                     const Icon = getIcon(section.icon);
-                    const totalNonFaq = pageDict.sections.filter((s: any) => s.id !== 'faq').length;
-                    const earlyIdx = totalNonFaq >= 4 ? Math.max(1, Math.floor(totalNonFaq * 0.25)) : -1;
-                    const midIdx = totalNonFaq >= 6 ? Math.floor(totalNonFaq * 0.5) : -1;
                     return (
-                        <div key={index} className="space-y-8">
-                        <Card id={section.id} className="shadow-lg">
+                        <Card key={index} id={section.id} className="shadow-lg">
                             <CardHeader>
                                 <CardTitle className="flex items-center gap-3">
                                     {Icon && <Icon className="h-8 w-8 text-primary" />}
@@ -135,10 +130,6 @@ export default function LicPolicyStatusPageClient({
                                 <ContentRenderer content={section.content} lang={params.lang} />
                             </CardContent>
                         </Card>
-                        {earlyIdx > 0 && index === earlyIdx && (
-                            <YesBankPopClubBanner layout="compact" slotId="lic_status_25_percent" />
-                        )}
-                        </div>
                     );
                 })}
             </div>

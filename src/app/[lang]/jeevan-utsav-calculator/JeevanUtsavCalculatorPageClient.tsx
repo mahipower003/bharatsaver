@@ -14,7 +14,6 @@ import { Download, BarChart, FileText, CheckCircle, SlidersHorizontal, GitCompar
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import Image from "next/image";
 import { TableOfContents } from "@/components/ui/TableOfContents";
-import { InlineLeadBanner } from "@/components/layout/InlineLeadBanner";
 
 function getIcon(iconName: string) {
     const icons: { [key: string]: React.ElementType } = {
