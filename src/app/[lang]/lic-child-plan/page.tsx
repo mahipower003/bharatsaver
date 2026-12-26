@@ -14,9 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
     const siteUrl = process.env.SITE_URL || 'https://bharatsaver.com';
     const pageUrl = `${siteUrl}/${lang}/lic-child-plan`;
     
-    // SEO Optimized Metadata
-    const title = "LIC Child Plan 2025 — Jeevan Tarun, Money Back & Amritbaal Comparison (Calculator Inside)";
-    const description = "Compare LIC child plans — Jeevan Tarun, New Children’s Money Back, and Amritbaal. See benefits, premiums, worked examples, tax rules, and download free LIC child plan calculator.";
+    const pageDict = (await import(`@/dictionaries/${lang}/lic-child-plan.json`).catch(() => import(`@/dictionaries/en/lic-child-plan.json`))).default;
+    const title = pageDict.meta_title;
+    const description = pageDict.meta_description;
     
     return {
         title: title,
